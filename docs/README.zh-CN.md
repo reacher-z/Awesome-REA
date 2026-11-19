@@ -18,6 +18,7 @@
 | 证据档位：[中文](evidence-classes.zh-CN.md)、[英文](evidence-classes.md) | 中英 | 当前 | 精选条目的 Level 0–2 和未知、扫描仓库的 Level 1–2 和未知，以及 Level 0 人工复核规则 |
 | 各平台发行包：[中文](platform-packages.zh-CN.md)、[英文](platform-packages.md) | 中英 | 当前 | 精选数据点的 Windows、macOS、Linux 等 Release 产物 |
 | FrontierCUA 任务领域 pilot：[中文](frontier-taxonomy.zh-CN.md)、[英文](frontier-taxonomy.md) | 中英 | Pilot，2026-11-19 复核 | 15 个领域圈、120 个任务字段，目前只映射 15 条 Level 0 记录；尚未接入站点 facet |
+| 文档保真度证据：[中文](fidelity-evidence.zh-CN.md)、[英文](fidelity-evidence.md) | 中英 | 当前 | 固定提交上 README 链接文档的有界只读扫描，五类保真信号及其局限 |
 | 研究产物与许可证据：[中文](artifact-evidence.zh-CN.md)、[英文](artifact-evidence.md) | 中英 | 当前 | 不可用、受限或仅有演示的研究产物、版本差异与许可冲突的措辞 |
 | [仓库简介本地化](../data/locales/README.md) | 英文 | 当前 | 自动扫描仓库的中英文简介 |
 | 仓库索引转精选复核工作表：[中文](promotion-worksheet.zh-CN.md)、[英文](promotion-worksheet.md) | 中英 | 当前 | 把已扫描仓库追溯为精选记录或暂缓，附完整示例 |
