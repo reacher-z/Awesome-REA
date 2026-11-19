@@ -17,6 +17,7 @@ Guides describe the current process. Research notes are dated snapshots, kept fo
 | [Catalog format](../data/README.md) | English | Current | Curated, paper, benchmark, scan and case-coverage data |
 | Evidence levels: [English](evidence-classes.md), [Chinese](evidence-classes.zh-CN.md) | English, Chinese | Current | Levels 0–2 and Unknown for curated entries, Levels 1–2 and Unknown for scans, and the Level 0 manual review rule |
 | Platform release packages: [English](platform-packages.md), [Chinese](platform-packages.zh-CN.md) | English, Chinese | Current | Windows, macOS, Linux and other release assets for curated data points |
+| FrontierCUA task-domain pilot: [English](frontier-taxonomy.md), [Chinese](frontier-taxonomy.zh-CN.md) | English, Chinese | Pilot, reviewed 2026-11-19 | 15 realms and 120 task fields, mapped for the 15 Level 0 records; not yet a site facet |
 | Artifact and license evidence: [English](artifact-evidence.md), [Chinese](artifact-evidence.zh-CN.md) | English, Chinese | Current | Wording for unavailable, gated or demo-only artifacts, version differences and conflicting licenses |
 | [Repository locales](../data/locales/README.md) | English | Current | English and Chinese descriptions of scanned repositories |
 | Index-to-curated review worksheet: [English](promotion-worksheet.md), [Chinese](promotion-worksheet.zh-CN.md) | English, Chinese | Current | Tracing a scanned repository to a curated record or a hold, with a completed example |
