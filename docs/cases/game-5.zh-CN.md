@@ -6,10 +6,12 @@
 
 [English](game-5.md)
 
-**517 个案例**
+**521 个案例**
 
 ## 引擎重实现
 
+- [**OpenSC2K：用 Rust 和 Godot 重建 SimCity 2000**](https://github.com/OpenSC2K/OpenSC2K) - OpenSC2K 以 Godot 前端和 Rust 库重建 SimCity 2000，涵盖模拟逻辑、文件格式、渲染、音频与脚本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensc2k-case/)</sub>
+- [**OpenSC4：SimCity 4 的早期开源重新实现**](https://github.com/OpenSC4-org/OpenSC4) - 以 Godot 项目和 GDScript 重新实现 SimCity 4，从使用者自有的 SimCity 4 安装目录读取 DBPF 归档、区域文件夹和城市存档。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensc4-simcity-4-reimplementation-case/)</sub>
 - [**OpenScreamer：重建 Screamer 与 Screamer 2**](https://github.com/ItsDanik/openscreamer) - OpenScreamer 将 DOS 游戏 Screamer 和 Screamer 2 重实现为面向 Linux 与 Windows 的 C/SDL2 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openscreamer-case/)</sub>
 - [**OpenSE4：重建 Space Empires IV Deluxe 游戏引擎**](https://github.com/lowlevelmetal/OpenSE4) - OpenSE4 用 C++23 重建 Space Empires IV Deluxe 引擎，并从玩家自己的安装目录读取美术、音频和数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opense4-case/)</sub>
 - [**OpenSHC：《要塞：十字军东征》的重实现**](https://github.com/sourcehold/OpenSHC) - OpenSHC 是《要塞：十字军东征》的开源重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openshc/)</sub>
@@ -150,6 +152,7 @@
 - [**The Hobbit：重建游戏图形引擎**](https://github.com/richcarl/hobbitgfx) - hobbitgfx 用 JavaScript 实现 Melbourne House 于 1982 年推出的文字冒险游戏《The Hobbit》的图形引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/hobbitgfx-case/)</sub>
 - [**The Oracles Project：大地之章与时空之章的宽屏移植**](https://github.com/thibautbus/top) - 对《塞尔达传说：大地之章》与《时空之章》的忠实可 mod 移植：运行玩家自备的未修改 ROM，并支持宽屏、道具快捷键、Lua mod 与 RetroAchievements。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/oracles-project/)</sub>
 - [**Thirdeye：重实现 Eye of the Beholder 3 与 Dungeon Hack 的 AESOP 引擎**](https://github.com/psi29a/thirdeye) - Thirdeye 以 C++ 重实现 AESOP/16 与 AESOP/32 引擎，读取原版 RES 文件并运行未修改的字节码，以支持 Eye of the Beholder 3 和 Dungeon Hack。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/thirdeye-aesop-engine-case/)</sub>
+- [**three-descent：用 Three.js 把《Descent》移植到浏览器**](https://github.com/mrdoob/three-descent) - 用 Three.js 把《Descent》重建为浏览器版本：读取原版游戏数据文件并以 WebGL 渲染关卡，内置共享版第一章节，打开即可游玩。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/three-descent-case/)</sub>
 - [**Thyme《将军》引擎重实现**](https://github.com/TheAssemblyArmada/Thyme) - Thyme 是《命令与征服：将军之绝命时刻》的开源重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/thyme/)</sub>
 - [**Tidewater：从零用 Rust 重写《魔兽争霸 II》引擎**](https://github.com/nlwstein/tidewater) - Tidewater 从零用 Rust 重写《魔兽争霸 II：战网版》引擎（含《黑暗之门》资料片），运行在你已拥有的游戏文件上：两个战役、自定义游戏、早期局域网对战、菜单、简报、存档、音效、音乐与视频均已实现，README 将状态记录为早期但可玩。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/tidewater-warcraft2-case/)</sub>
 - [**TM2020-Sim：扩展 Trackmania 物理模拟**](https://github.com/Speedstu/TM2020-Sim-V1) - TM2020-Sim 在 Gearbox 的 Trackmania 物理与资源加载代码上构建无界面模拟器和 C++、Rust SDK，增加并行环境、回放分析、驾驶控制研究及本地游戏对照工具。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/tm2020-sim-trackmania-case/)</sub>
@@ -356,6 +359,7 @@
 - [**Lolo：重建《OverField》游戏服务器与协议**](https://github.com/BanterSR/Lolo) - Lolo 实现《OverField》服务器的部分功能，可供配置代理后的游戏客户端连接。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/lolo-overfield-case/)</sub>
 - [**LOZ：从 ROM 反汇编重建《塞尔达传说》**](https://github.com/aldonunez/Loz) - LOZ 使用 C++ 和 Allegro 重建初代《塞尔达传说》，从玩家的 ROM 提取图形与数据表。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/loz-remake-case/)</sub>
 - [**LunarCore：重新实现《星穹铁道》4.2.0 游戏服务器**](https://github.com/Melledy/LunarCore) - LunarCore 是为《星穹铁道》4.2.0 客户端重新实现的 Java 服务器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/lunarcore/)</sub>
+- [**MacNativeGames：在 Apple 芯片上原生运行 Switch 游戏**](https://github.com/ly05010419/MacNativeGames) - 让 Switch 游戏的 ARM64 代码直接在 Apple 芯片上运行，无需模拟器：仅在操作系统有要求处改写游戏代码，由小型宿主应答系统服务，并把 NVN 图形重建到 Metal 之上；以《王国之泪》与《旷野之息》为主要实例。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/macnativegames-case/)</sub>
 - [**Major Havoc：街机游戏反汇编**](https://github.com/historicalsource/major-havoc-dasm) - major-havoc-dasm 发布 Major Havoc 的反汇编，按 alpha、gamma 和矢量 ROM 组件分为多份汇编文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/major-havoc-disassembly-case/)</sub>
 - [**MangosZero：重建《魔兽世界》旧版服务器**](https://github.com/mangoszero/server) - MangosZero 重建《魔兽世界》旧版的认证和世界服务器，适配 1.12.1 至 1.12.3 客户端。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/mangoszero-server-case/)</sub>
 - [**Maniac Mansion：C64 引擎与加载器注释反汇编**](https://github.com/pditincho/mm-explained) - 这份重构并注释的反汇编资料记录了 C64 版《Maniac Mansion》的游戏引擎和专用磁盘加载器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/maniac-mansion-c64-explained-case/)</sub>

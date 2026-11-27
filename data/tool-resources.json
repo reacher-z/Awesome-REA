@@ -165171,5 +165171,121 @@
       "limits",
       "license"
     ]
+  },
+  {
+    "id": "macnativegames-case",
+    "name": "MacNativeGames: Switch games running natively on Apple silicon",
+    "url": "https://github.com/ly05010419/MacNativeGames",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "other",
+    "description_en": "Runs the ARM64 code of Switch games directly on Apple chips without an emulator: the game code is rewritten where the OS requires it, system services are answered by a small host, and NVN graphics are rebuilt on Metal, with Tears of the Kingdom and Breath of the Wild as the worked examples.",
+    "description_zh": "让 Switch 游戏的 ARM64 代码直接在 Apple 芯片上运行，无需模拟器：仅在操作系统有要求处改写游戏代码，由小型宿主应答系统服务，并把 NVN 图形重建到 Metal 之上；以《王国之泪》与《旷野之息》为主要实例。",
+    "evidence_url": "https://github.com/ly05010419/MacNativeGames/blob/2fb8de1e71d097e5b33c50731fe9f616bc56c705/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own game dump and prod.keys; the repository redistributes no game content.",
+      "The macOS build targets Apple silicon; iPhone and iPad builds need iOS 26 and an iPhone 14 or newer.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "three-descent-case",
+    "name": "three-descent: Descent ported to the browser with Three.js",
+    "url": "https://github.com/mrdoob/three-descent",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "Rebuilds Descent for the browser on Three.js, reading the original game data files and rendering the levels in WebGL, and ships the shareware episode so it runs without any local setup.",
+    "description_zh": "用 Three.js 把《Descent》重建为浏览器版本：读取原版游戏数据文件并以 WebGL 渲染关卡，内置共享版第一章节，打开即可游玩。",
+    "evidence_url": "https://github.com/mrdoob/three-descent/blob/e8570178df232cdc8e96d923c2fc2c760e67964a/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Runs in a WebGL-capable browser from the hosted page; the shareware episode is bundled.",
+      "The full game requires your own registered copy of Descent for the remaining levels.",
+      "MIT-licensed, with an LGPL-2.1-or-later OPL3 emulator module vendored in."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "hmmmgc-case",
+    "name": "Harvest Moon: Magical Melody recompiled for PC and Android",
+    "url": "https://github.com/RodoLy/HMMMGC",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "Translates the GameCube game Harvest Moon: Magical Melody ahead of time into C++ and builds native Windows, Linux, macOS and Android versions that run in widescreen up to 4K at 60 or 120 fps, with in-game options, cheats and mods.",
+    "description_zh": "把 GameCube 游戏《牧场物语：幸福之诗》预先翻译为 C++，构建 Windows、Linux、macOS 与 Android 原生版本；支持最高 4K 宽屏、60 或 120 帧，并内置选项菜单、作弊与模组。",
+    "evidence_url": "https://github.com/RodoLy/HMMMGC/blob/2734df653eb18f715c159489be93d35c4d7ae009/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own game disc; the launcher builds the game from it on first run.",
+      "Runs on x86-64 computers and on ARM Android devices with a gamepad or touch controls.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "smrpg-recompiled-case",
+    "name": "SMRPG Recomp: Super Mario RPG recompiled for Windows",
+    "url": "https://github.com/ElKiro1311/smrpg-recompiled",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "A static recompilation of the 2023 Switch release of Super Mario RPG that translates the game program into C and runs it on the LASRecomp runtime, reaching 8K resolution, HDR and up to 240 fps with FSR frame generation.",
+    "description_zh": "把 2023 年 Switch 版《超级马力欧 RPG》静态重编译：游戏程序被翻译为 C，运行在 LASRecomp 运行时之上，支持 8K 分辨率、HDR 与最高 240 帧，并可用 FSR 进行帧生成。",
+    "evidence_url": "https://github.com/ElKiro1311/smrpg-recompiled/blob/62a83d09922bf8f72d7c0650b5f64141ba54c290/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own extracted 1.0.0 copy of the game with its exefs and romfs folders; no game files are included.",
+      "Needs 64-bit Windows 10 or 11 and a Vulkan 1.3 graphics card; the installer builds the game in 10 to 20 minutes.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ]
   }
 ]

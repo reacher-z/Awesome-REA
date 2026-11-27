@@ -10,6 +10,8 @@
 
 ## 基于重建源码的移植
 
+- [**Dark Souls PS2：Dark Souls Remastered 的 PlayStation 2 移植**](https://github.com/nekomancer01/DarkSoulsPS2) - Dark Souls PS2 使用新的 C 引擎和手写 VU1 程序，将 Dark Souls Remastered 的部分内容移植到 PlayStation 2。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/dark-souls-ps2-case/)</sub>
+- [**Daytona USA Web：街机重编译成果的 WebAssembly 移植**](https://github.com/johannruiz/Daytona-USA-Web) - 基于 daytona-arcade-recomp 静态重编译成果的 Daytona USA 浏览器移植，通过 WebAssembly 与 WebGPU 运行，并以还原街机体验为目标设计界面。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/daytona-usa-web/)</sub>
 - [**Death Road to Canada Lite：Android 游戏的 PS Vita 移植**](https://github.com/Rinnegatamante/Death-Road-to-Canada-Lite) - Death Road to Canada Lite 通过原生加载器在 PS Vita 上运行 Android 版游戏，解析导入函数并在内存中修补 ARMv7 可执行文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/death-road-to-canada-lite-case/)</sub>
 - [**Destruction Derby 2：PlayStation 游戏的可移植 C 移植版**](https://github.com/wardboumans/dd2-psx-decomp) - 项目将美版 PlayStation《Destruction Derby 2》的可执行文件及覆盖模块改写为基于 SDL3 的可移植 C11 代码，并重实现游戏调用的图形、声音、光盘、手柄和记忆卡接口。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/destruction-derby-2-port-case/)</sub>
 - [**devilution-nx：重建版 Diablo 的 Nintendo Switch 移植**](https://github.com/lantus/devilution-nx) - devilution-nx 将 Diablo 的 DevilutionX 重建版本移植到 Nintendo Switch，加入 Joy-Con 和触摸操作，并提供 Switch 自制程序的构建步骤。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/devilution-nx-case/)</sub>
@@ -634,6 +636,4 @@
 - [**OpenRW：《侠盗猎车手 III》引擎的开源重新实现**](https://github.com/rwengine/openrw) - 以跨平台 C++ 引擎重新实现 Rockstar Games 的《侠盗猎车手 III》（2001），在正版 PC 游戏的数据上运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openrw-gta3-engine-case/)</sub>
 - [**openSA：重建 GTA San Andreas 运行时**](https://github.com/LakoMoor/openSA) - openSA 是基于 librw 的早期 C++ GTA San Andreas 运行时重建项目。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensa-case/)</sub>
 - [**OpenSAGE：重建《Command &amp; Conquer: Generals》的 SAGE 引擎**](https://github.com/OpenSAGE/OpenSAGE) - OpenSAGE 重建 SAGE 即时战略游戏引擎，初期聚焦《Command &amp; Conquer: Generals》及《Zero Hour》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensage-engine-case/)</sub>
-- [**OpenSC2K：用 Rust 和 Godot 重建 SimCity 2000**](https://github.com/OpenSC2K/OpenSC2K) - OpenSC2K 以 Godot 前端和 Rust 库重建 SimCity 2000，涵盖模拟逻辑、文件格式、渲染、音频与脚本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensc2k-case/)</sub>
-- [**OpenSC4：SimCity 4 的早期开源重新实现**](https://github.com/OpenSC4-org/OpenSC4) - 以 Godot 项目和 GDScript 重新实现 SimCity 4，从使用者自有的 SimCity 4 安装目录读取 DBPF 归档、区域文件夹和城市存档。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensc4-simcity-4-reimplementation-case/)</sub>
 <!-- END GENERATED CASES -->
