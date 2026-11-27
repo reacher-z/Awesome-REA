@@ -10,6 +10,8 @@
 
 ## 基于重建源码的移植
 
+- [**Death Road to Canada Lite：Android 游戏的 PS Vita 移植**](https://github.com/Rinnegatamante/Death-Road-to-Canada-Lite) - Death Road to Canada Lite 通过原生加载器在 PS Vita 上运行 Android 版游戏，解析导入函数并在内存中修补 ARMv7 可执行文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/death-road-to-canada-lite-case/)</sub>
+- [**Destruction Derby 2：PlayStation 游戏的可移植 C 移植版**](https://github.com/wardboumans/dd2-psx-decomp) - 项目将美版 PlayStation《Destruction Derby 2》的可执行文件及覆盖模块改写为基于 SDL3 的可移植 C11 代码，并重实现游戏调用的图形、声音、光盘、手柄和记忆卡接口。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/destruction-derby-2-port-case/)</sub>
 - [**devilution-nx：重建版 Diablo 的 Nintendo Switch 移植**](https://github.com/lantus/devilution-nx) - devilution-nx 将 Diablo 的 DevilutionX 重建版本移植到 Nintendo Switch，加入 Joy-Con 和触摸操作，并提供 Switch 自制程序的构建步骤。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/devilution-nx-case/)</sub>
 - [**DevilutionX：移植重建后的 Diablo 引擎**](https://github.com/diasurgical/DevilutionX) - 基于 Devilution 重建成果提供现代平台上的 Diablo 与 Hellfire 移植，加入平台支持、错误修复及可选便利功能。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/devilutionx-case/)</sub>
 - [**DiabloWeb：基于 Devilution 的 WebAssembly 浏览器移植**](https://github.com/d07RiV/diabloweb) - 将社区重建 Diablo 原始源码的 Devilution 精简分支编译为 WebAssembly，并配合 React 前端，使 Diablo 可在网页浏览器中运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/diabloweb-devilution-wasm-port-case/)</sub>
@@ -634,6 +636,4 @@
 - [**OpenSAGE：重建《Command &amp; Conquer: Generals》的 SAGE 引擎**](https://github.com/OpenSAGE/OpenSAGE) - OpenSAGE 重建 SAGE 即时战略游戏引擎，初期聚焦《Command &amp; Conquer: Generals》及《Zero Hour》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensage-engine-case/)</sub>
 - [**OpenSC2K：用 Rust 和 Godot 重建 SimCity 2000**](https://github.com/OpenSC2K/OpenSC2K) - OpenSC2K 以 Godot 前端和 Rust 库重建 SimCity 2000，涵盖模拟逻辑、文件格式、渲染、音频与脚本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensc2k-case/)</sub>
 - [**OpenSC4：SimCity 4 的早期开源重新实现**](https://github.com/OpenSC4-org/OpenSC4) - 以 Godot 项目和 GDScript 重新实现 SimCity 4，从使用者自有的 SimCity 4 安装目录读取 DBPF 归档、区域文件夹和城市存档。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensc4-simcity-4-reimplementation-case/)</sub>
-- [**OpenScreamer：重建 Screamer 与 Screamer 2**](https://github.com/ItsDanik/openscreamer) - OpenScreamer 将 DOS 游戏 Screamer 和 Screamer 2 重实现为面向 Linux 与 Windows 的 C/SDL2 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openscreamer-case/)</sub>
-- [**OpenSE4：重建 Space Empires IV Deluxe 游戏引擎**](https://github.com/lowlevelmetal/OpenSE4) - OpenSE4 用 C++23 重建 Space Empires IV Deluxe 引擎，并从玩家自己的安装目录读取美术、音频和数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opense4-case/)</sub>
 <!-- END GENERATED CASES -->

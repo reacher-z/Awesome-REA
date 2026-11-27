@@ -165056,5 +165056,120 @@
       "limits",
       "license"
     ]
+  },
+  {
+    "id": "project-avalanche-case",
+    "name": "Project Avalanche: SSX (2012) rebuilt in Rust for Windows and Linux",
+    "url": "https://github.com/MnkyArts/ProjectAvalanche",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "An unofficial native port of SSX (2012) that reverse-engineers the retail Xbox 360 disc and rebuilds its file formats and rider physics as new Rust code on the Bevy engine, playable through World Tour and Explore.",
+    "description_zh": "《SSX》（2012）的非官方原生版本：从零售 Xbox 360 光盘逆向文件格式与滑雪物理，以 Rust 在 Bevy 引擎上重建，可通关世界巡回并游玩探索模式的全部赛道。",
+    "evidence_url": "https://github.com/MnkyArts/ProjectAvalanche/blob/5e9dac6ed0d610667596c715a80cb2cb6f6df51e/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires an ISO image dumped from your own retail Xbox 360 disc; no game data is included.",
+      "Windows and Linux builds; online play uses the official servers or a dedicated server you host.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "tmsrecomp-case",
+    "name": "TMSRecomp: Tokyo Mirage Sessions #FE Encore recompiled for Windows",
+    "url": "https://github.com/godofknife/TMSRecomp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "A static recompilation of Tokyo Mirage Sessions #FE Encore that translates its 32-bit ARM code into C, runs the result as an ordinary Windows x64 program and renders through Vulkan at up to 4K with DLSS and FSR upscaling.",
+    "description_zh": "《幻影异闻录 #FE Encore》的静态重编译版本：把游戏的 32 位 ARM 代码翻译为 C 并编译成普通 Windows x64 程序，通过 Vulkan 渲染，最高 4K 并支持 DLSS 与 FSR 超分辨率。",
+    "evidence_url": "https://github.com/godofknife/TMSRecomp/blob/8632b5a314dfc693b8532f7a375640abb910862b/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the base game at version 1.0.0 and your prod.keys; no game files are included.",
+      "Windows 10 or 11 with a Vulkan 1.3 GPU; testing has reached chapter 2 on NVIDIA hardware.",
+      "GPL-2.0-or-later-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "mhgu-relink-case",
+    "name": "MHGU Relink: Monster Hunter Generations Ultimate recompiled for PC and Android",
+    "url": "https://github.com/MEKCCK/MHGU-Relink",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "A static recompilation of Monster Hunter Generations Ultimate (Switch 1.4.0) that translates its 32-bit ARM code into C, reimplements the Horizon services and NVN graphics API, and adds Rust networking that interoperates with emulators.",
+    "description_zh": "《怪物猎人 XX / Generations Ultimate》（Switch 1.4.0）的静态重编译版本：把 32 位 ARM 代码翻译为 C，重新实现 Horizon 系统服务与 NVN 图形接口，并用 Rust 重写联机层以支持与模拟器互通。",
+    "evidence_url": "https://github.com/MEKCCK/MHGU-Relink/blob/9e441043e9121526b62d8c54d58813a2948ed868/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own exefs and romfs dumps; the repository holds no game code, keys or saves.",
+      "PC and Android builds render through Vulkan and support native HDR output.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "kytyps5",
+    "name": "KytyPS5",
+    "url": "https://github.com/KytyPS5/KytyPS5",
+    "category": "game-analysis",
+    "relationship": "foundation",
+    "kind": "project",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "description_en": "An open-source PlayStation 5 translation layer for Windows and Linux, with experimental macOS support, derived from Kyty and aimed at running PS5 game executables with per-title compatibility reporting.",
+    "description_zh": "面向 Windows 与 Linux 的开源 PlayStation 5 转译层，并提供实验性 macOS 支持；基于 Kyty 大幅修改而来，目标是运行 PS5 游戏可执行文件并公布逐游戏兼容性结果。",
+    "evidence_url": "https://github.com/KytyPS5/KytyPS5/blob/61db2f8874d4a94fd2908a87cefa973ddc48ef6e/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own legally obtained game files and system modules; the project distributes no game data.",
+      "Windows and Linux are the primary targets; the macOS build runs on Apple Silicon through Rosetta 2 and MoltenVK.",
+      "GPL-2.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
   }
 ]

@@ -6,10 +6,12 @@
 
 [简体中文](game-5.zh-CN.md)
 
-**514 case studies**
+**517 case studies**
 
 ## Engine reimplementations
 
+- [**OpenScreamer: reconstructing Screamer and Screamer 2**](https://github.com/ItsDanik/openscreamer) - OpenScreamer reimplements the DOS games Screamer and Screamer 2 as a C/SDL2 program for Linux and Windows. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openscreamer-case/)</sub>
+- [**OpenSE4: reimplementing the Space Empires IV Deluxe engine**](https://github.com/lowlevelmetal/OpenSE4) - OpenSE4 reimplements the Space Empires IV Deluxe engine in C++23, loading art, sound and data from the player's own installation. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opense4-case/)</sub>
 - [**OpenSHC: reimplementation of Stronghold Crusader**](https://github.com/sourcehold/OpenSHC) - OpenSHC is an open-source reimplementation of Stronghold Crusader. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openshc/)</sub>
 - [**opensims2: reconstructing The Sims 2 engine**](https://github.com/opensims2/opensims2-public) - opensims2 reimplements The Sims 2 engine in C++ for 64-bit macOS and Windows, reading content from the user's own game installation. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opensims2-engine-case/)</sub>
 - [**OpenSith: reimplementing the Jedi Knight: Dark Forces II engine**](https://github.com/r1sc/OpenSith) - OpenSith reimplements the engine of Star Wars: Jedi Knight — Dark Forces II in Unity. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opensith/)</sub>
@@ -54,6 +56,7 @@
 - [**ppengine: a Pole Position remake from arcade ROM analysis**](https://github.com/jonathanopalise/ppengine) - ppengine recreates Atari's Pole Position as a 3D game using logic reverse engineered from the arcade ROMs. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/ppengine-case/)</sub>
 - [**Primal Rage: DOS engine reconstruction and SDL3 port**](https://github.com/felipe-dos-santos81/primal-rage-re) - Primal Rage RE reconstructs the DOS game's engine in C over a memory layout matching PRAGE.EXE and runs it with SDL3 using the user's game data. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/primal-rage-reconstruction-case/)</sub>
 - [**Project ANISE: an AI5V and SILV scripting engine interpreter**](https://github.com/tomyun/anise) - Project ANISE is a C++ interpreter for Japanese adventure games built on the AI5V or SILV scripting engines. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/project-anise-ai5v-case/)</sub>
+- [**Project Avalanche: SSX (2012) rebuilt in Rust for Windows and Linux**](https://github.com/MnkyArts/ProjectAvalanche) - An unofficial native port of SSX (2012) that reverse-engineers the retail Xbox 360 disc and rebuilds its file formats and rider physics as new Rust code on the Bevy engine, playable through World Tour and Explore. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/project-avalanche-case/)</sub>
 - [**Project Carrot: rebuilding a Jazz Jackrabbit 2-style engine**](https://github.com/soulweaver91/project-carrot) - Project Carrot develops a C++ engine modeled on Jazz Jackrabbit 2 using converted resources from a user's copy. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/project-carrot-case/)</sub>
 - [**Project Dollhouse: reconstructing The Sims Online in C#**](https://github.com/Afr0Games/Project-Dollhouse) - Project Dollhouse reconstructs The Sims Online in C# with client and server components that use an installed copy of the game. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/project-dollhouse-case/)</sub>
 - [**PvZ-Portable: a reimplementation of Plants vs. Zombies GOTY**](https://github.com/wszqkzqk/PvZ-Portable) - Cross-platform reimplementation of Plants vs. Zombies: Game of the Year Edition. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/pvz-portable/)</sub>

@@ -6,10 +6,12 @@
 
 [English](game-5.md)
 
-**514 个案例**
+**517 个案例**
 
 ## 引擎重实现
 
+- [**OpenScreamer：重建 Screamer 与 Screamer 2**](https://github.com/ItsDanik/openscreamer) - OpenScreamer 将 DOS 游戏 Screamer 和 Screamer 2 重实现为面向 Linux 与 Windows 的 C/SDL2 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openscreamer-case/)</sub>
+- [**OpenSE4：重建 Space Empires IV Deluxe 游戏引擎**](https://github.com/lowlevelmetal/OpenSE4) - OpenSE4 用 C++23 重建 Space Empires IV Deluxe 引擎，并从玩家自己的安装目录读取美术、音频和数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opense4-case/)</sub>
 - [**OpenSHC：《要塞：十字军东征》的重实现**](https://github.com/sourcehold/OpenSHC) - OpenSHC 是《要塞：十字军东征》的开源重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openshc/)</sub>
 - [**opensims2：重建《模拟人生 2》引擎**](https://github.com/opensims2/opensims2-public) - opensims2 以 C++ 重实现《模拟人生 2》引擎，在 64 位 macOS 和 Windows 上读取用户自有游戏安装文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensims2-engine-case/)</sub>
 - [**OpenSith：重新实现《绝地武士：黑暗力量 II》引擎**](https://github.com/r1sc/OpenSith) - OpenSith 用 Unity 重实现《星球大战：绝地武士》的引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensith/)</sub>
@@ -54,6 +56,7 @@
 - [**ppengine：基于街机 ROM 分析重制《Pole Position》**](https://github.com/jonathanopalise/ppengine) - ppengine 利用从街机 ROM 逆向得到的逻辑，将 Atari《Pole Position》重建为 3D 游戏。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ppengine-case/)</sub>
 - [**Primal Rage：DOS 引擎重建与 SDL3 移植**](https://github.com/felipe-dos-santos81/primal-rage-re) - Primal Rage RE 以 C 语言按 PRAGE.EXE 的原始内存布局重建 DOS 游戏引擎，并用 SDL3 读取用户的游戏数据运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/primal-rage-reconstruction-case/)</sub>
 - [**Project ANISE：AI5V 与 SILV 脚本引擎解释器**](https://github.com/tomyun/anise) - Project ANISE 是面向采用 AI5V 或 SILV 脚本引擎的日本冒险游戏的 C++ 解释器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/project-anise-ai5v-case/)</sub>
+- [**Project Avalanche：用 Rust 重建《SSX》（2012）**](https://github.com/MnkyArts/ProjectAvalanche) - 《SSX》（2012）的非官方原生版本：从零售 Xbox 360 光盘逆向文件格式与滑雪物理，以 Rust 在 Bevy 引擎上重建，可通关世界巡回并游玩探索模式的全部赛道。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/project-avalanche-case/)</sub>
 - [**Project Carrot：重建 Jazz Jackrabbit 2 风格引擎**](https://github.com/soulweaver91/project-carrot) - Project Carrot 使用 C++ 和用户从 Jazz Jackrabbit 2 转换出的资源开发同类游戏引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/project-carrot-case/)</sub>
 - [**Project Dollhouse：用 C# 重建《模拟人生 Online》**](https://github.com/Afr0Games/Project-Dollhouse) - Project Dollhouse 用 C# 重建《模拟人生 Online》，包含依赖原版游戏安装文件的客户端和服务器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/project-dollhouse-case/)</sub>
 - [**PvZ-Portable：植物大战僵尸年度版的重实现**](https://github.com/wszqkzqk/PvZ-Portable) - 《植物大战僵尸》年度版的跨平台重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/pvz-portable/)</sub>
