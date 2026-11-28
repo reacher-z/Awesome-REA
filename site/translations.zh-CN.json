@@ -46778,5 +46778,37 @@
       "需要 64 位 Windows 10/11 与支持 Vulkan 1.3 的显卡；安装器构建游戏约需 10 到 20 分钟。",
       "采用 MIT 许可证。"
     ]
+  },
+  "abyssport-case": {
+    "name": "abyssport：《神秘海域：黄金深渊》Windows 重编译",
+    "requirements": [
+      "需要自备 1.00 版游戏，美版 PCSA00029 或欧版 PCSF00012，以及 Vita 固件更新文件。",
+      "处于早期阶段：可从新游戏进入序章，尚未有完整通关记录。",
+      "采用 GPL-2.0 许可证。"
+    ]
+  },
+  "swf2js-case": {
+    "name": "swf2js：用 JavaScript 重新实现的 Flash 播放器",
+    "requirements": [
+      "在支持 JavaScript 的浏览器中运行，无需安装插件或 Flash 运行时。",
+      "项目说明该模拟器已完成，后续工作转入 Next2D 项目。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "sony-nex7-firmware-case": {
+    "name": "索尼 NEX-7 固件：为停产相机打补丁",
+    "requirements": [
+      "仓库仅含文档、工具与源码，不含索尼固件。",
+      "视频码率的四组补丁均无效果；由于 SoC 与 NAND 叠在同一封装内，工作停在硬件层面。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "lom-native-case": {
+    "name": "Legend of Mana Native：基于反编译的源码移植",
+    "requirements": [
+      "需要自备北美版（SLUS-01013）或日版（SLPS-02170）光盘镜像，或已解包的目录。",
+      "处于实验阶段：游戏可运行，但尚未完整通关，仍有缺陷。",
+      "采用 MIT 许可证。"
+    ]
   }
 }

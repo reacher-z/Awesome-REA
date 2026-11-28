@@ -2,11 +2,11 @@
   "schema_version": 1,
   "meta": {
     "spec_version": "evidence-preview-v1",
-    "generated_at": "2026-11-27T20:08:27+00:00",
-    "entry_count": 1241,
-    "class_entry_count": 1272,
+    "generated_at": "2026-11-28T15:25:32+00:00",
+    "entry_count": 1242,
+    "class_entry_count": 1273,
     "class_counts": {
-      "image": 1201,
+      "image": 1202,
       "video": 40
     },
     "missing_count": 31,
@@ -153,6 +153,15 @@
       "source_url": "https://github.com/TheWWWorm/abyssal",
       "revision": "b257e3e2b2491840649303bf24844b89cc6e4dfa",
       "checked_at": "2026-11-22T06:41:04+00:00"
+    },
+    {
+      "id": "abyssport-case",
+      "image_url": "https://raw.githubusercontent.com/SickSartori/abyssport/e09f54beb23da81450538eb71e46b9b439de2bfc/docs/screenshots/prologue.jpg",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/SickSartori/abyssport",
+      "revision": "e09f54beb23da81450538eb71e46b9b439de2bfc",
+      "checked_at": "2026-11-28T15:25:32+00:00"
     },
     {
       "id": "ac4-port",
@@ -4553,7 +4562,7 @@
       "basis": "readme-image",
       "source_url": "https://github.com/muirbil/Komimi",
       "revision": "abc2f736ff43048afbb533a1545e0d215992041b",
-      "checked_at": "2026-11-27T20:08:26+00:00"
+      "checked_at": "2026-11-28T15:25:30+00:00"
     },
     {
       "id": "konami-viper-recomp-case",

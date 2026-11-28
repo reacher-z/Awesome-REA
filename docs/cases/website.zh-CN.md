@@ -6,8 +6,9 @@
 
 [English](website.md)
 
-**81 个案例**
+**82 个案例**
 
+- [**swf2js：用 JavaScript 重新实现的 Flash 播放器**](https://github.com/ienaga/swf2js) - 在浏览器中实时解析 Adobe Animate 与 Flash 的 SWF 文件并转换为 HTML 绘制，覆盖 Flex、Flash 与 Animate 各平台的 SWF，用于 Flash 播放器停止分发后的播放。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/swf2js-case/)</sub>
 - [**isle.pizza：乐高岛 Emscripten 移植的浏览器前端**](https://github.com/isledecomp/isle.pizza) - 为 isle-portable 的 Emscripten 构建定制的网页前端，让重建的《乐高岛》可以直接在现代浏览器中运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/isle-pizza-case/)</sub>
 - [**Awwwards：用 React 重建 Zentry 宣传网站**](https://github.com/BlockLune/awwwards-zentry) - Awwwards 使用 React 与 TypeScript 重建 Zentry 宣传网站，依据其链接的 GSAP 网站教程实现；源码将首屏、导航、介绍、功能、故事、联系和页脚区组合成滚动页面。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/awwwards-zentry-site-case/)</sub>
 - [**JavaScript on the Brain：重建 Java on the Brain 网站**](https://github.com/Eggbertx/JavaScriptOnTheBrain) - JavaScript on the Brain 使用现代 Web 技术，以 Astro 重建 Java on the Brain 网站；仓库发布开发中的替代实现，提供本地开发、静态构建和预览命令。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/javascript-on-the-brain-site-case/)</sub>

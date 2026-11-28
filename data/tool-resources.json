@@ -554,7 +554,7 @@
     "url": "https://github.com/j4k0xb/webcrack",
     "category": "javascript-electron",
     "relationship": "foundation",
-    "description_en": "Improves JavaScript readability by reversing supported obfuscation patterns and unpacking Webpack/Browserify bundles.",
+    "description_en": "Improves JavaScript readability by reversing supported obfuscation patterns and unpacking webpack/Browserify bundles.",
     "description_zh": "识别支持的 JavaScript 混淆模式，并拆解 webpack/Browserify 打包文件，改善代码可读性。",
     "evidence_url": "https://github.com/j4k0xb/webcrack/blob/0d83a6f2b04e86fa2e87ee4cb6853848cc719308/README.md",
     "verified_at": "2026-10-15",
@@ -155672,7 +155672,7 @@
     "url": "https://github.com/DacoTaco/StarStruck",
     "category": "reconstruction-cases",
     "relationship": "independent-reconstruction",
-    "description_en": "StarStruck reimplements the Wii IOS system firmware for studying IOS and Starlet: it builds on mini, the bare-bones IOS replacement by Team Twiizers, aims to grow into a full iOS replacement with modular and replaceable modules, and already gives the PowerPC side full access to the Wii hardware for low-level system work.",
+    "description_en": "StarStruck reimplements the Wii IOS system firmware for studying IOS and Starlet: it builds on mini, the bare-bones IOS replacement by Team Twiizers, aims to grow into a full IOS replacement with modular and replaceable modules, and already gives the PowerPC side full access to the Wii hardware for low-level system work.",
     "description_zh": "StarStruck 重新实现 Wii 的 IOS 系统固件，用于研究 IOS 与 Starlet：它以 Team Twiizers 的极简 IOS 替代固件 mini 为基础，目标是长成模块可替换的完整 IOS 替代品，目前已能让 PowerPC 侧完全访问 Wii 硬件，便于底层系统开发。",
     "evidence_url": "https://github.com/DacoTaco/StarStruck/blob/ec0508f1db187f97764e6c1ac4b0076c09ec77f4/README.md",
     "verified_at": "2026-11-22",
@@ -165069,7 +165069,7 @@
       "game"
     ],
     "reconstruction_method": "engine-reimplementation",
-    "description_en": "An unofficial native port of SSX (2012) that reverse-engineers the retail Xbox 360 disc and rebuilds its file formats and Rider physics as new Rust code on the Bevy engine, playable through World Tour and Explore.",
+    "description_en": "An unofficial native port of SSX (2012) that reverse-engineers the retail Xbox 360 disc and rebuilds its file formats and rider physics as new Rust code on the Bevy engine, playable through World Tour and Explore.",
     "description_zh": "《SSX》（2012）的非官方原生版本：从零售 Xbox 360 光盘逆向文件格式与滑雪物理，以 Rust 在 Bevy 引擎上重建，可通关世界巡回并游玩探索模式的全部赛道。",
     "evidence_url": "https://github.com/MnkyArts/ProjectAvalanche/blob/5e9dac6ed0d610667596c715a80cb2cb6f6df51e/README.md",
     "verified_at": "2026-11-27",
@@ -165285,6 +165285,120 @@
     "requirement_facets": [
       "prerequisites",
       "prerequisites",
+      "license"
+    ]
+  },
+  {
+    "id": "abyssport-case",
+    "name": "abyssport: Uncharted: Golden Abyss recompiled for Windows",
+    "url": "https://github.com/SickSartori/abyssport",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "Recompiles the ARM code of Uncharted: Golden Abyss (PS Vita) ahead of time into a Windows program, with a runtime that stands in for the Vita system and hardware, and starts the campaign through the prologue.",
+    "description_zh": "把《神秘海域：黄金深渊》（PS Vita）的 ARM 代码预先重编译为 Windows 程序，并用运行时替代 Vita 的系统与硬件，目前可从新游戏进入序章。",
+    "evidence_url": "https://github.com/SickSartori/abyssport/blob/e09f54beb23da81450538eb71e46b9b439de2bfc/README.md",
+    "verified_at": "2026-11-28",
+    "added_at": "2026-11-28",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the game at version 1.00, US release PCSA00029 or European PCSF00012, plus the Vita firmware update file.",
+      "Early state: the campaign starts and the prologue plays, and no playthrough has been completed.",
+      "GPL-2.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "swf2js-case",
+    "name": "swf2js: a Flash player reimplemented in JavaScript",
+    "url": "https://github.com/ienaga/swf2js",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "animation",
+    "targets": [
+      "website"
+    ],
+    "description_en": "Parses Adobe Animate and Flash SWF files in the browser in real time and draws them as HTML, covering Flex, Flash and Animate content from any platform now that the Flash player is discontinued.",
+    "description_zh": "在浏览器中实时解析 Adobe Animate 与 Flash 的 SWF 文件并转换为 HTML 绘制，覆盖 Flex、Flash 与 Animate 各平台的 SWF，用于 Flash 播放器停止分发后的播放。",
+    "evidence_url": "https://github.com/ienaga/swf2js/blob/a0638f9ffaf5a7d91094f494b8e1f8a524a541c7/README.md",
+    "verified_at": "2026-11-28",
+    "added_at": "2026-11-28",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Runs in a JavaScript-capable browser, with no plugin or Flash runtime installed.",
+      "The repository states the emulator is complete and the work continues in the Next2D project.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "sony-nex7-firmware-case",
+    "name": "Sony NEX-7 firmware: patching a discontinued camera",
+    "url": "https://github.com/knowXD/nex7-firmware-research",
+    "category": "firmware",
+    "relationship": "foundation",
+    "kind": "case-study",
+    "class": "hardware",
+    "targets": [
+      "firmware"
+    ],
+    "description_en": "Documents unpacking the 2011 Sony NEX-7 camera firmware through its FDAT container, AES layer and TPZL compression, then rebuilding and reflashing it to raise JPEG quality and lift the recording-time limit, with the failed attempts recorded.",
+    "description_zh": "记录了拆解 2011 年索尼 NEX-7 相机固件的全过程：从 FDAT 容器、AES 加密到 TPZL 压缩逐层解开，再重新打包并刷回，实现了提升 JPEG 画质与解除录像时长限制，同时记下未成功的尝试。",
+    "evidence_url": "https://github.com/knowXD/nex7-firmware-research/blob/a2790773811ce4a92e157d48894a99b00c73f810/README.md",
+    "verified_at": "2026-11-28",
+    "added_at": "2026-11-28",
+    "verification": "source-reviewed",
+    "requirements": [
+      "The repository holds documentation, tools and sources only, with no Sony firmware.",
+      "Video bitrate patches had no effect in four attempts, and the work stopped where the SoC and NAND are stacked in one package.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "limits",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "lom-native-case",
+    "name": "Legend of Mana Native: a source port built from the decompilation",
+    "url": "https://github.com/celophi/lom-native",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Builds a native Legend of Mana for Linux, macOS and Windows from the lom-decomp matching decompilation, adding widescreen support while running the PlayStation game data from your own disc.",
+    "description_zh": "基于 lom-decomp 匹配反编译项目为 Linux、macOS 与 Windows 构建《圣剑传说：玛娜传奇》原生版本，在运行自备光盘的 PlayStation 游戏数据的同时加入宽屏支持。",
+    "evidence_url": "https://github.com/celophi/lom-native/blob/d7c38755638128e4456c8d702e47a22222691e9a/README.md",
+    "verified_at": "2026-11-28",
+    "added_at": "2026-11-28",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own North American (SLUS-01013) or Japanese (SLPS-02170) disc image, or an extracted folder.",
+      "Experimental: the game is playable but has not been played through, and bugs remain.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
       "license"
     ]
   }

@@ -10,6 +10,7 @@
 
 ## 基于重建源码的移植
 
+- [**DARIUSBURST SP Vita：Android 游戏程序的 PS Vita 移植**](https://github.com/Rinnegatamante/dariusburst-vita) - DARIUSBURST SP Vita 将《DARIUSBURST SP》的 Android ARMv7 程序加载到 PS Vita 内存，以原生函数处理导入项并应用运行时补丁。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/dariusburst-sp-vita-case/)</sub>
 - [**Dark Souls PS2：Dark Souls Remastered 的 PlayStation 2 移植**](https://github.com/nekomancer01/DarkSoulsPS2) - Dark Souls PS2 使用新的 C 引擎和手写 VU1 程序，将 Dark Souls Remastered 的部分内容移植到 PlayStation 2。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/dark-souls-ps2-case/)</sub>
 - [**Daytona USA Web：街机重编译成果的 WebAssembly 移植**](https://github.com/johannruiz/Daytona-USA-Web) - 基于 daytona-arcade-recomp 静态重编译成果的 Daytona USA 浏览器移植，通过 WebAssembly 与 WebGPU 运行，并以还原街机体验为目标设计界面。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/daytona-usa-web/)</sub>
 - [**Death Road to Canada Lite：Android 游戏的 PS Vita 移植**](https://github.com/Rinnegatamante/Death-Road-to-Canada-Lite) - Death Road to Canada Lite 通过原生加载器在 PS Vita 上运行 Android 版游戏，解析导入函数并在内存中修补 ARMv7 可执行文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/death-road-to-canada-lite-case/)</sub>
@@ -102,6 +103,7 @@
 - [**Kye for C64：用 6502 汇编重建益智游戏规则**](https://github.com/cobbpg/kye-c64) - Kye for C64 用 6502 汇编将 1992 年的益智游戏移植到 Commodore 64。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/kye-c64-case/)</sub>
 - [**Lambda1VR：Oculus Quest 上的半条命**](https://github.com/Team-Beef-Studios/Lambda1VR) - 将 Xash3D-FWGS 的《半条命》引擎移植到 Oculus Quest，在独立 Android 头显上加入 6DoF 武器操控与 OpenGL ES 2.0 渲染。 <sub>案例 · 独立重建 · 也适用：应用 · [完整条目](https://awesomerea.org/zh/resources/lambda1vr/)</sub>
 - [**Lantern Engine：面向 Windows 和 Linux 的 Bloodborne 运行时**](https://github.com/Awakenchan/LanternEngine) - Lantern Engine 在 Windows 和 Linux 上使用玩家自行转储的 Bloodborne CUSA03173 1.09 版游戏文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/lantern-engine-case/)</sub>
+- [**Legend of Mana Native：基于反编译的源码移植**](https://github.com/celophi/lom-native) - 基于 lom-decomp 匹配反编译项目为 Linux、macOS 与 Windows 构建《圣剑传说：玛娜传奇》原生版本，在运行自备光盘的 PlayStation 游戏数据的同时加入宽屏支持。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/lom-native-case/)</sub>
 - [**LEGO Dimensions PC：PS4 游戏至 Windows 的原生移植**](https://github.com/vascon-es/lego-dimensions-pc) - LEGO Dimensions PC 将 PS4 版 LEGO Dimensions 01.24 移植到 Windows x64，改造游戏可执行文件并重写 PS4 系统库行为。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/lego-dimensions-pc-case/)</sub>
 - [**LEGO Island 可移植版：反编译源码的多平台移植**](https://github.com/isledecomp/isle-portable) - 将 LEGO Island 反编译源码改造为可在桌面、移动设备、游戏主机、DOS 及 Web 上构建的移植版本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/lego-island-portable-case/)</sub>
 - [**LEGO Racers, portable：将反编译游戏移植到多平台**](https://github.com/isledecomp/racers-portable) - LEGO Racers, portable 将 1999 年《LEGO Racers》的反编译源码移植到 Windows、macOS 和 Linux。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/lego-racers-portable-case/)</sub>
@@ -634,6 +636,4 @@
 - [**OpenRiseOfNations：原生 macOS 引擎重新实现**](https://github.com/ben-wright-1/OpenRiseOfNations) - 以原生 macOS 应用重新实现 Rise of Nations: Extended Edition 引擎，包含 Metal 渲染器、确定性模拟、电脑对手，以及兼容的 BigHugeScript 编译器与虚拟机；美术、地图、规则和脚本均从使用者自有的 Windows 版安装目录读取。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openriseofnations-engine-case/)</sub>
 - [**OpenRoads：使用原版数据的 SkyRoads 重建项目**](https://github.com/anprogrammer/OpenRoads) - OpenRoads 使用 TypeScript 和 HTML5 重建 SkyRoads，并加载原版游戏的美术、音乐及关卡文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openroads-case/)</sub>
 - [**OpenRW：《侠盗猎车手 III》引擎的开源重新实现**](https://github.com/rwengine/openrw) - 以跨平台 C++ 引擎重新实现 Rockstar Games 的《侠盗猎车手 III》（2001），在正版 PC 游戏的数据上运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openrw-gta3-engine-case/)</sub>
-- [**openSA：重建 GTA San Andreas 运行时**](https://github.com/LakoMoor/openSA) - openSA 是基于 librw 的早期 C++ GTA San Andreas 运行时重建项目。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensa-case/)</sub>
-- [**OpenSAGE：重建《Command &amp; Conquer: Generals》的 SAGE 引擎**](https://github.com/OpenSAGE/OpenSAGE) - OpenSAGE 重建 SAGE 即时战略游戏引擎，初期聚焦《Command &amp; Conquer: Generals》及《Zero Hour》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensage-engine-case/)</sub>
 <!-- END GENERATED CASES -->

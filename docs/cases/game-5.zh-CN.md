@@ -6,10 +6,12 @@
 
 [English](game-5.md)
 
-**521 个案例**
+**523 个案例**
 
 ## 引擎重实现
 
+- [**openSA：重建 GTA San Andreas 运行时**](https://github.com/LakoMoor/openSA) - openSA 是基于 librw 的早期 C++ GTA San Andreas 运行时重建项目。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensa-case/)</sub>
+- [**OpenSAGE：重建《Command &amp; Conquer: Generals》的 SAGE 引擎**](https://github.com/OpenSAGE/OpenSAGE) - OpenSAGE 重建 SAGE 即时战略游戏引擎，初期聚焦《Command &amp; Conquer: Generals》及《Zero Hour》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensage-engine-case/)</sub>
 - [**OpenSC2K：用 Rust 和 Godot 重建 SimCity 2000**](https://github.com/OpenSC2K/OpenSC2K) - OpenSC2K 以 Godot 前端和 Rust 库重建 SimCity 2000，涵盖模拟逻辑、文件格式、渲染、音频与脚本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensc2k-case/)</sub>
 - [**OpenSC4：SimCity 4 的早期开源重新实现**](https://github.com/OpenSC4-org/OpenSC4) - 以 Godot 项目和 GDScript 重新实现 SimCity 4，从使用者自有的 SimCity 4 安装目录读取 DBPF 归档、区域文件夹和城市存档。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensc4-simcity-4-reimplementation-case/)</sub>
 - [**OpenScreamer：重建 Screamer 与 Screamer 2**](https://github.com/ItsDanik/openscreamer) - OpenScreamer 将 DOS 游戏 Screamer 和 Screamer 2 重实现为面向 Linux 与 Windows 的 C/SDL2 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openscreamer-case/)</sub>
