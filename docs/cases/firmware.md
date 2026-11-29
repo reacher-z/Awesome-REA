@@ -6,8 +6,9 @@
 
 [简体中文](firmware.zh-CN.md)
 
-**180 case studies**
+**181 case studies**
 
+- [**rtl51: emulating Realtek switch firmware on a laptop**](https://github.com/brennoo/rtl51) - Emulates the DW8051 SoC and L2 switch fabric of Realtek RTL8372 and RTL8373 switches, booting unmodified vendor firmware in about two seconds with a serial console, Web UI, VLAN and STP forwarding, UDP port tunnels and packet capture. <sub>Case study · [Full entry](https://awesomerea.org/resources/rtl51-case/)</sub>
 - [**Sony NEX-7 firmware: patching a discontinued camera**](https://github.com/knowXD/nex7-firmware-research) - Documents unpacking the 2011 Sony NEX-7 camera firmware through its FDAT container, AES layer and TPZL compression, then rebuilding and reflashing it to raise JPEG quality and lift the recording-time limit, with the failed attempts recorded. <sub>Case study · [Full entry](https://awesomerea.org/resources/sony-nex7-firmware-case/)</sub>
 - [**Freenetic: a clean-room Keenetic UX layer on vanilla OpenWrt**](https://github.com/unisequence/freenetic) - A clean-room reimplementation of Keenetic router UX and CLI on vanilla OpenWrt that reproduces the familiar look and command syntax over UCI, ubus and rpcd without forking OpenWrt. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/freenetic-case/)</sub>
 - [**Mistral: compiling and decompiling Cyclone V bitstreams**](https://github.com/Ravenslofty/mistral) - A library and command-line utility that compiles and decompiles Cyclone V bitstreams, the configuration format behind DE10-Nano boards used in MiSTer and the Analogue Pocket. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/mistral-cyclone-v-case/)</sub>

@@ -10,6 +10,7 @@
 
 ## 静态重编译
 
+- [**宇宙巡航机 ReBirth：WiiWare 游戏的原生重编译**](https://github.com/darkuni/gradius-rebirth-recomp) - 把 WiiWare 版《宇宙巡航机 ReBirth》（Updated, v257）静态重编译：把 PowerPC 可执行文件翻译为 C++，在 Windows 与 Linux 上运行，并用小型运行时替代 Wii 硬件、IOS 与 DSP。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gradius-rebirth-recomp-case/)</sub>
 - [**Gran Turismo 5 Prologue Recompiled：PS3 游戏启动阶段调查**](https://github.com/sp00nznet/GT5P) - Gran Turismo 5 Prologue Recompiled 使用 ps3recomp 静态转换 PS3 游戏的 PowerPC 代码，构建 Windows x86-64 原生程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gran-turismo-5-prologue-recompiled-case/)</sub>
 - [**Grand Theft Auto：1997 年游戏的 Windows 静态重编译版**](https://github.com/sp00nznet/gta) - Grand Theft Auto 将 1997 年 Windows 游戏的 x86 可执行文件转换为 C，并连接替代 Win32、DirectDraw 和音频服务的实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/grand-theft-auto-1997-recomp-case/)</sub>
 - [**GT2 RecompOne：《跑车浪漫旅 2》静态重编译与多人竞速**](https://github.com/ianitsky/gt2-multiplayer) - GT2 RecompOne 预先将 PlayStation《跑车浪漫旅 2》的 MIPS 代码转换为 C#，通过替代主机服务的 .NET 运行时执行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gt2-recompone-case/)</sub>
@@ -605,6 +606,7 @@
 - [**Bloodborne：PS4 可执行文件的原生 Windows 移植**](https://github.com/Mrsuss60/bloodborne_pc_windows_port) - Bloodborne PC Windows Port 在 Windows PC 上直接执行 PS4 游戏的 x86-64 可执行文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/bloodborne-pc-windows-port-case/)</sub>
 - [**Boulder Dash：NES 反汇编与 C/SDL2 移植**](https://github.com/Kryyto/boulder-dash-nes-decomp) - Boulder Dash 对美版 NES 游戏生成带注释的反汇编，并将各例程移植为原生 C11 与 SDL2 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/boulder-dash-nes-decomp-case/)</sub>
 - [**BrawlerPad：Super Smash Bros. 64 的 Apple 平台移植**](https://github.com/chrissotraidis/brawlerpad) - BrawlerPad 将 BattleShip 的 Super Smash Bros. 64 源码移植到 Apple Silicon macOS、iPhone 和 iPad。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/brawlerpad-smash-64-apple-port-case/)</sub>
+- [**Brick Blaster：1999 年 DOS 游戏移植到 C 与 raylib**](https://github.com/KonsomeJona/brickblaster-c) - 依据汇编源码把 1999 年的 DOS 打砖块游戏《Brick Blaster》移植为 C 与 raylib 版本，提供 Windows、Linux 与 macOS 构建，以及可在浏览器中游玩的 WebAssembly 版本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/brickblaster-c-case/)</sub>
 - [**Budokai Tenkaichi 3：基于一致性反编译的原生 PC 移植**](https://github.com/z3xox/Tenkaichi3Decomp) - 将 Dragon Ball Z: Budokai Tenkaichi 3（PS2 美版 SLUS-21678）的反编译代码编译到 PC，运行在新的渲染、音频、输入和平台层上，而非借助模拟器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/tenkaichi3-pc-port-case/)</sub>
 - [**Burnout 3 for PlayStation 5：Takedawn 的 PS5 移植**](https://github.com/griches/PS5_Burnout3) - Burnout 3 for PlayStation 5 将 Takedawn 对 Xbox 原版《Burnout 3: Takedown》的静态重编译成果移植到 PS5。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ps5-burnout-3-case/)</sub>
 - [**Caesar II：将恢复的游戏源码移植到现代平台**](https://github.com/second-impressions/caesar2-port) - Caesar II 将这款 1995 年游戏的恢复源码通过 SDL3 移植到 Linux、Windows、macOS 和浏览器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/caesar-ii-port-case/)</sub>
@@ -617,6 +619,4 @@
 - [**CatacombGL：Catacomb 3D 与 Adventure 系列的 OpenGL 源码移植**](https://github.com/ArnoAnsems/CatacombGL) - 《Catacomb 3D》与 Catacomb Adventure 系列的开源源码移植，可在 Windows 与 Linux 原生运行，提供 OpenGL 渲染、宽屏支持与不锁帧。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/catacombgl/)</sub>
 - [**Chrono Trigger：逐帧对照的原生 C 重实现**](https://github.com/zdiemer/chrono-trigger-reimplemented) - Chrono Trigger Reimplemented 将美版 SNES 游戏逐步移植为手写 C，并逐帧与原版 ROM 比较。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/chrono-trigger-reimplemented-case/)</sub>
 - [**Cinnamon：将 GameMaker: Studio 运行器重建成果移植到任天堂主机**](https://github.com/Project-Sunshine-Native/cinnamon) - Cinnamon 将 Butterscotch 重建的 GameMaker: Studio 字节码运行器移植到 Nintendo 3DS、Wii 和 Wii U。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/cinnamon-gamemaker-runner-case/)</sub>
-- [**Cosmo：Cosmo's Cosmic Adventure 原生移植版**](https://github.com/digows/cosmo) - Cosmo 将 Cosmo's Cosmic Adventure: Forbidden Planet 的重建源码移植到 macOS、Linux 和 Windows。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/cosmo-native-port-case/)</sub>
-- [**Crash Bandicoot PC：基于匹配反编译源码的原生移植**](https://github.com/khasinski/crash-bandicoot-pc) - Crash Bandicoot PC 以匹配反编译源码为基础，将北美版 PlayStation 游戏移植为可在 macOS 和 Linux 运行的 C11 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/crash-bandicoot-pc-port-case/)</sub>
 <!-- END GENERATED CASES -->

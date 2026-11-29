@@ -6,10 +6,14 @@
 
 [简体中文](game-5.zh-CN.md)
 
-**540 case studies**
+**544 case studies**
 
 ## Engine reimplementations
 
+- [**OpenNFS1: rebuilding the original Need for Speed from CD data**](https://github.com/jeff-1amstudios/OpenNFS1) - OpenNFS1 rebuilds the original Need for Speed in C# and MonoGame using data from the 1995 game CD. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opennfs1-case/)</sub>
+- [**OpenNFS: rebuilding classic Need for Speed games**](https://github.com/OpenNFS/OpenNFS) - OpenNFS is an early C++ engine project that aims to recreate Need for Speed 1–5 using original game data. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opennfs-classic-nfs-case/)</sub>
+- [**OpenNitemare3D: reimplementing Nitemare 3D in C#**](https://github.com/BBQGiraffe/OpenNitemare3D) - OpenNitemare3D is a C# reimplementation of the 1994 first-person game Nitemare 3D. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opennitemare3d/)</sub>
+- [**OpenOMF: a multi-platform remake of One Must Fall 2097**](https://github.com/omf2097/openomf) - OpenOMF is a remake of the 1994 DOS fighting game One Must Fall 2097 for Linux, macOS, Windows and other platforms. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openomf-one-must-fall-2097-case/)</sub>
 - [**OpenOrion2: a partial Master of Orion II remake and save viewer**](https://github.com/nextghost/openorion2) - OpenOrion2 is a partial C++ remake of Master of Orion II: Battle at Antares that reads the original game's LBX resources and saved games. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openorion2-case/)</sub>
 - [**OpenPlatinum: rebuilding Pokémon Platinum in a native engine**](https://github.com/shinzarou-eng/OpenPlatinum) - OpenPlatinum reimplements Pokémon Platinum's field engine in C++17 with SDL3 and OpenGL for Windows and macOS. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openplatinum-case/)</sub>
 - [**OpenPol: an early Polanie reimplementation**](https://github.com/jstasiak/openpol) - OpenPol reimplements the Polish RTS Polanie in Rust and includes tools for reading and extracting its data formats. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openpol-polanie-case/)</sub>

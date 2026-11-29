@@ -2,11 +2,11 @@
   "schema_version": 1,
   "meta": {
     "spec_version": "evidence-preview-v1",
-    "generated_at": "2026-11-29T16:32:37+00:00",
-    "entry_count": 1250,
-    "class_entry_count": 1281,
+    "generated_at": "2026-11-29T17:56:10+00:00",
+    "entry_count": 1251,
+    "class_entry_count": 1282,
     "class_counts": {
-      "image": 1210,
+      "image": 1211,
       "video": 40
     },
     "missing_count": 31,
@@ -1071,6 +1071,15 @@
       "source_url": "https://github.com/hughobrien/breezyd",
       "revision": "f1d591c2329aeb75ecc7beb1dc3222e5a19265b3",
       "checked_at": "2026-11-27T09:03:08+00:00"
+    },
+    {
+      "id": "brickblaster-c-case",
+      "image_url": "https://raw.githubusercontent.com/KonsomeJona/brickblaster-c/76bd87f32327cb939f6620166f9d3eb9f0c70a4a/site/img/editeur-niveaux.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/KonsomeJona/brickblaster-c",
+      "revision": "76bd87f32327cb939f6620166f9d3eb9f0c70a4a",
+      "checked_at": "2026-11-29T17:56:10+00:00"
     },
     {
       "id": "brida",
@@ -4598,7 +4607,7 @@
       "basis": "readme-image",
       "source_url": "https://github.com/muirbil/Komimi",
       "revision": "abc2f736ff43048afbb533a1545e0d215992041b",
-      "checked_at": "2026-11-29T16:32:36+00:00"
+      "checked_at": "2026-11-29T17:56:09+00:00"
     },
     {
       "id": "konami-viper-recomp-case",

@@ -46938,5 +46938,37 @@
       "最后一次更新为 2022 年。",
       "采用 GPL-2.0 许可证。"
     ]
+  },
+  "prey2006-reawakened-case": {
+    "name": "Prey2006 Reawakened：在源码移植基础上重制 2006 年的原作",
+    "requirements": [
+      "需要自备《Prey》（2006）副本；启动器会自动定位并完成配置。",
+      "派生自 FriskTheFallenHuman 的 Prey2006，并借鉴 openPREY 的修复；Doom 3 武器需要自备 Doom 3。",
+      "采用 GPL-3.0 许可证。"
+    ]
+  },
+  "no-more-regret-crusader-case": {
+    "name": "No More Regret：用 C++ 重建《Crusader》两部作品",
+    "requirements": [
+      "需要 GOG 或 Steam 版本的游戏；不包含游戏数据。",
+      "在 Linux 与 macOS 上构建与测试，Windows 版本交叉编译并在 Wine 下测试。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "brickblaster-c-case": {
+    "name": "Brick Blaster：1999 年 DOS 游戏移植到 C 与 raylib",
+    "requirements": [
+      "可通过 WebAssembly 在浏览器中游玩，或使用 Windows、Linux 与 macOS 发布版本。",
+      "处于预览阶段，与 1999 年原作逐项对照的清单仍在推进。",
+      "采用 GPL-3.0 许可证。"
+    ]
+  },
+  "rtl51-case": {
+    "name": "rtl51：在笔记本上模拟 Realtek 交换机固件",
+    "requirements": [
+      "接受 SPI 闪存转储或厂商网页升级文件中的固件镜像；运行时不需真实硬件。",
+      "无需 root 权限或 TAP 设备，并提供可被 Wireshark 读取的模拟交换机抓包。",
+      "采用 MIT 许可证。"
+    ]
   }
 }

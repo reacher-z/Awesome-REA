@@ -6,10 +6,14 @@
 
 [English](game-5.md)
 
-**540 个案例**
+**544 个案例**
 
 ## 引擎重实现
 
+- [**OpenNFS1：基于原版光盘数据重建初代 Need for Speed**](https://github.com/jeff-1amstudios/OpenNFS1) - OpenNFS1 用 C# 和 MonoGame 重建 1995 年的初代 Need for Speed，并读取原版光盘数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennfs1-case/)</sub>
+- [**OpenNFS：早期《极品飞车》游戏重建**](https://github.com/OpenNFS/OpenNFS) - OpenNFS 是一个早期阶段的 C++ 引擎项目，目标是利用原版游戏数据重建《极品飞车》1 至 5。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennfs-classic-nfs-case/)</sub>
+- [**OpenNitemare3D：用 C# 重新实现 Nitemare 3D**](https://github.com/BBQGiraffe/OpenNitemare3D) - OpenNitemare3D 是 1994 年第一人称游戏 Nitemare 3D 的 C# 重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennitemare3d/)</sub>
+- [**OpenOMF：《One Must Fall 2097》跨平台重制版**](https://github.com/omf2097/openomf) - OpenOMF 是 1994 年 DOS 格斗游戏《One Must Fall 2097》的重制版，面向 Linux、macOS、Windows 等平台。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openomf-one-must-fall-2097-case/)</sub>
 - [**OpenOrion2：Master of Orion II 部分重建与存档查看器**](https://github.com/nextghost/openorion2) - OpenOrion2 是 Master of Orion II: Battle at Antares 的部分 C++ 重建，读取原版游戏的 LBX 资源和存档。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openorion2-case/)</sub>
 - [**OpenPlatinum：以原生引擎重建 Pokémon Platinum**](https://github.com/shinzarou-eng/OpenPlatinum) - OpenPlatinum 用 C++17、SDL3 和 OpenGL 为 Windows 与 macOS 重建 Pokémon Platinum 的场景引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openplatinum-case/)</sub>
 - [**OpenPol：早期《Polanie》重建项目**](https://github.com/jstasiak/openpol) - OpenPol 用 Rust 重建波兰即时战略游戏《Polanie》，并提供读取、提取游戏数据格式的工具。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openpol-polanie-case/)</sub>

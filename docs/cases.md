@@ -4,15 +4,15 @@
 
 [← Back to the README](../README.md#resources) · **English** · [简体中文](cases.zh-CN.md)
 
-**4240 case studies**, grouped by section.
+**4244 case studies**, grouped by section.
 
 ## Contents
 
 - [Website](#website) (82)
-- [Game](#game) (3005)
+- [Game](#game) (3008)
 - [App](#app) (263)
 - [Native Binary](#native-binary) (64)
-- [Firmware and Hardware](#firmware) (180)
+- [Firmware and Hardware](#firmware) (181)
 - [Protocol](#protocol) (646)
 
 <a id="website"></a>
@@ -21,7 +21,7 @@
 - [Case studies](cases/website.md)
 
 <a id="game"></a>
-## Game (3,005)
+## Game (3,008)
 
 - [Case studies, part 1](cases/game-1.md)
 - [Case studies, part 2](cases/game-2.md)
@@ -32,11 +32,11 @@
 <a id="game-matching-decompilation"></a>
 - [Matching decompilations and disassemblies](cases/game-1.md#game-matching-decompilation) (601)
 <a id="game-decompilation"></a>
-- [Non-matching decompilations](cases/game-1.md#game-decompilation) (353)
+- [Non-matching decompilations](cases/game-1.md#game-decompilation) (354)
 <a id="game-static-recompilation"></a>
 - [Static recompilations](cases/game-2.md#game-static-recompilation) (830)
 <a id="game-port"></a>
-- [Ports of reconstructed source](cases/game-3.md#game-port) (401)
+- [Ports of reconstructed source](cases/game-3.md#game-port) (403)
 <a id="game-engine-reimplementation"></a>
 - [Engine reimplementations](cases/game-4.md#game-engine-reimplementation) (493)
 <a id="game-other"></a>
@@ -53,7 +53,7 @@
 - [Case studies](cases/native-binary.md)
 
 <a id="firmware"></a>
-## Firmware and Hardware (180)
+## Firmware and Hardware (181)
 
 - [Case studies](cases/firmware.md)
 

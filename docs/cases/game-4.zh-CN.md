@@ -6,10 +6,12 @@
 
 [English](game-4.md)
 
-**622 个案例**
+**621 个案例**
 
 ## 基于重建源码的移植
 
+- [**Cosmo：Cosmo's Cosmic Adventure 原生移植版**](https://github.com/digows/cosmo) - Cosmo 将 Cosmo's Cosmic Adventure: Forbidden Planet 的重建源码移植到 macOS、Linux 和 Windows。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/cosmo-native-port-case/)</sub>
+- [**Crash Bandicoot PC：基于匹配反编译源码的原生移植**](https://github.com/khasinski/crash-bandicoot-pc) - Crash Bandicoot PC 以匹配反编译源码为基础，将北美版 PlayStation 游戏移植为可在 macOS 和 Linux 运行的 C11 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/crash-bandicoot-pc-port-case/)</sub>
 - [**Crash Team Racing: High Octane：《Crash Team Racing》的 Vita、PC 和浏览器移植**](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane) - Crash Team Racing: High Octane 基于 ctr-native 的《Crash Team Racing》代码，移植到 PlayStation Vita、Windows 和浏览器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/crash-team-racing-high-octane-case/)</sub>
 - [**Crash Twinsanity for Windows：将 PS2 反编译成果移植到原生 Windows**](https://github.com/GioPixelGH/Crash-Twinsanity-Windows) - Crash Twinsanity for Windows 将《Crash Twinsanity》PAL 版 PS2 游戏的既有 C++ 反编译成果及 Mac 移植版适配到原生 64 位 Windows。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/crash-twinsanity-windows-case/)</sub>
 - [**CTR Native：基于反编译源码的《Crash Team Racing》PC 移植版**](https://github.com/NyperYuhgard/CTR-PC-Port) - CTR Native 基于 CTR-ModSDK 反编译源码，将 1999 年的 PlayStation 游戏《Crash Team Racing》移植到 Windows 和 Linux。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ctr-native-port-case/)</sub>
@@ -210,6 +212,7 @@
 - [**Pokémon X：游戏逻辑与场景数据的原生 C 重建**](https://github.com/chanadinh/pokemon-x-decomp) - Pokémon X 重建项目以可移植 C 实现部分 3DS 游戏逻辑和资源处理，并用 SDL2 场景片段支持行走、对话及野外战斗。 <sub>案例 · 混合工具流程 · [完整条目](https://awesomerea.org/zh/resources/pokemon-x-reconstruction-case/)</sub>
 - [**Precursor：Jak and Daxter 三部曲的 Android ARM64 移植**](https://github.com/thebardockgames/Precursor) - Precursor 基于 OpenGOAL 恢复的 GOAL 代码和工具，将 Jak and Daxter 三部曲移植到 Android ARM64。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/precursor-android-jak-case/)</sub>
 - [**Prehistorik\_js：试玩版首关重写**](https://github.com/cyxx/prehistorik_js) - Prehistorik\_js 用 C 重写指定 Prehistorik 可玩试玩版的第一关。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/prehistorik-demo-rewrite-case/)</sub>
+- [**Prey2006 Reawakened：在源码移植基础上重制 2006 年的原作**](https://github.com/Unitghit/prey2006-reawakened) - 在 Prey2006 源码移植的基础上重制《Prey》（2006）：解除帧率限制、修正光照与泛光、支持最多六层嵌套传送门，并加入可选的《传送门》式传送枪与《Doom 3》武器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/prey2006-reawakened-case/)</sub>
 - [**Professor Layton: Curious Village HD Vita：Android 游戏的 Vita 移植**](https://github.com/Rinnegatamante/layton-vita) - Professor Layton: Curious Village HD Vita 将 Android 版游戏的 ARMv7 可执行文件加载到 PS Vita，借助原生函数解析导入项，并修补平台相关行为。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/layton-vita-case/)</sub>
 - [**Professor Layton: Lost Future HD Vita：Android 可执行文件移植**](https://github.com/Rinnegatamante/layton3-vita) - Professor Layton: Lost Future HD Vita 将游戏的 Android ARMv7 可执行文件加载到 PS Vita 内存，使用本机函数解析导入并应用补丁。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/layton-lost-future-hd-vita-case/)</sub>
 - [**Professor Layton: Pandora's Box HD：Android 版在 Vita 上的原生运行移植**](https://github.com/Rinnegatamante/layton2-vita) - 该 Vita 移植版加载《Professor Layton: Pandora's Box HD》的 Android ARMv7 可执行文件，通过原生函数解析导入项并应用兼容补丁。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/professor-layton-pandoras-box-hd-vita-case/)</sub>
@@ -631,8 +634,4 @@
 - [**OpenMU：MU Online 服务器重建与数据包参考**](https://github.com/MUnique/OpenMU) - OpenMU 从零重建 MU Online 服务器，重点支持 Season 6 Episode 3 客户端使用的英文协议。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/openmu-case/)</sub>
 - [**OpenMW：复用原内容并替代 Morrowind 引擎**](https://github.com/OpenMW/openmw) - 提供用于运行 Morrowind 的独立引擎和替代编辑器 OpenMW-CS，通过自己的运行时加载原游戏内容，并记录脚本及模组兼容性差异。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmw-engine-case/)</sub>
 - [**OpenNefia：Elona 引擎重实现**](https://github.com/OpenNefia/OpenNefia) - OpenNefia 是 Roguelike 游戏 Elona 的开源、可制作模组的引擎重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennefia-case/)</sub>
-- [**OpenNFS1：基于原版光盘数据重建初代 Need for Speed**](https://github.com/jeff-1amstudios/OpenNFS1) - OpenNFS1 用 C# 和 MonoGame 重建 1995 年的初代 Need for Speed，并读取原版光盘数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennfs1-case/)</sub>
-- [**OpenNFS：早期《极品飞车》游戏重建**](https://github.com/OpenNFS/OpenNFS) - OpenNFS 是一个早期阶段的 C++ 引擎项目，目标是利用原版游戏数据重建《极品飞车》1 至 5。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennfs-classic-nfs-case/)</sub>
-- [**OpenNitemare3D：用 C# 重新实现 Nitemare 3D**](https://github.com/BBQGiraffe/OpenNitemare3D) - OpenNitemare3D 是 1994 年第一人称游戏 Nitemare 3D 的 C# 重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennitemare3d/)</sub>
-- [**OpenOMF：《One Must Fall 2097》跨平台重制版**](https://github.com/omf2097/openomf) - OpenOMF 是 1994 年 DOS 格斗游戏《One Must Fall 2097》的重制版，面向 Linux、macOS、Windows 等平台。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openomf-one-must-fall-2097-case/)</sub>
 <!-- END GENERATED CASES -->

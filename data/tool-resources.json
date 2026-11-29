@@ -165865,5 +165865,120 @@
       "limits",
       "license"
     ]
+  },
+  {
+    "id": "prey2006-reawakened-case",
+    "name": "Prey2006 Reawakened: the 2006 game remastered on a source port",
+    "url": "https://github.com/Unitghit/prey2006-reawakened",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Remasters Prey (2006) on top of the Prey2006 source port, unlocking the frame rate, fixing lighting and bloom, drawing portals up to six deep, and adding an optional Portal-style portal gun and Doom 3 weapons.",
+    "description_zh": "在 Prey2006 源码移植的基础上重制《Prey》（2006）：解除帧率限制、修正光照与泛光、支持最多六层嵌套传送门，并加入可选的《传送门》式传送枪与《Doom 3》武器。",
+    "evidence_url": "https://github.com/Unitghit/prey2006-reawakened/blob/a04b2dc086589c8e3fb733f0959b3ca4a6004c95/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of Prey (2006); the launcher locates it and sets everything up.",
+      "Derived from FriskTheFallenHuman Prey2006, with fixes adapted from openPREY; the Doom 3 weapons need Doom 3.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "no-more-regret-crusader-case",
+    "name": "No More Regret: Crusader No Remorse and No Regret rebuilt in C++",
+    "url": "https://github.com/sparkstar/no-more-regret",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "decompilation",
+    "description_en": "Rebuilds both Crusader games, No Remorse (1995) and No Regret (1996), in C++20 and SDL 3 from their original executables function by function, with one program running both and saves in the originals format.",
+    "description_zh": "依据原版可执行文件逐函数地把《Crusader: No Remorse》（1995）与《Crusader: No Regret》（1996）重建为 C++20 与 SDL 3 版本，单一程序即可运行两部作品，存档沿用原版格式。",
+    "evidence_url": "https://github.com/sparkstar/no-more-regret/blob/09207fb3f798e1ad1c7ecb1fd89e1b172445cf7a/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires the GOG or Steam release of the games; no game data is included.",
+      "Built and tested on Linux and macOS, with the Windows build cross-compiled and tested under Wine.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "brickblaster-c-case",
+    "name": "Brick Blaster: a 1999 DOS game ported to C and raylib",
+    "url": "https://github.com/KonsomeJona/brickblaster-c",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Ports the 1999 DOS brick-breaker Brick Blaster to C and raylib from its assembly source, with Windows, Linux and macOS builds and a WebAssembly version playable in the browser.",
+    "description_zh": "依据汇编源码把 1999 年的 DOS 打砖块游戏《Brick Blaster》移植为 C 与 raylib 版本，提供 Windows、Linux 与 macOS 构建，以及可在浏览器中游玩的 WebAssembly 版本。",
+    "evidence_url": "https://github.com/KonsomeJona/brickblaster-c/blob/76bd87f32327cb939f6620166f9d3eb9f0c70a4a/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Plays in the browser through WebAssembly, or from the Windows, Linux and macOS releases.",
+      "Preview status, with a checklist comparing it against the 1999 original still being worked through.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "scope",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "rtl51-case",
+    "name": "rtl51: emulating Realtek switch firmware on a laptop",
+    "url": "https://github.com/brennoo/rtl51",
+    "category": "firmware",
+    "relationship": "foundation",
+    "kind": "case-study",
+    "class": "hardware",
+    "targets": [
+      "firmware"
+    ],
+    "description_en": "Emulates the DW8051 SoC and L2 switch fabric of Realtek RTL8372 and RTL8373 switches, booting unmodified vendor firmware in about two seconds with a serial console, Web UI, VLAN and STP forwarding, UDP port tunnels and packet capture.",
+    "description_zh": "模拟 Realtek RTL8372 与 RTL8373 交换机的 DW8051 芯片与二层交换结构，可在约两秒内启动未修改的厂商固件，并提供串口控制台、Web 界面、VLAN 与 STP 转发、UDP 端口隧道与抓包。",
+    "evidence_url": "https://github.com/brennoo/rtl51/blob/8150e4a766554d75ded37a486afc9dc8350c5e38/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Takes a firmware image from a SPI flash dump or the vendor web-upgrade file; no hardware is needed to run it.",
+      "Runs without root or TAP devices, with a Wireshark-readable packet capture of the emulated switch.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
   }
 ]
