@@ -165056,5 +165056,466 @@
       "limits",
       "license"
     ]
+  },
+  {
+    "id": "project-avalanche-case",
+    "name": "Project Avalanche: SSX (2012) rebuilt in Rust for Windows and Linux",
+    "url": "https://github.com/MnkyArts/ProjectAvalanche",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "An unofficial native port of SSX (2012) that reverse-engineers the retail Xbox 360 disc and rebuilds its file formats and rider physics as new Rust code on the Bevy engine, playable through World Tour and Explore.",
+    "description_zh": "《SSX》（2012）的非官方原生版本：从零售 Xbox 360 光盘逆向文件格式与滑雪物理，以 Rust 在 Bevy 引擎上重建，可通关世界巡回并游玩探索模式的全部赛道。",
+    "evidence_url": "https://github.com/MnkyArts/ProjectAvalanche/blob/5e9dac6ed0d610667596c715a80cb2cb6f6df51e/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires an ISO image dumped from your own retail Xbox 360 disc; no game data is included.",
+      "Windows and Linux builds; online play uses the official servers or a dedicated server you host.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "tmsrecomp-case",
+    "name": "TMSRecomp: Tokyo Mirage Sessions #FE Encore recompiled for Windows",
+    "url": "https://github.com/godofknife/TMSRecomp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "A static recompilation of Tokyo Mirage Sessions #FE Encore that translates its 32-bit ARM code into C, runs the result as an ordinary Windows x64 program and renders through Vulkan at up to 4K with DLSS and FSR upscaling.",
+    "description_zh": "《幻影异闻录 #FE Encore》的静态重编译版本：把游戏的 32 位 ARM 代码翻译为 C 并编译成普通 Windows x64 程序，通过 Vulkan 渲染，最高 4K 并支持 DLSS 与 FSR 超分辨率。",
+    "evidence_url": "https://github.com/godofknife/TMSRecomp/blob/8632b5a314dfc693b8532f7a375640abb910862b/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the base game at version 1.0.0 and your prod.keys; no game files are included.",
+      "Windows 10 or 11 with a Vulkan 1.3 GPU; testing has reached chapter 2 on NVIDIA hardware.",
+      "GPL-2.0-or-later-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "mhgu-relink-case",
+    "name": "MHGU Relink: Monster Hunter Generations Ultimate recompiled for PC and Android",
+    "url": "https://github.com/MEKCCK/MHGU-Relink",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "A static recompilation of Monster Hunter Generations Ultimate (Switch 1.4.0) that translates its 32-bit ARM code into C, reimplements the Horizon services and NVN graphics API, and adds Rust networking that interoperates with emulators.",
+    "description_zh": "《怪物猎人 XX / Generations Ultimate》（Switch 1.4.0）的静态重编译版本：把 32 位 ARM 代码翻译为 C，重新实现 Horizon 系统服务与 NVN 图形接口，并用 Rust 重写联机层以支持与模拟器互通。",
+    "evidence_url": "https://github.com/MEKCCK/MHGU-Relink/blob/9e441043e9121526b62d8c54d58813a2948ed868/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own exefs and romfs dumps; the repository holds no game code, keys or saves.",
+      "PC and Android builds render through Vulkan and support native HDR output.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "kytyps5",
+    "name": "KytyPS5",
+    "url": "https://github.com/KytyPS5/KytyPS5",
+    "category": "game-analysis",
+    "relationship": "foundation",
+    "kind": "project",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "description_en": "An open-source PlayStation 5 translation layer for Windows and Linux, with experimental macOS support, derived from Kyty and aimed at running PS5 game executables with per-title compatibility reporting.",
+    "description_zh": "面向 Windows 与 Linux 的开源 PlayStation 5 转译层，并提供实验性 macOS 支持；基于 Kyty 大幅修改而来，目标是运行 PS5 游戏可执行文件并公布逐游戏兼容性结果。",
+    "evidence_url": "https://github.com/KytyPS5/KytyPS5/blob/61db2f8874d4a94fd2908a87cefa973ddc48ef6e/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own legally obtained game files and system modules; the project distributes no game data.",
+      "Windows and Linux are the primary targets; the macOS build runs on Apple Silicon through Rosetta 2 and MoltenVK.",
+      "GPL-2.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "macnativegames-case",
+    "name": "MacNativeGames: Switch games running natively on Apple silicon",
+    "url": "https://github.com/ly05010419/MacNativeGames",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "other",
+    "description_en": "Runs the ARM64 code of Switch games directly on Apple chips without an emulator: the game code is rewritten where the OS requires it, system services are answered by a small host, and NVN graphics are rebuilt on Metal, with Tears of the Kingdom and Breath of the Wild as the worked examples.",
+    "description_zh": "让 Switch 游戏的 ARM64 代码直接在 Apple 芯片上运行，无需模拟器：仅在操作系统有要求处改写游戏代码，由小型宿主应答系统服务，并把 NVN 图形重建到 Metal 之上；以《王国之泪》与《旷野之息》为主要实例。",
+    "evidence_url": "https://github.com/ly05010419/MacNativeGames/blob/2fb8de1e71d097e5b33c50731fe9f616bc56c705/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own game dump and prod.keys; the repository redistributes no game content.",
+      "The macOS build targets Apple silicon; iPhone and iPad builds need iOS 26 and an iPhone 14 or newer.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "three-descent-case",
+    "name": "three-descent: Descent ported to the browser with Three.js",
+    "url": "https://github.com/mrdoob/three-descent",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "Rebuilds Descent for the browser on Three.js, reading the original game data files and rendering the levels in WebGL, and ships the shareware episode so it runs without any local setup.",
+    "description_zh": "用 Three.js 把《Descent》重建为浏览器版本：读取原版游戏数据文件并以 WebGL 渲染关卡，内置共享版第一章节，打开即可游玩。",
+    "evidence_url": "https://github.com/mrdoob/three-descent/blob/e8570178df232cdc8e96d923c2fc2c760e67964a/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Runs in a WebGL-capable browser from the hosted page; the shareware episode is bundled.",
+      "The full game requires your own registered copy of Descent for the remaining levels.",
+      "MIT-licensed, with an LGPL-2.1-or-later OPL3 emulator module vendored in."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "hmmmgc-case",
+    "name": "Harvest Moon: Magical Melody recompiled for PC and Android",
+    "url": "https://github.com/RodoLy/HMMMGC",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "Translates the GameCube game Harvest Moon: Magical Melody ahead of time into C++ and builds native Windows, Linux, macOS and Android versions that run in widescreen up to 4K at 60 or 120 fps, with in-game options, cheats and mods.",
+    "description_zh": "把 GameCube 游戏《牧场物语：幸福之诗》预先翻译为 C++，构建 Windows、Linux、macOS 与 Android 原生版本；支持最高 4K 宽屏、60 或 120 帧，并内置选项菜单、作弊与模组。",
+    "evidence_url": "https://github.com/RodoLy/HMMMGC/blob/2734df653eb18f715c159489be93d35c4d7ae009/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own game disc; the launcher builds the game from it on first run.",
+      "Runs on x86-64 computers and on ARM Android devices with a gamepad or touch controls.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "smrpg-recompiled-case",
+    "name": "SMRPG Recomp: Super Mario RPG recompiled for Windows",
+    "url": "https://github.com/ElKiro1311/smrpg-recompiled",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "A static recompilation of the 2023 Switch release of Super Mario RPG that translates the game program into C and runs it on the LASRecomp runtime, reaching 8K resolution, HDR and up to 240 fps with FSR frame generation.",
+    "description_zh": "把 2023 年 Switch 版《超级马力欧 RPG》静态重编译：游戏程序被翻译为 C，运行在 LASRecomp 运行时之上，支持 8K 分辨率、HDR 与最高 240 帧，并可用 FSR 进行帧生成。",
+    "evidence_url": "https://github.com/ElKiro1311/smrpg-recompiled/blob/62a83d09922bf8f72d7c0650b5f64141ba54c290/README.md",
+    "verified_at": "2026-11-27",
+    "added_at": "2026-11-27",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own extracted 1.0.0 copy of the game with its exefs and romfs folders; no game files are included.",
+      "Needs 64-bit Windows 10 or 11 and a Vulkan 1.3 graphics card; the installer builds the game in 10 to 20 minutes.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ]
+  },
+  {
+    "id": "abyssport-case",
+    "name": "abyssport: Uncharted: Golden Abyss recompiled for Windows",
+    "url": "https://github.com/SickSartori/abyssport",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "Recompiles the ARM code of Uncharted: Golden Abyss (PS Vita) ahead of time into a Windows program, with a runtime that stands in for the Vita system and hardware, and starts the campaign through the prologue.",
+    "description_zh": "把《神秘海域：黄金深渊》（PS Vita）的 ARM 代码预先重编译为 Windows 程序，并用运行时替代 Vita 的系统与硬件，目前可从新游戏进入序章。",
+    "evidence_url": "https://github.com/SickSartori/abyssport/blob/e09f54beb23da81450538eb71e46b9b439de2bfc/README.md",
+    "verified_at": "2026-11-28",
+    "added_at": "2026-11-28",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the game at version 1.00, US release PCSA00029 or European PCSF00012, plus the Vita firmware update file.",
+      "Early state: the campaign starts and the prologue plays, and no playthrough has been completed.",
+      "GPL-2.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "swf2js-case",
+    "name": "swf2js: a Flash player reimplemented in JavaScript",
+    "url": "https://github.com/ienaga/swf2js",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "animation",
+    "targets": [
+      "website"
+    ],
+    "description_en": "Parses Adobe Animate and Flash SWF files in the browser in real time and draws them as HTML, covering Flex, Flash and Animate content from any platform now that the Flash player is discontinued.",
+    "description_zh": "在浏览器中实时解析 Adobe Animate 与 Flash 的 SWF 文件并转换为 HTML 绘制，覆盖 Flex、Flash 与 Animate 各平台的 SWF，用于 Flash 播放器停止分发后的播放。",
+    "evidence_url": "https://github.com/ienaga/swf2js/blob/a0638f9ffaf5a7d91094f494b8e1f8a524a541c7/README.md",
+    "verified_at": "2026-11-28",
+    "added_at": "2026-11-28",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Runs in a JavaScript-capable browser, with no plugin or Flash runtime installed.",
+      "The repository states the emulator is complete and the work continues in the Next2D project.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "sony-nex7-firmware-case",
+    "name": "Sony NEX-7 firmware: patching a discontinued camera",
+    "url": "https://github.com/knowXD/nex7-firmware-research",
+    "category": "firmware",
+    "relationship": "foundation",
+    "kind": "case-study",
+    "class": "hardware",
+    "targets": [
+      "firmware"
+    ],
+    "description_en": "Documents unpacking the 2011 Sony NEX-7 camera firmware through its FDAT container, AES layer and TPZL compression, then rebuilding and reflashing it to raise JPEG quality and lift the recording-time limit, with the failed attempts recorded.",
+    "description_zh": "记录了拆解 2011 年索尼 NEX-7 相机固件的全过程：从 FDAT 容器、AES 加密到 TPZL 压缩逐层解开，再重新打包并刷回，实现了提升 JPEG 画质与解除录像时长限制，同时记下未成功的尝试。",
+    "evidence_url": "https://github.com/knowXD/nex7-firmware-research/blob/a2790773811ce4a92e157d48894a99b00c73f810/README.md",
+    "verified_at": "2026-11-28",
+    "added_at": "2026-11-28",
+    "verification": "source-reviewed",
+    "requirements": [
+      "The repository holds documentation, tools and sources only, with no Sony firmware.",
+      "Video bitrate patches had no effect in four attempts, and the work stopped where the SoC and NAND are stacked in one package.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "limits",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "lom-native-case",
+    "name": "Legend of Mana Native: a source port built from the decompilation",
+    "url": "https://github.com/celophi/lom-native",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Builds a native Legend of Mana for Linux, macOS and Windows from the lom-decomp matching decompilation, adding widescreen support while running the PlayStation game data from your own disc.",
+    "description_zh": "基于 lom-decomp 匹配反编译项目为 Linux、macOS 与 Windows 构建《圣剑传说：玛娜传奇》原生版本，在运行自备光盘的 PlayStation 游戏数据的同时加入宽屏支持。",
+    "evidence_url": "https://github.com/celophi/lom-native/blob/d7c38755638128e4456c8d702e47a22222691e9a/README.md",
+    "verified_at": "2026-11-28",
+    "added_at": "2026-11-28",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own North American (SLUS-01013) or Japanese (SLPS-02170) disc image, or an extracted folder.",
+      "Experimental: the game is playable but has not been played through, and bugs remain.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "opend2k-case",
+    "name": "OpenD2K: a native rebuild of Dune 2000",
+    "url": "https://github.com/OpenD2K/opend2k",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "Rebuilds the 1998 Dune 2000 game logic in C++20 and SDL3 from a study of the original executable, down to its random-number calls, so missions, the AI and the economy behave as they did, with optional modern graphics and a 3D battlefield.",
+    "description_zh": "通过研究原版可执行文件，用 C++20 与 SDL3 重建 1998 年《沙丘 2000》的游戏逻辑，连随机数调用都与原作一致，使任务、AI 与经济系统保持原貌，并提供可选的现代画面与 3D 战场。",
+    "evidence_url": "https://github.com/OpenD2K/opend2k/blob/32d9d6a68ead8e62c39cabb5dd76192ed24fca62/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of Dune 2000; the free Gruntmods Edition installer works on every supported platform.",
+      "macOS, Windows, Linux, Android and iPad builds; release 0.0.3.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "izzys-quest-decomp-case",
+    "name": "Izzy's Quest for Olympic Gold: a source-level decompilation of a Windows 3.1 game",
+    "url": "https://github.com/ironsniper1/izzys-quest-decomp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "decompilation",
+    "description_en": "Decompiles the 1995 Windows 3.1 CD-ROM game Izzy's Quest for Olympic Gold back to portable C, with the tooling used to take the original apart and a native Windows 10 and 11 build on top of it.",
+    "description_zh": "把 1995 年 Windows 3.1 光盘游戏《Izzy's Quest for Olympic Gold》反编译回可移植的 C 代码，附上拆解原版所用的工具链，并在此之上提供 Windows 10/11 原生版本。",
+    "evidence_url": "https://github.com/ironsniper1/izzys-quest-decomp/blob/347c41ff56ab06f5ac0374ea29259c7236b832fe/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the original game CD; no pictures, sounds or scripts are included.",
+      "The decompilation ships with a native Windows 10 and 11 build and the reconstruction tools.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "extremis-re-case",
+    "name": "Extremis RE: reconstructing In Extremis (1993) on a new engine",
+    "url": "https://github.com/xXNukem/Extremis-RE",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "Rebuilds the 1993 first-person shooter In Extremis in C++17 and SDL3 from the original DOS executable and data as behavioural references, as the first title on a Vortex Engine built to restore forgotten shooters.",
+    "description_zh": "以原版 DOS 可执行文件与游戏数据作为行为参照，用 C++17 与 SDL3 重建 1993 年第一人称射击游戏《In Extremis》，它是专为复原被遗忘射击游戏而建的 Vortex Engine 的首个作品。",
+    "evidence_url": "https://github.com/xXNukem/Extremis-RE/blob/4aadb2dfed91a6d832520f4d20b39087ab8dcec7/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own game files; the repository distributes none.",
+      "Public beta at 100% of the initial porting milestone for macOS and Windows x64, with levels still being tested.",
+      "Apache-2.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "seawolves-case",
+    "name": "Seawolves: Sea Dogs: To Each His Own ported to Android",
+    "url": "https://github.com/maxyo/seawolves",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Ports the open-source Storm Engine behind Sea Dogs: To Each His Own to Android with a touch interface, running the game from your own copy and adding an on-screen control layout for phones.",
+    "description_zh": "把《海狗：各得其所》所用的开源 Storm Engine 移植到 Android 并加入触屏操作，运行自备的游戏副本，为手机提供屏幕内的控制布局。",
+    "evidence_url": "https://github.com/maxyo/seawolves/blob/62707d542a4c9cef25e59263b4958376261a8c3e/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own legally obtained copy of the game; the repository contains no game files.",
+      "First public alpha: the game starts, plays and saves, and a full playthrough has not been verified.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
   }
 ]

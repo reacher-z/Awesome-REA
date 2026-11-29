@@ -46714,5 +46714,133 @@
       "面向 Windows 与 Linux，并通过 RecompLauncher 分发。",
       "采用 GPL-3.0 许可证。"
     ]
+  },
+  "project-avalanche-case": {
+    "name": "Project Avalanche：用 Rust 重建《SSX》（2012）",
+    "requirements": [
+      "需要自备从零售 Xbox 360 光盘转储的 ISO 镜像；不包含游戏数据。",
+      "提供 Windows 与 Linux 版本；联机可使用官方服务器或自建的专用服务器。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "tmsrecomp-case": {
+    "name": "TMSRecomp：《幻影异闻录 #FE Encore》Windows 重编译",
+    "requirements": [
+      "需要自备 1.0.0 原版游戏与 prod.keys；不包含游戏文件。",
+      "需要支持 Vulkan 1.3 的 GPU 与 Windows 10/11；测试进度到达第二章，基于 NVIDIA 硬件。",
+      "采用 GPL-2.0-or-later 许可证。"
+    ]
+  },
+  "mhgu-relink-case": {
+    "name": "MHGU Relink：《怪物猎人 Generations Ultimate》PC 与 Android 重编译",
+    "requirements": [
+      "需要自备 exefs 与 romfs 转储；仓库不包含游戏代码、密钥或存档。",
+      "PC 与 Android 版本通过 Vulkan 渲染，支持原生 HDR 输出。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "kytyps5": {
+    "name": "KytyPS5",
+    "requirements": [
+      "需要自备合法获得的游戏文件与系统模块；项目不分发任何游戏数据。",
+      "以 Windows 与 Linux 为主要目标；macOS 版本经 Rosetta 2 与 MoltenVK 在 Apple 芯片上运行。",
+      "采用 GPL-2.0 许可证。"
+    ]
+  },
+  "macnativegames-case": {
+    "name": "MacNativeGames：在 Apple 芯片上原生运行 Switch 游戏",
+    "requirements": [
+      "需要自备游戏转储与 prod.keys；仓库不分发任何游戏内容。",
+      "macOS 版本面向 Apple 芯片；iPhone 与 iPad 版本需要 iOS 26 与 iPhone 14 或更新机型。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "three-descent-case": {
+    "name": "three-descent：用 Three.js 把《Descent》移植到浏览器",
+    "requirements": [
+      "在支持 WebGL 的浏览器中运行托管页面即可游玩，共享版章节已内置。",
+      "完整游戏的其余关卡需要自备正式版《Descent》。",
+      "采用 MIT 许可证，内置的 OPL3 模拟模块为 LGPL-2.1-or-later。"
+    ]
+  },
+  "hmmmgc-case": {
+    "name": "HMMMGC：《牧场物语：幸福之诗》PC 与 Android 重编译",
+    "requirements": [
+      "需要自备游戏光盘；首次运行时启动器会从光盘构建游戏。",
+      "可在 x86-64 电脑与 ARM Android 设备上运行，支持手柄或触屏操作。",
+      "采用 GPL-3.0 许可证。"
+    ]
+  },
+  "smrpg-recompiled-case": {
+    "name": "SMRPG Recomp：《超级马力欧 RPG》Windows 重编译",
+    "requirements": [
+      "需要自备已解包的 1.0.0 版游戏 exefs 与 romfs 目录；不包含游戏文件。",
+      "需要 64 位 Windows 10/11 与支持 Vulkan 1.3 的显卡；安装器构建游戏约需 10 到 20 分钟。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "abyssport-case": {
+    "name": "abyssport：《神秘海域：黄金深渊》Windows 重编译",
+    "requirements": [
+      "需要自备 1.00 版游戏，美版 PCSA00029 或欧版 PCSF00012，以及 Vita 固件更新文件。",
+      "处于早期阶段：可从新游戏进入序章，尚未有完整通关记录。",
+      "采用 GPL-2.0 许可证。"
+    ]
+  },
+  "swf2js-case": {
+    "name": "swf2js：用 JavaScript 重新实现的 Flash 播放器",
+    "requirements": [
+      "在支持 JavaScript 的浏览器中运行，无需安装插件或 Flash 运行时。",
+      "项目说明该模拟器已完成，后续工作转入 Next2D 项目。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "sony-nex7-firmware-case": {
+    "name": "索尼 NEX-7 固件：为停产相机打补丁",
+    "requirements": [
+      "仓库仅含文档、工具与源码，不含索尼固件。",
+      "视频码率的四组补丁均无效果；由于 SoC 与 NAND 叠在同一封装内，工作停在硬件层面。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "lom-native-case": {
+    "name": "Legend of Mana Native：基于反编译的源码移植",
+    "requirements": [
+      "需要自备北美版（SLUS-01013）或日版（SLPS-02170）光盘镜像，或已解包的目录。",
+      "处于实验阶段：游戏可运行，但尚未完整通关，仍有缺陷。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "opend2k-case": {
+    "name": "OpenD2K：《沙丘 2000》原生重建",
+    "requirements": [
+      "需要自备《沙丘 2000》游戏副本；免费的 Gruntmods 版安装包可在所有支持的平台直接使用。",
+      "提供 macOS、Windows、Linux、Android 与 iPad 版本；当前为 0.0.3 版。",
+      "采用 GPL-3.0 许可证。"
+    ]
+  },
+  "izzys-quest-decomp-case": {
+    "name": "Izzy's Quest for Olympic Gold：一款 Windows 3.1 游戏的源码级反编译",
+    "requirements": [
+      "需要自备原版游戏光盘；仓库不含图片、音效或脚本。",
+      "随反编译代码提供 Windows 10/11 原生版本与重建工具。",
+      "采用 GPL-3.0 许可证。"
+    ]
+  },
+  "extremis-re-case": {
+    "name": "Extremis RE：在新引擎上重建《In Extremis》（1993）",
+    "requirements": [
+      "需要自备游戏文件；仓库不分发任何游戏内容。",
+      "处于公开测试阶段，已完成初始移植里程碑的 100%，各关卡仍在测试。",
+      "采用 Apache-2.0 许可证。"
+    ]
+  },
+  "seawolves-case": {
+    "name": "Seawolves：《海狗：各得其所》Android 移植",
+    "requirements": [
+      "需要自备合法获得的游戏副本；仓库不包含游戏文件。",
+      "首个公开 alpha 版本：游戏可启动、游玩与存档，尚未验证完整通关。",
+      "采用 GPL-3.0 许可证。"
+    ]
   }
 }
