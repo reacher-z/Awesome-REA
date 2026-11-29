@@ -6,7 +6,7 @@
 
 [English](game-4.md)
 
-**623 个案例**
+**622 个案例**
 
 ## 基于重建源码的移植
 
@@ -46,6 +46,7 @@
 - [**F-15 Strike Eagle 2 source port：重建版 DOS 游戏的现代平台移植**](https://github.com/neuviemeporte/f15se2-ex) - F-15 Strike Eagle 2 source port 将这款 1991 年 DOS 游戏的重建源码移植到现代架构，使用 SDL3 处理输入和界面、OpenGL 渲染，并模拟 AdLib 音频。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/f15-strike-eagle-2-source-port-case/)</sub>
 - [**F-Zero Forever：SNES F-Zero 的现代 PC 移植**](https://github.com/RetroPortingToolKit/FZeroSNESRecomp) - 把 SNES 原版《F-Zero》现代化移植到 PC 的项目：增加赛道、杯赛、最多 4 人分屏与高清 Mode 7，由 RetroPortingToolkit 团队与 F-Zero mod 制作者合作完成。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/fzero-forever/)</sub>
 - [**F0X：F-Zero X 的 Apple 平台移植**](https://github.com/chrissotraidis/f0x) - F0X 将 G-Diffuser 反编译的 F-Zero X 游戏逻辑移植到 Apple Silicon macOS、iPhone 和 iPad。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/f0x-f-zero-x-case/)</sub>
+- [**Fall Down：把 TI-83 Plus 汇编游戏移植到 Go**](https://github.com/ventz/falldown) - 把 TI-83 Plus 汇编游戏《Fall Down》逐行用 Go 重建，提供 Mac、Windows 与 Linux 桌面版本，以及可在本地保存最高分的浏览器版本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/falldown-go-case/)</sub>
 - [**FIFA 96：重建 DOS 加载器、数据格式及游戏系统**](https://github.com/felipe-dos-santos81/fifa-96-re) - FIFA 96 重建 DOS 游戏的实模式加载器、附加保护模式程序行为，以及 QFS、POG、TGV、VIV 和 EACS 等格式。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/fifa-96-re-case/)</sub>
 - [**Final Fantasy 4 Vita：在 PS Vita 运行 Android 游戏**](https://github.com/Rinnegatamante/ff4_vita) - Final Fantasy 4 Vita 将 Android 版《Final Fantasy 4》移植到 PS Vita：把 ARMv7 可执行文件加载到内存中，以原生函数解析 Android 导入，并应用运行时补丁。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/final-fantasy-4-vita-case/)</sub>
 - [**Final Fantasy 4: The After Years Vita：在 PS Vita 上重宿主 Android 程序**](https://github.com/Rinnegatamante/ff4a_vita) - Final Fantasy 4: The After Years Vita 使用原生加载器在 PS Vita 上运行 Android 版游戏程序。 <sub>案例 · 独立重建 · 也适用：应用 · [完整条目](https://awesomerea.org/zh/resources/final-fantasy-after-years-vita-case/)</sub>
@@ -325,6 +326,7 @@
 - [**Uncharted Collection PC：在 Windows 运行 PS4 三部曲**](https://github.com/zorde23/Uncharted_Collection_PC) - Uncharted Collection PC 在 Windows 上运行 PS4《Uncharted》三部曲：原始 x86-64 游戏代码直接执行，替代层提供 PS4 系统库并将图形转换为 Vulkan。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/uncharted-collection-zorde23-case/)</sub>
 - [**Uncharted: The Nathan Drake Collection：PS4 合集的 Windows 原生移植**](https://github.com/Supermedo/uncharted_pc) - 该 Windows 移植在 PC 上运行《Uncharted: The Nathan Drake Collection》原有的 PS4 代码，并将图形转换至 Vulkan。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/uncharted-nathan-drake-collection-supermedo-case/)</sub>
 - [**unturned-godot：将《Unturned》地图与玩法移植到 Godot**](https://github.com/jlucaso1/unturned-godot) - unturned-godot 使用 C# 读取《Unturned》的序列化数据，在 Godot 4.7 中移植地图内容及部分玩法。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/unturned-godot-case/)</sub>
+- [**uwr：以全新渲染与界面运行《Ultima Underworld》**](https://github.com/Balderding/uwr) - 在 Windows 与 Linux 上以自有的渲染器、声音与界面运行《Ultima Underworld: The Stygian Abyss》，沿用原版可执行文件的游戏规则，并以 Underworld Exhumed 的重建成果作为规则核心。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/uwr-case/)</sub>
 - [**Vagrant Story Native：PS1 游戏的 Windows 原生移植**](https://github.com/JEschete/VS-NativePort) - Vagrant Story Native 将 PS1 版 Vagrant Story 以 C++ 移植到 Windows x64。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/vagrant-story-native-case/)</sub>
 - [**Valiant Hearts Vita：在 PS Vita 上运行 Android 版《勇敢的心》**](https://github.com/Rinnegatamante/valiant-vita) - Valiant Hearts Vita 在 PS Vita 上运行 Android 版《勇敢的心：世界大战》的 ARMv7 可执行文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/valiant-hearts-vita-case/)</sub>
 - [**Vandal Hearts：基于一致性反编译的原生 PC 移植**](https://github.com/HalmyLyseas/VandalHearts-PcPort) - 以 shao113 的 PlayStation 版 Vandal Hearts 一致性反编译为基础，新增日版一致性代码树，并将两者延伸为原生 Windows 与 Linux 移植。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/vandal-hearts-pc-port-case/)</sub>
@@ -574,6 +576,7 @@
 - [**OpenCrystalCaves：Crystal Caves 三部曲的引擎重实现**](https://github.com/OpenCrystalCaves/OpenCrystalCaves) - Crystal Caves 三部曲的非官方开源引擎重实现，附带共享版章节并可读取零售版数据文件；目前第一章可玩。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/open-crystal-caves-case/)</sub>
 - [**OpenD2：重建 Diablo II 游戏引擎**](https://github.com/eezstreet/OpenD2) - OpenD2 用 C++ 重写 Diablo II 游戏引擎，使用原版游戏数据和存档。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opend2-diablo-ii-case/)</sub>
 - [**OpenD2K：《沙丘 2000》原生重建**](https://github.com/OpenD2K/opend2k) - 通过研究原版可执行文件，用 C++20 与 SDL3 重建 1998 年《沙丘 2000》的游戏逻辑，连随机数调用都与原作一致，使任务、AI 与经济系统保持原貌，并提供可选的现代画面与 3D 战场。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opend2k-case/)</sub>
+- [**openD3：在新开源引擎上运行《Doom 3》**](https://github.com/themuffinator/openD3) - 在 openQ4 引擎之上以 id Software 的 GPL 源码构建自有引擎与游戏二进制，替换 《Doom 3》 的原版程序，从自备的零售游戏文件中加载 2004 年战役与多人地图，支持 OpenGL 或 Vulkan 渲染。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opend3-case/)</sub>
 - [**OpenDaed：重建 The Daedalus Encounter**](https://github.com/AMDmi3/opendaed) - OpenDaed 以 C++ 重建互动电影解谜游戏 The Daedalus Encounter，并读取原版光盘数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opendaed-case/)</sub>
 - [**OpenDana：《Solomon's Key 2》的 C11 重建**](https://github.com/dvilelaf/opendana) - OpenDana 以确定性的 C11 核心和 SDL2 前端重建 NES 益智游戏《Solomon's Key 2 / Fire 'n Ice》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opendana-case/)</sub>
 - [**OpenDance Engine：用 GML 重建 Just Dance 玩法**](https://github.com/WodsonKun/OpenDance) - OpenDance Engine 使用 GameMaker Language 重建 Just Dance 玩法，代码结合手写实现与对 UbiArt Framework、Bluestar Engine 的逆向分析。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opendance-just-dance-case/)</sub>
@@ -632,8 +635,4 @@
 - [**OpenRA：重新诠释早期 Westwood 即时战略游戏的引擎重新实现**](https://github.com/OpenRA/OpenRA) - 为早期 Westwood 即时战略游戏提供以 C# 编写的引擎，并以模组形式重新诠释 Command &amp; Conquer: Red Alert、Tiberian Dawn 和 Dune 2000。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openra-engine-case/)</sub>
 - [**OpenRaider：Tomb Raider 1 至 3 的引擎重写**](https://github.com/xythobuz/OpenRaider) - OpenRaider 以 C++ 重建 Tomb Raider 1、2、3 的引擎，读取用户提供的原版资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openraider-rewrite-case/)</sub>
 - [**OpenRCT2：RollerCoaster Tycoon 2 的开源重新实现**](https://github.com/OpenRCT2/OpenRCT2) - 以 C++ 引擎重新实现原本用 x86 汇编编写的 RollerCoaster Tycoon 2，并在原游戏数据上运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openrct2-engine-case/)</sub>
-- [**OpenRealm：面向魔兽争霸 III 等暴雪数据的 Quake 风格引擎**](https://github.com/corepunch/open-realm) - 面向暴雪时代游戏数据的开源 Quake 风格引擎与兼容项目：以《魔兽争霸 III》为主要可玩目标，并以《星际争霸 II》和《魔兽世界》作为额外的格式与渲染目标。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/open-realm/)</sub>
-- [**OpenRED：重建《罪恶装备 -奋战-》的战斗系统**](https://github.com/WistfulHopes/OpenRED) - OpenRED 在 Unreal Engine 项目中重建《罪恶装备 -奋战-》的战斗系统。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openred-case/)</sub>
-- [**OpenRedFaction：面向 PC 与初代 Xbox 的 Red Faction 重建**](https://github.com/GTTeancum/OpenRedFaction) - OpenRedFaction 以共享的 C/C++ 运行时重建 Red Faction 游戏行为，目标为 PC 和配备 64 MiB 内存的初代 Xbox。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/open-red-faction-case/)</sub>
-- [**OpenRedRacing：Big Red Racing 游戏引擎重建**](https://github.com/nynjardin/OpenRedRacing) - OpenRedRacing 使用 SDL2 和 OpenGL 3.3，以可移植的 C++ 引擎重新实现《Big Red Racing》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openredracing-big-red-racing-case/)</sub>
 <!-- END GENERATED CASES -->

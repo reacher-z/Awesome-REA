@@ -165517,5 +165517,121 @@
       "limits",
       "license"
     ]
+  },
+  {
+    "id": "opend3-case",
+    "name": "openD3: Doom 3 on a new open-source engine",
+    "url": "https://github.com/themuffinator/openD3",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "Replaces Doom 3 engine and game binaries with its own build from id Software GPL source on the openQ4 engine, loading the 2004 campaign and multiplayer maps from your retail files through OpenGL or Vulkan.",
+    "description_zh": "在 openQ4 引擎之上以 id Software 的 GPL 源码构建自有引擎与游戏二进制，替换 《Doom 3》 的原版程序，从自备的零售游戏文件中加载 2004 年战役与多人地图，支持 OpenGL 或 Vulkan 渲染。",
+    "evidence_url": "https://github.com/themuffinator/openD3/blob/a737005665cce8d843d236a8c7c05c0a2ceb00df/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of Doom 3 (2004); the BFG Edition data uses a different format and is not supported.",
+      "Early development with no release yet; Windows x64 is the tested platform.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "lands-of-lore-1-re-case",
+    "name": "Lands of Lore I: documenting the data files and rules of a 1993 DOS game",
+    "url": "https://github.com/KForestland/lands-of-lore-1-re",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "other",
+    "description_en": "Documents how the data files and rules of Lands of Lore: The Throne of Chaos work, with Python tools that read every file type from your own copy, draw any level and disassemble its scripts.",
+    "description_zh": "记录《Lands of Lore: The Throne of Chaos》的数据文件与规则如何运作，并提供 Python 工具：读取自备游戏副本中的全部文件类型、绘制任意关卡、反汇编关卡脚本。",
+    "evidence_url": "https://github.com/KForestland/lands-of-lore-1-re/blob/46802c56ccb6a3bceeb5723ecb2955c62b6c2276/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the game; the repository holds documentation and tools, and no game files.",
+      "Tools read 199 of 199 files in the English CD DATA folder; six of eighteen open questions still have unanswered parts.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "uwr-case",
+    "name": "uwr: Ultima Underworld running on a new renderer and interface",
+    "url": "https://github.com/Balderding/uwr",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Runs Ultima Underworld: The Stygian Abyss on Windows and Linux with a renderer, sound and interface of its own, keeping the game rules of the original executable and building on the Underworld Exhumed rebuild for its core.",
+    "description_zh": "在 Windows 与 Linux 上以自有的渲染器、声音与界面运行《Ultima Underworld: The Stygian Abyss》，沿用原版可执行文件的游戏规则，并以 Underworld Exhumed 的重建成果作为规则核心。",
+    "evidence_url": "https://github.com/Balderding/uwr/blob/b40922a64b175fd1a5f812a5535fd7bedfa5edec/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the game; the repository holds only its own code and no game files.",
+      "The game rules follow the original executable, while presentation and optional extras differ and each has a switch.",
+      "MIT-licensed, built on Underworld Exhumed and an Ultima Underworld level editor, both MIT."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "falldown-go-case",
+    "name": "Fall Down: a TI-83 Plus assembly game ported to Go",
+    "url": "https://github.com/ventz/falldown",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Rebuilds the TI-83 Plus assembly game Fall Down line by line in Go, with desktop builds for Mac, Windows and Linux and a browser version that saves the high score locally.",
+    "description_zh": "把 TI-83 Plus 汇编游戏《Fall Down》逐行用 Go 重建，提供 Mac、Windows 与 Linux 桌面版本，以及可在本地保存最高分的浏览器版本。",
+    "evidence_url": "https://github.com/ventz/falldown/blob/2312cafd731b212bc808f914fae638f90bcd1f5f/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Plays in a browser with nothing to install, or from the desktop builds in Releases.",
+      "The desktop build adds two-player play over the network.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "scope",
+      "scope",
+      "license"
+    ]
   }
 ]

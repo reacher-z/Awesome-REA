@@ -2,11 +2,11 @@
   "schema_version": 1,
   "meta": {
     "spec_version": "evidence-preview-v1",
-    "generated_at": "2026-11-29T06:29:53+00:00",
-    "entry_count": 1245,
-    "class_entry_count": 1276,
+    "generated_at": "2026-11-29T11:20:33+00:00",
+    "entry_count": 1247,
+    "class_entry_count": 1278,
     "class_counts": {
-      "image": 1205,
+      "image": 1207,
       "video": 40
     },
     "missing_count": 31,
@@ -2765,6 +2765,15 @@
       "checked_at": "2026-11-27T09:04:45+00:00"
     },
     {
+      "id": "falldown-go-case",
+      "image_url": "https://raw.githubusercontent.com/ventz/falldown/2312cafd731b212bc808f914fae638f90bcd1f5f/screenshots/title.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/ventz/falldown",
+      "revision": "2312cafd731b212bc808f914fae638f90bcd1f5f",
+      "checked_at": "2026-11-29T11:20:33+00:00"
+    },
+    {
       "id": "fastball-mlb-show-case",
       "image_url": "https://raw.githubusercontent.com/sam110411/fastball/f0863b4905685ecfd54dafb919dede64dca11e2b/docs/img/pitching-screen.jpg",
       "kind": "image",
@@ -4571,7 +4580,7 @@
       "basis": "readme-image",
       "source_url": "https://github.com/muirbil/Komimi",
       "revision": "abc2f736ff43048afbb533a1545e0d215992041b",
-      "checked_at": "2026-11-29T06:29:52+00:00"
+      "checked_at": "2026-11-29T11:20:32+00:00"
     },
     {
       "id": "konami-viper-recomp-case",
@@ -10466,6 +10475,15 @@
       "source_url": "https://github.com/VallierDev/uu-remote-linux",
       "revision": "3444fd586f3a8eee48fd165ecee25d1067c973b2",
       "checked_at": "2026-11-27T09:02:22+00:00"
+    },
+    {
+      "id": "uwr-case",
+      "image_url": "https://raw.githubusercontent.com/Balderding/uwr/b40922a64b175fd1a5f812a5535fd7bedfa5edec/docs/images/uwr-collage-1.jpg",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/Balderding/uwr",
+      "revision": "b40922a64b175fd1a5f812a5535fd7bedfa5edec",
+      "checked_at": "2026-11-29T11:20:33+00:00"
     },
     {
       "id": "vakfu-case",

@@ -46842,5 +46842,37 @@
       "首个公开 alpha 版本：游戏可启动、游玩与存档，尚未验证完整通关。",
       "采用 GPL-3.0 许可证。"
     ]
+  },
+  "opend3-case": {
+    "name": "openD3：在新开源引擎上运行《Doom 3》",
+    "requirements": [
+      "需要自备《Doom 3》（2004）副本；BFG Edition 的数据格式不同，暂不支持。",
+      "处于早期开发阶段，尚未发布；目前测试平台为 Windows x64。",
+      "采用 GPL-3.0 许可证。"
+    ]
+  },
+  "lands-of-lore-1-re-case": {
+    "name": "Lands of Lore I：记录一款 1993 年 DOS 游戏的数据文件与规则",
+    "requirements": [
+      "需要自备游戏副本；仓库仅含文档与工具，不含游戏文件。",
+      "工具已能读取英文 CD 版 DATA 目录的全部 199 个文件；18 个开放问题中仍有 6 个存在未解部分。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "uwr-case": {
+    "name": "uwr：以全新渲染与界面运行《Ultima Underworld》",
+    "requirements": [
+      "需要自备游戏副本；仓库仅含自有代码，不含游戏文件。",
+      "游戏规则沿用原版可执行文件，表现与可选附加项有所不同，且各自在菜单中有开关。",
+      "采用 MIT 许可证，基于同为 MIT 的 Underworld Exhumed 与一款 Ultima Underworld 关卡编辑器。"
+    ]
+  },
+  "falldown-go-case": {
+    "name": "Fall Down：把 TI-83 Plus 汇编游戏移植到 Go",
+    "requirements": [
+      "可在浏览器中直接游玩，无需安装；也可使用 Releases 中的桌面版本。",
+      "桌面版本额外支持通过网络进行双人对战。",
+      "采用 MIT 许可证。"
+    ]
   }
 }

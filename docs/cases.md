@@ -4,12 +4,12 @@
 
 [← Back to the README](../README.md#resources) · **English** · [简体中文](cases.zh-CN.md)
 
-**4228 case studies**, grouped by section.
+**4232 case studies**, grouped by section.
 
 ## Contents
 
 - [Website](#website) (82)
-- [Game](#game) (2993)
+- [Game](#game) (2997)
 - [App](#app) (263)
 - [Native Binary](#native-binary) (64)
 - [Firmware and Hardware](#firmware) (180)
@@ -21,7 +21,7 @@
 - [Case studies](cases/website.md)
 
 <a id="game"></a>
-## Game (2,993)
+## Game (2,997)
 
 - [Case studies, part 1](cases/game-1.md)
 - [Case studies, part 2](cases/game-2.md)
@@ -36,11 +36,11 @@
 <a id="game-static-recompilation"></a>
 - [Static recompilations](cases/game-2.md#game-static-recompilation) (828)
 <a id="game-port"></a>
-- [Ports of reconstructed source](cases/game-3.md#game-port) (396)
+- [Ports of reconstructed source](cases/game-3.md#game-port) (398)
 <a id="game-engine-reimplementation"></a>
-- [Engine reimplementations](cases/game-4.md#game-engine-reimplementation) (492)
+- [Engine reimplementations](cases/game-4.md#game-engine-reimplementation) (493)
 <a id="game-other"></a>
-- [Other methods and analyses](cases/game-5.md#game-other) (326)
+- [Other methods and analyses](cases/game-5.md#game-other) (327)
 
 <a id="app"></a>
 ## App (263)

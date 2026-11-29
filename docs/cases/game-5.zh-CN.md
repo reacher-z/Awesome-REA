@@ -6,10 +6,14 @@
 
 [English](game-5.md)
 
-**527 个案例**
+**532 个案例**
 
 ## 引擎重实现
 
+- [**OpenRealm：面向魔兽争霸 III 等暴雪数据的 Quake 风格引擎**](https://github.com/corepunch/open-realm) - 面向暴雪时代游戏数据的开源 Quake 风格引擎与兼容项目：以《魔兽争霸 III》为主要可玩目标，并以《星际争霸 II》和《魔兽世界》作为额外的格式与渲染目标。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/open-realm/)</sub>
+- [**OpenRED：重建《罪恶装备 -奋战-》的战斗系统**](https://github.com/WistfulHopes/OpenRED) - OpenRED 在 Unreal Engine 项目中重建《罪恶装备 -奋战-》的战斗系统。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openred-case/)</sub>
+- [**OpenRedFaction：面向 PC 与初代 Xbox 的 Red Faction 重建**](https://github.com/GTTeancum/OpenRedFaction) - OpenRedFaction 以共享的 C/C++ 运行时重建 Red Faction 游戏行为，目标为 PC 和配备 64 MiB 内存的初代 Xbox。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/open-red-faction-case/)</sub>
+- [**OpenRedRacing：Big Red Racing 游戏引擎重建**](https://github.com/nynjardin/OpenRedRacing) - OpenRedRacing 使用 SDL2 和 OpenGL 3.3，以可移植的 C++ 引擎重新实现《Big Red Racing》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openredracing-big-red-racing-case/)</sub>
 - [**OpenReliant：重新实现《StarLancer》引擎**](https://github.com/OpenReliant/openreliant) - OpenReliant 重实现 2000 年 Warthog 和 Digital Anvil 的太空战斗游戏 StarLancer 的引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openreliant/)</sub>
 - [**OpenRiseOfNations：原生 macOS 引擎重新实现**](https://github.com/ben-wright-1/OpenRiseOfNations) - 以原生 macOS 应用重新实现 Rise of Nations: Extended Edition 引擎，包含 Metal 渲染器、确定性模拟、电脑对手，以及兼容的 BigHugeScript 编译器与虚拟机；美术、地图、规则和脚本均从使用者自有的 Windows 版安装目录读取。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openriseofnations-engine-case/)</sub>
 - [**OpenRoads：使用原版数据的 SkyRoads 重建项目**](https://github.com/anprogrammer/OpenRoads) - OpenRoads 使用 TypeScript 和 HTML5 重建 SkyRoads，并加载原版游戏的美术、音乐及关卡文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openroads-case/)</sub>
@@ -356,6 +360,7 @@
 - [**Kirby's Adventure：进行中的 NES 反汇编**](https://github.com/Nathan-R-Og/kirbyadventure) - Kirby's Adventure 项目以 NES 汇编源码重建游戏，包含程序和图形数据分区，目前仍在开发。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/kirbys-adventure-nes-case/)</sub>
 - [**Kirby's Dream Land：可与原版 ROM 比较的 Game Boy 反汇编**](https://github.com/Cleverking2003/kdreamlanddis) - 该项目以 Game Boy 汇编重建 Kirby's Dream Land，并将生成的 ROM 与原版比较。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/kdreamlanddis-case/)</sub>
 - [**KULT：Atari ST 游戏核心的 C 语言重建**](https://github.com/hunkstalker/kult-atari-st-c) - kult-atari-st-c 以汇编反编译成果为行为参考，手工将 Atari ST 游戏《Kult: The Temple of Flying Saucers》的核心重建为有文档的 C 代码。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/kult-atari-st-c-case/)</sub>
+- [**Lands of Lore I：记录一款 1993 年 DOS 游戏的数据文件与规则**](https://github.com/KForestland/lands-of-lore-1-re) - 记录《Lands of Lore: The Throne of Chaos》的数据文件与规则如何运作，并提供 Python 工具：读取自备游戏副本中的全部文件类型、绘制任意关卡、反汇编关卡脚本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/lands-of-lore-1-re-case/)</sub>
 - [**LandSandBoat：FFXI 服务器模拟器**](https://github.com/LandSandBoat/server) - LandSandBoat 实现 FFXI 服务器模拟器。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/landsandboat-ffxi-server-case/)</sub>
 - [**lastwar-client：重建《Last War》的网络层**](https://github.com/ljagiello/lastwar-client) - lastwar-client 用 Go 重建手游《Last War: Survival Game》的网络层。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/lastwar-client-case/)</sub>
 - [**Left 4 Dead 2：还原 AI Director 的运行机制**](https://github.com/zeljkovranjes/l4d2-director-system-research) - 这项 Left 4 Dead 2 研究依据指定的 x86 server.dll 和脱敏运行轨迹，还原 AI Director 的节奏、强度、遭遇布置及音乐规则。 <sub>案例 · 独立重建 · 也适用：二进制 · [完整条目](https://awesomerea.org/zh/resources/l4d2-director-research-case/)</sub>
