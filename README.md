@@ -1435,6 +1435,10 @@ This published selection contains **3,500** captured repository records and **3,
 
 The resource list above is curated from primary sources. Each “Full entry” page gives the requirements, original evidence and review date.
 
+## VeritasGraph
+
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework with ontology-guided extraction, source provenance, citation-aware governed answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; install the MCP server with `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
+
 ## Contributing
 
 Help improve an entry or share a useful source. Start with the [contribution guide](CONTRIBUTING.md), then use the resource form linked at the top of this page, [recommend a paper](https://github.com/reacher-z/Awesome-REA/issues/new?template=paper.yml), [correct a translation](https://github.com/reacher-z/Awesome-REA/issues/new?template=translation.yml) or [report an outdated entry](https://github.com/reacher-z/Awesome-REA/issues/new?template=broken-resource.yml).
