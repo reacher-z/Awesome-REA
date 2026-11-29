@@ -6,10 +6,14 @@
 
 [简体中文](game-5.zh-CN.md)
 
-**532 case studies**
+**536 case studies**
 
 ## Engine reimplementations
 
+- [**openQ4: replacing the Quake 4 engine and game binaries**](https://github.com/themuffinator/openQ4) - openQ4 replaces the Quake 4 engine and game binaries with a GPL engine and SDK-licensed game modules that use the player's retail game assets. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openq4-quake-4-case/)</sub>
+- [**OpenRA: an engine reimplementation reimagining early Westwood RTS games**](https://github.com/OpenRA/OpenRA) - Provides a C# engine for early Westwood real-time strategy games, with mods that reimagine Command &amp; Conquer: Red Alert, Tiberian Dawn and Dune 2000. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openra-engine-case/)</sub>
+- [**OpenRaider: a rewritten engine for Tomb Raider 1–3**](https://github.com/xythobuz/OpenRaider) - OpenRaider reimplements an engine for Tomb Raider 1, 2 and 3 using their original asset files. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openraider-rewrite-case/)</sub>
+- [**OpenRCT2: an open re-implementation of RollerCoaster Tycoon 2**](https://github.com/OpenRCT2/OpenRCT2) - Re-implements RollerCoaster Tycoon 2, originally written in x86 assembly, as a C++ engine that runs on the original game’s data. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openrct2-engine-case/)</sub>
 - [**OpenRealm: a Quake-style engine for Warcraft III and other Blizzard-era data**](https://github.com/corepunch/open-realm) - An open-source Quake-style engine and compatibility project for Blizzard-era game data, with Warcraft III as the primary playable target and StarCraft II and World of Warcraft as additional format and renderer targets. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/open-realm/)</sub>
 - [**OpenRED: recreating Guilty Gear -Strive-'s battle system**](https://github.com/WistfulHopes/OpenRED) - OpenRED recreates Guilty Gear -Strive-'s battle system in an Unreal Engine project. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openred-case/)</sub>
 - [**OpenRedFaction: reconstructing Red Faction for PC and Original Xbox**](https://github.com/GTTeancum/OpenRedFaction) - OpenRedFaction reconstructs Red Faction game behavior in a shared C and C++ runtime targeting PC and a stock 64 MiB Original Xbox. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/open-red-faction-case/)</sub>

@@ -10,6 +10,7 @@
 
 ## 非匹配反编译
 
+- [**Angry Birds Decompilation：Lua 脚本恢复**](https://github.com/jooapa/Angry_Birds_Decompilation) - Angry Birds Decompilation 记录如何从《愤怒的小鸟》PC 移植版中恢复 Lua 脚本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/angry-birds-decomp/)</sub>
 - [**AutoDestruct-xport：Auto Destruct 原生移植**](https://github.com/psxports/AutoDestruct-xport) - AutoDestruct-xport 将 PlayStation 游戏《Auto Destruct》的反编译代码移植到 C 语言运行时，提供 Windows 和网页入口。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/autodestruct-xport-case/)</sub>
 - [**AutoZone Hot Pursuit：重建 Need for Speed: Hot Pursuit**](https://github.com/americusmaximus/AZHP) - AutoZone Hot Pursuit 基于原始二进制分析，以 C++ 重建 1998 年的 Need for Speed: Hot Pursuit 及 Modern Patch。 <sub>案例 · 独立重建 · 也适用：二进制 · [完整条目](https://awesomerea.org/zh/resources/autozone-hot-pursuit-case/)</sub>
 - [**AZHS：重建《Need for Speed: High Stakes》4.50**](https://github.com/americusmaximus/AZHS) - AZHS 根据《Need for Speed: High Stakes》4.50 的原版二进制文件重建源码。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/azhs-case/)</sub>
@@ -173,6 +174,7 @@
 - [**Need for Speed: Underground：GameCube 原型版本反编译**](https://github.com/dbalatoni13/nfsug) - Need for Speed: Underground 项目重建 GameCube 版 2003 年 9 月 10 日 GNDP8P 原型的源码。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/nfs-underground-gamecube-decomp-case/)</sub>
 - [**Neon Genesis Evangelion 64：任天堂 64 版反编译**](https://github.com/farisawan-2000/evangelion) - 这是《新世纪福音战士》N64 版的进行中反编译。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/evangelion64-decomp/)</sub>
 - [**New Play Control! Pikmin 2：Wii 版反编译**](https://github.com/projectPiki/pik2wii) - pik2wii 重建 Wii 美版 New Play Control! Pikmin 2 的源代码。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/pik2wii-case/)</sub>
+- [**NFSU2 行为等价重写：《极品飞车：地下狂飙 2》的可移植 C++ 版本**](https://github.com/octavioCuatrochio/nfsu2-gcpc) - 把《极品飞车：地下狂飙 2》逐函数重写为可移植的 C++17：用 GameCube 版的自带调试符号还原原始名称，并通过 dinput8 代理把重写函数换入运行中的 PC 版本，便于逐个对照验证。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/nfsu2-gcpc-rewrite-case/)</sub>
 - [**nfsu2\_decomp：原生重建《Need for Speed: Underground 2》**](https://github.com/mad0xStrixhadorami/nfsu2-native) - nfsu2\_decomp 将 PS2 PAL 版《Need for Speed: Underground 2》的逻辑改写为 Linux 原生 C++，运行时读取用户的游戏光盘数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/nfsu2-decomp-case/)</sub>
 - [**Ninja Cop：两个 GBA 版本的反汇编**](https://gitlab.com/Fexean/ninjacop) - Ninja Cop 重建 GBA 游戏 Ninja Cop 与 Ninja Five-O 的汇编代码，并提供两个 ROM 版本的构建命令。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ninjacop-case/)</sub>
 - [**Ocarina of Time：NTSC 1.0 版 ROM 反汇编**](https://github.com/Roman971/oot-disassembly) - Ocarina of Time 1.0 Disassembly 将 Nintendo 64 游戏 NTSC 1.0 版代码整理为汇编文件，供代码文档研究。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/oot-ntsc-1-disassembly-case/)</sub>
@@ -633,6 +635,4 @@
 - [**Gow2HD-Windows：God of War II HD 的 Windows 静态重编译**](https://github.com/sethlikepie/Gow2HD-Windows) - Gow2HD-Windows 将 PS3 版 God of War II HD 的 PPU 和 SPU 代码预先转换为 C/C++，构建 Windows x64 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gow2hd-windows-case/)</sub>
 - [**宇宙巡航机 ReBirth：WiiWare 游戏的原生重编译**](https://github.com/darkuni/gradius-rebirth-recomp) - 把 WiiWare 版《宇宙巡航机 ReBirth》（Updated, v257）静态重编译：把 PowerPC 可执行文件翻译为 C++，在 Windows 与 Linux 上运行，并用小型运行时替代 Wii 硬件、IOS 与 DSP。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gradius-rebirth-recomp-case/)</sub>
 - [**Gran Turismo 5 Prologue Recompiled：PS3 游戏启动阶段调查**](https://github.com/sp00nznet/GT5P) - Gran Turismo 5 Prologue Recompiled 使用 ps3recomp 静态转换 PS3 游戏的 PowerPC 代码，构建 Windows x86-64 原生程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gran-turismo-5-prologue-recompiled-case/)</sub>
-- [**Grand Theft Auto：1997 年游戏的 Windows 静态重编译版**](https://github.com/sp00nznet/gta) - Grand Theft Auto 将 1997 年 Windows 游戏的 x86 可执行文件转换为 C，并连接替代 Win32、DirectDraw 和音频服务的实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/grand-theft-auto-1997-recomp-case/)</sub>
-- [**GT2 RecompOne：《跑车浪漫旅 2》静态重编译与多人竞速**](https://github.com/ianitsky/gt2-multiplayer) - GT2 RecompOne 预先将 PlayStation《跑车浪漫旅 2》的 MIPS 代码转换为 C#，通过替代主机服务的 .NET 运行时执行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gt2-recompone-case/)</sub>
 <!-- END GENERATED CASES -->

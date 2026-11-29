@@ -46874,5 +46874,37 @@
       "桌面版本额外支持通过网络进行双人对战。",
       "采用 MIT 许可证。"
     ]
+  },
+  "phantasy-star-nova-recomp-case": {
+    "name": "Phantasy Star Nova Recomp：为 Windows 重建的 PS Vita 游戏",
+    "requirements": [
+      "需要自备日版 PS Vita 游戏副本；仓库不含游戏文件。",
+      "由运行时提供 Vita 系统软件替代实现，并通过 Vulkan 渲染。",
+      "采用 GPL-2.0 许可证，派生自 Project Nativ 分支。"
+    ]
+  },
+  "nfsu2-gcpc-rewrite-case": {
+    "name": "NFSU2 行为等价重写：《极品飞车：地下狂飙 2》的可移植 C++ 版本",
+    "requirements": [
+      "需要自备 PC v1.2 版游戏；仓库不含游戏代码或资源。",
+      "仍在进行中：14,666 个函数中已重写 1,706 个，其中 560 个已与原版对照验证。",
+      "采用 CC0-1.0 许可证。"
+    ]
+  },
+  "megaman-legends-decompilation-case": {
+    "name": "Mega Man Legends 反编译：PlayStation 匹配反编译项目",
+    "requirements": [
+      "需要自备合法获得的美版游戏（SLUS-00603）；不含光盘数据。",
+      "目标是可匹配的反编译以便后续移植；目前仅支持美版。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "ra3-native-case": {
+    "name": "RA3 Native：《红色警戒 3》Android 重编译",
+    "requirements": [
+      "需要自备《红色警戒 3》副本：零售版补丁 1.12 或 Steam 版 1.13。",
+      "处于实验阶段；需要 Android 10 及以上的 arm64 设备。",
+      "采用 GPL-3.0 许可证。"
+    ]
   }
 }

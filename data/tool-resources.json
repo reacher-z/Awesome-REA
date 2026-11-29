@@ -165633,5 +165633,121 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "phantasy-star-nova-recomp-case",
+    "name": "Phantasy Star Nova Recomp: a PS Vita game rebuilt for Windows",
+    "url": "https://github.com/aggc01/phantasy-star-nova-recomp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "Translates the ARM code of Phantasy Star Nova (PS Vita) ahead of time into C and runs it natively on Windows, from the title screen through gameplay, movies and saves, with up to 6x the original resolution and an optional 60 fps mode.",
+    "description_zh": "把《梦幻之星 NOVA》（PS Vita）的 ARM 代码预先翻译为 C 并在 Windows 上原生运行，从标题画面到游戏、影像与存档均可工作，支持最高 6 倍原分辨率与可选的 60 帧模式。",
+    "evidence_url": "https://github.com/aggc01/phantasy-star-nova-recomp/blob/e6699142555006bb320aa0ccef7850b61a7ab9b6/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the Japanese PS Vita release; no game files ship with the repository.",
+      "A runtime supplies the Vita system software and draws through Vulkan.",
+      "GPL-2.0-licensed, derived from the Project Nativ fork."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "nfsu2-gcpc-rewrite-case",
+    "name": "NFSU2 behaviour-equivalent rewrite: Need for Speed: Underground 2 in portable C++",
+    "url": "https://github.com/octavioCuatrochio/nfsu2-gcpc",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "decompilation",
+    "description_en": "Rewrites Need for Speed: Underground 2 function by function in portable C++17, using the GameCube build debug symbols for original names and a dinput8 proxy that swaps rewritten functions into the running PC game so each one can be compared.",
+    "description_zh": "把《极品飞车：地下狂飙 2》逐函数重写为可移植的 C++17：用 GameCube 版的自带调试符号还原原始名称，并通过 dinput8 代理把重写函数换入运行中的 PC 版本，便于逐个对照验证。",
+    "evidence_url": "https://github.com/octavioCuatrochio/nfsu2-gcpc/blob/7e14d812764f62c66ddc8c71dc787710ac9e5507/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the PC v1.2 game; no game code or assets are in the repository.",
+      "Work in progress: 1,706 of 14,666 functions rewritten, with 560 verified against the original.",
+      "CC0-1.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "megaman-legends-decompilation-case",
+    "name": "Mega Man Legends Decompilation: a matching PlayStation decompilation",
+    "url": "https://github.com/rickdgray/MegaManLegendsDecomp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "matching-decompilation",
+    "description_en": "Decompiles the US PlayStation release of Mega Man Legends toward a matching build: both executables and all 44 code overlays rebuild byte for byte, and the remaining work is making the C readable and reviewed.",
+    "description_zh": "把美版 PlayStation《洛克人 DASH》反编译为匹配构建：两个可执行文件与全部 44 个代码覆盖层均可逐字节重建，目前的工作是提升 C 代码的可读性并逐手审阅。",
+    "evidence_url": "https://github.com/rickdgray/MegaManLegendsDecomp/blob/eff8bc7bcde27630a796c6a0abd6af0465bc20b1/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own legally obtained copy of the US release (SLUS-00603); no disc data is included.",
+      "Aiming at a matching decompilation for later ports; only the US release is supported so far.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "ra3-native-case",
+    "name": "RA3 Native: Red Alert 3 recompiled for Android",
+    "url": "https://github.com/blackorange-sketch/RA3-Native",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "static-recompilation",
+    "description_en": "Statically recompiles Command & Conquer: Red Alert 3 from x86 into ARM64 so the game runs natively on Android 10 and later, with no Winlator, Box64 or emulator at run time.",
+    "description_zh": "把《命令与征服：红色警戒 3》从 x86 静态重编译为 ARM64，使游戏在 Android 10 及以上原生运行，运行时无需 Winlator、Box64 或模拟器。",
+    "evidence_url": "https://github.com/blackorange-sketch/RA3-Native/blob/361ca6cf6a148dd694a58e685cb5f2eded345fbf/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of Red Alert 3, the retail build at patch 1.12 or the Steam release at 1.13.",
+      "Experimental; Android 10 or later on arm64.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
   }
 ]

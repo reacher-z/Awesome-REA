@@ -6,10 +6,14 @@
 
 [English](game-5.md)
 
-**532 个案例**
+**536 个案例**
 
 ## 引擎重实现
 
+- [**openQ4：重建 Quake 4 引擎与游戏模块**](https://github.com/themuffinator/openQ4) - openQ4 以 GPL 引擎和按 SDK 条款提供的游戏模块替换 Quake 4 的引擎与游戏二进制文件，并读取玩家零售版游戏资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openq4-quake-4-case/)</sub>
+- [**OpenRA：重新诠释早期 Westwood 即时战略游戏的引擎重新实现**](https://github.com/OpenRA/OpenRA) - 为早期 Westwood 即时战略游戏提供以 C# 编写的引擎，并以模组形式重新诠释 Command &amp; Conquer: Red Alert、Tiberian Dawn 和 Dune 2000。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openra-engine-case/)</sub>
+- [**OpenRaider：Tomb Raider 1 至 3 的引擎重写**](https://github.com/xythobuz/OpenRaider) - OpenRaider 以 C++ 重建 Tomb Raider 1、2、3 的引擎，读取用户提供的原版资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openraider-rewrite-case/)</sub>
+- [**OpenRCT2：RollerCoaster Tycoon 2 的开源重新实现**](https://github.com/OpenRCT2/OpenRCT2) - 以 C++ 引擎重新实现原本用 x86 汇编编写的 RollerCoaster Tycoon 2，并在原游戏数据上运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openrct2-engine-case/)</sub>
 - [**OpenRealm：面向魔兽争霸 III 等暴雪数据的 Quake 风格引擎**](https://github.com/corepunch/open-realm) - 面向暴雪时代游戏数据的开源 Quake 风格引擎与兼容项目：以《魔兽争霸 III》为主要可玩目标，并以《星际争霸 II》和《魔兽世界》作为额外的格式与渲染目标。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/open-realm/)</sub>
 - [**OpenRED：重建《罪恶装备 -奋战-》的战斗系统**](https://github.com/WistfulHopes/OpenRED) - OpenRED 在 Unreal Engine 项目中重建《罪恶装备 -奋战-》的战斗系统。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openred-case/)</sub>
 - [**OpenRedFaction：面向 PC 与初代 Xbox 的 Red Faction 重建**](https://github.com/GTTeancum/OpenRedFaction) - OpenRedFaction 以共享的 C/C++ 运行时重建 Red Faction 游戏行为，目标为 PC 和配备 64 MiB 内存的初代 Xbox。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/open-red-faction-case/)</sub>

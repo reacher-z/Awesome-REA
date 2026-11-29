@@ -10,6 +10,10 @@
 
 ## 基于重建源码的移植
 
+- [**CTR Native：基于反编译源码的《Crash Team Racing》PC 移植版**](https://github.com/NyperYuhgard/CTR-PC-Port) - CTR Native 基于 CTR-ModSDK 反编译源码，将 1999 年的 PlayStation 游戏《Crash Team Racing》移植到 Windows 和 Linux。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ctr-native-port-case/)</sub>
+- [**CTR Reload Edition：扩展《Crash Team Racing》原生移植版**](https://github.com/LinksTech/CTR-Reload-Edition) - CTR Reload Edition 在 ctr-native《Crash Team Racing》移植版基础上开发 Windows 版本，加入 Vulkan 渲染器及自定义赛道、角色制作工具。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ctr-reload-edition-case/)</sub>
+- [**CTR Turbocharged：基于 Crash Team Racing 反编译成果的 PC 移植**](https://github.com/CameronRedmore/Crash-Team-Racing-Turbocharged) - 在 Crash Team Racing: High Octane 移植版基础上扩展而成；High Octane 源自基于 CTR-ModSDK PlayStation 反编译成果的 CTR Native 移植。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ctr-turbocharged-port-case/)</sub>
+- [**CTR-NitroFueled-PC：《Crash Team Racing: Nitro-Fueled》的 Windows 移植**](https://github.com/GetLostIn/CTR-NitroFueled-PC) - CTR-NitroFueled-PC 将 PS4 版《Crash Team Racing: Nitro-Fueled》移植到 Windows 10 和 11，使用玩家自行解密的游戏文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ctr-nitrofueled-pc-case/)</sub>
 - [**d2mac-linux：将《Diablo II》Mac 可执行文件移植到 32 位 Linux**](https://github.com/jaenster/d2mac-linux) - d2mac-linux 将《Diablo II》1.14d Mac 版 i386 Mach-O 转为 ELF，并用 Zig 重写所需的 Darwin、Carbon 和 AGL 导入接口，使其移植到 32 位 Linux。 <sub>案例 · 独立重建 · 也适用：二进制 · [完整条目](https://awesomerea.org/zh/resources/d2mac-linux-case/)</sub>
 - [**DARIUSBURST SP Vita：Android 游戏程序的 PS Vita 移植**](https://github.com/Rinnegatamante/dariusburst-vita) - DARIUSBURST SP Vita 将《DARIUSBURST SP》的 Android ARMv7 程序加载到 PS Vita 内存，以原生函数处理导入项并应用运行时补丁。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/dariusburst-sp-vita-case/)</sub>
 - [**Dark Souls PS2：Dark Souls Remastered 的 PlayStation 2 移植**](https://github.com/nekomancer01/DarkSoulsPS2) - Dark Souls PS2 使用新的 C 引擎和手写 VU1 程序，将 Dark Souls Remastered 的部分内容移植到 PlayStation 2。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/dark-souls-ps2-case/)</sub>
@@ -631,8 +635,4 @@
 - [**OpenPlatinum：以原生引擎重建 Pokémon Platinum**](https://github.com/shinzarou-eng/OpenPlatinum) - OpenPlatinum 用 C++17、SDL3 和 OpenGL 为 Windows 与 macOS 重建 Pokémon Platinum 的场景引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openplatinum-case/)</sub>
 - [**OpenPol：早期《Polanie》重建项目**](https://github.com/jstasiak/openpol) - OpenPol 用 Rust 重建波兰即时战略游戏《Polanie》，并提供读取、提取游戏数据格式的工具。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openpol-polanie-case/)</sub>
 - [**OpenPrivateer：重建《Wing Commander: Privateer》**](https://openprivateer.org/) - OpenPrivateer 使用玩家自有的原版文件，为现代系统重建《Wing Commander: Privateer》及资料片 Righteous Fire。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openprivateer-case/)</sub>
-- [**openQ4：重建 Quake 4 引擎与游戏模块**](https://github.com/themuffinator/openQ4) - openQ4 以 GPL 引擎和按 SDK 条款提供的游戏模块替换 Quake 4 的引擎与游戏二进制文件，并读取玩家零售版游戏资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openq4-quake-4-case/)</sub>
-- [**OpenRA：重新诠释早期 Westwood 即时战略游戏的引擎重新实现**](https://github.com/OpenRA/OpenRA) - 为早期 Westwood 即时战略游戏提供以 C# 编写的引擎，并以模组形式重新诠释 Command &amp; Conquer: Red Alert、Tiberian Dawn 和 Dune 2000。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openra-engine-case/)</sub>
-- [**OpenRaider：Tomb Raider 1 至 3 的引擎重写**](https://github.com/xythobuz/OpenRaider) - OpenRaider 以 C++ 重建 Tomb Raider 1、2、3 的引擎，读取用户提供的原版资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openraider-rewrite-case/)</sub>
-- [**OpenRCT2：RollerCoaster Tycoon 2 的开源重新实现**](https://github.com/OpenRCT2/OpenRCT2) - 以 C++ 引擎重新实现原本用 x86 汇编编写的 RollerCoaster Tycoon 2，并在原游戏数据上运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openrct2-engine-case/)</sub>
 <!-- END GENERATED CASES -->
