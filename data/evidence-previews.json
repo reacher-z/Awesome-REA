@@ -2,11 +2,11 @@
   "schema_version": 1,
   "meta": {
     "spec_version": "evidence-preview-v1",
-    "generated_at": "2026-11-28T15:25:32+00:00",
-    "entry_count": 1242,
-    "class_entry_count": 1273,
+    "generated_at": "2026-11-29T06:29:53+00:00",
+    "entry_count": 1245,
+    "class_entry_count": 1276,
     "class_counts": {
-      "image": 1202,
+      "image": 1205,
       "video": 40
     },
     "missing_count": 31,
@@ -2738,6 +2738,15 @@
       "checked_at": "2026-11-09T04:31:25+00:00"
     },
     {
+      "id": "extremis-re-case",
+      "image_url": "https://raw.githubusercontent.com/xXNukem/Extremis-RE/4aadb2dfed91a6d832520f4d20b39087ab8dcec7/docs/images/extremis-re-title.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/xXNukem/Extremis-RE",
+      "revision": "4aadb2dfed91a6d832520f4d20b39087ab8dcec7",
+      "checked_at": "2026-11-29T06:29:53+00:00"
+    },
+    {
       "id": "f15-strike-eagle-2-reconstruction-case",
       "image_url": "https://raw.githubusercontent.com/neuviemeporte/f15se2-re/8e24fe55101be6ef2b018de1b4288889cf0024d9/screenshots/screen1.png",
       "kind": "image",
@@ -4562,7 +4571,7 @@
       "basis": "readme-image",
       "source_url": "https://github.com/muirbil/Komimi",
       "revision": "abc2f736ff43048afbb533a1545e0d215992041b",
-      "checked_at": "2026-11-28T15:25:30+00:00"
+      "checked_at": "2026-11-29T06:29:52+00:00"
     },
     {
       "id": "konami-viper-recomp-case",
@@ -6192,6 +6201,15 @@
       "source_url": "https://github.com/Nezara/OpenCrown-PC",
       "revision": "4e163fda23b8f0a0e327e79ecfb8b6329bcbf22e",
       "checked_at": "2026-11-27T09:03:05+00:00"
+    },
+    {
+      "id": "opend2k-case",
+      "image_url": "https://raw.githubusercontent.com/OpenD2K/opend2k/32d9d6a68ead8e62c39cabb5dd76192ed24fca62/docs/media/original-vs-enhanced.jpg",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/OpenD2K/opend2k",
+      "revision": "32d9d6a68ead8e62c39cabb5dd76192ed24fca62",
+      "checked_at": "2026-11-29T06:29:53+00:00"
     },
     {
       "id": "opendbc",
@@ -8784,6 +8802,15 @@
       "source_url": "https://github.com/ToolAssisted-run/SDLPoP2",
       "revision": "61fd1a28e5c10bb4a72d99ee3d0491a1c929923e",
       "checked_at": "2026-11-09T04:14:52+00:00"
+    },
+    {
+      "id": "seawolves-case",
+      "image_url": "https://raw.githubusercontent.com/maxyo/seawolves/62707d542a4c9cef25e59263b4958376261a8c3e/docs/screenshots/interior.jpg",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/maxyo/seawolves",
+      "revision": "62707d542a4c9cef25e59263b4958376261a8c3e",
+      "checked_at": "2026-11-29T06:29:53+00:00"
     },
     {
       "id": "segagenesisrecomp",

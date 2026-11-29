@@ -6,10 +6,14 @@
 
 [简体中文](game-5.zh-CN.md)
 
-**523 case studies**
+**527 case studies**
 
 ## Engine reimplementations
 
+- [**OpenReliant: reimplementing the StarLancer engine**](https://github.com/OpenReliant/openreliant) - OpenReliant reimplements the engine of StarLancer, the 2000 space-combat game by Warthog and Digital Anvil. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openreliant/)</sub>
+- [**OpenRiseOfNations: a native macOS engine reimplementation**](https://github.com/ben-wright-1/OpenRiseOfNations) - Reimplements the Rise of Nations: Extended Edition engine as a native macOS app with a Metal renderer, a deterministic simulation, a computer opponent and a compatible BigHugeScript compiler and virtual machine, loading art, maps, rules and scripts from the user’s own Windows installation. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openriseofnations-engine-case/)</sub>
+- [**OpenRoads: a SkyRoads reimplementation using original data files**](https://github.com/anprogrammer/OpenRoads) - OpenRoads reimplements SkyRoads in TypeScript with HTML5 rendering while loading the original game's art, music and level files. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openroads-case/)</sub>
+- [**OpenRW: an open re-implementation of the Grand Theft Auto III engine**](https://github.com/rwengine/openrw) - Re-implements Rockstar Games’ Grand Theft Auto III (2001) as a cross-platform C++ engine that runs on the data of a legitimate PC copy. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openrw-gta3-engine-case/)</sub>
 - [**openSA: reimplementing the GTA San Andreas runtime**](https://github.com/LakoMoor/openSA) - openSA is an early C++ reimplementation of the GTA San Andreas runtime built on librw. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opensa-case/)</sub>
 - [**OpenSAGE: rebuilding the SAGE engine for Command &amp; Conquer: Generals**](https://github.com/OpenSAGE/OpenSAGE) - OpenSAGE reimplements the SAGE strategy-game engine with an initial focus on Command &amp; Conquer: Generals and Zero Hour. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opensage-engine-case/)</sub>
 - [**OpenSC2K: recreating SimCity 2000 in Rust and Godot**](https://github.com/OpenSC2K/OpenSC2K) - OpenSC2K recreates SimCity 2000 with a Godot front end and Rust libraries for simulation, file formats, rendering, audio and scripting. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opensc2k-case/)</sub>

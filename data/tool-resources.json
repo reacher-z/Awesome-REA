@@ -165401,5 +165401,121 @@
       "limits",
       "license"
     ]
+  },
+  {
+    "id": "opend2k-case",
+    "name": "OpenD2K: a native rebuild of Dune 2000",
+    "url": "https://github.com/OpenD2K/opend2k",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "Rebuilds the 1998 Dune 2000 game logic in C++20 and SDL3 from a study of the original executable, down to its random-number calls, so missions, the AI and the economy behave as they did, with optional modern graphics and a 3D battlefield.",
+    "description_zh": "通过研究原版可执行文件，用 C++20 与 SDL3 重建 1998 年《沙丘 2000》的游戏逻辑，连随机数调用都与原作一致，使任务、AI 与经济系统保持原貌，并提供可选的现代画面与 3D 战场。",
+    "evidence_url": "https://github.com/OpenD2K/opend2k/blob/32d9d6a68ead8e62c39cabb5dd76192ed24fca62/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of Dune 2000; the free Gruntmods Edition installer works on every supported platform.",
+      "macOS, Windows, Linux, Android and iPad builds; release 0.0.3.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "izzys-quest-decomp-case",
+    "name": "Izzy's Quest for Olympic Gold: a source-level decompilation of a Windows 3.1 game",
+    "url": "https://github.com/ironsniper1/izzys-quest-decomp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "decompilation",
+    "description_en": "Decompiles the 1995 Windows 3.1 CD-ROM game Izzy's Quest for Olympic Gold back to portable C, with the tooling used to take the original apart and a native Windows 10 and 11 build on top of it.",
+    "description_zh": "把 1995 年 Windows 3.1 光盘游戏《Izzy's Quest for Olympic Gold》反编译回可移植的 C 代码，附上拆解原版所用的工具链，并在此之上提供 Windows 10/11 原生版本。",
+    "evidence_url": "https://github.com/ironsniper1/izzys-quest-decomp/blob/347c41ff56ab06f5ac0374ea29259c7236b832fe/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the original game CD; no pictures, sounds or scripts are included.",
+      "The decompilation ships with a native Windows 10 and 11 build and the reconstruction tools.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "extremis-re-case",
+    "name": "Extremis RE: reconstructing In Extremis (1993) on a new engine",
+    "url": "https://github.com/xXNukem/Extremis-RE",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "Rebuilds the 1993 first-person shooter In Extremis in C++17 and SDL3 from the original DOS executable and data as behavioural references, as the first title on a Vortex Engine built to restore forgotten shooters.",
+    "description_zh": "以原版 DOS 可执行文件与游戏数据作为行为参照，用 C++17 与 SDL3 重建 1993 年第一人称射击游戏《In Extremis》，它是专为复原被遗忘射击游戏而建的 Vortex Engine 的首个作品。",
+    "evidence_url": "https://github.com/xXNukem/Extremis-RE/blob/4aadb2dfed91a6d832520f4d20b39087ab8dcec7/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own game files; the repository distributes none.",
+      "Public beta at 100% of the initial porting milestone for macOS and Windows x64, with levels still being tested.",
+      "Apache-2.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "seawolves-case",
+    "name": "Seawolves: Sea Dogs: To Each His Own ported to Android",
+    "url": "https://github.com/maxyo/seawolves",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Ports the open-source Storm Engine behind Sea Dogs: To Each His Own to Android with a touch interface, running the game from your own copy and adding an on-screen control layout for phones.",
+    "description_zh": "把《海狗：各得其所》所用的开源 Storm Engine 移植到 Android 并加入触屏操作，运行自备的游戏副本，为手机提供屏幕内的控制布局。",
+    "evidence_url": "https://github.com/maxyo/seawolves/blob/62707d542a4c9cef25e59263b4958376261a8c3e/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own legally obtained copy of the game; the repository contains no game files.",
+      "First public alpha: the game starts, plays and saves, and a full playthrough has not been verified.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
   }
 ]

@@ -10,6 +10,7 @@
 
 ## 静态重编译
 
+- [**GT5 Native Recomp：Gran Turismo 5 早期静态重编译**](https://github.com/MauricioRSJ98/gt5-native-recomp) - GT5 Native Recomp 是面向 Windows x86-64 的 Gran Turismo 5 早期静态重编译项目。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gt5-native-recomp-case/)</sub>
 - [**GT5 Recomp：Gran Turismo 5（PS3）静态重编译**](https://github.com/MormonFTP-hub/gt5-recomp) - 把 PlayStation 3《Gran Turismo 5》静态重编译到 PC 的项目：欧版 BCES00569 已测试，美版 BCUS98114 也可由玩家运行，提供 Windows x64 Direct3D 12 构建。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gt5-recomp/)</sub>
 - [**GTA IV Recompiled：Xbox 360 版游戏的静态重编译**](https://github.com/luisxl15/GTA-IV-RECOMP-XBOX-360) - GTA IV Recompiled 使用 rexglue 将 Xbox 360 版 Grand Theft Auto IV 的 PowerPC 代码预先转换为 C++，构建 Windows 原生程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gta-iv-recompiled-case/)</sub>
 - [**GTA Stories Recompiled：自由城故事与罪恶都市故事 PC 移植**](https://github.com/batinium/gta-stories-recompiled) - 通过静态重编译把 PS2 版《GTA 自由城故事》与《罪恶都市故事》移植到 PC，两个城市合并在同一世界，并提供 mod 加载器与 Android 应用。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gta-stories-recompiled/)</sub>
@@ -618,5 +619,4 @@
 - [**CTR Reload Edition：扩展《Crash Team Racing》原生移植版**](https://github.com/LinksTech/CTR-Reload-Edition) - CTR Reload Edition 在 ctr-native《Crash Team Racing》移植版基础上开发 Windows 版本，加入 Vulkan 渲染器及自定义赛道、角色制作工具。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ctr-reload-edition-case/)</sub>
 - [**CTR Turbocharged：基于 Crash Team Racing 反编译成果的 PC 移植**](https://github.com/CameronRedmore/Crash-Team-Racing-Turbocharged) - 在 Crash Team Racing: High Octane 移植版基础上扩展而成；High Octane 源自基于 CTR-ModSDK PlayStation 反编译成果的 CTR Native 移植。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ctr-turbocharged-port-case/)</sub>
 - [**CTR-NitroFueled-PC：《Crash Team Racing: Nitro-Fueled》的 Windows 移植**](https://github.com/GetLostIn/CTR-NitroFueled-PC) - CTR-NitroFueled-PC 将 PS4 版《Crash Team Racing: Nitro-Fueled》移植到 Windows 10 和 11，使用玩家自行解密的游戏文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/ctr-nitrofueled-pc-case/)</sub>
-- [**d2mac-linux：将《Diablo II》Mac 可执行文件移植到 32 位 Linux**](https://github.com/jaenster/d2mac-linux) - d2mac-linux 将《Diablo II》1.14d Mac 版 i386 Mach-O 转为 ELF，并用 Zig 重写所需的 Darwin、Carbon 和 AGL 导入接口，使其移植到 32 位 Linux。 <sub>案例 · 独立重建 · 也适用：二进制 · [完整条目](https://awesomerea.org/zh/resources/d2mac-linux-case/)</sub>
 <!-- END GENERATED CASES -->

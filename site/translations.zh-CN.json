@@ -46810,5 +46810,37 @@
       "处于实验阶段：游戏可运行，但尚未完整通关，仍有缺陷。",
       "采用 MIT 许可证。"
     ]
+  },
+  "opend2k-case": {
+    "name": "OpenD2K：《沙丘 2000》原生重建",
+    "requirements": [
+      "需要自备《沙丘 2000》游戏副本；免费的 Gruntmods 版安装包可在所有支持的平台直接使用。",
+      "提供 macOS、Windows、Linux、Android 与 iPad 版本；当前为 0.0.3 版。",
+      "采用 GPL-3.0 许可证。"
+    ]
+  },
+  "izzys-quest-decomp-case": {
+    "name": "Izzy's Quest for Olympic Gold：一款 Windows 3.1 游戏的源码级反编译",
+    "requirements": [
+      "需要自备原版游戏光盘；仓库不含图片、音效或脚本。",
+      "随反编译代码提供 Windows 10/11 原生版本与重建工具。",
+      "采用 GPL-3.0 许可证。"
+    ]
+  },
+  "extremis-re-case": {
+    "name": "Extremis RE：在新引擎上重建《In Extremis》（1993）",
+    "requirements": [
+      "需要自备游戏文件；仓库不分发任何游戏内容。",
+      "处于公开测试阶段，已完成初始移植里程碑的 100%，各关卡仍在测试。",
+      "采用 Apache-2.0 许可证。"
+    ]
+  },
+  "seawolves-case": {
+    "name": "Seawolves：《海狗：各得其所》Android 移植",
+    "requirements": [
+      "需要自备合法获得的游戏副本；仓库不包含游戏文件。",
+      "首个公开 alpha 版本：游戏可启动、游玩与存档，尚未验证完整通关。",
+      "采用 GPL-3.0 许可证。"
+    ]
   }
 }

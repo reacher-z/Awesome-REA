@@ -6,10 +6,14 @@
 
 [English](game-5.md)
 
-**523 个案例**
+**527 个案例**
 
 ## 引擎重实现
 
+- [**OpenReliant：重新实现《StarLancer》引擎**](https://github.com/OpenReliant/openreliant) - OpenReliant 重实现 2000 年 Warthog 和 Digital Anvil 的太空战斗游戏 StarLancer 的引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openreliant/)</sub>
+- [**OpenRiseOfNations：原生 macOS 引擎重新实现**](https://github.com/ben-wright-1/OpenRiseOfNations) - 以原生 macOS 应用重新实现 Rise of Nations: Extended Edition 引擎，包含 Metal 渲染器、确定性模拟、电脑对手，以及兼容的 BigHugeScript 编译器与虚拟机；美术、地图、规则和脚本均从使用者自有的 Windows 版安装目录读取。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openriseofnations-engine-case/)</sub>
+- [**OpenRoads：使用原版数据的 SkyRoads 重建项目**](https://github.com/anprogrammer/OpenRoads) - OpenRoads 使用 TypeScript 和 HTML5 重建 SkyRoads，并加载原版游戏的美术、音乐及关卡文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openroads-case/)</sub>
+- [**OpenRW：《侠盗猎车手 III》引擎的开源重新实现**](https://github.com/rwengine/openrw) - 以跨平台 C++ 引擎重新实现 Rockstar Games 的《侠盗猎车手 III》（2001），在正版 PC 游戏的数据上运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openrw-gta3-engine-case/)</sub>
 - [**openSA：重建 GTA San Andreas 运行时**](https://github.com/LakoMoor/openSA) - openSA 是基于 librw 的早期 C++ GTA San Andreas 运行时重建项目。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensa-case/)</sub>
 - [**OpenSAGE：重建《Command &amp; Conquer: Generals》的 SAGE 引擎**](https://github.com/OpenSAGE/OpenSAGE) - OpenSAGE 重建 SAGE 即时战略游戏引擎，初期聚焦《Command &amp; Conquer: Generals》及《Zero Hour》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensage-engine-case/)</sub>
 - [**OpenSC2K：用 Rust 和 Godot 重建 SimCity 2000**](https://github.com/OpenSC2K/OpenSC2K) - OpenSC2K 以 Godot 前端和 Rust 库重建 SimCity 2000，涵盖模拟逻辑、文件格式、渲染、音频与脚本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opensc2k-case/)</sub>
