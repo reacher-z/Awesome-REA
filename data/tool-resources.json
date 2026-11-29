@@ -165749,5 +165749,121 @@
       "limits",
       "license"
     ]
+  },
+  {
+    "id": "wolf3d-x64-case",
+    "name": "Wolf3D x64: the 1992 Wolfenstein 3-D engine ported faithfully to 64-bit",
+    "url": "https://github.com/mkalkhoven-po/wolf3d-x64",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Ports the Wolfenstein 3-D engine from id Software original source to Windows and Linux in 64-bit, keeping the 16.16 fixed-point maths, the 70 Hz clock, the AI tables and the raycaster so all eight original demos replay in sync.",
+    "description_zh": "把《Wolfenstein 3-D》引擎从 id Software 的原始源码移植为 Windows 与 Linux 的 64 位版本，保留 16.16 定点运算、70 Hz 时钟、AI 表与光线投射器，使原作八段演示均能同步重放。",
+    "evidence_url": "https://github.com/mkalkhoven-po/wolf3d-x64/blob/68084da3ad47e175bffb05a2239304b82c4a561b/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires the shareware episode or your own registered copy, both version 1.4; no game data is included.",
+      "Version 0.9.0 preview: the engine and all original screens are done, and the live playtest follows.",
+      "GPL-2.0-licensed, with an OPL2 emulator written for this port."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "alien-alley-qb64-case",
+    "name": "Alien Alley: a 1994 Turbo C shooter rebuilt in QB64-PE",
+    "url": "https://github.com/a740g/Alien-Alley",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Rewrites the 1994 vertical-scrolling shooter from PC Game Programming Explorer in pure QB64-PE BASIC with no external dependencies, following the game through its FreeBASIC and Allegro ports.",
+    "description_zh": "把《PC Game Programming Explorer》中 1994 年的纵向卷轴射击游戏改用纯 QB64-PE BASIC 重写，不依赖外部库，承接其经 FreeBASIC 与 Allegro 移植的版本脉络。",
+    "evidence_url": "https://github.com/a740g/Alien-Alley/blob/a6cbc26ca0b3c7760a96933670223f54f4325b54/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Built and run with QB64-PE, with no external dependencies beyond it.",
+      "A source port of a source port: Turbo C in 1994, then FreeBASIC and Allegro, now QB64-PE.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "excitebike-bunbun-decomp-case",
+    "name": "Excitebike: Bun Bun Mario Battle: decompiled and recompiled for PC",
+    "url": "https://github.com/Tenome/Excitebike--Bun-Bun-Mario-Battle",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "decompilation",
+    "description_en": "Disassembles, decompiles and recompiles the 1997 Satellaview game Excitebike: Bun Bun Mario Battle into a native PC game, then adds all six characters in one roster, CPU rivals in every race and a course editor.",
+    "description_zh": "把 1997 年 Satellaview 广播游戏《Excitebike ぶんぶんマリオバトル》反汇编、反编译并重新编译为 PC 原生游戏，并在其上加入六名角色的统一名册、每场比赛的电脑对手与赛道编辑器。",
+    "evidence_url": "https://github.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/blob/97b821f9ce60d2c16080aa270c8744e585417021/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own dumps of the four Stadiums; generated C and embedded data are produced locally and git-ignored.",
+      "The broadcast clock and per-Stadium schedule are replaced by a settings GUI and a unified roster.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "doomxs-case",
+    "name": "DoomXS: a minimal Doom source port written in Pascal",
+    "url": "https://github.com/jval1972/DoomXS",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Rebuilds Doom as a minimalist source port in Pascal, with a 640x400 display, raised static limits, an uncapped frame rate, a launcher and low hardware requirements.",
+    "description_zh": "用 Pascal 把《Doom》重建为极简源码移植版，提供 640x400 显示、提高的静态上限、不限帧率、启动器与较低的硬件要求。",
+    "evidence_url": "https://github.com/jval1972/DoomXS/blob/6607f7a5ef603ae3297d460e6205262167c6365e/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own Doom WAD; DOOMWADDIR and DOOMWADPATH environment variables are supported.",
+      "Last updated in 2022.",
+      "GPL-2.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
   }
 ]

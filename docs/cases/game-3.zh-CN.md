@@ -10,6 +10,7 @@
 
 ## 静态重编译
 
+- [**Gran Turismo 5 Prologue Recompiled：PS3 游戏启动阶段调查**](https://github.com/sp00nznet/GT5P) - Gran Turismo 5 Prologue Recompiled 使用 ps3recomp 静态转换 PS3 游戏的 PowerPC 代码，构建 Windows x86-64 原生程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gran-turismo-5-prologue-recompiled-case/)</sub>
 - [**Grand Theft Auto：1997 年游戏的 Windows 静态重编译版**](https://github.com/sp00nznet/gta) - Grand Theft Auto 将 1997 年 Windows 游戏的 x86 可执行文件转换为 C，并连接替代 Win32、DirectDraw 和音频服务的实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/grand-theft-auto-1997-recomp-case/)</sub>
 - [**GT2 RecompOne：《跑车浪漫旅 2》静态重编译与多人竞速**](https://github.com/ianitsky/gt2-multiplayer) - GT2 RecompOne 预先将 PlayStation《跑车浪漫旅 2》的 MIPS 代码转换为 C#，通过替代主机服务的 .NET 运行时执行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gt2-recompone-case/)</sub>
 - [**GT5 Native Recomp：Gran Turismo 5 早期静态重编译**](https://github.com/MauricioRSJ98/gt5-native-recomp) - GT5 Native Recomp 是面向 Windows x86-64 的 Gran Turismo 5 早期静态重编译项目。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gt5-native-recomp-case/)</sub>
@@ -570,6 +571,7 @@
 - [**A Link to the Past 3DS：双屏 Zelda3 移植版**](https://github.com/EstebanPdN/zelda-alttp-3ds) - A Link to the Past 3DS 将逆向重建的 Zelda3 引擎移植到任天堂 3DS，上屏运行游戏，下屏显示地图、道具和设置。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/a-link-to-the-past-3ds-case/)</sub>
 - [**AceCombat3-xport：Ace Combat 3 PlayStation 反编译移植工程**](https://github.com/psxports/AceCombat3-xport) - AceCombat3-xport 移植 PlayStation 游戏 Ace Combat 3: Electrosphere Project Nemo 版的重建代码。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/acecombat3-xport-case/)</sub>
 - [**Airborne Ranger：将 DOS 游戏提升为 C 语言移植版**](https://github.com/xor2003/airborn-ranger) - Airborne Ranger 用 masm2c 风格的翻译器将 1987 年 DOS 游戏的 AR.EXE 及 TANDYSND.EXE 覆盖程序提升为 C，再与原版二进制文件人工核对。 <sub>案例 · 独立重建 · 也适用：二进制 · [完整条目](https://awesomerea.org/zh/resources/airborne-ranger-port-case/)</sub>
+- [**Alien Alley：把 1994 年的 Turbo C 射击游戏用 QB64-PE 重写**](https://github.com/a740g/Alien-Alley) - 把《PC Game Programming Explorer》中 1994 年的纵向卷轴射击游戏改用纯 QB64-PE BASIC 重写，不依赖外部库，承接其经 FreeBASIC 与 Allegro 移植的版本脉络。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/alien-alley-qb64-case/)</sub>
 - [**Alone in the Dark Classic Reborn：1992 年三部曲的现代 PC 移植**](https://github.com/nayo186/AloneInTheDarkClassicReborn) - 把 1992 年《鬼屋魔影》初代、Jack in the Dark 以及二、三代移植到现代 Windows、Linux、macOS 与 Android，附细致修复、高清选项与自带启动器，基于 yaz0r 的 FITD。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/aitd-classic-reborn-case/)</sub>
 - [**ALTTP-DX：重建《塞尔达传说：众神的三角力量》PC 原生版本**](https://github.com/YeOldPress/alttp-dx) - ALTTP-DX 将《塞尔达传说：众神的三角力量》重建为 PC 原生游戏，并从用户提供的美版 ROM 提取素材。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/alttp-dx-case/)</sub>
 - [**Amplitude：PlayStation 2 游戏源码重建**](https://github.com/Tatsh/wavelength) - Amplitude 重建 2003 年 PlayStation 2 音乐游戏的源码，并使用 ps2dev 工具构建主程序和 IOP 模块。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/wavelength-amplitude-case/)</sub>
@@ -617,6 +619,4 @@
 - [**Cinnamon：将 GameMaker: Studio 运行器重建成果移植到任天堂主机**](https://github.com/Project-Sunshine-Native/cinnamon) - Cinnamon 将 Butterscotch 重建的 GameMaker: Studio 字节码运行器移植到 Nintendo 3DS、Wii 和 Wii U。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/cinnamon-gamemaker-runner-case/)</sub>
 - [**Cosmo：Cosmo's Cosmic Adventure 原生移植版**](https://github.com/digows/cosmo) - Cosmo 将 Cosmo's Cosmic Adventure: Forbidden Planet 的重建源码移植到 macOS、Linux 和 Windows。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/cosmo-native-port-case/)</sub>
 - [**Crash Bandicoot PC：基于匹配反编译源码的原生移植**](https://github.com/khasinski/crash-bandicoot-pc) - Crash Bandicoot PC 以匹配反编译源码为基础，将北美版 PlayStation 游戏移植为可在 macOS 和 Linux 运行的 C11 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/crash-bandicoot-pc-port-case/)</sub>
-- [**Crash Team Racing: High Octane：《Crash Team Racing》的 Vita、PC 和浏览器移植**](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane) - Crash Team Racing: High Octane 基于 ctr-native 的《Crash Team Racing》代码，移植到 PlayStation Vita、Windows 和浏览器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/crash-team-racing-high-octane-case/)</sub>
-- [**Crash Twinsanity for Windows：将 PS2 反编译成果移植到原生 Windows**](https://github.com/GioPixelGH/Crash-Twinsanity-Windows) - Crash Twinsanity for Windows 将《Crash Twinsanity》PAL 版 PS2 游戏的既有 C++ 反编译成果及 Mac 移植版适配到原生 64 位 Windows。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/crash-twinsanity-windows-case/)</sub>
 <!-- END GENERATED CASES -->

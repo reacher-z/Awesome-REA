@@ -6,10 +6,14 @@
 
 [English](game-5.md)
 
-**536 个案例**
+**540 个案例**
 
 ## 引擎重实现
 
+- [**OpenOrion2：Master of Orion II 部分重建与存档查看器**](https://github.com/nextghost/openorion2) - OpenOrion2 是 Master of Orion II: Battle at Antares 的部分 C++ 重建，读取原版游戏的 LBX 资源和存档。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openorion2-case/)</sub>
+- [**OpenPlatinum：以原生引擎重建 Pokémon Platinum**](https://github.com/shinzarou-eng/OpenPlatinum) - OpenPlatinum 用 C++17、SDL3 和 OpenGL 为 Windows 与 macOS 重建 Pokémon Platinum 的场景引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openplatinum-case/)</sub>
+- [**OpenPol：早期《Polanie》重建项目**](https://github.com/jstasiak/openpol) - OpenPol 用 Rust 重建波兰即时战略游戏《Polanie》，并提供读取、提取游戏数据格式的工具。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openpol-polanie-case/)</sub>
+- [**OpenPrivateer：重建《Wing Commander: Privateer》**](https://openprivateer.org/) - OpenPrivateer 使用玩家自有的原版文件，为现代系统重建《Wing Commander: Privateer》及资料片 Righteous Fire。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openprivateer-case/)</sub>
 - [**openQ4：重建 Quake 4 引擎与游戏模块**](https://github.com/themuffinator/openQ4) - openQ4 以 GPL 引擎和按 SDK 条款提供的游戏模块替换 Quake 4 的引擎与游戏二进制文件，并读取玩家零售版游戏资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openq4-quake-4-case/)</sub>
 - [**OpenRA：重新诠释早期 Westwood 即时战略游戏的引擎重新实现**](https://github.com/OpenRA/OpenRA) - 为早期 Westwood 即时战略游戏提供以 C# 编写的引擎，并以模组形式重新诠释 Command &amp; Conquer: Red Alert、Tiberian Dawn 和 Dune 2000。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openra-engine-case/)</sub>
 - [**OpenRaider：Tomb Raider 1 至 3 的引擎重写**](https://github.com/xythobuz/OpenRaider) - OpenRaider 以 C++ 重建 Tomb Raider 1、2、3 的引擎，读取用户提供的原版资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openraider-rewrite-case/)</sub>

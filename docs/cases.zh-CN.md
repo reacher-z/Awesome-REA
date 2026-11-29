@@ -4,12 +4,12 @@
 
 [← 返回 README](../README.zh-CN.md#资源) · [English](cases.md) · **简体中文**
 
-**4236 个案例**，按分区列出。
+**4240 个案例**，按分区列出。
 
 ## 目录
 
 - [Website · 网站](#website) (82)
-- [Game · 游戏](#game) (3001)
+- [Game · 游戏](#game) (3005)
 - [App · 应用](#app) (263)
 - [Native Binary · 原生二进制](#native-binary) (64)
 - [Firmware and Hardware · 固件与硬件](#firmware) (180)
@@ -21,7 +21,7 @@
 - [案例列表](cases/website.zh-CN.md)
 
 <a id="game"></a>
-## Game · 游戏 (3,001)
+## Game · 游戏 (3,005)
 
 - [案例列表（第 1 部分）](cases/game-1.zh-CN.md)
 - [案例列表（第 2 部分）](cases/game-2.zh-CN.md)
@@ -32,11 +32,11 @@
 <a id="game-matching-decompilation"></a>
 - [匹配反编译与反汇编](cases/game-1.zh-CN.md#game-matching-decompilation) (601)
 <a id="game-decompilation"></a>
-- [非匹配反编译](cases/game-1.zh-CN.md#game-decompilation) (352)
+- [非匹配反编译](cases/game-1.zh-CN.md#game-decompilation) (353)
 <a id="game-static-recompilation"></a>
 - [静态重编译](cases/game-2.zh-CN.md#game-static-recompilation) (830)
 <a id="game-port"></a>
-- [基于重建源码的移植](cases/game-3.zh-CN.md#game-port) (398)
+- [基于重建源码的移植](cases/game-3.zh-CN.md#game-port) (401)
 <a id="game-engine-reimplementation"></a>
 - [引擎重实现](cases/game-4.zh-CN.md#game-engine-reimplementation) (493)
 <a id="game-other"></a>

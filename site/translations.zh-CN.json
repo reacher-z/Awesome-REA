@@ -46906,5 +46906,37 @@
       "处于实验阶段；需要 Android 10 及以上的 arm64 设备。",
       "采用 GPL-3.0 许可证。"
     ]
+  },
+  "wolf3d-x64-case": {
+    "name": "Wolf3D x64：把 1992 年的《Wolfenstein 3-D》引擎忠实移植到 64 位",
+    "requirements": [
+      "需要共享版章节或自备的正式版游戏，版本均为 1.4；不含游戏数据。",
+      "当前为 0.9.0 预览版：引擎与全部原作界面已完成，后续为实机测试。",
+      "采用 GPL-2.0 许可证，并附带为本次移植编写的 OPL2 模拟器。"
+    ]
+  },
+  "alien-alley-qb64-case": {
+    "name": "Alien Alley：把 1994 年的 Turbo C 射击游戏用 QB64-PE 重写",
+    "requirements": [
+      "使用 QB64-PE 构建与运行，除它之外无需其他外部依赖。",
+      "属源码移植的移植：1994 年为 Turbo C，其后经 FreeBASIC 与 Allegro，现为 QB64-PE。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "excitebike-bunbun-decomp-case": {
+    "name": "Excitebike: Bun Bun Mario Battle：反编译并重编译为 PC 版",
+    "requirements": [
+      "需要自备四个 Stadium 的转储；生成的 C 代码与内嵌数据均在本地产生并被 git 忽略。",
+      "以设置界面与统一名册替代原版的广播时钟与分周赛程。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "doomxs-case": {
+    "name": "DoomXS：用 Pascal 编写的极简 Doom 源码移植",
+    "requirements": [
+      "需要自备 Doom WAD；支持 DOOMWADDIR 与 DOOMWADPATH 环境变量。",
+      "最后一次更新为 2022 年。",
+      "采用 GPL-2.0 许可证。"
+    ]
   }
 }

@@ -2,11 +2,11 @@
   "schema_version": 1,
   "meta": {
     "spec_version": "evidence-preview-v1",
-    "generated_at": "2026-11-29T14:21:12+00:00",
-    "entry_count": 1247,
-    "class_entry_count": 1278,
+    "generated_at": "2026-11-29T16:32:37+00:00",
+    "entry_count": 1250,
+    "class_entry_count": 1281,
     "class_counts": {
-      "image": 1207,
+      "image": 1210,
       "video": 40
     },
     "missing_count": 31,
@@ -2306,6 +2306,15 @@
       "checked_at": "2026-11-09T02:41:36+00:00"
     },
     {
+      "id": "doomxs-case",
+      "image_url": "https://i.postimg.cc/4xn5wfFd/doomxs01.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/jval1972/DoomXS",
+      "revision": "6607f7a5ef603ae3297d460e6205262167c6365e",
+      "checked_at": "2026-11-29T16:32:37+00:00"
+    },
+    {
       "id": "doridian-blast-corps-case",
       "image_url": "https://img.youtube.com/vi/wQkqY01qK9I/hqdefault.jpg",
       "kind": "image",
@@ -2736,6 +2745,15 @@
       "source_url": "https://github.com/griches/EternalDarknessRecomp",
       "revision": "75b8603f18ca86513e1db2fcb0afaa2e2e6d58ca",
       "checked_at": "2026-11-09T04:31:25+00:00"
+    },
+    {
+      "id": "excitebike-bunbun-decomp-case",
+      "image_url": "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/97b821f9ce60d2c16080aa270c8744e585417021/docs/screenshots/player-select.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/Tenome/Excitebike--Bun-Bun-Mario-Battle",
+      "revision": "97b821f9ce60d2c16080aa270c8744e585417021",
+      "checked_at": "2026-11-29T16:32:37+00:00"
     },
     {
       "id": "extremis-re-case",
@@ -4580,7 +4598,7 @@
       "basis": "readme-image",
       "source_url": "https://github.com/muirbil/Komimi",
       "revision": "abc2f736ff43048afbb533a1545e0d215992041b",
-      "checked_at": "2026-11-29T14:21:11+00:00"
+      "checked_at": "2026-11-29T16:32:36+00:00"
     },
     {
       "id": "konami-viper-recomp-case",
@@ -10871,6 +10889,15 @@
       "source_url": "https://github.com/AdrienTD/wkbre2",
       "revision": "cb99ab94fd5ed85ad6ffaf0f0d96d4a6e2f9c92d",
       "checked_at": "2026-11-09T05:33:55+00:00"
+    },
+    {
+      "id": "wolf3d-x64-case",
+      "image_url": "https://raw.githubusercontent.com/mkalkhoven-po/wolf3d-x64/68084da3ad47e175bffb05a2239304b82c4a561b/docs/images/title.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/mkalkhoven-po/wolf3d-x64",
+      "revision": "68084da3ad47e175bffb05a2239304b82c4a561b",
+      "checked_at": "2026-11-29T16:32:37+00:00"
     },
     {
       "id": "wolfenshine-case",

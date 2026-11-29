@@ -6,10 +6,14 @@
 
 [简体中文](game-5.zh-CN.md)
 
-**536 case studies**
+**540 case studies**
 
 ## Engine reimplementations
 
+- [**OpenOrion2: a partial Master of Orion II remake and save viewer**](https://github.com/nextghost/openorion2) - OpenOrion2 is a partial C++ remake of Master of Orion II: Battle at Antares that reads the original game's LBX resources and saved games. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openorion2-case/)</sub>
+- [**OpenPlatinum: rebuilding Pokémon Platinum in a native engine**](https://github.com/shinzarou-eng/OpenPlatinum) - OpenPlatinum reimplements Pokémon Platinum's field engine in C++17 with SDL3 and OpenGL for Windows and macOS. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openplatinum-case/)</sub>
+- [**OpenPol: an early Polanie reimplementation**](https://github.com/jstasiak/openpol) - OpenPol reimplements the Polish RTS Polanie in Rust and includes tools for reading and extracting its data formats. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openpol-polanie-case/)</sub>
+- [**OpenPrivateer: reconstructing Wing Commander: Privateer**](https://openprivateer.org/) - OpenPrivateer reconstructs Wing Commander: Privateer and its Righteous Fire add-on for modern systems using the player's original game files. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openprivateer-case/)</sub>
 - [**openQ4: replacing the Quake 4 engine and game binaries**](https://github.com/themuffinator/openQ4) - openQ4 replaces the Quake 4 engine and game binaries with a GPL engine and SDK-licensed game modules that use the player's retail game assets. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openq4-quake-4-case/)</sub>
 - [**OpenRA: an engine reimplementation reimagining early Westwood RTS games**](https://github.com/OpenRA/OpenRA) - Provides a C# engine for early Westwood real-time strategy games, with mods that reimagine Command &amp; Conquer: Red Alert, Tiberian Dawn and Dune 2000. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openra-engine-case/)</sub>
 - [**OpenRaider: a rewritten engine for Tomb Raider 1–3**](https://github.com/xythobuz/OpenRaider) - OpenRaider reimplements an engine for Tomb Raider 1, 2 and 3 using their original asset files. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openraider-rewrite-case/)</sub>
