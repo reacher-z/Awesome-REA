@@ -1,4 +1,4 @@
-"""The All-view overview: class totals, evidence splits and the selectable donut."""
+"""The All-view overview: class totals, evidence splits and selectable rows."""
 import re
 import sys
 from pathlib import Path
@@ -35,29 +35,54 @@ class OverviewTests(unittest.TestCase):
 
     def test_overview_counts_classes_and_evidence_splits(self):
         html = _overview(self.records, self.papers, 'en')
-        tiles = re.findall(r'<span class="ct-name">(.*?)</span><span class="ct-count">(\d+)</span>', html)
-        self.assertEqual(tiles, [('Website', '1'), ('Software', '1'), ('Game', '4')])
-        self.assertIn('class="overview-total" x="320" y="314" text-anchor="middle">6</text>', html)
-        self.assertEqual(re.findall(r'class="overview-band overview-(\w+)"', html),
-                         ['2', 'unknown', '0', '1', 'unknown', 'unclassified'])
-        self.assertIn('aria-label="Game: 4 data points. L0 1, L1 1, L2 0, ? 1, – 1"', html)
+        self.assertEqual(re.findall(r'data-overview-row="(\w+)"', html), ['website', 'software', 'game'])
+        self.assertEqual(re.findall(r'class="ov-share">([^<]+)</span><span class="ov-count">(\d+)', html),
+                         [('16.7%', '1'), ('16.7%', '1'), ('66.7%', '4')])
+        self.assertEqual(re.findall(r'aria-label="([^"]+data points[^"]*)"', html), [
+            'Website: 1 data points. L0 0, L1 0, L2 1, ? 0',
+            'Software: 1 data points. L0 0, L1 0, L2 0, ? 1',
+            'Game: 4 data points. L0 1, L1 1, L2 0, ? 1',
+        ])
+        widths = re.findall(r'ov-seg-(\w+)" data-w="([^"]+)" data-class="(\w+)"', html)
+        self.assertEqual([(bucket, float(width), key) for bucket, width, key in widths], [
+            ('2', 25.0, 'website'), ('unknown', 25.0, 'software'), ('0', 25.0, 'game'), ('1', 25.0, 'game'),
+            ('unknown', 25.0, 'game'), ('unclassified', 25.0, 'game'),
+        ])
+        self.assertNotIn(' style=', html)
 
     def test_details_show_every_evidence_bucket(self):
         html = _overview(self.records, self.papers, 'en')
         self.assertEqual(re.findall(r'data-overview-detail="(\w+)"( hidden)?>', html),
                          [('website', ''), ('software', ' hidden'), ('game', ' hidden')])
-        for label in ('full computer-use environment for long-horizon tasks', 'reinforcement-learning environment', 'reproduction without a usable environment',
-                      'notes only or source unreadable', 'benchmark &amp; dataset papers'):
+        for label in ('full computer-use environment for long-horizon tasks', 'reinforcement-learning environment',
+                      'reproduction without a usable environment', 'notes only or source unreadable',
+                      'benchmark &amp; dataset papers'):
             self.assertIn(f'<span class="od-label">{label}</span>', html)
-        self.assertIn('class="card-class card-class-none">–</span>', html)
+        self.assertIn(
+            '<span class="od-name">–</span><span class="od-label">benchmark &amp; dataset papers</span>'
+            '<span class="od-count">1</span><span class="od-pct">25.0%</span>', html,
+        )
 
     def test_first_class_is_selected_and_chinese_copy_is_localized(self):
-        html = _overview(self.records, self.papers, 'en')
+        html = _overview(self.records, self.papers, 'zh')
         self.assertEqual(re.findall(r'data-overview-tile="(\w+)" aria-controls="overview-detail-\w+" aria-pressed="(true|false)"', html),
                          [('website', 'true'), ('software', 'false'), ('game', 'false')])
-        html = _overview(self.records, self.papers, 'zh')
+        self.assertIn('<span class="ov-label">软件</span>', html)
         self.assertIn('数据点', html)
         self.assertIn('基准与数据集论文', html)
+
+    def test_classes_at_two_percent_fold_into_one_final_row(self):
+        html = _overview([self.records[4]] * 2 + [self.records[1]] * 97 + [self.records[3]], [], 'en')
+        self.assertEqual(re.findall(r'data-overview-row="(\w+)"', html), ['game', 'other'])
+        self.assertIn('<span class="ov-label">Other classes</span>', html)
+        self.assertIn('aria-label="Other classes: 3 data points. L0 0, L1 0, L2 1, ? 2"', html)
+        self.assertIn('ov-seg-2" data-w="2.000000" data-class="other"', html)
+
+    def test_one_of_sixty_records_folds(self):
+        html = _overview([self.records[0]] * 59 + [self.records[3]], [], 'zh')
+        self.assertEqual(re.findall(r'data-overview-row="(\w+)"', html), ['game', 'other'])
+        self.assertIn('<span class="ov-label">其他类别</span>', html)
+        self.assertIn('<span class="ov-share">1.7%</span><span class="ov-count">1</span>', html)
 
     def test_no_classed_records_render_nothing(self):
         self.assertEqual(_overview([], [], 'en'), '')
