@@ -800,7 +800,7 @@ class LayersAndExportTest(unittest.TestCase):
             queue = build_discovery_leads.write_lead_exports(site, catalog, root=root)
             export = json.loads((site / 'discoveries/leads.json').read_text(encoding='utf-8'))
             self.assertEqual([(row['id'], row['class']) for row in export['resources']],
-                             [(game['id'], 'game'), (hardware['id'], 'hardware')])
+                             [(hardware['id'], 'hardware'), (game['id'], 'game')])
             counts = export['counts']
             self.assertEqual((counts['listed'], counts['data_points'], counts['other_captures'], counts['captures_listed']), (3, 2, 1, 4))
             self.assertEqual(counts['data_classes'], {'game': 1, 'hardware': 1})

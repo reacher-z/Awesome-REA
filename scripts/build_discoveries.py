@@ -21,7 +21,7 @@ from source_descriptions import description_fallback
 import discoveries
 import discovery_classes
 import discovery_reviews
-from data_classes import DATA_CLASSES
+from data_classes import ACCEPTED_CLASSES, render_classes
 
 PAGE_PATHS = {'en': '/discoveries/', 'zh': '/zh/discoveries/'}
 FEED_PATHS = {'en': '/discoveries/feed.xml', 'zh': '/zh/discoveries/feed.xml'}
@@ -212,18 +212,18 @@ def card(record: dict, language: str, use_pro: bool) -> str:
 
 def class_records(queue: dict) -> dict[str, list[dict]]:
     """Every listed data point by class, in class order and newest first within each class."""
-    groups = {name: [] for name in DATA_CLASSES}
-    for record in queue['listed']:
-        if record.get('data_decision') == 'data':
-            groups[record['class']].append(record)
+    points = [record for record in queue['listed'] if record.get('data_decision') == 'data']
+    groups = {name: [] for name in render_classes(points)}
+    for record in points:
+        groups[record['class']].append(record)
     return groups
 
 
 def page_groups(queue: dict) -> list[tuple[str, tuple[str, str], list[dict], int]]:
     """Data points in class order, newest first within each class, up to CLASS_RECORDS per class."""
     groups = class_records(queue)
-    return [(name, labels, groups[name][:CLASS_RECORDS], len(groups[name]))
-            for name, labels in DATA_CLASSES.items() if groups[name]]
+    return [(name, ACCEPTED_CLASSES[name], records[:CLASS_RECORDS], len(records))
+            for name, records in groups.items()]
 
 
 def class_page_path(name: str, language: str = 'en') -> str:
@@ -233,7 +233,8 @@ def class_page_path(name: str, language: str = 'en') -> str:
 def class_pages(queue: dict) -> list[tuple[str, tuple[str, str], list[dict]]]:
     """The classes with more data points than the list page shows, each with all of its records."""
     groups = class_records(queue)
-    return [(name, labels, groups[name]) for name, labels in DATA_CLASSES.items() if len(groups[name]) > CLASS_RECORDS]
+    return [(name, ACCEPTED_CLASSES[name], records)
+            for name, records in groups.items() if len(records) > CLASS_RECORDS]
 
 
 def class_section(name: str, labels: tuple[str, str], records: list[dict], total: int, language: str,

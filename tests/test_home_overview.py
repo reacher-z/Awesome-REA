@@ -38,13 +38,13 @@ class OverviewTests(unittest.TestCase):
         self.assertEqual(tiles, {'Software': '1', 'Game': '4', 'Website': '1'})
         self.assertIn('class="overview-total" x="320" y="314" text-anchor="middle">6</text>', html)
         self.assertEqual(re.findall(r'class="overview-band overview-(\w+)"', html),
-                         ['unknown', '0', '1', '3', 'unclassified', '2'])
+                         ['2', 'unknown', '0', '1', '3', 'unclassified'])
         self.assertIn('aria-label="Game: 4 data points. C0 1, C1 1, C2 0, C3 1, ? 0, – 1"', html)
 
     def test_details_show_every_evidence_bucket(self):
         html = _overview(self.records, self.papers, 'en')
         self.assertEqual(html.count('data-overview-detail='), 3)
-        self.assertRegex(html, r'data-overview-detail="software">')
+        self.assertRegex(html, r'data-overview-detail="website">')
         for label in ('full software reconstruction', 'partial scope or analysis entry', 'code &amp; docs, no demo or download',
                       'notes only', 'source unavailable or unreadable', 'benchmark &amp; dataset papers'):
             self.assertIn(f'<span class="od-label">{label}</span>', html)
@@ -53,7 +53,7 @@ class OverviewTests(unittest.TestCase):
     def test_first_class_is_selected_and_chinese_copy_is_localized(self):
         html = _overview(self.records, self.papers, 'en')
         self.assertEqual(re.findall(r'data-overview-tile="(\w+)" aria-controls="overview-detail-\w+" aria-pressed="(true|false)"', html),
-                         [('software', 'true'), ('game', 'false'), ('website', 'false')])
+                         [('website', 'true'), ('software', 'false'), ('game', 'false')])
         html = _overview(self.records, self.papers, 'zh')
         self.assertIn('数据点', html)
         self.assertIn('基准与数据集论文', html)
