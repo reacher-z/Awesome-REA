@@ -677,23 +677,27 @@
     classSel.value = st.cls;
     const pristine = () => !st.q && st.target === 'all' && !st.kinds.size && !st.cls && st.sort === 'featured';
     const foot = $('.drawer-foot', drawer);
-    // The All view opens on the class × evidence donut; any search or filter brings the rows back.
+    // The All view opens on the class × evidence overview; any search or filter brings the rows back.
     const overview = $('[data-overview]', drawer);
     const overviewTiles = overview ? $$('[data-overview-tile]', overview) : [];
-    const overviewSectors = overview ? $$('[data-overview-sector]', overview) : [];
     const overviewDetails = overview ? $$('[data-overview-detail]', overview) : [];
     const chooseClass = (key) => {
       overviewTiles.forEach((tile) => tile.setAttribute('aria-pressed', String(tile.dataset.overviewTile === key)));
-      overviewSectors.forEach((sector) => sector.setAttribute('aria-pressed', String(sector.dataset.overviewSector === key)));
       overviewDetails.forEach((detail) => { detail.hidden = detail.dataset.overviewDetail !== key; });
     };
     overviewTiles.forEach((tile) => tile.addEventListener('click', () => chooseClass(tile.dataset.overviewTile)));
-    overviewSectors.forEach((sector) => {
-      sector.addEventListener('click', () => chooseClass(sector.dataset.overviewSector));
-      sector.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); chooseClass(sector.dataset.overviewSector); }
+    let overviewSized = false;
+    const sizeOverviewBars = () => {
+      const rows = $$('.ov-row', overview);
+      rows.forEach((row) => {
+        const bar = $('.ov-bar', row);
+        bar.style.width = "100%";
+        $$('.ov-seg', bar).forEach((segment) => {
+          segment.style.width = `max(${Number(segment.dataset.w)}%, 3px)`;
+        });
       });
-    });
+      overviewSized = true;
+    };
     $('.hs-side', form).insertAdjacentHTML('afterbegin', `<span class="hs-keys" aria-hidden="true"><kbd>↑</kbd><kbd>↓</kbd> ${T.keyMove} <kbd>↵</kbd> ${T.keyOpen} <kbd>Esc</kbd> ${T.keyClear}</span>`);
     let selected = -1;
     const select = (index, reveal) => {
@@ -722,8 +726,11 @@
       form.classList.toggle('has-query', !!st.q);
       // The opening All view is the overview; every other state shows entries under the filter bar.
       const opening = pristine();
-      drawer.classList.toggle('is-overview', opening);
-      if (overview) overview.hidden = !opening;
+      drawer.classList.toggle('is-overview', opening && Boolean(overview));
+      if (overview) {
+        overview.hidden = !opening;
+        if (opening && !overviewSized) sizeOverviewBars();
+      }
       tabs.forEach((t) => { if (t.dataset.target === st.target) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); });
       chips.forEach((c) => c.setAttribute('aria-pressed', String(st.kinds.has(c.dataset.kind))));
       kindSel.value = st.kinds.size === 1 ? [...st.kinds][0] : '';

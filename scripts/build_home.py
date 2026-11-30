@@ -6,11 +6,10 @@ form opens the full listing. site.js adds search in place from the lazily loaded
 """
 from __future__ import annotations
 
-from collections import Counter, defaultdict
+from collections import Counter
 from html import escape
 import hashlib
 import json
-from math import cos, pi, sin, sqrt
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
@@ -65,8 +64,9 @@ OVERVIEW_EVIDENCE = {
     'unclassified': ('–', 'benchmark & dataset papers', '基准与数据集论文', 'card-class-none'),
 }
 OVERVIEW_ORDER = tuple(OVERVIEW_EVIDENCE)
-OVERVIEW_MIN_SHARE = 0.45
-OVERVIEW_SECTOR_GAP = 0.012
+# Classes at or below this share are folded into one trailing row so a one-record class cannot
+# stretch its bar to the full width and read as the largest.
+OVERVIEW_FOLD_SHARE = 0.02
 COPY = {
     'en': {
         'h1': 'Reverse Engineering <em>Anything</em>',
@@ -83,6 +83,7 @@ COPY = {
         'class_guide': 'How classes are assigned',
         'unknown_title': 'Unknown · notes only or source unreadable',
         'overview_label': 'Data classes by evidence level', 'overview_total': 'data points',
+        'overview_other': 'Other classes', 'overview_columns': ('Class', 'Share', 'Count', 'Evidence levels'),
         'overview_note': 'Level 0 requires manual review. Levels 1 and 2 follow the public repository evidence.',
         'preview_image_alt': "Demo screenshot from the project's public documentation",
         'preview_video_alt': "Demo video thumbnail from the project's public documentation",
@@ -104,6 +105,7 @@ COPY = {
         'class_guide': '档位判定方法',
         'unknown_title': '未知 · 仅有笔记或来源不可读',
         'overview_label': '数据类别与证据档位', 'overview_total': '数据点',
+        'overview_other': '其他类别', 'overview_columns': ('类别', '占比', '数量', '证据档位'),
         'overview_note': 'Level 0 需人工复核。Level 1 和 Level 2 依据公开仓库证据。',
         'preview_image_alt': '项目公开文档中的演示截图',
         'preview_video_alt': '项目公开文档中演示视频的封面',
@@ -201,100 +203,79 @@ def evidence_bucket(record: dict) -> str:
     return 'unclassified' if value is None else str(int(value))
 
 
-def _overview_polar(radius: float, angle: float) -> tuple[float, float]:
-    return 320 + radius * sin(angle), 320 - radius * cos(angle)
+def _overview(resources, papers, language, text=None):
+    if text is None:
+        text = COPY[language]
+    splits = {key: Counter() for key in DATA_CLASSES}
+    for records in (resources, papers):
+        for record in records:
+            key = record.get('class')
+            if key in splits:
+                splits[key][evidence_bucket(record)] += 1
 
-
-def _overview_arc(inner: float, outer: float, start: float, end: float) -> str:
-    """A ring segment from the top, clockwise."""
-    large = 1 if end - start > pi else 0
-    outer_start, outer_end = _overview_polar(outer, start), _overview_polar(outer, end)
-    inner_end, inner_start = _overview_polar(inner, end), _overview_polar(inner, start)
-    return (f'M {outer_start[0]:.2f} {outer_start[1]:.2f} A {outer:.2f} {outer:.2f} 0 {large} 1 {outer_end[0]:.2f} {outer_end[1]:.2f} '
-            f'L {inner_end[0]:.2f} {inner_end[1]:.2f} A {inner:.2f} {inner:.2f} 0 {large} 0 {inner_start[0]:.2f} {inner_start[1]:.2f} Z')
-
-
-def _overview_breakdown(key: str, label: str, counts: Counter, language: str) -> str:
-    """The detail panel of one data class, counted by evidence bucket."""
-    zh = language == 'zh'
-    total = counts.total()
-    rows = ''.join(f'<li><span class="card-class {OVERVIEW_EVIDENCE[bucket][3]}">{OVERVIEW_EVIDENCE[bucket][0]}</span>'
-                   f'<span class="od-label">{_e(OVERVIEW_EVIDENCE[bucket][2 if zh else 1])}</span>'
-                   f'<span class="od-count">{_count(counts[bucket])}</span></li>' for bucket in OVERVIEW_ORDER)
-    return (f'<div class="overview-detail" id="overview-detail-{_e(key)}" data-overview-detail="{_e(key)}" hidden>'
-            f'<p class="od-head"><strong>{_e(label)}</strong><span class="od-total">{_count(total)}</span></p>'
-            f'<ul class="od-list">{rows}</ul></div>')
-
-
-def _overview(resources: list[dict], papers: list[dict], language: str) -> str:
-    """The All view's opening overview: class counts above a donut split by evidence level.
-
-    Sector angles keep a minimum width and scale by the square root of the class count, so a
-    small class stays selectable beside the largest. site.js shows this in place of the opening
-    cards and toggles the detail panel.
-    """
-    text, zh = COPY[language], language == 'zh'
-    records = list(resources) + [paper for paper in papers if 'class' in paper]
-    totals = Counter()
-    mixes = defaultdict(Counter)
-    for record in records:
-        data_class = record.get('class')
-        if not data_class:
-            continue
-        totals[data_class] += 1
-        mixes[data_class][evidence_bucket(record)] += 1
-    present = [key for key in DATA_CLASSES if totals[key]]
-    if not present:
+    counts = {key: sum(split.values()) for key, split in splits.items() if split}
+    total = sum(counts.values())
+    if not total:
         return ''
-    weights = [sqrt(totals[key]) for key in present]
-    weight_sum = sum(weights)
-    tiles, sectors, details = [], [], []
-    angle = 0.0
-    for index, key in enumerate(present):
-        share = OVERVIEW_MIN_SHARE / len(present) + (1 - OVERVIEW_MIN_SHARE) * weights[index] / weight_sum
-        start, turn = angle, share * 2 * pi
-        end = angle + turn - OVERVIEW_SECTOR_GAP
-        middle = (start + end) / 2
-        angle += turn
-        label, total, counts = DATA_CLASSES[key][zh], totals[key], mixes[key]
-        selected = index == 0
-        segments, cursor = '', start
-        for bucket in OVERVIEW_ORDER:
-            if not counts[bucket]:
-                continue
-            stop = cursor + (end - start) * counts[bucket] / total
-            segments += f'<path class="overview-band overview-{bucket}" d="{_overview_arc(201, 282, cursor, stop)}"/>'
-            cursor = stop
-        aria = (f'{label}: {_count(total)} {text["overview_total"]}. '
-                + ', '.join(f'{OVERVIEW_EVIDENCE[bucket][0]} {_count(counts[bucket])}' for bucket in OVERVIEW_ORDER))
-        text_x, text_y = _overview_polar(141, middle)
-        rotation = middle * 180 / pi - 90 + (180 if middle * 180 / pi > 180 else 0)
-        sectors.append(f'<g class="overview-sector" data-overview-sector="{key}" role="button" tabindex="0" '
-                       f'aria-pressed="{str(selected).lower()}" aria-label="{_e(aria)}">'
-                       f'<path class="overview-track" d="{_overview_arc(85, 197, start, end)}"/>'
-                       f'<path class="overview-outline" d="{_overview_arc(197, 286, start, end)}"/>{segments}'
-                       f'<text class="overview-name" x="{text_x:.1f}" y="{text_y:.1f}" text-anchor="middle" '
-                       f'transform="rotate({rotation:.1f},{text_x:.1f},{text_y:.1f})">{_e(label)}</text></g>')
-        tiles.append(f'<li><button type="button" class="class-tile" data-overview-tile="{key}" '
-                     f'aria-controls="overview-detail-{key}" aria-pressed="{str(selected).lower()}">'
-                     f'<span class="ct-name">{_e(label)}</span><span class="ct-count">{_count(total)}</span></button></li>')
-        detail = _overview_breakdown(key, label, counts, language)
-        if index == 0:
-            detail = detail.replace(' hidden>', '>', 1)
-        details.append(detail)
-    legend = ''.join(f'<li><span class="card-class {OVERVIEW_EVIDENCE[bucket][3]}">{OVERVIEW_EVIDENCE[bucket][0]}</span>'
-                     f'{_e(OVERVIEW_EVIDENCE[bucket][2 if zh else 1])}</li>' for bucket in OVERVIEW_ORDER)
-    total = sum(totals.values())
-    svg = (f'<svg viewBox="0 0 640 640" role="group" aria-label="{_e(text["overview_label"])}">'
-           f'<text class="overview-total" x="320" y="314" text-anchor="middle">{_count(total)}</text>'
-           f'<text class="overview-total-label" x="320" y="342" text-anchor="middle">{_e(text["overview_total"])}</text>'
-           f'{"".join(sectors)}</svg>')
-    return (f'<section class="overview" data-overview hidden aria-label="{_e(text["overview_label"])}">'
-            f'<ul class="class-tiles" aria-label="{_e(text["domains"])}">{"".join(tiles)}</ul>'
-            f'<div class="overview-grid"><div class="overview-chart">{svg}</div>'
-            f'<div class="overview-details">{"".join(details)}</div></div>'
-            f'<div class="overview-legend"><p><strong>{_e(text["class_info_label"])}</strong> · {_e(text["overview_note"])}</p>'
-            f'<ul>{legend}</ul></div></section>')
+
+    largest = max(counts, key=counts.get)
+    folded = {key for key, count in counts.items() if count / total <= OVERVIEW_FOLD_SHARE}
+    if len(folded) == len(counts):
+        folded.remove(largest)
+
+    zh = language == 'zh'
+    classes = [(key, DATA_CLASSES[key][zh], splits[key]) for key in counts if key not in folded]
+    if folded:
+        other = Counter()
+        for key in folded:
+            other.update(splits[key])
+        classes.append(('other', text['overview_other'], other))
+
+    rows, details, legend = [], [], []
+    evidence = [(key, values[0], _e(values[1 + zh])) for key, values in OVERVIEW_EVIDENCE.items()]
+    for index, (key, name, split) in enumerate(classes):
+        count = sum(split.values())
+        detail_id = f'overview-detail-{key}'
+        summary = ', '.join(f'{short} {split[bucket]}' for bucket, short, _ in evidence if bucket != 'unclassified')
+        label = _e(f'{name}: {count} {text["overview_total"]}. {summary}')
+        segments = ''.join(
+            f'<span class="ov-seg ov-seg-{bucket}" data-w="{max(2.0, 100 * split[bucket] / counts[largest]):.6f}" '
+            f'data-class="{key}"></span>'
+            for bucket in OVERVIEW_ORDER if split[bucket]
+        )
+        rows.append(
+            f'<li class="ov-row" data-overview-row="{key}">'
+            f'<button type="button" class="ov-name" data-overview-tile="{key}" aria-controls="{detail_id}" '
+            f'aria-pressed="{str(index == 0).lower()}" aria-label="{label}">'
+            f'<span class="ov-mark card-class-level"></span><span class="ov-label">{_e(name)}</span></button>'
+            f'<span class="ov-share">{100 * count / total:.1f}%</span><span class="ov-count">{count}</span>'
+            f'<span class="ov-bar" aria-hidden="true">{segments}</span></li>'
+        )
+        items = ''.join(
+            f'<li class="od-row"><span class="od-swatch od-{bucket}"></span><span class="od-name">{short}</span>'
+            f'<span class="od-label">{definition}</span><span class="od-count">{split[bucket]}</span>'
+            f'<span class="od-pct">{100 * split[bucket] / count:.1f}%</span></li>'
+            for bucket, short, definition in evidence
+        )
+        hidden = ' hidden' if index else ''
+        details.append(
+            f'<div class="overview-detail" id="{detail_id}" data-overview-detail="{key}"{hidden}>'
+            f'<p class="od-head"><span class="od-title">{_e(name)}</span>'
+            f'<span class="od-total">{count}</span>'
+            f'<span class="od-caption">{_e(text["overview_total"])}</span></p>'
+            f'<ul class="od-list">{items}</ul></div>'
+        )
+
+    for bucket, short, definition in evidence:
+        legend.append(f'<li><span class="od-swatch od-{bucket}"></span><span>{short} {definition}</span></li>')
+    headings = ''.join(f'<span>{_e(label)}</span>' for label in text['overview_columns'])
+    return (
+        f'<section class="overview" data-overview hidden aria-label="{_e(text["overview_label"])}">'
+        f'<div class="ov-grid"><div class="ov-rows"><div class="ov-head">{headings}</div>'
+        f'<ol class="ov-list">{"".join(rows)}</ol><p class="ov-foot">{_e(text["overview_note"])}</p></div>'
+        f'<div class="overview-details">{"".join(details)}</div></div>'
+        f'<ul class="overview-legend">{"".join(legend)}</ul></section>'
+    )
 
 
 def preview_figure(record: dict, language: str, *, thumb: bool = False) -> str:

@@ -277,6 +277,19 @@ async function searchQuality(page, language, data) {
 // The evidence-class select narrows the drawer in place, and the info button explains the classes.
 async function homepageClassFilter(page, language, viewport) {
   const label = `${language} homepage evidence-class filter ${viewport.name}`;
+  if (viewport.width === 390) {
+    await page.waitForSelector('.ov-row', {visible: true});
+    assert(await page.evaluate(() => {
+      const root = document.documentElement;
+      return root.scrollWidth <= root.clientWidth + 1;
+    }), `${label}: document fits the viewport`);
+    assert(await page.$$eval('.ov-row', rows => rows.every(row => {
+      const name = row.querySelector('.ov-name').getBoundingClientRect();
+      const share = row.querySelector('.ov-share').getBoundingClientRect();
+      return name.right <= share.left || share.right <= name.left ||
+        name.bottom <= share.top || share.bottom <= name.top;
+    })), `${label}: class names and shares do not overlap`);
+  }
   assert.equal(await page.$eval('[data-class-select]', select => select.options[0].value), '', `${label}: all classes is the default`);
   await page.select('[data-class-select]', '0');
   await page.waitForFunction(() => {
