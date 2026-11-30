@@ -2,7 +2,7 @@
 from pathlib import Path
 import re
 
-from data_classes import DATA_CLASSES
+from data_classes import ACCEPTED_CLASSES
 from strict_json import load_path
 
 FILE = 'data/discovery-classes.json'
@@ -33,7 +33,7 @@ def validate_classes(batches, classes, errors, lead_batches=None) -> None:
         if set(row) - allowed:
             errors.append(f'{where}: unknown fields: {", ".join(sorted(set(row) - allowed))}')
         if decision == 'data':
-            if not isinstance(row.get('class'), str) or row['class'] not in DATA_CLASSES:
+            if not isinstance(row.get('class'), str) or row['class'] not in ACCEPTED_CLASSES:
                 errors.append(f'{where}: class must be exactly one Data class')
             if not isinstance(row.get('reproduced'), str) or not row['reproduced'].strip():
                 errors.append(f'{where}: reproduced must be nonempty text')

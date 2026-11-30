@@ -17,7 +17,7 @@ from urllib.parse import urlsplit
 
 from asset_paths import fingerprinted_href
 from build_readme import CATEGORIES, KIND_LABELS, TARGETS, collection_section, lead_sentence, paper_section, papers_newest_first
-from data_classes import DATA_CLASSES
+from data_classes import render_classes
 from home_art import exploded_view
 from site_footer import site_footer
 from repository_stats import REPOSITORY, compact_count, repository_stars
@@ -243,7 +243,7 @@ def _overview(resources: list[dict], papers: list[dict], language: str) -> str:
             continue
         totals[data_class] += 1
         mixes[data_class][evidence_bucket(record)] += 1
-    present = [key for key in DATA_CLASSES if totals[key]]
+    present = render_classes(records)
     if not present:
         return ''
     weights = [sqrt(totals[key]) for key in present]
@@ -256,7 +256,7 @@ def _overview(resources: list[dict], papers: list[dict], language: str) -> str:
         end = angle + turn - OVERVIEW_SECTOR_GAP
         middle = (start + end) / 2
         angle += turn
-        label, total, counts = DATA_CLASSES[key][zh], totals[key], mixes[key]
+        label, total, counts = present[key][zh], totals[key], mixes[key]
         selected = index == 0
         segments, cursor = '', start
         for bucket in OVERVIEW_ORDER:

@@ -15,7 +15,7 @@ from pathlib import Path
 import discovery_classes
 import discovery_leads as leads
 import discovery_reviews
-from data_classes import DATA_CLASSES
+from data_classes import render_classes
 
 EXPORT_PATH = '/discoveries/leads.json'
 BATCH_EXPORT_DIRECTORY = '/discoveries/leads/'
@@ -65,8 +65,8 @@ def awaiting_review(listed: list[dict]) -> int:
 
 def data_points(listed: list[dict]) -> list[dict]:
     """Data points in class order, newest batch first within each class."""
-    return [record for name in DATA_CLASSES for record in listed
-            if record.get('data_decision') == 'data' and record['class'] == name]
+    points = [record for record in listed if record.get('data_decision') == 'data']
+    return [record for name in render_classes(points) for record in points if record['class'] == name]
 
 
 def run_url(batch: dict) -> str:
@@ -92,7 +92,7 @@ def export_document(queue: dict, site_url: str, repository_url: str) -> dict:
                    'listed': awaiting_review(queue['listed']), 'data_points': len(points), 'other_captures': outside,
                    'captures_listed': len(queue['listed']),
                    'data_classes': {name: sum(record['class'] == name for record in points)
-                                    for name in DATA_CLASSES if any(record['class'] == name for record in points)},
+                                    for name in render_classes(points)},
                    'exported': len(records), 'since_held_by_other_layers': queue['since_held'],
                    'reviewed': discovery_reviews.counts(queue['decided'])},
         'pagination': ('resources lists the data points, grouped by Data class and newest batch first within each '

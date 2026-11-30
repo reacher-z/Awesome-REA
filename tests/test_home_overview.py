@@ -35,17 +35,17 @@ class OverviewTests(unittest.TestCase):
 
     def test_overview_counts_classes_and_evidence_splits(self):
         html = _overview(self.records, self.papers, 'en')
-        tiles = dict(re.findall(r'<span class="ct-name">(.*?)</span><span class="ct-count">(\d+)</span>', html))
-        self.assertEqual(tiles, {'Software': '1', 'Game': '4', 'Website': '1'})
+        tiles = re.findall(r'<span class="ct-name">(.*?)</span><span class="ct-count">(\d+)</span>', html)
+        self.assertEqual(tiles, [('Website', '1'), ('Software', '1'), ('Game', '4')])
         self.assertIn('class="overview-total" x="320" y="314" text-anchor="middle">6</text>', html)
         self.assertEqual(re.findall(r'class="overview-band overview-(\w+)"', html),
-                         ['unknown', '0', '1', 'unknown', 'unclassified', '2'])
+                         ['2', 'unknown', '0', '1', 'unknown', 'unclassified'])
         self.assertIn('aria-label="Game: 4 data points. L0 1, L1 1, L2 0, ? 1, – 1"', html)
 
     def test_details_show_every_evidence_bucket(self):
         html = _overview(self.records, self.papers, 'en')
-        self.assertEqual(html.count('data-overview-detail='), 3)
-        self.assertRegex(html, r'data-overview-detail="software">')
+        self.assertEqual(re.findall(r'data-overview-detail="(\w+)"( hidden)?>', html),
+                         [('website', ''), ('software', ' hidden'), ('game', ' hidden')])
         for label in ('full computer-use environment for long-horizon tasks', 'reinforcement-learning environment', 'reproduction without a usable environment',
                       'notes only or source unreadable', 'benchmark &amp; dataset papers'):
             self.assertIn(f'<span class="od-label">{label}</span>', html)
@@ -54,7 +54,7 @@ class OverviewTests(unittest.TestCase):
     def test_first_class_is_selected_and_chinese_copy_is_localized(self):
         html = _overview(self.records, self.papers, 'en')
         self.assertEqual(re.findall(r'data-overview-tile="(\w+)" aria-controls="overview-detail-\w+" aria-pressed="(true|false)"', html),
-                         [('software', 'true'), ('game', 'false'), ('website', 'false')])
+                         [('website', 'true'), ('software', 'false'), ('game', 'false')])
         html = _overview(self.records, self.papers, 'zh')
         self.assertIn('数据点', html)
         self.assertIn('基准与数据集论文', html)
