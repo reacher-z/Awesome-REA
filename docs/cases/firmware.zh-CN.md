@@ -6,8 +6,9 @@
 
 [English](firmware.md)
 
-**181 个案例**
+**182 个案例**
 
+- [**free60：在没有官方应用的情况下让一台被放弃的 360 度相机复活**](https://github.com/frostyoni/free60) - 逆向 MADV Mini 这款 USB-C 全景相机，使其在 Linux 上重新可用：不依赖已下架的 Android 应用与失效的云服务，通过本地网页界面直接串流相机自带的 H.264 视频。 <sub>案例 · [完整条目](https://awesomerea.org/zh/resources/free60-camera-case/)</sub>
 - [**rtl51：在笔记本上模拟 Realtek 交换机固件**](https://github.com/brennoo/rtl51) - 模拟 Realtek RTL8372 与 RTL8373 交换机的 DW8051 芯片与二层交换结构，可在约两秒内启动未修改的厂商固件，并提供串口控制台、Web 界面、VLAN 与 STP 转发、UDP 端口隧道与抓包。 <sub>案例 · [完整条目](https://awesomerea.org/zh/resources/rtl51-case/)</sub>
 - [**索尼 NEX-7 固件：为停产相机打补丁**](https://github.com/knowXD/nex7-firmware-research) - 记录了拆解 2011 年索尼 NEX-7 相机固件的全过程：从 FDAT 容器、AES 加密到 TPZL 压缩逐层解开，再重新打包并刷回，实现了提升 JPEG 画质与解除录像时长限制，同时记下未成功的尝试。 <sub>案例 · [完整条目](https://awesomerea.org/zh/resources/sony-nex7-firmware-case/)</sub>
 - [**Freenetic：原生 OpenWrt 上的净室 Keenetic 界面层**](https://github.com/unisequence/freenetic) - 在原生 OpenWrt 上净室重实现 Keenetic 路由器的界面与 CLI，借助 UCI、ubus 与 rpcd 还原熟悉的观感与命令语法，且不是 OpenWrt 分支。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/freenetic-case/)</sub>

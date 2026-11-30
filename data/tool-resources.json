@@ -165980,5 +165980,120 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "alien-trilogy-remastered-case",
+    "name": "Alien Trilogy: Remastered: a native Windows rebuild of the 1996 game",
+    "url": "https://github.com/Atlantean98/Alien-Trilogy-Remastered",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "decompilation",
+    "description_en": "Recovers the game logic of Alien Trilogy (1996) from the original executable as C++, routine by routine, and runs it on the PlayStation data from your own disc with modern rendering, controls and new modes.",
+    "description_zh": "从原版可执行文件逐例程地把《异形三部曲》（1996）的游戏逻辑还原为 C++，并运行自备 PlayStation 光盘中的数据，同时提供现代渲染、操作方式与新增模式。",
+    "evidence_url": "https://github.com/Atlantean98/Alien-Trilogy-Remastered/blob/2c7ad6eebd48ba78e2ef4ef3b5b5c6230fe61a22/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own BIN/CUE dump of the US PlayStation release (SLUS-00007); no game files are included.",
+      "Beta, version 0.9.4; an optional FFmpeg step converts the cinematic videos.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "spirited-drive-case",
+    "name": "Spirited Drive: The Need for Speed Special Edition rebuilt natively",
+    "url": "https://github.com/BytesNRust/spirited-drive",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "Rebuilds the 1996 Need for Speed Special Edition to run natively on modern machines, offering both the original presentation on a modern screen and a restomodded mode.",
+    "description_zh": "把 1996 年的《The Need for Speed》特别版重建为可在现代机器上原生运行的版本，既保留原作在现代屏幕上的原始观感，也提供重制模式。",
+    "evidence_url": "https://github.com/BytesNRust/spirited-drive/blob/53c9cbab251ce9593716ba99e7321932a012a561/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the original game; the project ships no game data.",
+      "Distributed through GitHub Releases, with a project website and discussion forum.",
+      "GPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "free60-camera-case",
+    "name": "free60: reviving an abandoned 360-degree camera without its app",
+    "url": "https://github.com/frostyoni/free60",
+    "category": "firmware",
+    "relationship": "foundation",
+    "kind": "case-study",
+    "class": "hardware",
+    "targets": [
+      "firmware"
+    ],
+    "description_en": "Reverse-engineers the MADV Mini USB-C panoramic camera so it works again on Linux without the discontinued Android app or the dead cloud endpoint, streaming its own H.264 video through a local web interface.",
+    "description_zh": "逆向 MADV Mini 这款 USB-C 全景相机，使其在 Linux 上重新可用：不依赖已下架的 Android 应用与失效的云服务，通过本地网页界面直接串流相机自带的 H.264 视频。",
+    "evidence_url": "https://github.com/frostyoni/free60/blob/abe37829f7130442421575b1f9acb50441db0272/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Targets the 2018 MADV Mini camera, whose app is gone from Play and whose cloud endpoint is dead.",
+      "Runs on Linux and reports the stream statistics the camera actually delivers.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ]
+  },
+  {
+    "id": "edict-quake-case",
+    "name": "Edict: a frame-exact C# port of the WinQuake engine",
+    "url": "https://github.com/AndreKfm/Edict",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "port",
+    "description_en": "Ports the WinQuake engine source to C# with zero allocations in the game loop, pairing an OpenGL renderer with the exact software renderer that the test gates compare against the C reference pixel by pixel.",
+    "description_zh": "把 WinQuake 引擎源码移植为 C#，游戏循环中不产生任何分配；同时提供 OpenGL 渲染器与精确的软件渲染器，后者由测试关卡与 C 参考实现逐像素比对。",
+    "evidence_url": "https://github.com/AndreKfm/Edict/blob/061218bfd7ec8d67c9604d149dadf9eaf1730b9d/README.md",
+    "verified_at": "2026-11-29",
+    "added_at": "2026-11-29",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Self-contained packages for Windows x64 and Linux x64; the first start downloads LibreQuake free game data.",
+      "Frame-exact software rendering is checked against the C reference, and the GLQuake look is available through an OpenGL 3.3 renderer.",
+      "GPL-2.0-licensed, with LibreQuake data under BSD-3-Clause."
+    ],
+    "requirement_facets": [
+      "scope",
+      "scope",
+      "license"
+    ]
   }
 ]

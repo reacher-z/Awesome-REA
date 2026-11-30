@@ -46970,5 +46970,37 @@
       "无需 root 权限或 TAP 设备，并提供可被 Wireshark 读取的模拟交换机抓包。",
       "采用 MIT 许可证。"
     ]
+  },
+  "alien-trilogy-remastered-case": {
+    "name": "Alien Trilogy: Remastered：1996 年游戏的原生 Windows 重建",
+    "requirements": [
+      "需要自备美版 PlayStation 光盘（SLUS-00007）的 BIN/CUE 转储；不包含游戏文件。",
+      "处于 0.9.4 beta 阶段；过场视频经可选的 FFmpeg 步骤转换。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "spirited-drive-case": {
+    "name": "Spirited Drive：《极品飞车》特别版的原生重建",
+    "requirements": [
+      "需要自备原版游戏副本；项目不含游戏数据。",
+      "通过 GitHub Releases 分发，并提供项目网站与讨论区。",
+      "采用 GPL-3.0 许可证。"
+    ]
+  },
+  "free60-camera-case": {
+    "name": "free60：在没有官方应用的情况下让一台被放弃的 360 度相机复活",
+    "requirements": [
+      "面向 2018 年的 MADV Mini 相机，其应用已从 Play 下架、云端接口也已停用。",
+      "在 Linux 上运行，并如实显示相机实际输出的串流统计。",
+      "采用 MIT 许可证。"
+    ]
+  },
+  "edict-quake-case": {
+    "name": "Edict：WinQuake 引擎的逐帧精确 C# 移植",
+    "requirements": [
+      "为 Windows x64 与 Linux x64 提供自包含安装包；首次启动会下载 LibreQuake 的免费游戏数据。",
+      "软件渲染由测试关卡与 C 参考实现逐像素比对，GLQuake 观感则通过 OpenGL 3.3 渲染器提供。",
+      "采用 GPL-2.0 许可证，LibreQuake 数据为 BSD-3-Clause。"
+    ]
   }
 }

@@ -6,10 +6,12 @@
 
 [English](game-5.md)
 
-**544 个案例**
+**547 个案例**
 
 ## 引擎重实现
 
+- [**OpenMW：复用原内容并替代 Morrowind 引擎**](https://github.com/OpenMW/openmw) - 提供用于运行 Morrowind 的独立引擎和替代编辑器 OpenMW-CS，通过自己的运行时加载原游戏内容，并记录脚本及模组兼容性差异。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmw-engine-case/)</sub>
+- [**OpenNefia：Elona 引擎重实现**](https://github.com/OpenNefia/OpenNefia) - OpenNefia 是 Roguelike 游戏 Elona 的开源、可制作模组的引擎重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennefia-case/)</sub>
 - [**OpenNFS1：基于原版光盘数据重建初代 Need for Speed**](https://github.com/jeff-1amstudios/OpenNFS1) - OpenNFS1 用 C# 和 MonoGame 重建 1995 年的初代 Need for Speed，并读取原版光盘数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennfs1-case/)</sub>
 - [**OpenNFS：早期《极品飞车》游戏重建**](https://github.com/OpenNFS/OpenNFS) - OpenNFS 是一个早期阶段的 C++ 引擎项目，目标是利用原版游戏数据重建《极品飞车》1 至 5。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennfs-classic-nfs-case/)</sub>
 - [**OpenNitemare3D：用 C# 重新实现 Nitemare 3D**](https://github.com/BBQGiraffe/OpenNitemare3D) - OpenNitemare3D 是 1994 年第一人称游戏 Nitemare 3D 的 C# 重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennitemare3d/)</sub>
@@ -155,6 +157,7 @@
 - [**Snowball War：范围明确的 REA 辅助小游戏重建**](https://github.com/tuunanet/rea-ski-or-die-reconstruction) - 作者通过 REA 的 Ghidra 工作流调查 DOS 版 Ski or Die 二进制，记录 Snowball War 的规则，再用 Rust 与 SDL2 重建这一小游戏。 <sub>案例 · 混合工具流程 · [完整条目](https://awesomerea.org/zh/resources/snowball-war-rea-case/)</sub>
 - [**Sourcehold：重实现《Stronghold》游戏引擎**](https://github.com/sourcehold/Sourcehold) - Sourcehold 是 Firefly Studios 2001 年城堡游戏《要塞》的早期开源引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/sourcehold/)</sub>
 - [**Space Station 14：基于 Robust Toolbox 的 SS13 重制版**](https://github.com/space-wizards/space-station-14) - 在自研 C# 引擎 Robust Toolbox 上运行的《Space Station 13》重制版，包含内容包以及用于托管与扩展游戏的客户端与服务端。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/space-station-14/)</sub>
+- [**Spirited Drive：《极品飞车》特别版的原生重建**](https://github.com/BytesNRust/spirited-drive) - 把 1996 年的《The Need for Speed》特别版重建为可在现代机器上原生运行的版本，既保留原作在现代屏幕上的原始观感，也提供重制模式。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/spirited-drive-case/)</sub>
 - [**steins-gate：重新实现《命运石之门》视觉小说**](https://github.com/FGRE/steins-gate) - steins-gate 是《Steins;Gate》视觉小说的 GPL 重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/steins-gate-case/)</sub>
 - [**Street Rod：以 C 和 SDL3 重建的 DOS 游戏**](https://github.com/kylofon/street-rod-sdl3) - Street Rod SDL3 用 C 重建 1989 年 DOS 游戏的行为，通过 SDL3 读取玩家自备的原版文件运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/street-rod-sdl3-case/)</sub>
 - [**Subway Runner 3D：重建 Subway Surfers 运动规则**](https://github.com/ahmedrazakhann/rea-subway-surfers) - Subway Runner 3D 是以 Subway Surfers 的运动与画面为参照、用 Three.js 制作的程序化无尽跑酷游戏。 <sub>案例 · 混合工具流程 · [完整条目](https://awesomerea.org/zh/resources/subway-runner-3d-case/)</sub>

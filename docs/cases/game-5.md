@@ -6,10 +6,12 @@
 
 [简体中文](game-5.zh-CN.md)
 
-**544 case studies**
+**547 case studies**
 
 ## Engine reimplementations
 
+- [**OpenMW: replacing Morrowind’s engine while reusing original content**](https://github.com/OpenMW/openmw) - Provides an independent engine for playing Morrowind and an alternative editor, OpenMW-CS. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openmw-engine-case/)</sub>
+- [**OpenNefia: reimplementation of Elona**](https://github.com/OpenNefia/OpenNefia) - OpenNefia is an open-source, moddable engine reimplementation of the roguelike Elona. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opennefia-case/)</sub>
 - [**OpenNFS1: rebuilding the original Need for Speed from CD data**](https://github.com/jeff-1amstudios/OpenNFS1) - OpenNFS1 rebuilds the original Need for Speed in C# and MonoGame using data from the 1995 game CD. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opennfs1-case/)</sub>
 - [**OpenNFS: rebuilding classic Need for Speed games**](https://github.com/OpenNFS/OpenNFS) - OpenNFS is an early C++ engine project that aims to recreate Need for Speed 1–5 using original game data. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opennfs-classic-nfs-case/)</sub>
 - [**OpenNitemare3D: reimplementing Nitemare 3D in C#**](https://github.com/BBQGiraffe/OpenNitemare3D) - OpenNitemare3D is a C# reimplementation of the 1994 first-person game Nitemare 3D. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opennitemare3d/)</sub>
@@ -155,6 +157,7 @@
 - [**Snowball War: a bounded REA-assisted minigame reconstruction**](https://github.com/tuunanet/rea-ski-or-die-reconstruction) - The author uses REA’s Ghidra workflow to investigate the DOS Ski or Die binary, document Snowball War rules and rebuild that one minigame in Rust with SDL2. <sub>Case study · Mixed workflow · [Full entry](https://awesomerea.org/resources/snowball-war-rea-case/)</sub>
 - [**Sourcehold: reimplementing the Stronghold game engine**](https://github.com/sourcehold/Sourcehold) - Sourcehold is an early open-source engine for Stronghold, the 2001 castle game by Firefly Studios. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/sourcehold/)</sub>
 - [**Space Station 14: a remake of Space Station 13 on the Robust Toolbox engine**](https://github.com/space-wizards/space-station-14) - A remake of Space Station 13 running on Robust Toolbox, a homegrown C# engine, with a content pack plus client and server for hosting and extending the game. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/space-station-14/)</sub>
+- [**Spirited Drive: The Need for Speed Special Edition rebuilt natively**](https://github.com/BytesNRust/spirited-drive) - Rebuilds the 1996 Need for Speed Special Edition to run natively on modern machines, offering both the original presentation on a modern screen and a restomodded mode. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/spirited-drive-case/)</sub>
 - [**steins-gate: reimplementing the Steins;Gate visual novel**](https://github.com/FGRE/steins-gate) - steins-gate is a GPL-licensed reimplementation of the Steins;Gate visual novel. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/steins-gate-case/)</sub>
 - [**Street Rod: a DOS game reconstructed in C for SDL3**](https://github.com/kylofon/street-rod-sdl3) - Street Rod SDL3 reconstructs the 1989 DOS game's behavior in C and runs it through SDL3 using the player's original files. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/street-rod-sdl3-case/)</sub>
 - [**Subway Runner 3D: rebuilding Subway Surfers movement rules**](https://github.com/ahmedrazakhann/rea-subway-surfers) - Subway Runner 3D is a procedural Three.js endless runner modeled on Subway Surfers movement and presentation. <sub>Case study · Mixed workflow · [Full entry](https://awesomerea.org/resources/subway-runner-3d-case/)</sub>

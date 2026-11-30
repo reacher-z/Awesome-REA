@@ -10,6 +10,7 @@
 
 ## 静态重编译
 
+- [**Gow2HD-Windows：God of War II HD 的 Windows 静态重编译**](https://github.com/sethlikepie/Gow2HD-Windows) - Gow2HD-Windows 将 PS3 版 God of War II HD 的 PPU 和 SPU 代码预先转换为 C/C++，构建 Windows x64 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gow2hd-windows-case/)</sub>
 - [**宇宙巡航机 ReBirth：WiiWare 游戏的原生重编译**](https://github.com/darkuni/gradius-rebirth-recomp) - 把 WiiWare 版《宇宙巡航机 ReBirth》（Updated, v257）静态重编译：把 PowerPC 可执行文件翻译为 C++，在 Windows 与 Linux 上运行，并用小型运行时替代 Wii 硬件、IOS 与 DSP。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gradius-rebirth-recomp-case/)</sub>
 - [**Gran Turismo 5 Prologue Recompiled：PS3 游戏启动阶段调查**](https://github.com/sp00nznet/GT5P) - Gran Turismo 5 Prologue Recompiled 使用 ps3recomp 静态转换 PS3 游戏的 PowerPC 代码，构建 Windows x86-64 原生程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gran-turismo-5-prologue-recompiled-case/)</sub>
 - [**Grand Theft Auto：1997 年游戏的 Windows 静态重编译版**](https://github.com/sp00nznet/gta) - Grand Theft Auto 将 1997 年 Windows 游戏的 x86 可执行文件转换为 C，并连接替代 Win32、DirectDraw 和音频服务的实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/grand-theft-auto-1997-recomp-case/)</sub>
@@ -618,5 +619,4 @@
 - [**Castlevania: Symphony of the Night：Vita 共享库移植工程**](https://github.com/Rinnegatamante/sotn-vita) - 这项 Castlevania: Symphony of the Night Vita 移植工程通过自定义 ELF 加载器运行游戏共享库。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/sotn-vita-library-port-case/)</sub>
 - [**CatacombGL：Catacomb 3D 与 Adventure 系列的 OpenGL 源码移植**](https://github.com/ArnoAnsems/CatacombGL) - 《Catacomb 3D》与 Catacomb Adventure 系列的开源源码移植，可在 Windows 与 Linux 原生运行，提供 OpenGL 渲染、宽屏支持与不锁帧。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/catacombgl/)</sub>
 - [**Chrono Trigger：逐帧对照的原生 C 重实现**](https://github.com/zdiemer/chrono-trigger-reimplemented) - Chrono Trigger Reimplemented 将美版 SNES 游戏逐步移植为手写 C，并逐帧与原版 ROM 比较。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/chrono-trigger-reimplemented-case/)</sub>
-- [**Cinnamon：将 GameMaker: Studio 运行器重建成果移植到任天堂主机**](https://github.com/Project-Sunshine-Native/cinnamon) - Cinnamon 将 Butterscotch 重建的 GameMaker: Studio 字节码运行器移植到 Nintendo 3DS、Wii 和 Wii U。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/cinnamon-gamemaker-runner-case/)</sub>
 <!-- END GENERATED CASES -->

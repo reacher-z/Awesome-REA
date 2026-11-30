@@ -10,6 +10,7 @@
 
 ## 非匹配反编译
 
+- [**Amplitude：进行中的 PS2 游戏反编译**](https://github.com/ieee802dot11ac/amp) - Amplitude（2003）是针对 NTSC-U/C 零售版的反编译项目。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/amplitude-2003-case/)</sub>
 - [**Angry Birds Decompilation：Lua 脚本恢复**](https://github.com/jooapa/Angry_Birds_Decompilation) - Angry Birds Decompilation 记录如何从《愤怒的小鸟》PC 移植版中恢复 Lua 脚本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/angry-birds-decomp/)</sub>
 - [**AutoDestruct-xport：Auto Destruct 原生移植**](https://github.com/psxports/AutoDestruct-xport) - AutoDestruct-xport 将 PlayStation 游戏《Auto Destruct》的反编译代码移植到 C 语言运行时，提供 Windows 和网页入口。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/autodestruct-xport-case/)</sub>
 - [**AutoZone Hot Pursuit：重建 Need for Speed: Hot Pursuit**](https://github.com/americusmaximus/AZHP) - AutoZone Hot Pursuit 基于原始二进制分析，以 C++ 重建 1998 年的 Need for Speed: Hot Pursuit 及 Modern Patch。 <sub>案例 · 独立重建 · 也适用：二进制 · [完整条目](https://awesomerea.org/zh/resources/autozone-hot-pursuit-case/)</sub>
@@ -634,5 +635,4 @@
 - [**GoldenEye64Recomp：GoldenEye 007 的 macOS 与 Linux 静态重编译移植**](https://github.com/cblock85/GoldenEye64Recomp) - GoldenEye64Recomp 使用 N64Recomp 和 RT64，将《GoldenEye 007》的重编译版本移植到 macOS 和 Linux，所需游戏代码来自用户提供的 Nintendo 64 ROM。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/goldeneye64-recomp-case/)</sub>
 - [**GoldenPad：面向 Apple 设备重建的 GoldenEye 007**](https://github.com/chrissotraidis/goldenpad) - GoldenPad 基于 GoldenEye64Recomp 的静态重编译代码，在 iPhone、iPad 和 Apple Silicon Mac 上运行《GoldenEye 007》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/goldenpad-case/)</sub>
 - [**GoldenRecomp：静态重编译《007：黄金眼》**](https://github.com/kholdfuzion/GoldenRecomp) - GoldenRecomp 用修改过的 N64Recomp 重编译《007：黄金眼》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/goldenrecomp/)</sub>
-- [**Gow2HD-Windows：God of War II HD 的 Windows 静态重编译**](https://github.com/sethlikepie/Gow2HD-Windows) - Gow2HD-Windows 将 PS3 版 God of War II HD 的 PPU 和 SPU 代码预先转换为 C/C++，构建 Windows x64 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/gow2hd-windows-case/)</sub>
 <!-- END GENERATED CASES -->

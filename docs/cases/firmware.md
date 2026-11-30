@@ -6,8 +6,9 @@
 
 [简体中文](firmware.zh-CN.md)
 
-**181 case studies**
+**182 case studies**
 
+- [**free60: reviving an abandoned 360-degree camera without its app**](https://github.com/frostyoni/free60) - Reverse-engineers the MADV Mini USB-C panoramic camera so it works again on Linux without the discontinued Android app or the dead cloud endpoint, streaming its own H.264 video through a local web interface. <sub>Case study · [Full entry](https://awesomerea.org/resources/free60-camera-case/)</sub>
 - [**rtl51: emulating Realtek switch firmware on a laptop**](https://github.com/brennoo/rtl51) - Emulates the DW8051 SoC and L2 switch fabric of Realtek RTL8372 and RTL8373 switches, booting unmodified vendor firmware in about two seconds with a serial console, Web UI, VLAN and STP forwarding, UDP port tunnels and packet capture. <sub>Case study · [Full entry](https://awesomerea.org/resources/rtl51-case/)</sub>
 - [**Sony NEX-7 firmware: patching a discontinued camera**](https://github.com/knowXD/nex7-firmware-research) - Documents unpacking the 2011 Sony NEX-7 camera firmware through its FDAT container, AES layer and TPZL compression, then rebuilding and reflashing it to raise JPEG quality and lift the recording-time limit, with the failed attempts recorded. <sub>Case study · [Full entry](https://awesomerea.org/resources/sony-nex7-firmware-case/)</sub>
 - [**Freenetic: a clean-room Keenetic UX layer on vanilla OpenWrt**](https://github.com/unisequence/freenetic) - A clean-room reimplementation of Keenetic router UX and CLI on vanilla OpenWrt that reproduces the familiar look and command syntax over UCI, ubus and rpcd without forking OpenWrt. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/freenetic-case/)</sub>

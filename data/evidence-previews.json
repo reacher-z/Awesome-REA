@@ -2,11 +2,11 @@
   "schema_version": 1,
   "meta": {
     "spec_version": "evidence-preview-v1",
-    "generated_at": "2026-11-29T17:56:10+00:00",
-    "entry_count": 1251,
-    "class_entry_count": 1282,
+    "generated_at": "2026-11-29T23:50:12+00:00",
+    "entry_count": 1252,
+    "class_entry_count": 1283,
     "class_counts": {
-      "image": 1211,
+      "image": 1212,
       "video": 40
     },
     "missing_count": 31,
@@ -2576,6 +2576,15 @@
       "checked_at": "2026-11-09T01:38:42+00:00"
     },
     {
+      "id": "edict-quake-case",
+      "image_url": "https://raw.githubusercontent.com/AndreKfm/Edict/061218bfd7ec8d67c9604d149dadf9eaf1730b9d/docs/images/start-gpu.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/AndreKfm/Edict",
+      "revision": "061218bfd7ec8d67c9604d149dadf9eaf1730b9d",
+      "checked_at": "2026-11-29T23:50:12+00:00"
+    },
+    {
       "id": "edxposed",
       "image_url": "https://raw.githubusercontent.com/ElderDrivers/EdXposed/8f2308cdde0a8151a2b4b0151c58b203154a8c6f/art/README_CN.png",
       "kind": "image",
@@ -4607,7 +4616,7 @@
       "basis": "readme-image",
       "source_url": "https://github.com/muirbil/Komimi",
       "revision": "abc2f736ff43048afbb533a1545e0d215992041b",
-      "checked_at": "2026-11-29T17:56:09+00:00"
+      "checked_at": "2026-11-29T23:50:11+00:00"
     },
     {
       "id": "konami-viper-recomp-case",

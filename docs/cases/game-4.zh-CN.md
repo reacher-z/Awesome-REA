@@ -10,6 +10,7 @@
 
 ## 基于重建源码的移植
 
+- [**Cinnamon：将 GameMaker: Studio 运行器重建成果移植到任天堂主机**](https://github.com/Project-Sunshine-Native/cinnamon) - Cinnamon 将 Butterscotch 重建的 GameMaker: Studio 字节码运行器移植到 Nintendo 3DS、Wii 和 Wii U。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/cinnamon-gamemaker-runner-case/)</sub>
 - [**Cosmo：Cosmo's Cosmic Adventure 原生移植版**](https://github.com/digows/cosmo) - Cosmo 将 Cosmo's Cosmic Adventure: Forbidden Planet 的重建源码移植到 macOS、Linux 和 Windows。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/cosmo-native-port-case/)</sub>
 - [**Crash Bandicoot PC：基于匹配反编译源码的原生移植**](https://github.com/khasinski/crash-bandicoot-pc) - Crash Bandicoot PC 以匹配反编译源码为基础，将北美版 PlayStation 游戏移植为可在 macOS 和 Linux 运行的 C11 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/crash-bandicoot-pc-port-case/)</sub>
 - [**Crash Team Racing: High Octane：《Crash Team Racing》的 Vita、PC 和浏览器移植**](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane) - Crash Team Racing: High Octane 基于 ctr-native 的《Crash Team Racing》代码，移植到 PlayStation Vita、Windows 和浏览器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/crash-team-racing-high-octane-case/)</sub>
@@ -50,6 +51,7 @@
 - [**EarthBound Companion：《地球冒险》的原生版本**](https://github.com/rages4calm/earthbound-companion) - EarthBound Companion 是 EarthBound 的原生构建。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/earthbound-companion/)</sub>
 - [**Eden：《Project Eden》部分重建**](https://github.com/mercat0r/Eden) - Eden 着手以 DirectX 9 重建 2001 年游戏《Project Eden》的 Windows 版本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/eden-project-eden-case/)</sub>
 - [**EDGE-Classic：EDGE Doom 源代码移植的复兴**](https://github.com/edge-classic/EDGE-classic) - 把 EDGE 1.35 代码库在现代系统上复兴的跨平台 Doom 源代码移植，在保持低硬件要求的同时增强 mod 能力与画面效果。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/edge-classic-case/)</sub>
+- [**Edict：WinQuake 引擎的逐帧精确 C# 移植**](https://github.com/AndreKfm/Edict) - 把 WinQuake 引擎源码移植为 C#，游戏循环中不产生任何分配；同时提供 OpenGL 渲染器与精确的软件渲染器，后者由测试关卡与 C 参考实现逐像素比对。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/edict-quake-case/)</sub>
 - [**Android 版精英部队单人战役：移动端的星际迷航航海家号**](https://github.com/imjustadudegamer/VoyagerSP-Android) - 把 2000 年的《星际迷航：航海家号 精英部队》单人战役移植到 Android，基于 lilium-voyager 引擎与 Quake3e 的 Vulkan 渲染器，支持触控与手柄操作。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/voyager-sp-android-case/)</sub>
 - [**Emerald 3DS：《Pokémon Emerald》的 Nintendo 3DS 原生移植**](https://github.com/ZallaxDev/emerald-3ds) - Emerald 3DS 将《Pokémon Emerald》的反编译代码移植为 Nintendo 3DS 原生程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/emerald-3ds-case/)</sub>
 - [**F-15 Strike Eagle 2 source port：重建版 DOS 游戏的现代平台移植**](https://github.com/neuviemeporte/f15se2-ex) - F-15 Strike Eagle 2 source port 将这款 1991 年 DOS 游戏的重建源码移植到现代架构，使用 SDL3 处理输入和界面、OpenGL 渲染，并模拟 AdLib 音频。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/f15-strike-eagle-2-source-port-case/)</sub>
@@ -632,6 +634,4 @@
 - [**OpenMoM：重建 Master of Magic**](https://github.com/Jakz/openmom) - OpenMoM 使用 C++14 和 SDL2 重建 Master of Magic，并读取原版 LBX 数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmom-case/)</sub>
 - [**OpenMoonstone：利用原版游戏文件重实现 Moonstone**](https://github.com/joetsoi/OpenMoonstone) - OpenMoonstone 使用 Rust 和 SDL2 重实现 Amiga 与 DOS 游戏 Moonstone，读取用户自备 DOS 版本的资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmoonstone-case/)</sub>
 - [**OpenMU：MU Online 服务器重建与数据包参考**](https://github.com/MUnique/OpenMU) - OpenMU 从零重建 MU Online 服务器，重点支持 Season 6 Episode 3 客户端使用的英文协议。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/openmu-case/)</sub>
-- [**OpenMW：复用原内容并替代 Morrowind 引擎**](https://github.com/OpenMW/openmw) - 提供用于运行 Morrowind 的独立引擎和替代编辑器 OpenMW-CS，通过自己的运行时加载原游戏内容，并记录脚本及模组兼容性差异。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmw-engine-case/)</sub>
-- [**OpenNefia：Elona 引擎重实现**](https://github.com/OpenNefia/OpenNefia) - OpenNefia 是 Roguelike 游戏 Elona 的开源、可制作模组的引擎重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennefia-case/)</sub>
 <!-- END GENERATED CASES -->
