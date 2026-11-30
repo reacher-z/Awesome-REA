@@ -8,7 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 sys.path.insert(0, str(ROOT / 'tests'))
-from data_classes import DATA_CLASS_KINDS, DATA_CLASSES, class_errors, class_value_errors, is_data_point, record_tags
+from data_classes import DATA_CLASS_KINDS, DATA_CLASSES, class_errors, class_value_errors, is_data_point, record_tags, render_classes
 from test_curated_fields import RECORD
 from validate import unknown_field_warnings, validate_resources
 
@@ -25,7 +25,18 @@ def errors_for(record):
 
 class DataClassVocabularyTests(unittest.TestCase):
     def test_classes_keep_the_owner_order(self):
-        self.assertEqual(list(DATA_CLASSES), ['software', 'game', 'apps', 'website', 'science', 'hardware'])
+        self.assertEqual(list(DATA_CLASSES), [
+            'website', 'game-dev', 'mobile-app-dev', '3d-design', 'software',
+            'animation', 'video', 'hardware', 'analysis',
+        ])
+
+    def test_render_classes_uses_only_present_classes_in_order(self):
+        records = [{'class': 'game'}, {'class': 'software'}, {}, {'class': 'website'}]
+        self.assertEqual(list(render_classes(records).items()), [
+            ('website', ('Website', '网站')),
+            ('software', ('Software', '软件')),
+            ('game', ('Game', '游戏')),
+        ])
 
     def test_every_class_has_english_and_chinese_labels(self):
         for labels in DATA_CLASSES.values():
@@ -63,7 +74,13 @@ class DataClassValidationTests(unittest.TestCase):
             with self.subTest(value):
                 record = deepcopy(CASE) | {'class': value}
                 self.assertEqual(errors_for(record), ["resource 'field-fixture'.class: use exactly one of "
-                                                      'software, game, apps, website, science, hardware'])
+                                                      'website, game-dev, mobile-app-dev, 3d-design, software, '
+                                                      'animation, video, hardware, analysis, game, apps, science'])
+
+    def test_legacy_classes_validate(self):
+        for value in ('game', 'apps', 'science'):
+            with self.subTest(value):
+                self.assertEqual(class_value_errors({'class': value}), [])
 
     def test_papers_share_the_vocabulary(self):
         self.assertEqual(class_value_errors({'class': 'website'}), [])
