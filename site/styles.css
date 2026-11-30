@@ -29,7 +29,7 @@
   --badge:#f6f4fc;
   --badge-line:#e8e5f4;
   --faint:#fcfcfe;
-  /* Evidence-class dots: C0 full evidence, C1 partial scope, C2 code and docs, C3 notes. */
+  /* Evidence level and Unknown badge colors. */
   --class-0:#2f8f4e;
   --class-1:#b08a1e;
   --class-2:#4a7fb5;
@@ -225,7 +225,6 @@ html[lang="zh-CN"] .collection-intro h1{letter-spacing:-.6px}
 .evidence-class-0::before{background:var(--class-0)}
 .evidence-class-1::before{background:var(--class-1)}
 .evidence-class-2::before{background:var(--class-2)}
-.evidence-class-3::before{background:var(--class-3)}
 .evidence-class-unknown::before{background:var(--muted)}
 .evidence-legend{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin:0 0 16px;color:var(--muted);font:500 13px/1.6 var(--sans)}
 .evidence-legend-label{color:var(--body);font-weight:600}
@@ -234,11 +233,10 @@ html[lang="zh-CN"] .collection-intro h1{letter-spacing:-.6px}
 .evidence-legend-dot-0{background:var(--class-0)}
 .evidence-legend-dot-1{background:var(--class-1)}
 .evidence-legend-dot-2{background:var(--class-2)}
-.evidence-legend-dot-3{background:var(--class-3)}
 .evidence-legend-dot-unknown{background:var(--muted)}
 .evidence-legend-note{font-style:italic}
 .evidence-beta{margin:0 0 16px;color:var(--muted);font:500 13px/1.6 var(--sans);font-style:italic}
-/* Demo previews exist only for Class 0/1 entries that document an image or video demo. */
+/* Demo previews exist only for Level 0 and Level 1 entries that document an image or video demo. */
 .card-preview{position:relative;display:flex;justify-content:center;margin:14px 0 0}
 .card-preview img{display:block;max-width:100%;max-height:220px;width:auto;height:auto;border-radius:8px}
 .card-preview-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--on-ink);font-size:30px;line-height:1;text-shadow:0 2px 10px rgba(0,0,0,.65);pointer-events:none}

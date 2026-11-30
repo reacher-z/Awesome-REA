@@ -84,8 +84,8 @@ object per line. No authentication or JavaScript is required.
 ## Files
 
 - resources.json: curated resources as a JSON array, including English/Chinese
-  descriptions, requirements, source evidence, review labels and the C0–C3
-  evidence class (Class 0 is a manual scope review, not runtime acceptance).
+  descriptions, requirements, source evidence, review labels and the Level 0/1/2 + Unknown
+  evidence scale. Level 0 requires manual scope review.
 - papers.json: the separate bibliography, including authors, publication
   identity, English/Chinese summaries, research limits and source URLs. A paper
   with authors_omitted set to true has an empty authors list; its url lists them.

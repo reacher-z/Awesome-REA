@@ -1,4 +1,4 @@
-"""Demo preview URLs cover Class 0/1 entries and stay inside their source review."""
+"""Demo preview URLs cover Levels 0 and 1 entries and stay inside their source review."""
 import base64
 import json
 import sys
@@ -57,7 +57,7 @@ class EvidencePreviewTests(unittest.TestCase):
     def test_previews_belong_to_class_0_or_1(self):
         for entry in self.document['entries']:
             self.assertIn(entry['id'], self.targets,
-                          f"{entry['id']}: previews are only collected for Class 0/1 entries")
+                          f"{entry['id']}: previews are only collected for Levels 0 and 1 entries")
             self.assertIn(entry['kind'], ('image', 'video'), entry['id'])
             self.assertIn(entry['basis'], ('readme-image', 'page-image', 'youtube-thumbnail'), entry['id'])
             self.assertTrue(entry['source_url'].startswith(('http://', 'https://')), entry['id'])

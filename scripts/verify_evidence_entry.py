@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify every evidence signal for one entry URL under evidence-class-v4.
+"""Verify every evidence signal for one entry URL under evidence-level-v1.
 
 Usage:
     python3 scripts/verify_evidence_entry.py https://github.com/owner/repo
@@ -13,7 +13,7 @@ The report shows, for the given URL:
   - demo candidates: every README/page image with alt text, heading, branding
     filter, preview score and an HTTP probe (status, content type, dimensions),
     plus video links checked through oEmbed;
-  - the v4 automatic class, whether the entry is eligible for a manual Class 0
+  - the automatic level, whether the entry is eligible for a manual Level 0
     review, and the current review status from data/evidence-class-zero-reviews.json.
 
 It does not consult evidence-class-overrides.json: the frozen standard has no
@@ -339,21 +339,14 @@ def classification(fetched: dict, record: dict) -> dict:
         effective, status = 0, "observed"
     else:
         effective, status = auto_class, "observed"
-    if effective == 0:
-        scope = "full"
-    elif effective == 1:
-        scope = "partial" if record.get("kind") == "case-study" else "analysis"
-    elif effective == 2:
-        scope = "unknown"
-    elif effective == 3:
-        scope = "notes"
-    else:
-        scope = "unknown"
+    scope = "unknown" if unavailable else classifier.scope_for(record, effective)
     return {
         "automatic_class": auto_class, "automatic_reason": auto_reason,
         "c0_candidate": candidate, "c0_evidence_eligible": eligible,
         "review": review, "effective_class": effective, "evidence_status": status,
-        "scope": scope, "runtime_status": "not-run",
+        "scope": scope,
+        "unknown_reason": ("unreadable" if unavailable else "notes") if effective is None else None,
+        "runtime_status": "not-run",
         "review_full_but_ineligible": bool(review and review.get("scope") == "full" and not eligible),
     }
 
@@ -427,15 +420,19 @@ def report_text(result: dict) -> str:
     for video in demo["videos"]:
         lines.append(f"  video {video['url'][:100]} | {video.get('title') or '-'} | "
                      f"{video.get('author') or '-'} | oEmbed {video.get('oembed_status', '-')}")
+    automatic_level = "Unknown" if cls["automatic_class"] is None else f"Level {cls['automatic_class']}"
+    effective_level = "Unknown" if cls["effective_class"] is None else f"Level {cls['effective_class']}"
     lines += [
         "",
-        f"CLASS: automatic={cls['automatic_class']} ({cls['automatic_reason']})",
-        f"  C0 heuristic candidate={cls['c0_candidate']} | evidence gate={cls['c0_evidence_eligible']}",
+        f"EVIDENCE LEVEL: automatic={automatic_level} ({cls['automatic_reason']})",
+        f"  Level 0 heuristic candidate={cls['c0_candidate']} | evidence gate={cls['c0_evidence_eligible']}",
         f"  manual review={json.dumps(cls['review'], ensure_ascii=False) if cls['review'] else 'none'}",
-        f"  effective={cls['effective_class']} | status={cls['evidence_status']} | scope={cls['scope']} | runtime={cls['runtime_status']}",
+        f"  effective={effective_level} | status={cls['evidence_status']} | scope={cls['scope']} | runtime={cls['runtime_status']}",
     ]
+    if cls["unknown_reason"]:
+        lines.append(f"  unknown reason={cls['unknown_reason']}")
     if cls["review_full_but_ineligible"]:
-        lines.append("  WARNING: review says scope=full but the evidence gate fails; C0 is not granted.")
+        lines.append("  WARNING: review says scope=full but the evidence gate fails; Level 0 requires complete evidence.")
     return "\n".join(lines)
 
 

@@ -8,7 +8,7 @@ from __future__ import annotations
 from collections import Counter
 from html import escape
 
-from build_home import FEATURED, KIND_ORDER, PINNED, _folder_tabs, _ordered_targets, evidence_legend, index_card, stored_targets
+from build_home import FEATURED, KIND_ORDER, PINNED, _folder_tabs, _ordered_targets, evidence_legend, index_card, is_unknown_evidence, stored_targets
 from build_readme import CATEGORIES, KIND_LABELS
 from site_shell import icon
 
@@ -19,7 +19,7 @@ TEXT = {
         'crumbs': 'Breadcrumb', 'home': 'Home', 'title': 'Curated reverse engineering resources', 'search_label': 'Filter resources', 'placeholder': 'Filter by name, tool or target',
         'sections': 'Filed under', 'sections_note': 'Each record is filed once. Tabs count every target it covers.', 'filters': 'Filters', 'clear': 'Clear all', 'close': 'Close filters', 'show': 'Show results', 'kind': 'Kind', 'category': 'Category',
         'show_all': 'Show all {n}', 'all': 'All <strong>{n}</strong> resources', 'results': 'Results', 'sort': 'Sort', 'featured': 'Featured', 'reviewed': 'Recently reviewed',
-        'added': 'Recently added', 'name': 'Name A–Z', 'suggest': 'Suggest a resource', 'data': 'Download the data', 'evidence_class': 'Evidence class', 'all_classes': 'All classes', 'unknown': 'Unknown',
+        'added': 'Recently added', 'name': 'Name A–Z', 'suggest': 'Suggest a resource', 'data': 'Download the data', 'evidence_class': 'Evidence level', 'all_classes': 'All levels', 'unknown': 'Unknown',
         'range': 'Showing <strong>{a}–{b}</strong> of <strong>{n}</strong>', 'pages': 'Pages', 'previous': 'Previous', 'next': 'Next', 'page_title': 'page {n}',
     },
     'zh': {
@@ -153,10 +153,10 @@ def resource_listing(resources: list[dict], groups: dict[str, list[dict]], secti
     categories = Counter(record['category'] for record in resources)
     kind_options = [(kind, KIND_LABELS[kind][zh], number) for kind, number in kinds.most_common()]
     category_options = [(key, CATEGORIES[key][zh], number) for key, number in sorted(categories.items(), key=lambda item: (-item[1], item[0]))]
-    evidence_counts = Counter('unknown' if record.get('evidence_status') == 'unknown' else str(record['evidence_class'])
-                              for record in resources if record.get('evidence_status') == 'unknown' or record.get('evidence_class') is not None)
-    evidence_options = ''.join(f'<option value="{key}">{text["unknown"] if key == "unknown" else "C" + key} ({_count(evidence_counts[key])})</option>'
-                               for key in ('0', '1', '2', '3', 'unknown') if evidence_counts[key])
+    evidence_counts = Counter('unknown' if is_unknown_evidence(record) else str(record['evidence_class'])
+                              for record in resources if is_unknown_evidence(record) or record.get('evidence_class') is not None)
+    evidence_options = ''.join(f'<option value="{key}">{text["unknown"] if key == "unknown" else "Level " + key} ({_count(evidence_counts[key])})</option>'
+                               for key in ('0', '1', '2', 'unknown') if evidence_counts[key])
     sort_options = ''.join(f'<option value="{value}">{text[value]}</option>' for value in ('featured', 'reviewed', 'added', 'name'))
     return (f'<div class="wrap"><div class="drawer listing" data-listing data-per-page="{PER_PAGE}" data-pages="{pages}" data-static-page="{page}" data-base="{page_path(page, language)}">'
             f'<div class="listing-side"><nav class="list-sections" aria-labelledby="sections-title"><h2 id="sections-title">{text["sections"]}</h2><p class="list-note">{text["sections_note"]}</p><ul>{navigation}</ul></nav>'

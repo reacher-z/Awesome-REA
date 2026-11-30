@@ -12,6 +12,7 @@ import shutil
 from urllib.parse import unquote, urlsplit
 
 from asset_paths import FINGERPRINTED_SUFFIXES, fingerprinted_href
+from build_home import is_unknown_evidence
 from build_readme import (KIND_LABELS, METHOD_HEADINGS, METHOD_SECTIONS, RELATIONSHIPS, TARGETS, UNASSIGNED_METHOD,
                           collection_section, method_groups)
 from agent_formats import MARKDOWN, alternate_links, collection_markdown
@@ -265,25 +266,24 @@ def _requirements_link(record: dict, language: str, name: str, css: str) -> str:
 
 
 CLASS_DETAIL = {
-    0: ('完整软件复现', 'full software reconstruction'),
-    1: ('部分范围或分析条目', 'partial scope or analysis entry'),
-    2: ('有代码和文档，缺演示或下载', 'code & docs, no demo or download'),
-    3: ('仅笔记', 'notes only'),
+    0: ('面向长程任务的完整计算机操作环境', 'full computer-use environment for long-horizon tasks'),
+    1: ('强化学习环境', 'reinforcement-learning environment'),
+    2: ('无法用作环境的复现', 'reproduction without a usable environment'),
 }
 
 
 def evidence_badge(record: dict, language: str) -> str:
-    """The curated C0–C3 badge on collection cards; the homepage and search render the same class."""
-    if record.get('evidence_status') == 'unknown':
-        title = '复核时来源不可达或不可读' if language == 'zh' else 'Source unavailable or unreadable at review time'
+    """The curated Level 0/1/2 + Unknown badge on collection cards; the homepage and search render the same class."""
+    if is_unknown_evidence(record):
+        title = '未知 · 仅有笔记或来源不可读' if language == 'zh' else 'Unknown · notes only or source unreadable'
         return f'<span class="evidence-class evidence-class-unknown" title="{escape(title, quote=True)}">?</span>'
     value = record.get('evidence_class')
     if value is None:
         return ''
     detail = CLASS_DETAIL[int(value)][1 if language == 'zh' else 0]
-    label = '证据档位' if language == 'zh' else 'Evidence class'
+    label = '证据档位' if language == 'zh' else 'Evidence level'
     return (f'<span class="evidence-class evidence-class-{int(value)}" '
-            f'title="{escape(f"{label} {int(value)} · {detail}", quote=True)}">C{int(value)}</span>')
+            f'title="{escape(f"{label} {int(value)} · {detail}", quote=True)}">L{int(value)}</span>')
 
 
 def _resource_card(record: dict, language: str, heading: str = 'h3') -> str:
@@ -813,7 +813,7 @@ def build_discovery_pages(site_dir: Path, catalog: dict, source_index: dict | No
             groups_html.append(f'<section class="source-card browse-repository"><h2>{escape(heading_zh if zh else heading_en)}</h2>'
                                f'<ul class="card-description">{"".join(cards)}</ul></section>')
         intro = ('这份清单按任务而不是按星标排列，目标是给第一次接触逆向工程的人一个可执行的起点。每个工具都链接到精选条目，条目里记录了平台、输入、许可和复核日期；完整目录按目标领域和证据等级组织。'
-                 if zh else 'This list is grouped by task, not ranked by stars. Each tool links to its curated entry with platforms, inputs, license and review date. The full catalog organizes the same material by target domain and evidence class.')
+                 if zh else 'This list is grouped by task, not ranked by stars. Each tool links to its curated entry with platforms, inputs, license and review date. The full catalog organizes the same material by target domain and evidence level.')
         content = (f'<div class="source-results">{ "".join(groups_html) }</div>'
                    f'<section class="about-links"><div class="browse-topline"><h2>{("继续浏览" if zh else "Where to go next")}</h2></div>'
                    f'<p>{escape(intro)}</p><p><a href="{prefix}/browse/reverse-engineering/">{("通用工具与资源合集" if zh else "General tools and collections")}</a> · '
@@ -922,7 +922,7 @@ Every listing, category and entry page has a Markdown version named `index.md` b
 
 ### API and feeds
 
-- [Resources JSON]({site_url}/api/v1/resources.json): Every curated resource with stable IDs, bilingual text, requirements, evidence, evidence class (C0–C3), demo preview and review dates; CSV at {site_url}/api/v1/resources.csv.
+- [Resources JSON]({site_url}/api/v1/resources.json): Every curated resource with stable IDs, bilingual text, requirements, evidence, evidence level (Level 0/1/2 + Unknown), demo preview and review dates; CSV at {site_url}/api/v1/resources.csv.
 - [Papers JSON]({site_url}/api/v1/papers.json): The bibliography with identifiers, dates and limits; CSV at {site_url}/api/v1/papers.csv.
 - [Categories JSON]({site_url}/api/v1/categories.json): Curated categories, sections, kinds and targets with counts, plus the repository categories.
 - [Candidates JSON]({site_url}/api/v1/candidates.json): Unreviewed automated discoveries and followed-source leads.

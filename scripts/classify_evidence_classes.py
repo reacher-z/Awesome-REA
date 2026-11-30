@@ -1,26 +1,8 @@
 #!/usr/bin/env python3
-"""Assign evidence classes to every curated catalog entry.
+"""Assign evidence levels to curated entries from public source observations.
 
-Reads data/rea-resources.json and data/tool-resources.json, observes public
-evidence for each entry's URL (GitHub REST API, or the page itself for other
-hosts), and writes data/evidence-classes.json. The automatic rubric caps at
-Class 1; Class 0 needs a manual scope review:
-
-- Class 0: a manually confirmed full software reconstruction (`kind:
-  case-study`). Its scope, version and primary evidence are recorded in
-  data/evidence-class-zero-reviews.json.
-- Class 1: download method and non-branding image/video demo exist, but the
-  documented scope is partial, or the entry is not a software reconstruction.
-  This is the automatic maximum.
-- Class 2: demo or download missing, but code and documentation exist.
-- Class 3: no code or no documentation — notes or progress only.
-- Unknown: the source was unavailable or unreadable; evidence_class is null
-  rather than treating the entry as notes.
-
-Scope, evidence strength and runtime status are separate fields. Nothing here
-is a runtime verification. Observed signals stay in the output for audit. There
-are no per-entry class overrides; data/evidence-class-zero-reviews.json holds
-the manual Class 0 review.
+The automatic rubric caps at Level 1. Level 0 requires a manual scope review.
+Unknown entries retain the reason and observed signals for audit.
 """
 from __future__ import annotations
 
@@ -45,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CACHE_DIR = ROOT / ".cache" / "evidence-scan"
 OUTPUT_PATH = ROOT / "data" / "evidence-classes.json"
 C0_REVIEWS_PATH = ROOT / "data" / "evidence-class-zero-reviews.json"
-SPEC_VERSION = "evidence-class-v4"
+SPEC_VERSION = "evidence-level-v1"
 README_MIN_BYTES = 400
 # Very long READMEs (curated awesome lists) make the link/install regular
 # expressions needlessly expensive; the first window is enough to observe
@@ -675,7 +657,7 @@ def collect_download_signals(text: str, links: list[tuple[str, str]]) -> bool:
 
 
 def has_complete_evidence(record: dict, signals: dict) -> bool:
-    """Minimum evidence for a manually reviewed Class 0 entry."""
+    """Minimum evidence for a manually reviewed Level 0 entry."""
     return bool(signals["code"] and signals["docs"] and signals["docs_full"] and signals["download"]
                 and signals["demo"] and record.get("kind") == "case-study"
                 and "binary" not in (record.get("targets") or []))
@@ -689,16 +671,16 @@ def is_c0_candidate(record: dict, signals: dict) -> bool:
     return bool(DESCRIPTION_COMPLETE.search(description)) and bool(signals["docs_full"])
 
 
-def classify(record: dict, signals: dict) -> tuple[int, str]:
-    """Apply the evidence rubric; the automatic result never exceeds Class 1."""
+def classify(record: dict, signals: dict) -> tuple[int | None, str]:
+    """Apply the evidence rubric; the automatic result never exceeds Level 1."""
     kind = record.get("kind", "")
     description = record.get("description_en", "") + " " + record.get("description_zh", "")
     complete_description = bool(DESCRIPTION_COMPLETE.search(description))
     partial_description = bool(DESCRIPTION_PARTIAL.search(description))
     if not signals["code"]:
-        return 3, "no code behind the entry URL"
+        return None, "no code behind the entry URL"
     if not signals["docs"]:
-        return 3, "no usable documentation at the code source"
+        return None, "no usable documentation at the code source"
     has_download = bool(signals["download"])
     has_demo = bool(signals["demo"])
     if not (has_download or has_demo):
@@ -709,13 +691,23 @@ def classify(record: dict, signals: dict) -> tuple[int, str]:
         return 2, "code and docs only: no download method"
     if kind == "case-study":
         if complete_description and signals["docs_full"]:
-            return 1, "full reconstruction candidate: Class 0 requires manual scope review"
+            return 1, "full reconstruction candidate: Level 0 requires manual scope review"
         return 1, "case study: download and demo exist, scope stays partial" if not complete_description else "case study demo is documented but docs do not cover the full feature set"
     if partial_description:
         return 1, "download and demo exist, but the described scope is a partial feature or patch"
     if signals["docs_full"]:
         return 1, "complete evidence for a tool, integration, guide or analysis entry"
     return 1, "download and demo exist, but docs do not cover the full feature set"
+
+
+def scope_for(record: dict, evidence_class: int | None) -> str:
+    if evidence_class == 0:
+        return "full"
+    if evidence_class == 1:
+        return "partial" if record.get("kind") == "case-study" else "analysis"
+    if evidence_class == 2:
+        return "unknown"
+    return "notes"
 
 
 def load_catalog() -> list[dict]:
@@ -729,7 +721,7 @@ def load_catalog() -> list[dict]:
 
 
 def load_c0_reviews() -> dict[str, dict]:
-    """Manual Class 0 reviews: scope, version and primary evidence per entry."""
+    """Manual Level 0 reviews: scope, version and primary evidence per entry."""
     if not C0_REVIEWS_PATH.is_file():
         return {}
     document = json.loads(C0_REVIEWS_PATH.read_text(encoding="utf-8"))
@@ -750,7 +742,7 @@ def main() -> None:
     if args.merge and not args.ids:
         raise SystemExit("--merge requires --ids")
     if args.ids and not args.merge and args.output == OUTPUT_PATH:
-        raise SystemExit("Refusing to overwrite the full evidence classes with a partial --ids run; pass --merge.")
+        raise SystemExit("Refusing to overwrite the full evidence levels with a partial --ids run; pass --merge.")
 
     token = args.token or os_environ_token()
     client = HttpClient(token, "awesome-rea-evidence-classifier")
@@ -792,18 +784,9 @@ def main() -> None:
             sys.stderr.write(f"fetched {len(fetches)}/{len(pending)} {target}\r")
 
     entries = []
-    counts = {0: 0, 1: 0, 2: 0, 3: 0}
+    counts = {0: 0, 1: 0, 2: 0}
     unknown_count = 0
     c0_review_count = 0
-
-    def scope_for(record: dict, evidence_class: int) -> str:
-        if evidence_class == 0:
-            return "full"
-        if evidence_class == 1:
-            return "partial" if record.get("kind") == "case-study" else "analysis"
-        if evidence_class == 2:
-            return "unknown"
-        return "notes"
 
     for record in records:
         slug = github_repo_slug(record["url"])
@@ -813,13 +796,12 @@ def main() -> None:
             if (urllib.parse.urlsplit(record["url"]).hostname or "").lower() == "gitlab.com" else None)
         signals = github_signals(meta, record) if slug or gitlab_path else page_signals(record["url"], meta, record)
         basis = "github-rest" if slug else ("gitlab-rest" if gitlab_path else "page-fetch")
-        candidate = is_c0_candidate(record, signals)
         unavailable = bool(signals.get("unavailable"))
-        rubric_class, reason = classify(record, signals)
+        candidate = not unavailable and is_c0_candidate(record, signals)
+        evidence_class, reason = (None, "source unavailable or unreadable; not classified") if unavailable else classify(record, signals)
         entry = {
             "id": record["id"],
             "url": record["url"],
-            "evidence_class": None if unavailable else rubric_class,
             "basis": basis,
             "signals": {key: value for key, value in signals.items() if key in (
                 "code", "code_basis", "docs", "docs_bytes", "docs_full", "download", "download_links",
@@ -827,34 +809,28 @@ def main() -> None:
             "reason": reason,
             "checked_at": meta.get("fetched_at", now_utc()),
             "evidence_status": "unknown" if unavailable else "observed",
-            "scope": "unknown" if unavailable else scope_for(record, rubric_class),
             "runtime_status": "not-run",
             "c0_candidate": candidate,
         }
-        if unavailable:
-            entry["reason"] = "source unavailable or unreadable; not classified"
+        review = c0_reviews.get(record["id"])
+        if not unavailable and review and review.get("scope") == "full" and has_complete_evidence(record, signals):
+            evidence_class = 0
+            entry["basis"] = "manual-review"
+            entry["reason"] = review.get("note") or "manually confirmed full reconstruction"
+            entry["review"] = {
+                "version": review.get("version"),
+                "primary_evidence": review.get("primary_evidence"),
+                "reviewed_at": review.get("reviewed_at"),
+                "note": review.get("note"),
+            }
+            c0_review_count += 1
+        entry["evidence_class"] = evidence_class
+        entry["scope"] = "unknown" if unavailable else scope_for(record, evidence_class)
+        entry["unknown_reason"] = None
+        if evidence_class is None:
+            entry["unknown_reason"] = "unreadable" if unavailable else "notes"
             unknown_count += 1
         else:
-            evidence_class = rubric_class
-            if evidence_class == 0:
-                # The automatic rubric never assigns Class 0; only the manual review below may.
-                evidence_class = 1
-                entry["reason"] = ("full reconstruction candidate: Class 0 requires manual review"
-                                   if candidate else "analysis entry with complete evidence")
-            review = c0_reviews.get(record["id"])
-            if review and review.get("scope") == "full" and has_complete_evidence(record, signals):
-                evidence_class = 0
-                entry["basis"] = "manual-review"
-                entry["reason"] = review.get("note") or "manually confirmed full reconstruction"
-                entry["review"] = {
-                    "version": review.get("version"),
-                    "primary_evidence": review.get("primary_evidence"),
-                    "reviewed_at": review.get("reviewed_at"),
-                    "note": review.get("note"),
-                }
-                c0_review_count += 1
-            entry["evidence_class"] = evidence_class
-            entry["scope"] = scope_for(record, evidence_class)
             counts[evidence_class] += 1
         entries.append(entry)
 
@@ -867,14 +843,15 @@ def main() -> None:
         entries = [merged[identifier] for identifier in order if identifier in merged]
         missing = [identifier for identifier in order if identifier not in merged]
         if missing:
-            raise SystemExit("Merged evidence classes are missing catalog IDs: " + ", ".join(missing[:5]))
-        counts = {0: 0, 1: 0, 2: 0, 3: 0}
+            raise SystemExit("Merged evidence levels are missing catalog IDs: " + ", ".join(missing[:5]))
+        counts = {0: 0, 1: 0, 2: 0}
         unknown_count = 0
         c0_review_count = 0
         for entry in entries:
             if entry["evidence_class"] is None:
                 unknown_count += 1
                 continue
+            entry.setdefault("unknown_reason", None)
             counts[entry["evidence_class"]] += 1
             if entry["evidence_class"] == 0:
                 c0_review_count += 1
@@ -890,15 +867,14 @@ def main() -> None:
             "c0_review_count": c0_review_count,
             "c0_review_file": "data/evidence-class-zero-reviews.json",
             "method": ("GitHub REST API observations (repo meta, releases, README) for GitHub URLs; page observations for other hosts. "
-                       "The automatic rubric caps at Class 1. Class 0 requires a manual review of scope, version and primary evidence in "
-                       "data/evidence-class-zero-reviews.json. Unavailable or unreadable sources are marked unknown, not as notes. "
-                       "Each entry keeps its own checked_at; Class 0 reviews may pin a later README commit than the signal observation."),
+                       "The automatic rubric caps at Level 1. Level 0 requires a manual review of scope, version and primary evidence in "
+                       "data/evidence-class-zero-reviews.json. Notes-only and unreadable sources are marked Unknown. "
+                       "Each entry keeps its own checked_at; Level 0 reviews may pin a later README commit than the signal observation."),
             "rubric": {
-                "0": "A manually confirmed full software reconstruction (kind: case-study) whose scope, version and primary evidence were reviewed. The automatic rubric never assigns Class 0.",
-                "1": "Automatic maximum: download and non-branding demo exist; scope may be partial, or the entry is a tool, integration, guide or binary-analysis entry.",
-                "2": "Demo or download missing; code and documentation exist, so buildability stays unknown.",
-                "3": "No code or no documentation: progress notes or notebook entries only.",
-                "unknown": "Source unavailable or unreadable at review time; not classified.",
+                "0": "Manually reviewed full computer-use task environment for an OSWorld-grade long-horizon benchmark.",
+                "1": "Reproduces the target enough for a reinforcement-learning environment, short of long-horizon benchmark scope.",
+                "2": "A reproduction that cannot serve as an environment.",
+                "unknown": "Notes-only or unreadable source.",
             },
         },
         "entries": entries,
@@ -910,7 +886,8 @@ def main() -> None:
         shown = args.output
     print(f"wrote {len(entries)} entries to {shown}")
     for class_value in sorted(counts):
-        print(f"  class {class_value}: {counts[class_value]}")
+        print(f"  Level {class_value}: {counts[class_value]}")
+    print(f"  Unknown: {unknown_count}")
 
 
 def os_environ_token() -> str | None:

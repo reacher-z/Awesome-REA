@@ -8,7 +8,7 @@ import re
 from urllib.parse import quote, urlencode, urlsplit
 
 from artifact_links import github_repository
-from build_home import COPY as HOME_COPY, EVIDENCE_DETAIL, PINNED
+from build_home import COPY as HOME_COPY, EVIDENCE_DETAIL, PINNED, is_unknown_evidence
 from build_discovery_pages import PRIMARY_SOURCE_LABEL, SECTIONS, case_page_path, case_pages, jsonld_script, publication_keys
 from build_paper_pages import AUTHORS_OMITTED, STATUS_LABELS, authors_omitted, bibtex_text, formatted_date, scholarly_article
 from resource_listing import listing_pages, record_href, section_href
@@ -36,9 +36,9 @@ EVIDENCE_REASONS = {
     'analysis entry with complete evidence': (
         'Code, documentation, download and demo observed for an analysis entry.', '分析条目，有代码、文档、下载方式和演示。'),
     'full reconstruction candidate: Class 0 requires manual scope review': (
-        'Code, documentation, download and demo observed; a full-reconstruction candidate for manual Class 0 review.', '有代码、文档、下载方式和演示；完整复现候选，待人工复核 C0。'),
+        'Code, documentation, download and demo observed; a full-reconstruction candidate for manual Level 0 review.', '有代码、文档、下载方式和演示；完整复现候选，待人工复核 Level 0。'),
     'full reconstruction candidate: Class 0 requires manual review': (
-        'Code, documentation, download and demo observed; a full-reconstruction candidate for manual Class 0 review.', '有代码、文档、下载方式和演示；完整复现候选，待人工复核 C0。'),
+        'Code, documentation, download and demo observed; a full-reconstruction candidate for manual Level 0 review.', '有代码、文档、下载方式和演示；完整复现候选，待人工复核 Level 0。'),
     'download and demo exist, but docs do not cover the full feature set': (
         'Download and demo observed; the documentation covers part of the feature set.', '有下载方式和演示；文档覆盖部分功能。'),
     'download and demo exist, but the described scope is a partial feature or patch': (
@@ -56,6 +56,10 @@ EVIDENCE_REASONS = {
     'no code behind the entry URL': (
         'No code found behind the entry URL.', '条目链接后未发现代码。'),
 }
+for reason in tuple(EVIDENCE_REASONS):
+    if 'Class 0' in reason:
+        EVIDENCE_REASONS[reason.replace('Class 0', 'Level 0')] = EVIDENCE_REASONS[reason]
+
 EVIDENCE_SCOPES = {'full': ('Full reconstruction', '完整复现'), 'partial': ('Partial', '部分范围'),
                    'analysis': ('Analysis, tool or guide', '分析、工具或指南'), 'notes': ('Notes', '笔记')}
 # Issue forms whose `resource` input (a catalog ID or resource URL) accepts a URL prefill.
@@ -140,14 +144,14 @@ def _summary(items: list[tuple[str, str]]) -> str:
 
 
 def evidence_class_badge(record: dict, language: str) -> str:
-    """The C0–C3 badge and its meaning, as on the catalogue cards; '?' when the source was unreadable."""
+    """The Level 0/1/2 + Unknown badge and its meaning, as on the catalogue cards; '?' for Unknown."""
     zh = language == 'zh'
-    if record.get('evidence_status') == 'unknown':
+    if is_unknown_evidence(record):
         return f'<span class="evidence-class evidence-class-unknown">?</span> {escape(HOME_COPY[language]["unknown_title"])}'
     value = record.get('evidence_class')
     if value is None:
         return ''
-    return f'<span class="evidence-class evidence-class-{int(value)}">C{int(value)}</span> {escape(EVIDENCE_DETAIL[int(value)][int(zh)])}'
+    return f'<span class="evidence-class evidence-class-{int(value)}">L{int(value)}</span> {escape(EVIDENCE_DETAIL[int(value)][int(zh)])}'
 
 
 def _evidence_preview(record: dict, language: str) -> str:
@@ -164,7 +168,7 @@ def _evidence_preview(record: dict, language: str) -> str:
 
 
 def _evidence_section(record: dict, language: str, note: dict | None, repository_url: str) -> str:
-    """What the evidence class rests on: observations, scope, any manual Class 0 review and the documented demo preview."""
+    """What the evidence level rests on: observations, scope, any manual Level 0 review and the documented demo preview."""
     zh = language == 'zh'
     label = lambda en, cn: cn if zh else en
     if not evidence_class_badge(record, language):
@@ -192,7 +196,7 @@ def _evidence_section(record: dict, language: str, note: dict | None, repository
     return (f'<section class="entry-section entry-evidence" aria-labelledby="entry-evidence"><h2 id="entry-evidence">{label("Evidence", "证据")}</h2>'
             f'{_evidence_preview(record, language)}{rows}'
             f'<p class="entry-evidence-guide"><a href="{_public_url(guide)}" target="_blank" rel="noopener">'
-            f'{label("How evidence classes are assigned", "证据档位的判定方法")} <span aria-hidden="true">↗</span></a></p></section>')
+            f'{label("How evidence levels are assigned", "证据档位的判定方法")} <span aria-hidden="true">↗</span></a></p></section>')
 
 
 def _survey_discussion(sections: list[dict], language: str) -> str:
@@ -423,7 +427,7 @@ def _resource_content(record: dict, language: str, discussion: str = '', feedbac
              (label('Relationship', '关联'), escape(RELATIONSHIPS[record['relationship']][int(zh)])),
              (label('Sources reviewed', '来源复核于'), reviewed)]
     if evidence_class_badge(record, language):
-        facts.append((label('Evidence class', '证据档位'), f'<a class="entry-class-link" href="#entry-evidence">{evidence_class_badge(record, language)}</a>'))
+        facts.append((label('Evidence level', '证据档位'), f'<a class="entry-class-link" href="#entry-evidence">{evidence_class_badge(record, language)}</a>'))
     # Plain text: the page's one <time> element is the review date, which validate_site.py checks.
     if source_status(record, language):
         facts.append((label('Source status', '来源状态'), escape(source_status(record, language))))

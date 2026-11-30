@@ -40,7 +40,7 @@ class ApiEvidenceClassUnitTest(unittest.TestCase):
         self.assertEqual(errors(document, schema['$defs']['resourcesFile'], schema), [])
         self.assertEqual([row['evidence_class'] for row in document['resources']], [2, None])
         self.assertEqual([row['evidence_class'] for row in rows], ['2', ''])
-        for wrong in (4, True, '2'):
+        for wrong in (3, 4, True, '2'):
             document['resources'][0]['evidence_class'] = wrong
             self.assertTrue(errors(document, schema['$defs']['resourcesFile'], schema), wrong)
 
@@ -61,7 +61,7 @@ class ApiMatchesCatalogTest(unittest.TestCase):
             for name, value in (('resources.json', api[identifier]), ('record.json', record)):
                 self.assertEqual({field: value.get(field) for field in expected}, expected, f'{name}: {identifier}')
         self.assertTrue(any(row.get('evidence_class') is not None for row in api.values()))
-        # With downloaded previews the build gives Class 0/1 records a preview, and the API carries its URL.
+        # With downloaded previews the build gives Levels 0 and 1 records a preview, and the API carries its URL.
         if any((ROOT / '.cache/previews').glob('*')):
             self.assertTrue(any(row.get('preview_url') for row in api.values()))
 

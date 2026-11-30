@@ -60,7 +60,7 @@ LISTED_BADGE = "featured-by-awesome-rea-inline.svg"
 CATALOG_INDEX_FIELDS = ("id", "name", "name_zh", "url", "evidence_url", "description_en", "description_zh", "kind",
                         "category", "group", "relationship", "targets", "verified_at", "evidence_class",
                         "evidence_status", "scope", "runtime_status", "evidence_review", "preview", "preview_kind")
-EVIDENCE_CLASSES = (0, 1, 2, 3)
+EVIDENCE_CLASSES = (0, 1, 2)
 EVIDENCE_CLASSES_PATH = ROOT / "data" / "evidence-classes.json"
 SCAN_CLASSES_PATH = ROOT / "data" / "scan-evidence-classes.json"
 PREVIEWS_PATH = ROOT / "data" / "evidence-previews.json"
@@ -140,8 +140,8 @@ def scan_class_mapping(source_resources: list[dict]) -> tuple[dict[str, object],
         if not isinstance(identifier, str) or identifier in classes:
             raise ValueError("Scan evidence classes need unique string IDs")
         value = entry.get("evidence_class")
-        if value is not None and value not in EVIDENCE_CLASSES:
-            raise ValueError(f"Invalid scan evidence class for {identifier}: {value}")
+        if value is not None and value not in (1, 2):
+            raise ValueError(f"Invalid scan evidence level for {identifier}: {value}")
         classes[identifier] = value
     expected = {record.get("id") for record in source_resources if record.get("scan_status") == "readme-scanned"}
     missing = sorted(expected - set(classes))
@@ -155,7 +155,7 @@ def write_scan_classes(output: Path, document: dict) -> Path:
     payload = {
         "schema_version": 1,
         "meta": {key: document["meta"].get(key) for key in
-                 ("spec_version", "entry_count", "class_counts", "unknown_count", "class_zero_count", "method")},
+                 ("spec_version", "entry_count", "class_counts", "unknown_count", "method")},
         "classes": {entry["id"]: entry["evidence_class"] for entry in document["entries"]},
     }
     path = output / "scan-classes.json"
@@ -182,15 +182,15 @@ def build_site(output: Path) -> tuple[int, int, int]:
         for original in json.loads((ROOT / "data" / filename).read_text(encoding="utf-8")):
             record = dict(original)
             if record["id"] not in evidence_entries:
-                raise ValueError(f"Evidence class missing: {record['id']}. Rerun scripts/classify_evidence_classes.py.")
+                raise ValueError(f"Evidence level missing: {record['id']}. Rerun scripts/classify_evidence_classes.py.")
             evidence_entry = evidence_entries[record["id"]]
             evidence_class = evidence_entry.get("evidence_class")
             evidence_status = evidence_entry.get("evidence_status", "observed")
             if evidence_class is None:
-                if evidence_status != "unknown":
-                    raise ValueError(f"Evidence class is null but the status is not unknown: {record['id']}")
+                if evidence_status != "unknown" and evidence_entry.get("unknown_reason") != "notes":
+                    raise ValueError(f"Missing evidence level or Unknown reason for {record['id']}")
             elif evidence_class not in EVIDENCE_CLASSES:
-                raise ValueError(f"Invalid evidence class for {record['id']}: {evidence_class}")
+                raise ValueError(f"Invalid evidence level for {record['id']}: {evidence_class}")
             record["evidence_class"] = evidence_class
             record["evidence_status"] = evidence_status
             record["scope"] = evidence_entry.get("scope")
