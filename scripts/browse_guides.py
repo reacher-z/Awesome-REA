@@ -35,10 +35,6 @@ QUESTION_NAMES = {'web-analysis': ('website', '网站'), 'game-analysis': ('game
                   'managed-code': ('managed-code', '托管代码'), 'native-analysis': ('native-binary', '原生二进制'),
                   'dynamic-analysis': ('runtime and debugging', '运行时与调试'), 'firmware': ('firmware', '固件'),
                   'protocol-analysis': ('protocol', '协议'), 'reverse-engineering': ('general reverse-engineering', '通用逆向工程')}
-SCAN_CLASS_TEXT = {1: ('installation and usage documented', '记录了安装与用法'),
-                   2: ('installation or usage missing', '缺少安装或用法'),
-                   3: ('no usable README documentation', '无可用的 README 文档')}
-
 
 def n(value: int) -> str:
     return f'{value:,}'
@@ -135,22 +131,25 @@ def faqs(category: str, label: str, records: list[dict], scan_classes: dict, zh:
         examples = series([f'<a href="{escape(curated_entries(r, zh)[0][1], quote=True)}" aria-label="{escape(("精选条目：" if zh else "Curated entry: ") + (r.get("full_name") or r["name"]), quote=True)}">{escape(r.get("full_name") or r["name"])}</a>' for r in curated[:3]], zh)
         items.append(('其中哪些仓库有精选条目？', f'{n(total)} 个仓库中有 {n(len(curated))} 个链接到精选条目，条目附有审阅过的说明、使用条件和证据，例如{examples}。') if zh else
                      ('Which of these repositories have a curated entry?', f'{n(len(curated))} of {n(total)} {verb(len(curated), "link", "links")} a curated entry with a reviewed description, requirements and evidence, for example {examples}.'))
-    classes = Counter(scan_classes.get(r['id']) for r in records)
-    if any(classes[c] for c in SCAN_CLASS_TEXT):
-        c1, c2, c3 = (classes[c] for c in SCAN_CLASS_TEXT)
-        rest = total - c1 - c2 - c3
+    classes = Counter(scan_classes[r['id']] for r in records if r['id'] in scan_classes)
+    c1, c2, unknown = (classes[c] for c in (1, 2, None))
+    if c1 or c2 or unknown:
+        rest = total - c1 - c2 - unknown
         if zh:
-            text = f'{n(total)} 个仓库中有 {n(c1)} 个在 README 中同时写明了安装和用法（README 扫描档位 C1）'
-            text += ''.join(f'，{n(count)} 个{detail}（C{c}）' for c, count, detail in ((2, c2, '至少缺少其中一项'), (3, c3, '没有可用的 README 文档')) if count) + '。'
-            text += f'另有 {n(rest)} 个没有 README 扫描档位。' if rest else ''
+            text = f'{n(total)} 个仓库中有 {n(c1)} 个在 README 中同时写明了安装和用法（Level 1）'
+            text += f'，{n(c2)} 个至少缺少其中一项（Level 2）' if c2 else ''
+            text += f'，{n(unknown)} 个扫描证据未知' if unknown else ''
+            text += '。' + (f'另有 {n(rest)} 个没有 README 扫描档位。' if rest else '')
             items.append(('这些仓库中有多少在 README 中写明了安装和用法？', text))
         else:
-            tail = [f'{n(count)} {verb(count, "are", "is")} missing at least one of the two (C2)' if c == 2 else
-                    f'{n(count)} {verb(count, "have", "has")} no usable README documentation (C3)'
-                    for c, count in ((2, c2), (3, c3)) if count]
-            text = f'{n(c1)} of {n(total)} {verb(c1, "document", "documents")} both installation and usage in their README (scan class C1).'
+            tail = []
+            if c2:
+                tail.append(f'{n(c2)} {verb(c2, "are", "is")} missing at least one of the two (Level 2)')
+            if unknown:
+                tail.append(f'{n(unknown)} {verb(unknown, "have", "has")} Unknown scan evidence')
+            text = f'{n(c1)} of {n(total)} {verb(c1, "document", "documents")} both installation and usage in their README (Level 1).'
             text += f' {series(tail, zh)}.' if tail else ''
-            text += f' {n(rest)} {verb(rest, "have", "has")} no README scan class.' if rest else ''
+            text += f' {n(rest)} {verb(rest, "have", "has")} no README scan level.' if rest else ''
             items.append(('How many of these repositories document installation and usage in their README?', text))
     times = [pushed(r) for r in records]
     captured = datetime.fromisoformat(snapshot + 'T23:59:59+00:00') if re.fullmatch(r'\d{4}-\d{2}-\d{2}', snapshot or '') else None

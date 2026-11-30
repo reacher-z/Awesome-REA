@@ -50,20 +50,18 @@ CONNECTIONS = {
     'learning': (('Learning', '学习资源'), ('learning',)),
 }
 CONNECTION_OF = {relationship: key for key, (_, relationships) in CONNECTIONS.items() for relationship in relationships}
-# C0–C3 on the homepage cards; the legend on /explore/ carries the same wording.
+# Evidence levels on the homepage cards; the legend on /explore/ carries the same wording.
 EVIDENCE_DETAIL = {
-    0: ('full software reconstruction', '完整软件复现'),
-    1: ('partial scope or analysis entry', '部分范围或分析条目'),
-    2: ('code & docs, no demo or download', '有代码和文档，缺演示或下载'),
-    3: ('notes only', '仅笔记'),
+    0: ('full computer-use environment for long-horizon tasks', '面向长程任务的完整计算机操作环境'),
+    1: ('reinforcement-learning environment', '强化学习环境'),
+    2: ('reproduction without a usable environment', '无法用作环境的复现'),
 }
-# The All view's overview adds the buckets the card badges leave implicit: unreadable sources and classless papers.
+# The All view's overview adds the buckets the card badges leave implicit: Unknown sources and classless papers.
 OVERVIEW_EVIDENCE = {
-    '0': ('C0', 'full software reconstruction', '完整软件复现', 'card-class-0'),
-    '1': ('C1', 'partial scope or analysis entry', '部分范围或非复现条目', 'card-class-1'),
-    '2': ('C2', 'code & docs, no demo or download', '有代码和文档，缺演示或下载', 'card-class-2'),
-    '3': ('C3', 'notes only', '仅笔记或进度记录', 'card-class-3'),
-    'unknown': ('?', 'source unavailable or unreadable', '来源不可达或不可读', 'card-class-unknown'),
+    '0': ('L0', 'full computer-use environment for long-horizon tasks', '面向长程任务的完整计算机操作环境', 'card-class-0'),
+    '1': ('L1', 'reinforcement-learning environment', '强化学习环境', 'card-class-1'),
+    '2': ('L2', 'reproduction without a usable environment', '无法用作环境的复现', 'card-class-2'),
+    'unknown': ('?', 'notes only or source unreadable', '仅有笔记或来源不可读', 'card-class-unknown'),
     'unclassified': ('–', 'benchmark & dataset papers', '基准与数据集论文', 'card-class-none'),
 }
 OVERVIEW_ORDER = tuple(OVERVIEW_EVIDENCE)
@@ -80,12 +78,12 @@ COPY = {
         'showing': 'Showing <strong>{n}</strong> of <strong>{total}</strong>', 'show_all': 'Show all {n} resources',
         'drawer_note': 'Each card links to its entry: description, requirements and the primary source it was reviewed against.',
         'reviewed': 'Reviewed', 'targets': 'Targets', 'licence': 'Original content: MIT. Linked projects keep their own licenses.',
-        'class_label': 'Evidence class', 'class_unknown': 'Unknown · source unavailable',
-        'all_classes': 'All classes', 'class_unknown_short': 'Unknown', 'class_info_label': 'What the evidence classes mean',
+        'class_label': 'Evidence level', 'class_unknown': 'Unknown',
+        'all_classes': 'All levels', 'class_unknown_short': 'Unknown', 'class_info_label': 'What the evidence levels mean',
         'class_guide': 'How classes are assigned',
-        'unknown_title': 'Source unavailable or unreadable at review time',
-        'overview_label': 'Data classes by evidence class', 'overview_total': 'data points',
-        'overview_note': 'C0 needs a manual full-reconstruction review. C1–C3 follow the public repository evidence.',
+        'unknown_title': 'Unknown · notes only or source unreadable',
+        'overview_label': 'Data classes by evidence level', 'overview_total': 'data points',
+        'overview_note': 'Level 0 requires manual review. Levels 1 and 2 follow the public repository evidence.',
         'preview_image_alt': "Demo screenshot from the project's public documentation",
         'preview_video_alt': "Demo video thumbnail from the project's public documentation",
         'preview_full_label': 'Full-size demo screenshot: {name}',
@@ -101,12 +99,12 @@ COPY = {
         'showing': '显示 <strong>{n}</strong> / <strong>{total}</strong>', 'show_all': '查看全部 {n} 项资源',
         'drawer_note': '每张卡片都链接到完整条目：说明、使用条件，以及复核所依据的原始来源。',
         'reviewed': '已复核', 'targets': '目标', 'licence': '原创内容采用 MIT 许可。链接项目保留各自的许可。',
-        'class_label': '证据档位', 'class_unknown': '未知 · 来源不可读',
+        'class_label': '证据档位', 'class_unknown': '未知',
         'all_classes': '全部档位', 'class_unknown_short': '未知', 'class_info_label': '证据档位说明',
         'class_guide': '档位判定方法',
-        'unknown_title': '复核时来源不可达或不可读',
+        'unknown_title': '未知 · 仅有笔记或来源不可读',
         'overview_label': '数据类别与证据档位', 'overview_total': '数据点',
-        'overview_note': 'C0 需人工复核完整复现。C1–C3 依据公开仓库证据。',
+        'overview_note': 'Level 0 需人工复核。Level 1 和 Level 2 依据公开仓库证据。',
         'preview_image_alt': '项目公开文档中的演示截图',
         'preview_video_alt': '项目公开文档中演示视频的封面',
         'preview_full_label': '完整演示截图：{name}',
@@ -166,16 +164,20 @@ def _target_label(target: str, language: str) -> str:
     return TARGETS[target][language == 'zh']
 
 
+def is_unknown_evidence(record: dict) -> bool:
+    return record.get('evidence_status') == 'unknown' or ('evidence_class' in record and record['evidence_class'] is None)
+
+
 def evidence_chip(record: dict, language: str) -> str:
-    """The C0–C3 badge carried by the catalogue cards; site.js renders the same one from the search index."""
+    """The Level 0/1/2 + Unknown badge carried by the catalogue cards; site.js renders the same one from the search index."""
     text = COPY[language]
-    if record.get('evidence_status') == 'unknown':
+    if is_unknown_evidence(record):
         return f'<span class="card-class card-class-unknown" title="{_e(text["unknown_title"])}">?</span>'
     value = record.get('evidence_class')
     if value is None:
         return ''
     detail = EVIDENCE_DETAIL[int(value)][language == 'zh']
-    return f'<span class="card-class card-class-{int(value)}" title="{_e(text["class_label"])} {int(value)} · {_e(detail)}">C{int(value)}</span>'
+    return f'<span class="card-class card-class-{int(value)}" title="{_e(text["class_label"])} {int(value)} · {_e(detail)}">L{int(value)}</span>'
 
 
 def evidence_guide_url(language: str, repository_url: str = 'https://github.com/reacher-z/Awesome-REA') -> str:
@@ -184,7 +186,7 @@ def evidence_guide_url(language: str, repository_url: str = 'https://github.com/
 
 def evidence_legend(language: str) -> str:
     text = COPY[language]
-    items = ''.join(f'<li><span class="card-class card-class-{value}">C{value}</span>{_e(details[language == "zh"])}</li>'
+    items = ''.join(f'<li><span class="card-class card-class-{value}">L{value}</span>{_e(details[language == "zh"])}</li>'
                     for value, details in EVIDENCE_DETAIL.items())
     items += f'<li><span class="card-class card-class-unknown">?</span>{_e(text["unknown_title"])}</li>'
     guide = f'<a class="evidence-guide" href="{_e(evidence_guide_url(language))}" rel="noopener">{text["class_guide"]}{icon("external")}</a>'
@@ -192,8 +194,8 @@ def evidence_legend(language: str) -> str:
 
 
 def evidence_bucket(record: dict) -> str:
-    """The overview's evidence bucket for a data point: C0–C3, unreadable, or a classless paper record."""
-    if record.get('evidence_status') == 'unknown':
+    """The overview's evidence bucket for a data point: Level 0/1/2 + Unknown, Unknown, or a classless paper record."""
+    if is_unknown_evidence(record):
         return 'unknown'
     value = record.get('evidence_class')
     return 'unclassified' if value is None else str(int(value))
@@ -225,7 +227,7 @@ def _overview_breakdown(key: str, label: str, counts: Counter, language: str) ->
 
 
 def _overview(resources: list[dict], papers: list[dict], language: str) -> str:
-    """The All view's opening overview: class counts above a donut split by evidence class.
+    """The All view's opening overview: class counts above a donut split by evidence level.
 
     Sector angles keep a minimum width and scale by the square root of the class count, so a
     small class stays selectable beside the largest. site.js shows this in place of the opening
@@ -296,7 +298,7 @@ def _overview(resources: list[dict], papers: list[dict], language: str) -> str:
 
 
 def preview_figure(record: dict, language: str, *, thumb: bool = False) -> str:
-    """A documented demo preview for Class 0/1 entries; a demo without a screenshot gets a placeholder."""
+    """A documented demo preview for Levels 0 and 1 entries; a demo without a screenshot gets a placeholder."""
     text = COPY[language]
     if record.get('preview'):
         kind = record.get('preview_kind')
@@ -403,14 +405,14 @@ def _drawer(resources, papers, order, language, prefix) -> str:
     options = ''.join(f'<option value="{kind}">{KIND_PLURAL[kind][zh]} ({_count(kinds[kind])})</option>' for kind in present)
     classes = Counter()
     for record in resources:
-        if record.get('evidence_status') == 'unknown':
+        if is_unknown_evidence(record):
             classes['unknown'] += 1
         elif record.get('evidence_class') is not None:
             classes[str(int(record['evidence_class']))] += 1
-    class_names = {str(value): f'C{value}' for value in range(4)} | {'unknown': text['class_unknown_short']}
+    class_names = {str(value): f'Level {value}' for value in EVIDENCE_DETAIL} | {'unknown': text['class_unknown_short']}
     class_options = ''.join(f'<option value="{key}">{class_names[key]} ({_count(classes[key])})</option>'
-                            for key in ('0', '1', '2', '3', 'unknown') if classes[key])
-    class_rows = ''.join(f'<li><span class="card-class card-class-{value}">C{value}</span>{_e(EVIDENCE_DETAIL[value][zh])}</li>'
+                            for key in ('0', '1', '2', 'unknown') if classes[key])
+    class_rows = ''.join(f'<li><span class="card-class card-class-{value}">L{value}</span>{_e(EVIDENCE_DETAIL[value][zh])}</li>'
                          for value in sorted(EVIDENCE_DETAIL))
     class_info = (f'<span class="info-wrap"><button type="button" class="info-btn" aria-expanded="false" aria-controls="class-info" '
                   f'aria-label="{text["class_info_label"]}">i</button><span class="info-pop" id="class-info" role="tooltip">'
@@ -590,7 +592,7 @@ def search_index(resources: list[dict], papers: list[dict], language: str, order
                      1 if alias and alias == base else alias,
                      connections.index(CONNECTION_OF[record['relationship']]),
                      -1 if record.get('evidence_class') is None else int(record['evidence_class']),
-                     'unknown' if record.get('evidence_status') == 'unknown' else '',
+                     'unknown' if is_unknown_evidence(record) else '',
                      sections.index(collection_section(record)),
                      str(record['verified_at'])[:10], record.get('added_at') or ''])
     paper_rows = []

@@ -1,31 +1,21 @@
-# Evidence classes (C0–C3 + Unknown, v4)
+# Evidence levels (Level 0, Level 1, Level 2 and Unknown)
 
 [简体中文](evidence-classes.zh-CN.md) · [Documentation](README.md)
 
-Status: v4 Beta, generated automatically and reviewed by hand. Spec version: `evidence-class-v4`. Curated classifier: [`scripts/classify_evidence_classes.py`](../scripts/classify_evidence_classes.py). Data: [`data/evidence-classes.json`](../data/evidence-classes.json). Class 0 reviews: [`data/evidence-class-zero-reviews.json`](../data/evidence-class-zero-reviews.json).
+The [curated classifier](../scripts/classify_evidence_classes.py) assigns levels from public evidence and writes them to [the curated evidence data](../data/evidence-classes.json) using `evidence-level-v1`.
 
-This guide defines the **evidence class** and **reconstruction scope** shown for every curated catalog entry and for the automatically scanned repository index. It is a public-evidence rubric. **Class 0 is reserved for a manually confirmed full software reconstruction**; the automatic rubric never goes above Class 1.
+## 1. Curated levels
 
-Class, scope and runtime status are separate fields:
-
-- `evidence_class`: 0–3; null when the source is unreadable
-- `scope`: `full` / `partial` / `analysis` / `unknown` / `notes`
-- `runtime_status`: always `not-run`
-- `evidence_status`: `observed` / `unknown`
-
-The homepage shows `C0`–`C3` / `?` badges on curated cards, a legend under the filters and an “Evidence class” filter. Class 0/1 entries with a documented demo show a preview image; a demo without an extractable screenshot shows “Demo available · no screenshot”.
-
-The repository view shows a separate **scan evidence class** on automatically scanned cards. Scan classes use C1–C3 only, because `data/source-index.json` records README size and section signals but not release assets, demo media or runtime behaviour. Class 0 is never assigned from scan metadata.
-
-## 1. Curated classes
-
-| Class | Definition | Badge |
+| Level | Definition | Badge |
 | --- | --- | --- |
-| Class 0 | **A manually confirmed full software reconstruction** (`kind: case-study`): scope, target version and primary evidence were reviewed entry by entry and recorded in `data/evidence-class-zero-reviews.json`. | C0 |
-| Class 1 | **Automatic maximum**: a download method and non-branding demo exist, but the scope is partial or the entry is not a software reconstruction (a tool, integration, guide or binary-analysis entry). | C1 |
-| Class 2 | Demo or download is missing, but code and documentation exist; buildability remains unknown. | C2 |
-| Class 3 | No code or no documentation: notes, progress records or partial fragments only. | C3 |
-| Unknown | The source was unavailable or unreadable at review time. | ? |
+| Level 0 | A manually reviewed, full computer-use environment for OSWorld-grade long-horizon tasks. | L0 |
+| Level 1 | Reproduces the target enough to serve as a reinforcement-learning environment, short of long-horizon benchmark scope. | L1 |
+| Level 2 | A reproduction without a usable environment. | L2 |
+| Unknown | Notes only, missing code or usable documentation, or an unreadable source. | ? |
+
+`evidence_class` stores `0`, `1`, `2` or `null`. Notes-only and unreadable sources both display as Unknown. The data preserves `unknown_reason` as `notes` or `unreadable`, respectively. The classifier writes a null `unknown_reason` for numeric levels. Notes-only records keep the status `observed`, and unreadable sources use `unknown`. The data also records `scope` and `runtime_status`.
+
+The homepage supports filtering by evidence level. Level 0 and Level 1 entries can show a documented demo preview. When only a demo link is available, the card reads “Demo available · no screenshot”.
 
 ## 2. Curated signals
 
@@ -44,23 +34,21 @@ Not a demo: logos, badges, chat invitations, progress charts or CI/release badge
 
 Decision order:
 
-1. No code or no docs → **Class 3**
-2. Code and docs, but missing demo or download → **Class 2**
-3. Download and demo both exist → automatic maximum **Class 1**
-4. **Class 0 is manual only**: the review file records `scope: full`, and the entry has code, docs, download, demo, `kind: case-study` and no `binary` target.
+1. The source is unavailable or unreadable → Unknown (`unreadable`).
+2. Code or usable documentation is missing → Unknown (`notes`).
+3. Code and documentation are present, with a demo or download method missing → Level 2.
+4. Code, documentation, demo and download method are present → Level 1, the automatic maximum.
+5. Level 0 requires manual review of scope, target version and primary evidence and a `scope: full` entry in the [manual review file](../data/evidence-class-zero-reviews.json). The record must be a case study with code, documentation covering installation and usage, a download method and a demo. Case studies tagged Binary are ineligible.
 
-## 3. Scan classes
+## 3. Scan levels
 
-The scan mapping is written to [`data/scan-evidence-classes.json`](../data/scan-evidence-classes.json) by [`scripts/classify_scan_evidence.py`](../scripts/classify_scan_evidence.py). It reads the committed scan snapshot and public supplement batches without fetching anything.
+The [scan classifier](../scripts/classify_scan_evidence.py) writes [the scan evidence data](../data/scan-evidence-classes.json) from the committed snapshot and public supplement batches. Scans use three buckets:
 
-| Scan class | Definition |
+| Scan level | README signal |
 | --- | --- |
-| Class 1 | README documents both installation and usage. Release assets, demo media and buildability remain unobserved. |
-| Class 2 | README documentation exists, but installation or usage guidance was not found. |
-| Class 3 | No usable README documentation was found. |
-| Class 0 | Never assigned from scan metadata. |
-
-A scan class describes README documentation.
+| Level 1 | Installation and usage are both documented. |
+| Level 2 | Usable documentation is present, with installation or usage guidance missing. |
+| Unknown | Usable documentation is absent or the source is unreadable. The data preserves `unknown_reason`. |
 
 ## 4. Method and limits
 
@@ -77,7 +65,7 @@ A scan class describes README documentation.
   PY
   ```
 
-- Class 0 is the intersection of `evidence_class == 0` and `scope: full` reviews. There are no per-entry class overrides outside the review file.
+- Level 0 is the intersection of `evidence_class == 0` and `scope: full` reviews.
 - The GitHub token is sent only to `api.github.com`; cross-origin redirects strip the authorization header. Ordinary page fetches carry no token.
 - Demo filtering removes logos, badges, QR codes, chat groups and sponsorship links.
 - Preview images are selected by [`scripts/build_evidence_previews.py`](../scripts/build_evidence_previews.py) into [`data/evidence-previews.json`](../data/evidence-previews.json). [`scripts/fetch_previews.py`](../scripts/fetch_previews.py) fills `.cache/previews/` before the build, in this order: an image already cached, the copy awesomerea.org serves (named in `previews/sources.json`, checked against `build-manifest.json`), then the upstream host with three attempts, so an image the site serves stays on it when its host is slow; and `build_site.py` copies them into `previews/`; the page never hotlinks a third-party image. When Pillow is installed, as in the publication builds ([publish-requirements.txt](../scripts/publish-requirements.txt)), [`scripts/preview_thumbs.py`](../scripts/preview_thumbs.py) also writes a WebP thumbnail at most 480 px wide into `previews/thumbs/`. `/resources/` rows show it and link the full screenshot (a video still is shown without a link). An image that cannot be converted, or whose thumbnail would not be smaller, keeps its original, and the build prints the reason. The homepage and entry pages show the originals.
@@ -97,4 +85,4 @@ python3 scripts/build_site.py
 python3 scripts/verify_evidence_entry.py <entry-url>
 ```
 
-`build_site.py` merges `evidence_class`, `evidence_status`, `scope`, `runtime_status`, `evidence_review` and preview fields into `catalog.json` / `catalog-index.json`, writes the compact `scan-classes.json` for the repository view, and fails when a curated entry is missing its class. `/api/v1/resources.json`, its CSV twin and each entry's `record.json` carry `evidence_class`, `evidence_status`, `scope`, `preview_kind` and an absolute `preview_url`; API version 1.1.0 added them, as the last five CSV columns. The `/downloads/` bundle carries the same fields.
+`build_site.py` merges `evidence_class`, `evidence_status`, `scope`, `runtime_status`, `evidence_review` and preview fields into `catalog.json` / `catalog-index.json`, writes the compact `scan-classes.json` for the repository view, and requires an evidence record for every curated entry. `/api/v1/resources.json`, its CSV twin and each entry's `record.json` carry `evidence_class`, `evidence_status`, `scope`, `preview_kind` and an absolute `preview_url`; API version 1.1.0 added them, as the last five CSV columns. The `/downloads/` bundle carries the same fields.

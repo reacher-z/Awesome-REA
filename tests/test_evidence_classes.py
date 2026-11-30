@@ -1,4 +1,4 @@
-"""Evidence-class data coverage: observed sources carry 1-3, unavailable ones are unknown, and Class 0 needs a manual review."""
+"""Evidence-level coverage, Unknown reasons and the manual Level 0 review."""
 import json
 import sys
 import unittest
@@ -27,7 +27,7 @@ class EvidenceClassDataTests(unittest.TestCase):
     def test_schema_and_counts_agree(self):
         self.assertEqual(self.document['schema_version'], 1)
         meta = self.document['meta']
-        self.assertEqual(meta['spec_version'], 'evidence-class-v4')
+        self.assertEqual(meta['spec_version'], 'evidence-level-v1')
         entries = self.document['entries']
         counts = {}
         for entry in entries:
@@ -52,14 +52,20 @@ class EvidenceClassDataTests(unittest.TestCase):
             if entry['evidence_status'] == 'unknown':
                 self.assertIsNone(entry['evidence_class'], entry['id'])
                 self.assertEqual(entry['scope'], 'unknown', entry['id'])
+                self.assertEqual(entry['unknown_reason'], 'unreadable', entry['id'])
+            elif entry['evidence_class'] is None:
+                self.assertEqual(entry['evidence_status'], 'observed', entry['id'])
+                self.assertEqual(entry['scope'], 'notes', entry['id'])
+                self.assertEqual(entry['unknown_reason'], 'notes', entry['id'])
             else:
                 self.assertEqual(entry['evidence_status'], 'observed', entry['id'])
-                self.assertIn(entry['evidence_class'], (0, 1, 2, 3), entry['id'])
+                self.assertIn(entry['evidence_class'], (0, 1, 2), entry['id'])
+                self.assertIsNone(entry.get('unknown_reason'), entry['id'])
 
     def test_class_zero_requires_a_manual_review(self):
         class_zero = {entry['id'] for entry in self.document['entries'] if entry['evidence_class'] == 0}
         reviewed = {entry_id for entry_id, review in self.reviews.items() if review.get('scope') == 'full'}
-        self.assertEqual(class_zero, reviewed, 'every Class 0 entry needs a scope=full review, and every full review must be Class 0')
+        self.assertEqual(class_zero, reviewed, 'every Level 0 entry needs a scope=full review, and every full review must be Level 0')
         for entry_id, review in self.reviews.items():
             self.assertIn(entry_id, self.catalog, entry_id)
             self.assertIn(review.get('scope'), ('full', 'partial'), entry_id)
@@ -79,6 +85,13 @@ class EvidenceClassDataTests(unittest.TestCase):
             self.assertTrue(entry['signals'].get('demo'), entry['id'])
             self.assertEqual(entry['basis'], 'manual-review', entry['id'])
             self.assertIn('review', entry, entry['id'])
+
+    def test_missing_code_or_docs_is_unknown(self):
+        for signals, reason in (
+            ({'code': False, 'docs': True}, 'no code behind the entry URL'),
+            ({'code': True, 'docs': False}, 'no usable documentation at the code source'),
+        ):
+            self.assertEqual(classify_evidence_classes.classify({}, signals), (None, reason))
 
     def test_private_repository_is_unavailable(self):
         for repository in ({'private': True}, {'visibility': 'private'}):

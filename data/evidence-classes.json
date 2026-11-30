@@ -1,25 +1,23 @@
 {
  "schema_version": 1,
  "meta": {
-  "spec_version": "evidence-class-v4",
+  "spec_version": "evidence-level-v1",
   "generated_at": "2026-11-10T03:26:21+00:00",
   "entry_count": 5191,
   "class_counts": {
    "0": 15,
    "1": 1126,
-   "2": 3844,
-   "3": 186
+   "2": 3844
   },
-  "unknown_count": 20,
+  "unknown_count": 206,
   "c0_review_count": 15,
   "c0_review_file": "data/evidence-class-zero-reviews.json",
-  "method": "GitHub REST API observations (repo meta, releases, README) for GitHub URLs; page observations for other hosts. The automatic rubric caps at Class 1. Class 0 requires a manual review of scope, version and primary evidence in data/evidence-class-zero-reviews.json. Unavailable or unreadable sources are marked unknown, not as notes. Each entry keeps its own checked_at; Class 0 reviews may pin a later README commit than the signal observation.",
+  "method": "GitHub REST API observations (repo meta, releases, README) for GitHub URLs and page observations for other hosts. The evidence rubric uses Level 0/1/2. The automatic rubric caps at Level 1. Level 0 requires the manual review in data/evidence-class-zero-reviews.json. Each entry keeps its own checked_at. Level 0 reviews may pin a later README commit than the signal observation.",
   "rubric": {
-   "0": "A manually confirmed full software reconstruction (kind: case-study) whose scope, version and primary evidence were reviewed. The automatic rubric never assigns Class 0.",
-   "1": "Automatic maximum: download and non-branding demo exist; scope may be partial, or the entry is a tool, integration, guide or binary-analysis entry.",
-   "2": "Demo or download missing; code and documentation exist, so buildability stays unknown.",
-   "3": "No code or no documentation: progress notes or notebook entries only.",
-   "unknown": "Source unavailable or unreadable at review time; not classified."
+   "0": "runs as an OSWorld-grade long-horizon agent benchmark (computer-use trajectory)",
+   "1": "reproduces the target enough to serve as a reinforcement-learning environment, short of long-horizon benchmark scope",
+   "2": "a reproduction that is not usable as an environment",
+   "unknown": "notes-only or unreadable source"
   }
  },
  "entries": [
@@ -544,7 +542,7 @@
   {
    "id": "rea-browser-guide",
    "url": "https://rea.tools/guides/browser/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -561,12 +559,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:43:37+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rea-aegis-case",
@@ -600,7 +599,7 @@
   {
    "id": "rea-ctf-case",
    "url": "https://rea.tools/showcase/ctf/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -617,17 +616,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:43:37+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rea-dxball-case",
    "url": "https://rea.tools/showcase/dx-ball/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -644,17 +644,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:43:37+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rea-notion-case",
    "url": "https://rea.tools/showcase/notion/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -671,17 +672,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:43:37+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rea-th04-case",
    "url": "https://rea.tools/showcase/th04/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -698,17 +700,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:43:37+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rea-electron-guide",
    "url": "https://rea.tools/guides/javascript/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -725,12 +728,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:43:37+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rea-playbook",
@@ -2508,7 +2512,7 @@
   {
    "id": "rea-claude-code-isolated-ab-case",
    "url": "https://zenn.dev/keigoly/articles/8738d8d241b5a1",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -2528,12 +2532,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:43:47+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rea-ghidra-nativeaot-guide",
@@ -2724,7 +2729,7 @@
   {
    "id": "screen-studio-auto-zoom-case",
    "url": "https://x.com/i/article/2109834677343432704",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -2741,12 +2746,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:43:49+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "claude-code-background-lab-case",
@@ -2916,12 +2922,13 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "rea-notes-csv-oracle-mutation-case",
    "url": "https://x.com/i/article/2110962506604929025",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -2938,12 +2945,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:43:50+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "windows-loader-static-analysis-case",
@@ -3612,7 +3620,7 @@
   {
    "id": "rea-bigger-model-essay-case",
    "url": "https://rea.tools/blog/reverse-engineering-models/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -3629,12 +3637,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:43:59+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "aishihzong-awesome-reverse-engineer-anything",
@@ -5683,7 +5692,7 @@
   {
    "id": "binary-ninja-official-mcp",
    "url": "https://docs.binary.ninja/guide/mcp.html",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -5700,12 +5709,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:44:03+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "binary-ninja-community-mcp",
@@ -6806,7 +6816,7 @@
   {
    "id": "gdb",
    "url": "https://sourceware.org/gdb/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -6823,12 +6833,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:44:13+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rr",
@@ -6947,7 +6958,7 @@
   {
    "id": "ost2",
    "url": "https://ost2.fyi/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -6964,12 +6975,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:44:14+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "pwn-college-re",
@@ -7003,7 +7015,7 @@
   {
    "id": "re-for-beginners",
    "url": "https://beginners.re/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -7022,12 +7034,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:44:15+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "radare2-book",
@@ -7845,7 +7858,7 @@
   {
    "id": "llm4decompile-paper",
    "url": "https://aclanthology.org/2024.emnlp-main.203/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -7862,17 +7875,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:44:23+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "decompilebench-paper",
    "url": "https://aclanthology.org/2025.findings-acl.1194/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -7889,12 +7903,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:44:24+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "resym-paper",
@@ -7921,7 +7936,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "lasrecomp",
@@ -9144,7 +9160,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "botw-decomp-case",
@@ -9618,7 +9635,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "sms-english-gmse01-decomp-case",
@@ -9994,7 +10012,7 @@
   {
    "id": "cv64-recompiled-case",
    "url": "https://github.com/RevoSucks/CV64Recomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -10011,12 +10029,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:44:42+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rsdkv5-engine-decomp-case",
@@ -11341,7 +11360,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "thps1-decomp-native-port-case",
@@ -12797,7 +12817,7 @@
   {
    "id": "finding-jingle-town-n64-debugging",
    "url": "https://blog.chrislewis.au/finding-jingle-town-debugging-an-n64-game-without-symbols/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -12814,12 +12834,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:45:04+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "jpcert-apk-api-attack-infrastructure-report",
@@ -15758,7 +15779,7 @@
   {
    "id": "owasp-mastg",
    "url": "https://mas.owasp.org/MASTG/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -15775,12 +15796,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:45:32+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "wino-mail-case",
@@ -15836,7 +15858,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "batla-3d-server-emulator-case",
@@ -15868,7 +15891,7 @@
   {
    "id": "decompilation-wiki",
    "url": "https://decompilation.wiki/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -15887,12 +15910,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:45:33+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rsdkv4-sonic-1-2-decomp-case",
@@ -24987,7 +25011,7 @@
   {
    "id": "mcp-reversing-dataset",
    "url": "https://github.com/mrexodia/mcp-reversing-dataset",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -25004,12 +25028,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:46:55+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "jsc-decompile-mozjs-34",
@@ -27929,7 +27954,7 @@
   {
    "id": "binary-ninja",
    "url": "https://binary.ninja/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -27949,17 +27974,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:47:13+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "hopper-disassembler",
    "url": "https://www.hopperapp.com/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -27978,12 +28004,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:47:14+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "jeb-decompiler",
@@ -28046,7 +28073,7 @@
   {
    "id": "010-editor",
    "url": "https://www.sweetscape.com/010editor/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -28065,17 +28092,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:47:14+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "pestudio",
    "url": "https://www.winitor.com/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -28094,17 +28122,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:47:14+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "ollydbg",
    "url": "https://www.ollydbg.de/",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -28121,12 +28150,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:47:14+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "practical-malware-analysis",
@@ -31218,7 +31248,7 @@
   {
    "id": "glaurung-models",
    "url": "https://github.com/mjbommar/glaurung-models",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -31235,12 +31265,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:47:42+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "pyhaseiq-case",
@@ -31275,7 +31306,7 @@
   {
    "id": "crackmes-writeups",
    "url": "https://github.com/ghostware0x00/CrackMes",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -31292,12 +31323,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-07T03:47:42+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "human-readable-decompilation",
@@ -37794,7 +37826,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "downhill-revived-case",
@@ -39533,7 +39566,7 @@
   {
    "id": "webtv-ptl-format-case",
    "url": "https://github.com/wtv-411/webtv-docs",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -39550,12 +39583,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-08T21:05:37+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "sl-glassesled26x7-case",
@@ -40914,7 +40948,7 @@
   {
    "id": "chave-sandero-case",
    "url": "https://github.com/lucas458/chave-sandero",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -40933,17 +40967,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-08T21:06:06+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "pocket-polar-case",
    "url": "https://github.com/jongwony/pocket_polar",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -40960,12 +40995,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-08T21:06:08+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "f407-board-demo-case",
@@ -43171,7 +43207,7 @@
   {
    "id": "apc-su1400rm2u-display-case",
    "url": "https://github.com/BiggRanger/APC-SU1400RM2U-Reverse-Engineering",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -43188,12 +43224,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-08T21:06:42+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "lp-engine-case",
@@ -43561,7 +43598,7 @@
   {
    "id": "diep-lb-bot-case",
    "url": "https://github.com/Altanis/diep-lb-bot",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -43578,12 +43615,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-08T21:06:49+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "opal-c1-revive-case",
@@ -53845,7 +53883,7 @@
   {
    "id": "ro-bl-wr2000-case",
    "url": "https://github.com/prajwalch/ro",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -53862,12 +53900,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-08T22:44:55+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "python-onvistabank-notifications-case",
@@ -61319,7 +61358,7 @@
   {
    "id": "libreconga-5490-case",
    "url": "https://github.com/Xumeiquer/LibreConga",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -61336,17 +61375,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T00:27:59+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "chaoresortwebserver-case",
    "url": "https://github.com/sofianedjerbi/ChaoResortWebserver",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -61363,12 +61403,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T00:27:58+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "ft017th-signal-case",
@@ -61400,7 +61441,7 @@
   {
    "id": "cam-server-case",
    "url": "https://github.com/WiiLink24/cam-server",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -61417,12 +61458,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T00:28:00+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "bline-line-voip-case",
@@ -61620,7 +61662,7 @@
   {
    "id": "tamagoc-case",
    "url": "https://github.com/adrianparvino/TamagoC",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -61637,17 +61679,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T00:28:04+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "lilo-case",
    "url": "https://github.com/jzarca01/LILO",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -61664,12 +61707,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T00:28:04+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "helix-dna75-case",
@@ -62288,7 +62332,7 @@
   {
    "id": "github-websocket-pipelines-api-case",
    "url": "https://github.com/Hacksore/github-websocket-pipeline-api",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -62305,12 +62349,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T00:28:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "wireless-doorbell-clone-case",
@@ -67708,7 +67753,7 @@
   {
    "id": "dream-server-case",
    "url": "https://github.com/NDSLink/dream-server",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -67725,12 +67770,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T00:30:16+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "dmg-schematics-case",
@@ -69055,7 +69101,7 @@
   {
    "id": "smashupderby-case",
    "url": "https://github.com/doyaGu/SmashUpDerby",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -69072,12 +69118,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T01:38:09+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "ctr-reload-edition-case",
@@ -69440,7 +69487,7 @@
   {
    "id": "doconfig-decompilation-case",
    "url": "https://github.com/GabrielRavier/DoConfig-Decompilation",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -69457,12 +69504,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T01:38:21+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "chronoret-case",
@@ -69577,7 +69625,7 @@
   {
    "id": "wintex-under-a-killing-moon-case",
    "url": "https://github.com/ElakaSnarne/WinTex",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -69594,12 +69642,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:07:24+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "road-rash-64-recompiled-case",
@@ -69717,7 +69766,7 @@
   {
    "id": "glover-n64-decomp-case",
    "url": "https://github.com/djsaunde/glover-decomp-1",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -69734,12 +69783,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:07:24+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rustyworld-case",
@@ -70364,7 +70414,7 @@
   {
    "id": "defender-arcade-disassembly-case",
    "url": "https://github.com/AaronBottegal/Defender-Source-Code",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -70381,17 +70431,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:07:37+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "zone-of-the-enders-2001-case",
    "url": "https://github.com/GirianSeed/zoe1",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -70408,12 +70459,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:07:38+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "banjo-tooie-scurvy-dog-port-case",
@@ -70555,7 +70607,7 @@
   {
    "id": "prehistorik-demo-rewrite-case",
    "url": "https://github.com/cyxx/prehistorik_js",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -70572,12 +70624,13 @@
     "archived": true,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:07:39+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "star-wars-episode-i-racer-recomp-case",
@@ -70665,7 +70718,7 @@
   {
    "id": "chipfact-case",
    "url": "https://github.com/Ritchie333/chipfact",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -70682,12 +70735,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:07:41+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "harvest-massive-encounter-case",
@@ -71144,7 +71198,7 @@
   {
    "id": "n64dd-decomp-case",
    "url": "https://github.com/Decompollaborate/n64dd",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -71161,12 +71215,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:07:49+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "openmtv-mad-tv-case",
@@ -71592,7 +71647,7 @@
   {
    "id": "guilty-gear-x-plus-decomp-case",
    "url": "https://github.com/WistfulHopes/ggx",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -71609,12 +71664,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:07:54+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "soulbrandt-case",
@@ -71955,7 +72011,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "uo-client-case",
@@ -72557,7 +72614,7 @@
   {
    "id": "ms-pac-man-nes-namco-case",
    "url": "https://github.com/RussianManSMWC/Ms.-Pac-Man-NES-Namco-Disassembly",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -72574,17 +72631,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:08:08+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "mario-party-6-partial-decomp-case",
    "url": "https://github.com/cualquiercosa327/MarioParty6",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -72601,12 +72659,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:08:09+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "shiren-2-n64-decomp-case",
@@ -72638,7 +72697,7 @@
   {
    "id": "call-of-duty-3-multiplayer-recomp-case",
    "url": "https://github.com/zombiedestroyer29/Call-of-Duty-3-Recompilation",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -72655,12 +72714,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:08:09+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rugrats-search-for-reptar-case",
@@ -73193,7 +73253,7 @@
   {
    "id": "dark-rift-case",
    "url": "https://github.com/Unnunu/darkrift",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -73210,12 +73270,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:08:27+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "restoroom-case",
@@ -73276,7 +73337,7 @@
   {
    "id": "glover-decomp-case",
    "url": "https://github.com/Rainchus/Glover",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -73293,12 +73354,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:08:28+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "ratchet-clank-tools-of-destruction-decomp-case",
@@ -75990,7 +76052,7 @@
   {
    "id": "wedarobi-banjo-tooie-decomp-case",
    "url": "https://github.com/wedarobi/banjo2",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -76007,12 +76069,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:09:24+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rtwdecomp-rome-total-war-case",
@@ -76125,7 +76188,7 @@
   {
    "id": "redneck-rampage-reconstruction-case",
    "url": "https://github.com/NBlood/Redneck-Rampage-RE",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -76142,12 +76205,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:09:27+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "ladder-cpm-case",
@@ -77041,7 +77105,7 @@
   {
    "id": "uno-game-boy-color-disassembly-case",
    "url": "https://github.com/PikalaxALT/uno",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -77058,12 +77122,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:09:53+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "another-world-js-case",
@@ -77460,7 +77525,7 @@
   {
    "id": "tokimeki-memorial-ps1-decomp-case",
    "url": "https://github.com/CelestialAmber/tokimemo",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -77477,12 +77542,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:10:07+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "tekken-6-recomp-case",
@@ -77543,7 +77609,7 @@
   {
    "id": "brighteyes-case",
    "url": "https://github.com/Henne/BrightEyes",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -77560,12 +77626,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:10:08+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "demons-souls-pc-case",
@@ -77823,7 +77890,7 @@
   {
    "id": "monty-mole-disassembly-case",
    "url": "https://github.com/Ritchie333/monty",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -77840,12 +77907,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:10:13+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "biohazard-outbreak-decomp-case",
@@ -78018,7 +78086,7 @@
   {
    "id": "gta1-re-case",
    "url": "https://github.com/CriminalRETeam/gta1_re",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -78035,12 +78103,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:10:19+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "super-mario-bros-deluxe-disasm-case",
@@ -78290,7 +78359,7 @@
   {
    "id": "lego-racers-case",
    "url": "https://github.com/marijnvdwerf/lego-racers",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -78307,12 +78376,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:10:25+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "skifree-sdl-case",
@@ -78483,7 +78553,7 @@
   {
    "id": "money-idol-exchanger-disassembly-case",
    "url": "https://github.com/gabe-k/money-idol-exchanger-re",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -78500,12 +78570,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:10:27+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "lilium-salvation-case",
@@ -78985,7 +79056,7 @@
   {
    "id": "everyones-a-wally-disassembly-case",
    "url": "https://github.com/Ritchie333/wally",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -79002,12 +79073,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:10:43+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "nsmbwiicompiled-case",
@@ -79157,7 +79229,7 @@
   {
    "id": "duck-hunt-nes-disassembly-case",
    "url": "https://github.com/RussianManSMWC/Duck-ssembly-Hunt",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -79174,12 +79246,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:10:48+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "ezeus-case",
@@ -79545,7 +79618,7 @@
   {
    "id": "lego-rock-raiders-decompile-case",
    "url": "https://github.com/ProjectReversio/LegoRockRaiders",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -79562,12 +79635,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:10:56+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "neoxresearch-neox-format-case",
@@ -79626,7 +79700,7 @@
   {
    "id": "big-brain-academy-wii-degree-case",
    "url": "https://github.com/vabold/bba-wd",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -79643,12 +79717,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T02:10:57+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "kirby-tilt-n-tumble-disassembly-case",
@@ -79976,7 +80051,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "champions-of-norrath-decomp-case",
@@ -84705,7 +84781,7 @@
   {
    "id": "inferno-sound-rom-case",
    "url": "https://github.com/synamaxmusic/Inferno-Sound-Rom",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -84722,12 +84798,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:23:11+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "nfsmwpc-recompiled-case",
@@ -85228,7 +85305,7 @@
   {
    "id": "mmx1-disassembly-case",
    "url": "https://github.com/MarkAlarm/MMX1-Disassembly",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -85245,12 +85322,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:23:19+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "max-payne-3-represcribed-case",
@@ -86612,7 +86690,7 @@
   {
    "id": "camthesaxman-zelda-oot-disassembly-case",
    "url": "https://github.com/camthesaxman/zelda_oot",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -86629,12 +86707,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:23:40+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "ganbare-goemon-kirakira-douchuu-case",
@@ -88031,7 +88110,7 @@
   {
    "id": "mystic-marathon-sound-rom-case",
    "url": "https://github.com/synamaxmusic/mystic-marathon-sound-rom",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -88048,12 +88127,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:24:06+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "nuvie-case",
@@ -88143,7 +88223,7 @@
   {
    "id": "duke64-re-case",
    "url": "https://github.com/NBlood/Duke64-RE",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -88160,12 +88240,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:24:07+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "infernal-runner-js-case",
@@ -88257,7 +88338,7 @@
   {
    "id": "zelda-gb-disassembly-case",
    "url": "https://github.com/alexsteb/zelda_gb_disassembly",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -88274,12 +88355,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:24:09+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "san-francisco-rush-recompiled-case",
@@ -89564,7 +89646,7 @@
   {
    "id": "dolnetbp-case",
    "url": "https://github.com/Cuyler36/dolnetbp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -89581,12 +89663,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:32:11+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "lego-racers-decomp-case",
@@ -89930,7 +90013,7 @@
   {
    "id": "jungle-king-z80-disassembly-case",
    "url": "https://github.com/YellowTodd/jungle_king",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -89947,12 +90030,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:24:45+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "m-bootloader-case",
@@ -90291,7 +90375,7 @@
   {
    "id": "dolsocketlibrary-case",
    "url": "https://github.com/Cuyler36/dolsocketlibrary",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -90308,12 +90392,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:24:53+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "skate-3-port-android-case",
@@ -90797,7 +90882,7 @@
   {
    "id": "hong-kong-97-disassembly-case",
    "url": "https://github.com/ItsT3K/Hong-Kong-97-Disassembly",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -90814,12 +90899,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:25:03+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rhythm-tengoku-arcade-decomp-case",
@@ -91410,7 +91496,7 @@
   {
    "id": "eltale-monsters-decomp-case",
    "url": "https://github.com/Mallos31/EM",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -91427,12 +91513,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:25:16+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "super-monkey-ball-decomp-case",
@@ -91850,7 +91937,7 @@
   {
    "id": "openred-case",
    "url": "https://github.com/WistfulHopes/OpenRED",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -91867,12 +91954,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:32:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "reblue-xbox360-blue-dragon-case",
@@ -94101,7 +94189,7 @@
   {
    "id": "pokemonstadium-case",
    "url": "https://github.com/ethteck/pokemonstadium",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -94118,12 +94206,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:33:05+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "legendary-wings-nes-to-pc-case",
@@ -94484,7 +94573,7 @@
   {
    "id": "sotn-vita-library-port-case",
    "url": "https://github.com/Rinnegatamante/sotn-vita",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -94501,12 +94590,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:33:11+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "lsdj-9-4-2-decomp-case",
@@ -94727,7 +94817,7 @@
   {
    "id": "final-fantasy-legends-2-disassembly-case",
    "url": "https://github.com/relic374/final-fantasy-legends-2-disassembly",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -94744,12 +94834,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T03:33:14+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rusty-mcla-midnight-club-los-angeles-case",
@@ -98851,7 +98942,7 @@
   {
    "id": "chuckie-egg-bbc-recreation-case",
    "url": "https://github.com/pbrook/Chuckie-Egg",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -98868,12 +98959,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:12+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "tmnationsdecomp-case",
@@ -98905,7 +98997,7 @@
   {
    "id": "need-for-speed-high-stakes-decomp-case",
    "url": "https://github.com/OpenNFS/NFSHSX",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -98922,12 +99014,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:13+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "body-harvest-decomp-case",
@@ -99237,7 +99330,7 @@
   {
    "id": "final-fantasy-ii-nes-disasm-case",
    "url": "https://github.com/everything8215/ff2",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -99254,12 +99347,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:16+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "wowser-wow-browser-client-case",
@@ -99520,7 +99614,7 @@
   {
    "id": "cruising-on-broadway-disassembly-case",
    "url": "https://github.com/georgeprout/Cruising-on-Broadway",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -99537,12 +99631,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:19+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "openmili-case",
@@ -100185,7 +100280,7 @@
   {
    "id": "starquake-disassembly-case",
    "url": "https://github.com/Ritchie333/starquake",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -100202,12 +100297,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:28+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "cmangos-classic-case",
@@ -100349,7 +100445,7 @@
   {
    "id": "rockman-dash-n64-decomp-case",
    "url": "https://github.com/Rainchus/RockmanDash-Decomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -100366,12 +100462,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:29+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "fate-unlimited-codes-jp-decomp-case",
@@ -100680,7 +100777,7 @@
   {
    "id": "pocky-rocky-disassembly-case",
    "url": "https://github.com/gewballs/pocky",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -100697,12 +100794,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:33+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "bak-again-case",
@@ -100931,7 +101029,7 @@
   {
    "id": "tenchu-shinobi-gaisen-decomp-case",
    "url": "https://github.com/Fuuzetsu/tenchu-decomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -100948,12 +101046,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:36+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "sh3redux-case",
@@ -101974,7 +102073,7 @@
   {
    "id": "dynamitedan-case",
    "url": "https://github.com/Ritchie333/dynamitedan",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -101991,17 +102090,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:48+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "medarot-kabuto-disassembly-case",
    "url": "https://github.com/Sanqui/medarot",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -102018,17 +102118,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:48+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "super-columns-game-gear-disassembly-case",
    "url": "https://github.com/Strugglemeat/supercolumnsgg-disasm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -102045,12 +102146,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:49+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "pool-of-radiance-dos-reconstruction-case",
@@ -102304,7 +102406,7 @@
   {
    "id": "nw4f-eft-decomp-case",
    "url": "https://github.com/open-ead/NW4F-Eft",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -102321,12 +102423,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:53+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "e17p-ever17-remember11-case",
@@ -102601,7 +102704,7 @@
   {
    "id": "sonic-gems-sonic-cd-decomp-case",
    "url": "https://github.com/Clownacy/Sonic-CD-Decompilation",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -102618,12 +102721,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:55+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "pippin-screen-sharing-case",
@@ -102823,7 +102927,7 @@
   {
    "id": "blaster-sound-rom-reconstruction-case",
    "url": "https://github.com/synamaxmusic/Blaster-Sound-ROM",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -102840,12 +102944,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:31:57+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "jackal-uefi-port-case",
@@ -104247,7 +104352,7 @@
   {
    "id": "cosarara-pokefirered-case",
    "url": "https://github.com/cosarara/pokefirered",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -104264,12 +104369,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:32:12+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "white-album-2-apple-port-case",
@@ -104328,7 +104434,7 @@
   {
    "id": "soldier-of-fortune-zx-disassembly-case",
    "url": "https://github.com/kmatveev/zx-sof-reveng",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -104345,12 +104451,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:32:14+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "esa-psx-case",
@@ -104902,7 +105009,7 @@
   {
    "id": "nfs-carbon-recomp-case",
    "url": "https://github.com/Sampreeth004/nfs-carbon-recomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -104919,12 +105026,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:32:29+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "jade-cocoon-on-bevy-case",
@@ -105171,7 +105279,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "dual-souls-case",
@@ -105512,7 +105621,7 @@
   {
    "id": "mario-party-2-us-decomp-case",
    "url": "https://github.com/mariopartyrd/marioparty2",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -105529,12 +105638,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:32:37+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "burnout-crash-recomp-case",
@@ -106147,7 +106257,7 @@
   {
    "id": "tomb-raider-legend-cdc-engine-case",
    "url": "https://github.com/TheIndra55/cdcEngine",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -106164,12 +106274,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:32:46+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "dr-mario-64-recomp-plus-case",
@@ -106450,7 +106561,7 @@
   {
    "id": "shadowgate-64-case",
    "url": "https://github.com/Rainchus/ShadowGate64",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -106467,12 +106578,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:32:51+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "pik2wii-case",
@@ -106947,7 +107059,7 @@
   {
    "id": "pipe-dreams-3d-decomp-case",
    "url": "https://github.com/bismurphy/pipedreams_decomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -106964,17 +107076,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:32:59+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "bfh-master-protocol-case",
    "url": "https://github.com/M0THERB0ARD/BFH-Master-Protocol",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -106991,12 +107104,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:33:00+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "tsumu-light-recomp-case",
@@ -107415,7 +107529,7 @@
   {
    "id": "band3-recompiled-case",
    "url": "https://github.com/ihatecompvir/band3_recomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -107432,12 +107546,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:33:06+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "openmm2-case",
@@ -108137,7 +108252,7 @@
   {
    "id": "yoshis-woolly-world-decomp-case",
    "url": "https://github.com/Swiftshine/yww",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -108154,12 +108269,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:33:16+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "mwcc-decomp-case",
@@ -108274,7 +108390,7 @@
   {
    "id": "sims-2-castaway-wii-decomp-case",
    "url": "https://github.com/simdecomp/ts2c",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -108291,12 +108407,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:33:19+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "carhack-nissan-sentra-can-case",
@@ -108525,7 +108642,7 @@
   {
    "id": "final-fantasy-legend-ii-disassembly-case",
    "url": "https://github.com/Bananattack/fflsaga2",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -108542,12 +108659,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:33:22+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "maple2-server-packet-case",
@@ -109392,7 +109510,7 @@
   {
    "id": "metal-gear-solid-twin-snakes-decomp-case",
    "url": "https://github.com/GirianSeed/mgstts",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -109409,12 +109527,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:33:41+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "silent-engine-case",
@@ -109558,7 +109677,7 @@
   {
    "id": "arkanum-arcanum-formats-case",
    "url": "https://github.com/vleon1/Arkanum",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -109575,12 +109694,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T04:33:43+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "regamedll-cs-case",
@@ -110430,7 +110550,7 @@
   {
    "id": "idr-pascal",
    "url": "https://github.com/tmcdos/IDR",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -110447,12 +110567,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T01:36:22+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rhgold",
@@ -110714,7 +110835,7 @@
   {
    "id": "tetris-gb-disassembly",
    "url": "https://github.com/alexsteb/tetris_disassembly",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -110731,12 +110852,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T01:36:31+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "opennitemare3d",
@@ -111437,7 +111559,7 @@
   {
    "id": "agl-decomp",
    "url": "https://github.com/open-ead/agl",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -111454,12 +111576,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T01:36:58+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "nfs-carbon-mac-case",
@@ -111806,7 +111929,7 @@
   {
    "id": "rocket-robot-on-wheels-decomp",
    "url": "https://github.com/RocketRet/Rocket-Robot-On-Wheels",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -111823,12 +111946,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T01:37:26+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "sacengine",
@@ -112237,7 +112361,7 @@
   {
    "id": "balloonfight-disasm",
    "url": "https://github.com/LuigiBlood/balloonfight_dis",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -112254,12 +112378,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:40:43+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "cmr2-decomp",
@@ -114296,7 +114421,7 @@
   {
    "id": "kdreamlanddis-case",
    "url": "https://github.com/Cleverking2003/kdreamlanddis",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -114313,12 +114438,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:51:53+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "fpga-tamagotchi-p1-case",
@@ -114628,7 +114754,7 @@
   {
    "id": "thexder-nes-analysis-case",
    "url": "https://github.com/Xkeeper0/thexder",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -114645,12 +114771,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:52:00+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "linyaga-yaga-engine-case",
@@ -115238,7 +115365,7 @@
   {
    "id": "ascnet-punishing-gray-raven-case",
    "url": "https://github.com/rafi1212122/AscNet",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -115255,12 +115382,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:52:11+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "murmelbahn-case",
@@ -115602,7 +115730,7 @@
   {
    "id": "sctools-sega-channel-case",
    "url": "https://github.com/nfroggy/sctools",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -115619,12 +115747,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:52:15+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rebellion-2-case",
@@ -115689,7 +115818,7 @@
   {
    "id": "peachs-castle-tech-demo-decomp-case",
    "url": "https://github.com/CelestialAmber/nddemo",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -115706,12 +115835,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:52:16+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "eowrecomp-case",
@@ -116666,7 +116796,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "ta3d-total-annihilation-case",
@@ -117495,7 +117626,7 @@
   {
    "id": "glitterberri-oot-disassembly-case",
    "url": "https://github.com/GlitterBerri/oot",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -117512,12 +117643,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:52:52+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "openq4-quake-4-case",
@@ -118003,7 +118135,7 @@
   {
    "id": "pocket-puyo-puyo-tsuu-disasm-case",
    "url": "https://github.com/pizdex/pocketpuyotsuu",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -118020,12 +118152,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:53:04+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "twisted-metal-re-arc-case",
@@ -118758,7 +118891,7 @@
   {
    "id": "h3maped-decomp-case",
    "url": "https://github.com/crackedmind/h3maped-decomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -118775,12 +118908,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:53:20+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rosebed-minecraft-beta-case",
@@ -118987,7 +119121,7 @@
   {
    "id": "mortar-eng-lsw-case",
    "url": "https://github.com/leftmostcat/mortar-eng",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -119004,12 +119138,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:53:27+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "driftdroid-case",
@@ -119262,7 +119397,7 @@
   {
    "id": "super-mario-rpg-disassembly-case",
    "url": "https://github.com/Yoshifanatic1/Super-Mario-RPG-Disassembly",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -119279,12 +119414,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:53:32+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "spartanport-case",
@@ -120940,7 +121076,7 @@
   {
    "id": "supercopter-decompiled-case",
    "url": "https://github.com/ergonomy-joe/supercopter_decompiled",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -120959,12 +121095,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:54:05+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "openttd-case",
@@ -121218,7 +121355,7 @@
   {
    "id": "ms-pac-man-tengen-disassembly-case",
    "url": "https://github.com/RussianManSMWC/Ms.-Pac-Man-NES-Tengen-Disassembly",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -121235,17 +121372,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:54:09+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "major-havoc-disassembly-case",
    "url": "https://github.com/historicalsource/major-havoc-dasm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -121262,12 +121400,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:54:09+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "castlevania-iii-disassembly-case",
@@ -122651,7 +122790,7 @@
   {
    "id": "pokemon-stadium-2-partial-decomp-case",
    "url": "https://github.com/lincoln-lm/stad2",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -122668,12 +122807,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:54:43+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "bg3se-macos-baldurs-gate-3-case",
@@ -123766,7 +123906,7 @@
   {
    "id": "abcparkdecomp-case",
    "url": "https://github.com/unspDecomp/abcParkDecomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -123783,12 +123923,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:54:59+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "openrs2",
@@ -123847,7 +123988,7 @@
   {
    "id": "deathchase-disassembly-case",
    "url": "https://github.com/Ritchie333/deathchase",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -123864,12 +124005,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T05:55:00+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "destruction-derby-raw-recomp-case",
@@ -125810,7 +125952,7 @@
   {
    "id": "hey-you-pikachu-decomp-case",
    "url": "https://github.com/farisawan-2000/hey_you_pikachu",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -125827,12 +125969,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T08:14:39+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "kirbys-dream-collection-decomp-case",
@@ -126949,7 +127092,7 @@
   {
    "id": "castlekeep-stronghold-case",
    "url": "https://github.com/leidav/Castlekeep",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -126966,12 +127109,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T08:15:03+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "snipes-dos-port-case",
@@ -127005,7 +127149,7 @@
   {
    "id": "opendeathvalley-case",
    "url": "https://github.com/OpenDeathValley/OpenDeathValley",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -127022,12 +127166,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T08:15:05+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "west-bank-disassembly-case",
@@ -127434,7 +127579,7 @@
   {
    "id": "dragon-quest-monsters-german-case",
    "url": "https://github.com/Ebernacher90/DragonQuestMonstersGerman",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -127451,12 +127596,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T08:15:13+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "openfsd-case",
@@ -128970,7 +129116,7 @@
   {
    "id": "scummvm-deskadv-case",
    "url": "https://github.com/digitall/scummvm-deskadv",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -128987,12 +129133,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T08:15:44+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "going-mobile-java-reconstruction-case",
@@ -129217,7 +129364,7 @@
   {
    "id": "dothack-infection-decomp-case",
    "url": "https://github.com/dothacktranslate/dothack-decompilation",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -129234,12 +129381,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T08:15:48+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "persona-3-fes-recompiled-case",
@@ -129518,7 +129666,7 @@
   {
    "id": "ogre-yakuza-decomp-case",
    "url": "https://github.com/Hamzaxx370/Ogre-Decomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -129535,12 +129683,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T08:15:55+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "spider-man-2002-xbox-pc-case",
@@ -130185,7 +130334,7 @@
   {
    "id": "kirbys-adventure-nes-case",
    "url": "https://github.com/Nathan-R-Og/kirbyadventure",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -130202,12 +130351,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T08:16:13+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "zt1-engine-case",
@@ -130268,7 +130418,7 @@
   {
    "id": "openroads-case",
    "url": "https://github.com/anprogrammer/OpenRoads",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -130285,12 +130435,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T08:16:15+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "tribespad-case",
@@ -130570,7 +130721,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "cttt-decomp-case",
@@ -132630,7 +132782,7 @@
   {
    "id": "dk-nes-disasm",
    "url": "https://github.com/RussianManSMWC/Donkey-Kong-NES-Disassembly",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -132647,12 +132799,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T01:40:23+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "opengt4",
@@ -134200,7 +134353,7 @@
   {
    "id": "paper-mario-split",
    "url": "https://github.com/RetroReversing/PaperMarioDecompilation",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -134217,12 +134370,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T01:41:55+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "manic-miner-disasm",
@@ -136758,7 +136912,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "nyxstone",
@@ -138673,7 +138828,7 @@
   {
    "id": "starquake-bbc-micro-case",
    "url": "https://gitlab.com/reuben.scratton/starquake",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "gitlab-rest",
    "signals": {
     "code": true,
@@ -138690,12 +138845,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T11:20:36+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "relive-engine-case",
@@ -138923,7 +139079,7 @@
   {
    "id": "reach-cache-debug-recomp-case",
    "url": "https://github.com/twist84/reach_cache_debug_recomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -138940,12 +139096,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T11:18:36+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "ogrebattle64-case",
@@ -139230,7 +139387,7 @@
   {
    "id": "chiaki-remote-play-case",
    "url": "https://git.sr.ht/~thestr4ng3r/chiaki",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -139249,12 +139406,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T11:18:42+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "freelancer-decomp-case",
@@ -139342,7 +139500,7 @@
   {
    "id": "dlss5-nr-reverse-engineering-case",
    "url": "https://huggingface.co/inarikami/dlss5-nr-reverse-engineering",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -139359,12 +139517,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T11:18:43+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "bt2-recomp-case",
@@ -140679,7 +140838,7 @@
   {
    "id": "winbox-protocol-python",
    "url": "https://github.com/jabb3rd/winbox",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -140696,12 +140855,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:27:48+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "homm3-unpacker",
@@ -141149,7 +141309,7 @@
   {
    "id": "winttd",
    "url": "https://github.com/Colton1skees/WinTTD",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -141166,12 +141326,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:27:53+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "wow-tools-local",
@@ -141313,7 +141474,7 @@
   {
    "id": "gamespydocs",
    "url": "https://github.com/GameProgressive/GameSpyDocs",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -141330,12 +141491,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:27:55+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "apfs-fuse",
@@ -142434,7 +142596,7 @@
   {
    "id": "pacman-z80-rom-disassembler",
    "url": "https://github.com/Wilson-Flores/PacmanRecomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -142451,12 +142613,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:28:10+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "unifi-protocol-reverse-engineering",
@@ -142488,7 +142651,7 @@
   {
    "id": "silent-hill-overlay-decryptor",
    "url": "https://github.com/nikita600/SHDecompilation",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -142505,12 +142668,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:28:10+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "decompile-bench-eval",
@@ -142542,7 +142706,7 @@
   {
    "id": "java-decompiler-dataset",
    "url": "https://huggingface.co/datasets/BradMcDanel/java-decompiler",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -142559,12 +142723,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:28:10+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "iridium-sniffer",
@@ -142937,7 +143102,7 @@
   {
    "id": "serflings-settlers-save-format",
    "url": "https://github.com/nicymike/serflings",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -142954,12 +143119,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:28:16+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "unme11",
@@ -143600,7 +143766,7 @@
   {
    "id": "faf-scfa-replay-parser",
    "url": "https://github.com/FAForever/faf-scfa-replay-parser",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -143617,17 +143783,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:28:23+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "functionparser-xenonrecomp",
    "url": "https://github.com/VivaPinataRecomp/VivaPinataRecomp",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -143644,12 +143811,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:28:23+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "rocket-league-replay-parser",
@@ -143737,7 +143905,7 @@
   {
    "id": "hyperscan-emulator",
    "url": "https://github.com/LiraNuna/hyperscan-emulator",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -143754,12 +143922,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:28:24+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "minymizer",
@@ -143848,7 +144017,7 @@
   {
    "id": "gtpd-code-reference",
    "url": "https://github.com/Ed-1T/GTPD-Code-Reference",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -143865,12 +144034,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:28:26+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "applewin-symbolic-debugger",
@@ -144012,7 +144182,7 @@
   {
    "id": "metlrpt",
    "url": "https://github.com/opensatelliteproject/metlrpt",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -144029,12 +144199,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T13:28:28+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "freenukum-case",
@@ -144149,7 +144320,7 @@
   {
    "id": "locus-poi-db-case",
    "url": "https://gitlab.com/noschinl/locus-poi-db",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "gitlab-rest",
    "signals": {
     "code": true,
@@ -144166,12 +144337,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T15:40:35+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "carrier-command-re-case",
@@ -144203,7 +144375,7 @@
   {
    "id": "pso-gc-case",
    "url": "https://gitlab.com/mrb0nk500/pso-gc",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "gitlab-rest",
    "signals": {
     "code": true,
@@ -144220,12 +144392,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T15:40:35+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "openguimo-case",
@@ -144506,7 +144679,7 @@
   {
    "id": "frogger-snes-disassembly-case",
    "url": "https://github.com/Yoshifanatic1/Frogger-SNES-Disassembly",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -144523,12 +144696,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-09T15:08:40+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "doki-doki-super-mario-bros-2-case",
@@ -144614,7 +144788,7 @@
   {
    "id": "air-sea-battle-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/air_sea_battle.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144631,17 +144805,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "berzerk-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/berzerk.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144658,17 +144833,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "combat-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/dicombat.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144685,17 +144861,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "cosmic-ark-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/CosmicArk.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144712,17 +144889,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "donkey-kong-atari-vcs-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/dk.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144739,12 +144917,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "elite-harmless-case",
@@ -144776,7 +144955,7 @@
   {
    "id": "exile-enhanced-disassembly-case",
    "url": "https://level7.org.uk/miscellany/exile-enhanced-disassembly.txt",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144793,17 +144972,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:18+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "indy-500-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/indy_500_pass_01.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144820,17 +145000,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "jawbreaker-atari-vcs-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/jaw_breaker.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144847,17 +145028,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "kaboom-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/kaboom.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144874,17 +145056,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "outlaw-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/outlaw.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144901,17 +145084,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "pitfall-atari-vcs-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/pitfall.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144928,17 +145112,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "red-vs-blue-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/redblue.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144955,17 +145140,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "river-raid-atari-vcs-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/RiverRaid.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -144982,17 +145168,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "space-jockey-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/space_jockey.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -145009,17 +145196,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "starmaster-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/Starmaster.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -145036,17 +145224,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "surround-atari-vcs-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/surround.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -145063,17 +145252,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "a-team-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/a-team.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -145090,17 +145280,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:17+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "venture-atari-2600-disassembly-case",
    "url": "https://www.qotile.net/minidig/disassembly/venture.asm",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -145117,12 +145308,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:18+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "blackhack-case",
@@ -145257,7 +145449,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "acemulator-case",
@@ -145425,7 +145618,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "freesci-scientist-hunt-case",
@@ -145452,7 +145646,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "freesynd-case",
@@ -145479,7 +145674,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "last-ninja-remix-case",
@@ -145506,7 +145702,8 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "sarien-agi-interpreter-case",
@@ -145533,12 +145730,13 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "soniccdrespinned-case",
    "url": "https://git.sr.ht/~benoitren/soniccdrespinned",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -145555,12 +145753,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:18+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "crystal-scrolls-case",
@@ -145587,12 +145786,13 @@
    "evidence_status": "unknown",
    "scope": "unknown",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "unreadable"
   },
   {
    "id": "shadow-hearts-decompilation-case",
    "url": "https://git.sr.ht/~benoitren/shadowheartsdecompilation",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -145609,17 +145809,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:18+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "smbdis-super-mario-bros-disassembly-case",
    "url": "https://gist.github.com/1wErt3r/4048722",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -145636,17 +145837,18 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:20+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "skcollectioncport-case",
    "url": "https://git.sr.ht/~benoitren/skccport",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "page-fetch",
    "signals": {
     "code": false,
@@ -145663,12 +145865,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no code behind the entry URL",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T02:57:18+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   },
   {
    "id": "dk64-decomp-case",
@@ -145700,7 +145903,7 @@
   {
    "id": "turokex-case",
    "url": "https://github.com/svkaiser/TurokEX",
-   "evidence_class": 3,
+   "evidence_class": null,
    "basis": "github-rest",
    "signals": {
     "code": true,
@@ -145717,12 +145920,13 @@
     "archived": false,
     "unavailable": false
    },
-   "reason": "no usable documentation at the code source",
+   "reason": "notes-only source",
    "checked_at": "2026-11-10T03:14:52+00:00",
    "evidence_status": "observed",
    "scope": "notes",
    "runtime_status": "not-run",
-   "c0_candidate": false
+   "c0_candidate": false,
+   "unknown_reason": "notes"
   }
  ]
 }

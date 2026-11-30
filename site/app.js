@@ -43,41 +43,39 @@ const UI = {
     "shelfResearchDescription": "Papers, artifacts and the limits of their results.",
     "shelfNote": "Each collection links to its original sources.",
     "surveyLink": "Read the editorial survey →",
-    "classLabel": "Evidence class",
-    "allEvidenceClasses": "All classes",
-    "evidenceClass0": "Class 0",
-    "evidenceClass1": "Class 1",
-    "evidenceClass2": "Class 2",
-    "evidenceClass3": "Class 3",
-    "evidenceClassDetail0": "full software reconstruction",
-    "evidenceClassDetail1": "partial scope or analysis entry",
-    "evidenceClassDetail2": "code & docs, no demo or download",
-    "evidenceClassDetail3": "notes only",
-    "evidenceClassTitle": "Class 0 is a full software reconstruction; C1–C3 grade the public evidence behind the entry.",
-    "evidenceLegendLabel": "Evidence classes:",
-    "evidenceLegendNote": "Class 0 is a full software reconstruction; C1–C3 measure evidence.",
+    "classLabel": "Evidence level",
+    "allEvidenceClasses": "All levels",
+    "evidenceClass0": "Level 0",
+    "evidenceClass1": "Level 1",
+    "evidenceClass2": "Level 2",
+    "evidenceClassDetail0": "full computer-use environment for long-horizon tasks",
+    "evidenceClassDetail1": "reinforcement-learning environment",
+    "evidenceClassDetail2": "reproduction without a usable environment",
+    "evidenceClassTitle": "Level 0 requires manual review.",
+    "evidenceLegendLabel": "Evidence levels:",
+    "evidenceLegendNote": "Level 0 requires manual review.",
     "previewImageAlt": "Demo screenshot from the project's public documentation",
     "previewVideoAlt": "Demo video thumbnail from the project's public documentation",
     "demoPlaceholder": "Demo available · no screenshot",
-    "evidenceClassUnknown": "Unknown · source unavailable",
-    "evidenceUnknownTitle": "Source unavailable or unreadable at review time.",
+    "evidenceClassUnknown": "Unknown",
+    "evidenceUnknownTitle": "Unknown · notes only or source unreadable.",
     "scopeLabel": "Scope",
     "scopeFull": "full",
     "scopePartial": "partial",
     "scopeAnalysis": "analysis",
     "scopeUnknown": "unknown",
     "scopeNotes": "notes",
-    "evidenceReviewLabel": "C0 review",
-    "scanClassLabel": "Scan evidence class",
-    "allScanClasses": "All scan classes",
-    "scanLegendLabel": "Scan evidence classes:",
-    "scanLegendNote": "Scan evidence comes from README documentation; C0 comes from curated review.",
+    "evidenceReviewLabel": "Level 0 review",
+    "scanClassLabel": "Scan evidence level",
+    "allScanClasses": "All scan levels",
+    "scanLegendLabel": "Scan evidence levels:",
+    "scanLegendNote": "Scan evidence uses README documentation.",
     "scanClassDetail1": "README documents install and usage",
     "scanClassDetail2": "README missing install or usage",
-    "scanClassDetail3": "no usable README documentation",
-    "scanClassTitle1": "Scan evidence C1: README documents installation and usage.",
-    "scanClassTitle2": "Scan evidence C2: README documentation exists, but installation or usage was not found.",
-    "scanClassTitle3": "Scan evidence C3: no usable README documentation was found by the scan.",
+    "scanClassDetailUnknown": "Unknown · notes only or source unreadable",
+    "scanClassTitle1": "Scan evidence Level 1: README documents installation and usage.",
+    "scanClassTitle2": "Scan evidence Level 2: README documentation exists, but installation or usage was not found.",
+    "scanClassTitleUnknown": "Unknown scan evidence · notes only or source unreadable",
     "subjectNav": "Explore reverse engineering by target",
     "subjectBrowse": "Browse subject directories",
     "pageTitle": "Awesome Reverse Engineering Anything · Tools, Cases & Papers",
@@ -286,39 +284,37 @@ const UI = {
     "surveyLink": "阅读专题综述 →",
     "classLabel": "证据档位",
     "allEvidenceClasses": "全部档位",
-    "evidenceClass0": "Class 0",
-    "evidenceClass1": "Class 1",
-    "evidenceClass2": "Class 2",
-    "evidenceClass3": "Class 3",
-    "evidenceClassDetail0": "完整软件复现",
-    "evidenceClassDetail1": "部分范围或分析条目",
-    "evidenceClassDetail2": "有代码和文档，缺演示或下载",
-    "evidenceClassDetail3": "仅笔记",
-    "evidenceClassTitle": "Class 0 表示完整软件复现；C1–C3 衡量条目背后的公开证据。",
+    "evidenceClass0": "Level 0",
+    "evidenceClass1": "Level 1",
+    "evidenceClass2": "Level 2",
+    "evidenceClassDetail0": "面向长程任务的完整计算机操作环境",
+    "evidenceClassDetail1": "强化学习环境",
+    "evidenceClassDetail2": "无法用作环境的复现",
+    "evidenceClassTitle": "Level 0 需人工复核。",
     "evidenceLegendLabel": "证据档位：",
-    "evidenceLegendNote": "Class 0 为完整软件复现；C1–C3 衡量证据强度。",
+    "evidenceLegendNote": "Level 0 需人工复核。",
     "previewImageAlt": "项目公开文档中的演示截图",
     "previewVideoAlt": "项目公开文档中演示视频的封面",
     "demoPlaceholder": "有 demo · 暂无截图",
-    "evidenceClassUnknown": "未知 · 来源不可读",
-    "evidenceUnknownTitle": "复核时来源不可达或不可读。",
+    "evidenceClassUnknown": "未知",
+    "evidenceUnknownTitle": "未知 · 仅有笔记或来源不可读。",
     "scopeLabel": "范围",
     "scopeFull": "完整",
     "scopePartial": "部分",
     "scopeAnalysis": "分析工具",
     "scopeUnknown": "未知",
     "scopeNotes": "笔记",
-    "evidenceReviewLabel": "C0 复核",
+    "evidenceReviewLabel": "Level 0 复核",
     "scanClassLabel": "扫描证据档位",
     "allScanClasses": "全部扫描档位",
     "scanLegendLabel": "扫描证据档位：",
-    "scanLegendNote": "扫描证据来自 README 文档；C0 来自人工复核。",
+    "scanLegendNote": "扫描证据来自 README 文档。",
     "scanClassDetail1": "README 记录安装与用法",
     "scanClassDetail2": "README 缺安装或用法",
-    "scanClassDetail3": "无可用的 README 文档",
-    "scanClassTitle1": "扫描证据 C1：README 记录安装与用法。",
-    "scanClassTitle2": "扫描证据 C2：有 README 文档，但未找到安装或用法说明。",
-    "scanClassTitle3": "扫描证据 C3：扫描未找到可用的 README 文档。",
+    "scanClassDetailUnknown": "未知 · 仅有笔记或来源不可读",
+    "scanClassTitle1": "扫描证据 Level 1：README 记录安装与用法。",
+    "scanClassTitle2": "扫描证据 Level 2：有 README 文档，但未找到安装或用法说明。",
+    "scanClassTitleUnknown": "扫描证据未知 · 仅有笔记或来源不可读",
     "subjectNav": "按目标领域探索逆向工程",
     "subjectBrowse": "浏览各领域资源目录",
     "pageTitle": "逆向工程资源合集 · Awesome Reverse Engineering Anything",
@@ -574,7 +570,7 @@ function renderCategories() {
   [...new Set(state.records.map(r => r.category))].sort((a,b) => compareLabels(label(state.categoryLabels,a), label(state.categoryLabels,b))).forEach(category => { const option = node("option", "", label(state.categoryLabels, category)); option.value = category; select.append(option); });
   if (state.loaded && ![...select.options].some(o => o.value === state.category)) state.category = "all"; select.value = [...select.options].some(o => o.value === state.category) ? state.category : "all"; renderClasses(); renderKinds();
 }
-function renderClasses() { const select=$("#class-select"); select.replaceChildren(); const all=node("option","",t("allEvidenceClasses")); all.value="all"; select.append(all); ["0","1","2","3"].forEach(value => { const option=node("option","",t("evidenceClass"+value)); option.value=value; select.append(option); }); const unknown=node("option","",t("evidenceClassUnknown")); unknown.value="unknown"; select.append(unknown); select.value = [...select.options].some(o => o.value === state.class) ? state.class : "all"; }
+function renderClasses() { const select=$("#class-select"); select.replaceChildren(); const all=node("option","",t("allEvidenceClasses")); all.value="all"; select.append(all); ["0","1","2"].forEach(value => { const option=node("option","",t("evidenceClass"+value)); option.value=value; select.append(option); }); const unknown=node("option","",t("evidenceClassUnknown")); unknown.value="unknown"; select.append(unknown); select.value = [...select.options].some(o => o.value === state.class) ? state.class : "all"; }
 // The group filter has no control of its own; a shared ?group= link still shows and removes it as a chip.
 const GROUP = {"rea":["REA ecosystem","REA 生态"],"agents":["Independent agents","独立智能体"],"tools":["Foundation tools","基础工具"],"learn":["Learning and related lists","学习资源与相关目录"]};
 // Active constraints render as removable chips in both views, including valid filters without a visible control
@@ -674,9 +670,9 @@ function curatedMatchHint(record, terms) {
 }
 function card(record, terms = []) {
   const article=node("article","resource-card");article.dataset.recordId=record.id;const head=node("div","card-heading");const h3=node("h3");const title=external(record.url,"card-title-link",state.lang==="zh"?(record.name_zh||record.name):record.name);title.append(icon("external",true));h3.append(title);head.append(h3);if(record.kind)head.append(node("span","resource-kind",label(KIND,record.kind)));
-  if(record.evidence_status==="unknown"){const classBadge=node("span","evidence-class evidence-class-unknown","?");classBadge.title=t("evidenceUnknownTitle");classBadge.setAttribute("aria-label",t("evidenceUnknownTitle"));head.append(classBadge);}
-  else if(record.evidence_class!==undefined){const classBadge=node("span","evidence-class evidence-class-"+record.evidence_class,"C"+record.evidence_class);const detail=t("evidenceClassDetail"+record.evidence_class);classBadge.title=t("evidenceClass"+record.evidence_class)+" · "+detail+". "+t("evidenceClassTitle");classBadge.setAttribute("aria-label",t("classLabel")+" "+t("evidenceClass"+record.evidence_class)+": "+detail);head.append(classBadge);}article.append(head);
-  // Class 0/1 entries with a documented demo carry a local preview image; a demo
+  if(isUnknownEvidence(record)){const classBadge=node("span","evidence-class evidence-class-unknown","?");classBadge.title=t("evidenceUnknownTitle");classBadge.setAttribute("aria-label",t("evidenceUnknownTitle"));head.append(classBadge);}
+  else if([0,1,2].includes(record.evidence_class)){const classBadge=node("span","evidence-class evidence-class-"+record.evidence_class,"L"+record.evidence_class);const detail=t("evidenceClassDetail"+record.evidence_class);classBadge.title=t("evidenceClass"+record.evidence_class)+" · "+detail+". "+t("evidenceClassTitle");classBadge.setAttribute("aria-label",t("classLabel")+" "+t("evidenceClass"+record.evidence_class)+": "+detail);head.append(classBadge);}article.append(head);
+  // Levels 0 and 1 entries with a documented demo carry a local preview image; a demo
   // without an extractable screenshot shows a small placeholder instead.
   if(record.preview){const figure=node("figure","card-preview");const image=node("img");image.src=record.preview;image.alt=t(record.preview_kind==="video"?"previewVideoAlt":"previewImageAlt");image.setAttribute("loading","lazy");image.setAttribute("decoding","async");figure.append(image);if(record.preview_kind==="video"){const play=node("span","card-preview-play","▶");play.setAttribute("aria-hidden","true");figure.append(play);}article.append(figure);}
   else if(record.preview_kind==="demo"){const figure=node("figure","card-preview card-preview-demo");const play=node("span","card-preview-demo-icon","▶");play.setAttribute("aria-hidden","true");figure.append(play,node("span","card-preview-demo-label",t("demoPlaceholder")));article.append(figure);}
@@ -723,7 +719,9 @@ function loadDetails() {
 }
 function queryTerms() { return normalizeSearchText(state.q).trim().split(/\s+/).filter(Boolean); }
 // skip leaves one facet out, so that facet's choices can be counted against every other active filter.
-function matches(r, terms, skip = "") { return (state.group==="all"||r.group===state.group)&&(skip==="target"||state.target==="all"||r.targets.includes(state.target))&&(skip==="category"||state.category==="all"||r.category===state.category)&&(skip==="kind"||state.kind==="all"||r.kind===state.kind)&&(skip==="evidence_class"||state.class==="all"||(state.class==="unknown"?r.evidence_status==="unknown":String(r.evidence_class)===state.class))&&terms.every(term=>r.search.includes(term)); }
+function isUnknownEvidence(record) { return record.evidence_status === "unknown" || record.evidence_class === null; }
+
+function matches(r, terms, skip = "") { return (state.group==="all"||r.group===state.group)&&(skip==="target"||state.target==="all"||r.targets.includes(state.target))&&(skip==="category"||state.category==="all"||r.category===state.category)&&(skip==="kind"||state.kind==="all"||r.kind===state.kind)&&(skip==="evidence_class"||state.class==="all"||(state.class==="unknown"?isUnknownEvidence(r):String(r.evidence_class)===state.class))&&terms.every(term=>r.search.includes(term)); }
 function filtered() { const terms=queryTerms();const found=state.records.filter(r=>matches(r,terms));const rank=r=>{const featured=FEATURED.indexOf(r.id);if(featured>=0)return featured;return 100+({"tool":0,"integration":1,"project":2,"case-study":3,"collection":4,"research":5,"learning-resource":6,"documentation":7}[r.kind]??8);};const byFeatured=(a,b)=>rank(a)-rank(b)||a.order-b.order;return found.sort(curatedOrder(byFeatured,terms,found)); }
 // Optional orders: localized display name (the active language's collator, ties by ID) or the displayed
 // source-review date, newest first. Both fall back deterministically. The default order puts a query's best
@@ -780,7 +778,7 @@ function renderFacets() {
     const counts = tally(facet, r => [r[facet]]);
     for (const option of $(selector).options) { const count = counts.get(option.value) || 0; option.textContent = counted(option.value === "all" ? t(allKey) : label(map, option.value), count); option.disabled = count === 0 && option.value !== state[facet]; }
   }
-  const classCounts = tally("evidence_class", r => [r.evidence_status === "unknown" ? "unknown" : String(r.evidence_class)]);
+  const classCounts = tally("evidence_class", r => [isUnknownEvidence(r) ? "unknown" : String(r.evidence_class)]);
   for (const option of $("#class-select").options) { const count = classCounts.get(option.value) || 0; const text = option.value === "all" ? t("allEvidenceClasses") : option.value === "unknown" ? t("evidenceClassUnknown") : t("evidenceClass" + option.value); option.textContent = counted(text, count); option.disabled = count === 0 && option.value !== state.class; }
 }
 function renderEmptySearchActions(foundCount = state.loaded ? filtered().length : null) {
@@ -850,7 +848,7 @@ function renderMoreFilters() {
 function validateCuratedFilters() {
   if (!["all","rea","agents","tools","learn"].includes(state.group)) state.group = "all";
   if (!["all","website","game","app","binary","firmware","protocol"].includes(state.target)) state.target = "all";
-  if (!["all","0","1","2","3","unknown"].includes(state.class)) state.class = "all";
+  if (!["all","0","1","2","unknown"].includes(state.class)) state.class = "all";
 }
 function reset() { state.q = ""; state.group = "all"; state.category = "all"; state.kind = "all"; $("#kind-select").value="all"; state.target = "all"; state.class = "all"; $("#class-select").value = "all"; state.visible = 15; $("#search-input").value = ""; $("#category-select").value = "all"; updateURL(true); render(); }
 async function load() {
@@ -895,8 +893,8 @@ document.addEventListener("keydown", event => { if (event.key === "/" && !$("#da
 function sourceURLState(query) {
   const target = query.get("source-target") || "all"; const sort = query.get("sort") === "updated" ? "pushed" : query.get("sort") || "relevance"; const scanClass = query.get("source-class") || "all";
   return { q: query.get("sourceq") || "", target: ["all","website","game","app","binary","firmware","protocol"].includes(target) ? target : "all", topic: query.get("topic") || "", sort: ["relevance","stars","stars-asc","pushed","name"].includes(sort) ? sort : "relevance",
-    // The scan class is documentation-only; Class 0 is never assigned from scan metadata.
-    class: ["all","1","2","3"].includes(scanClass) ? scanClass : "all",
+    // The scan class is documentation-only; Level 0 is never assigned from scan metadata.
+    class: ["all","1","2","unknown"].includes(scanClass) ? scanClass : "all",
     // Static category pages link here with ?source-category=; validateSourceCategory() checks it against the catalog's labels.
     category: query.get("source-category") || "all" };
 }
@@ -1057,7 +1055,7 @@ function sourceRelatedLinks(record) {
 }
 function sourceFiltered() {
   const terms = normalizeSearchText(sourceState.q).trim().split(/\s+/).filter(Boolean); const topic = normalizeSearchText(sourceState.topic).trim();
-  const result = sourceState.records.filter(r => (sourceState.target === "all" || r.targets.includes(sourceState.target)) && (sourceState.category === "all" || r.category === sourceState.category) && (sourceState.class === "all" || String(r.scan_class) === sourceState.class) && (!topic || r.topics.some(item => sourceState.topicIDs.has(topic) ? item === topic : topicSearch(item).includes(topic))) && terms.every(term => r.search.includes(term)));
+  const result = sourceState.records.filter(r => (sourceState.target === "all" || r.targets.includes(sourceState.target)) && (sourceState.category === "all" || r.category === sourceState.category) && (sourceState.class === "all" || (r.scan_class === null ? "unknown" : String(r.scan_class)) === sourceState.class) && (!topic || r.topics.some(item => sourceState.topicIDs.has(topic) ? item === topic : topicSearch(item).includes(topic))) && terms.every(term => r.search.includes(term)));
   const score = r => terms.reduce((sum,term) => sum + (normalizeSearchText(r.full_name).includes(term) ? 4 : 0) + (r.topics.some(topic => topicSearch(topic).includes(term)) ? 2 : 0),0);
   if (sourceState.sort === "stars") result.sort((a,b) => (b.stars ?? -1)-(a.stars ?? -1) || compareIDs(a.full_name,b.full_name));
   else if (sourceState.sort === "stars-asc") result.sort((a,b) => (a.stars ?? Infinity)-(b.stars ?? Infinity) || compareIDs(a.full_name,b.full_name));
@@ -1103,7 +1101,12 @@ function sourceCard(record, terms = []) {
   // The title's last character and the external-link icon share a no-wrap span, so the icon never sits alone on a line.
   const chars = Array.from(record.full_name.slice(separator+1)); const tail = node("span","title-icon-tail",chars.pop() ?? ""); tail.append(icon("external",true)); const project = node("span","source-project",chars.join("")); project.append(tail); link.append(project); title.append(link); head.append(title);
   if (Number.isFinite(record.stars)) { const stars = node("span","source-stars",record.stars.toLocaleString(state.lang === "zh" ? "zh-CN" : "en-US") + " " + t("sourceStars")); stars.title = t("sourceStarsTitle"); head.append(stars); }
-  if ([1,2,3].includes(record.scan_class)) { const badge = node("span","evidence-class evidence-class-"+record.scan_class,"C"+record.scan_class); badge.title = t("scanClassTitle"+record.scan_class); badge.setAttribute("aria-label", badge.title); head.append(badge); }
+  if (record.scan_class === null) {
+    const badge = node("span", "evidence-class evidence-class-unknown", "?");
+    badge.title = t("scanClassTitleUnknown");
+    badge.setAttribute("aria-label", badge.title);
+    head.append(badge);
+  } else if ([1,2].includes(record.scan_class)) { const badge = node("span","evidence-class evidence-class-"+record.scan_class,"L"+record.scan_class); badge.title = t("scanClassTitle"+record.scan_class); badge.setAttribute("aria-label", badge.title); head.append(badge); }
   article.append(head);
   const description = record[state.lang === "zh" ? "description_zh" : "description_en"];
   article.append(node("p","source-card-description" + (!description ? " source-card-empty" : ""),description || t(record.description_omission ? "sourceOmittedDescription" : "sourceNoDescription")));
@@ -1146,7 +1149,7 @@ function renderSources(shown = 0) {
     sourceState.target !== "all" && [t("targetFilterLabel"), targetLabel(sourceState.target), removeSource(() => { sourceState.target = "all"; })],
     topic && [t("sourceTopicLabel"), topicDisplay(sourceState.topic.trim()), removeSource(() => { sourceState.topic = ""; $("#source-topic").value = ""; renderTopicOptions(""); })],
     sourceState.category !== "all" && [t("categoryLabel"), label(state.sourceCategoryLabels || {}, sourceState.category), removeSource(() => { sourceState.category = "all"; })],
-    sourceState.class !== "all" && [t("scanClassLabel"), t("evidenceClass" + sourceState.class), removeSource(() => { sourceState.class = "all"; $("#source-class").value = "all"; })],
+    sourceState.class !== "all" && [t("scanClassLabel"), t(sourceState.class === "unknown" ? "evidenceClassUnknown" : "evidenceClass" + sourceState.class), removeSource(() => { sourceState.class = "all"; $("#source-class").value = "all"; })],
   ].filter(Boolean), $("#source-search"));
   $$('[data-source-target]').forEach(button => { const active = button.dataset.sourceTarget === sourceState.target; button.classList.toggle("active",active); button.setAttribute("aria-pressed",String(active)); });
 }
@@ -1191,7 +1194,7 @@ async function loadSources() {
     let scanClasses = {};
     if (classResponse?.ok) { try { const payload = await classResponse.json(); if (payload?.schema_version === 1 && payload.classes && typeof payload.classes === "object") scanClasses = payload.classes; } catch (_) {} }
     sourceState.meta = data.meta; sourceDownload(data.meta.full_export);
-    sourceState.records = (data.resources || []).filter(r => r.scan_status === "readme-scanned" && r.scope_status !== "excluded").map((r,index) => { const topics = Array.isArray(r.topics) ? r.topics.map(String) : []; const targets = Array.isArray(r.targets) ? r.targets : []; const full_name = r.full_name || r.name || r.id; const related_entries = sourceRelatedEntries(r); const scan_class = [1,2,3].includes(scanClasses[r.id]) ? scanClasses[r.id] : null; return {...r,full_name,topics,targets,related_entries,scan_class,order:index,search:normalizeSearchText([full_name,r.description_en || "",r.description_zh || "",r.description_original || "",r.category || "",...topics.map(topicSearch),...related_entries.flatMap(entry => [entry.title_en,entry.title_zh]),...targets.flatMap(targetSearchLabels)].join(" "))}; });
+    sourceState.records = (data.resources || []).filter(r => r.scan_status === "readme-scanned" && r.scope_status !== "excluded").map((r,index) => { const topics = Array.isArray(r.topics) ? r.topics.map(String) : []; const targets = Array.isArray(r.targets) ? r.targets : []; const full_name = r.full_name || r.name || r.id; const related_entries = sourceRelatedEntries(r); const scan_class = [1,2].includes(scanClasses[r.id]) ? scanClasses[r.id] : scanClasses[r.id] === null ? null : undefined; return {...r,full_name,topics,targets,related_entries,scan_class,order:index,search:normalizeSearchText([full_name,r.description_en || "",r.description_zh || "",r.description_original || "",r.category || "",...topics.map(topicSearch),...related_entries.flatMap(entry => [entry.title_en,entry.title_zh]),...targets.flatMap(targetSearchLabels)].join(" "))}; });
     $('[data-source-target="protocol"]').hidden = !sourceState.records.some(record => record.targets.includes("protocol"));
     sourceState.loaded = true; indexSourceTopics(); syncTopicInput(); $("#mode-source-count").textContent = sourceState.records.length.toLocaleString(); renderSources();
   } catch (_) { sourceState.error = true; $("#source-status").textContent = t("sourceErrorTitle"); $("#source-results").setAttribute("aria-busy","false"); $("#source-error").hidden = false; $("#source-empty").hidden = true; $("#source-more-row").hidden = true; }

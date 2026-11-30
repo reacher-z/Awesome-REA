@@ -99,20 +99,22 @@ def title_end(text: str, use_pro: bool) -> str:
 SCAN_CLASS_DETAIL = {
     1: ("README 记录安装与用法", "installation and usage documented"),
     2: ("README 文档缺安装或用法", "installation or usage not documented"),
-    3: ("无可用的 README 文档", "no usable README documentation"),
 }
 
 
 def scan_class_badge(record: dict, scan_classes: dict[str, object], language: str) -> str:
-    """A small C1–C3 badge from the separate scan-class mapping; Class 0 is curated-only."""
+    """The badge for a scanned repository with an evidence level or Unknown."""
     value = scan_classes.get(record['id'])
+    if value is None and record['id'] in scan_classes:
+        title = '扫描证据未知 · 仅有笔记或来源不可读' if language == 'zh' else 'Unknown scan evidence · notes only or source unreadable'
+        return f'<span class="evidence-class evidence-class-unknown" title="{escape(title, quote=True)}">?</span>'
     if value not in SCAN_CLASS_DETAIL:
         return ''
     detail = SCAN_CLASS_DETAIL[value][0 if language == 'zh' else 1]
-    title = (f'扫描证据档位 C{value}：{detail}。'
+    title = (f'扫描证据档位 Level {value}：{detail}。'
              if language == 'zh' else
-             f'Scan evidence class C{value}: {detail}.')
-    return f'<span class="evidence-class evidence-class-{value}" title="{escape(title, quote=True)}">C{value}</span>'
+             f'Scan evidence level {value}: {detail}.')
+    return f'<span class="evidence-class evidence-class-{value}" title="{escape(title, quote=True)}">L{value}</span>'
 
 
 def repository_card(record: dict, language: str, use_pro: bool, scan_classes: dict[str, object] | None = None) -> str:
@@ -317,7 +319,7 @@ def build_browse_pages(
     <h1 id="browse-title">{escape(seo_label)}<span class="title-dot" aria-hidden="true">.</span></h1>
     {('<p class="browse-definition">' + escape(browse_guides.definition(category, zh)) + '</p>') if category else ''}
     <p>{escape(description)}</p>
-    <p class="evidence-beta">{('扫描证据档位 C1–C3 来自 README 的安装与用法章节；C0 来自人工复核的精选条目。' if zh else 'Scan evidence classes C1–C3 come from README installation and usage sections; C0 comes from manually reviewed curated entries.')}</p>
+    <p class="evidence-beta">{('扫描证据档位（Level 1、Level 2 和未知）来自 README 文档。' if zh else 'Scan evidence uses README documentation to assign Level 1, Level 2 or Unknown.')}</p>
   </section>
   <div class="browse-actions"><a class="button button-primary" href="{search_link}{('&amp;source-category=' + category) if category else ''}">{icon('search', use_pro)}{('搜索仓库' if zh else 'Search repositories')}</a><a class="button button-outline" href="{curated_link}">{('精选资源' if zh else 'Curated resources')} <span class="browse-count">{curated_count:,}</span></a>{download_link('/' + repository_export, language, css_class='browse-download', query=f'?v={data_revision}')}</div>
   <details class="browse-provenance"><summary>{('关于这个索引' if zh else 'About this index')}</summary><p>{escape(scope_note)}</p><p>{escape(provenance)}</p><p><a href="{escape(repository_url, quote=True)}/blob/main/docs/source-scan.md">{('扫描方法（英文）↗' if zh else 'Scan methodology ↗')}</a> · <a href="{escape(repository_url, quote=True)}/blob/main/data/source-scope.json">{('范围排除记录 ↗' if zh else 'Scope exclusions ↗')}</a></p></details>

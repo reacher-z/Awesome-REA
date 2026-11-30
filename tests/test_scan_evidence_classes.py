@@ -1,4 +1,4 @@
-"""Scan evidence classes: coverage, coarse rubric and the Class 0 boundary."""
+"""Scan evidence levels: coverage and README signals."""
 import json
 import sys
 import unittest
@@ -46,7 +46,7 @@ class ScanEvidenceClassTests(unittest.TestCase):
 
     def test_metadata_counts_agree(self):
         meta = self.document["meta"]
-        self.assertEqual(meta["spec_version"], "scan-evidence-class-v1")
+        self.assertEqual(meta["spec_version"], "scan-evidence-level-v1")
         self.assertEqual(meta["entry_count"], len(self.document["entries"]))
         counts = {}
         unknown = 0
@@ -55,11 +55,11 @@ class ScanEvidenceClassTests(unittest.TestCase):
                 unknown += 1
             else:
                 counts[str(entry["evidence_class"])] = counts.get(str(entry["evidence_class"]), 0) + 1
-        self.assertEqual({str(value): counts.get(str(value), 0) for value in range(4)}, meta["class_counts"])
+        self.assertEqual({str(value): counts.get(str(value), 0) for value in (1, 2)}, meta["class_counts"])
         self.assertEqual(unknown, meta["unknown_count"])
 
     def test_scan_metadata_never_assigns_class_zero(self):
-        self.assertEqual(self.document["meta"]["class_zero_count"], 0)
+        self.assertNotIn("class_zero_count", self.document["meta"])
         self.assertNotIn("0", {str(entry["evidence_class"]) for entry in self.document["entries"]})
         for entry in self.document["entries"]:
             self.assertFalse(entry["c0_candidate"], entry["id"])
@@ -74,10 +74,11 @@ class ScanEvidenceClassTests(unittest.TestCase):
             self.assertTrue(entry["signals"]["install_documented"], entry["id"])
             self.assertTrue(entry["signals"]["usage_documented"], entry["id"])
 
-    def test_class_three_means_no_usable_documentation(self):
+    def test_notes_mean_no_usable_documentation(self):
         for entry in self.document["entries"]:
-            if entry["evidence_class"] != 3:
+            if entry.get("unknown_reason") != "notes":
                 continue
+            self.assertIsNone(entry["evidence_class"], entry["id"])
             self.assertFalse(entry["signals"]["docs"], entry["id"])
 
     def test_unscanned_source_is_unknown_not_notes(self):
@@ -85,9 +86,12 @@ class ScanEvidenceClassTests(unittest.TestCase):
         self.assertIsNone(entry["evidence_class"])
         self.assertEqual(entry["evidence_status"], "unknown")
         self.assertEqual(entry["scope"], "unknown")
+        self.assertEqual(entry["unknown_reason"], "unreadable")
 
-    def test_short_readme_is_class_three(self):
-        self.assertEqual(classify(record(readme_bytes=200, readme_signals=[]))["evidence_class"], 3)
+    def test_short_readme_is_unknown_with_notes(self):
+        entry = classify(record(readme_bytes=200, readme_signals=[]))
+        self.assertIsNone(entry["evidence_class"])
+        self.assertEqual(entry["unknown_reason"], "notes")
 
     def test_missing_usage_is_class_two(self):
         entry = classify(record(readme_signals=["installation", "license-section"]))
@@ -103,9 +107,9 @@ class ScanEvidenceClassTests(unittest.TestCase):
     def test_badge_title_uses_the_page_language(self):
         from build_browse_pages import scan_class_badge
         record = {"id": "scan-1"}
-        self.assertIn('title="Scan evidence class C3: no usable README documentation."',
-                      scan_class_badge(record, {"scan-1": 3}, "en"))
-        self.assertIn('title="扫描证据档位 C3：无可用的 README 文档。"', scan_class_badge(record, {"scan-1": 3}, "zh"))
+        self.assertIn('title="Unknown scan evidence · notes only or source unreadable"',
+                      scan_class_badge(record, {"scan-1": None}, "en"))
+        self.assertIn('title="扫描证据未知 · 仅有笔记或来源不可读"', scan_class_badge(record, {"scan-1": None}, "zh"))
 
 
 if __name__ == "__main__":

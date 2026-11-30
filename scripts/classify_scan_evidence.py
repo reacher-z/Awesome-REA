@@ -1,20 +1,9 @@
 #!/usr/bin/env python3
-"""Assign coarse C0–C3 evidence classes to the automatically scanned repositories.
+"""Assign Level 1, Level 2 or Unknown to automatically scanned repositories.
 
-The curated classifier in ``scripts/classify_evidence_classes.py`` reads each
-entry's README, releases and demo media. The automated scan did not retain
-those artifacts: ``data/source-index.json`` records README size, heading count
-and section signals only. This script therefore uses the same four labels with
-a deliberately coarser, documentation-only rubric:
-
-- Class 3: the scan found no usable README documentation.
-- Class 2: README documentation exists, but installation or usage is missing.
-- Class 1: README documents both installation and usage.
-- Class 0: never assigned here. Class 0 requires a manual curated review.
-
-A scan class is not a curated class. It does not observe release assets, demo
-media, buildability, runtime behaviour or scope, and it does not change the
-scan record. The output is a separate mapping keyed by scan ID.
+The scan uses README size, heading count and section signals. Level 1
+requires installation and usage guidance. Level 2 covers usable READMEs
+missing either. Unknown covers notes-only and unreadable sources.
 
 Usage:
     python3 scripts/classify_scan_evidence.py
@@ -30,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE_PATH = ROOT / "data" / "source-index.json"
 SUPPLEMENTS_PATH = ROOT / "data" / "source-supplements" / "index.json"
 OUTPUT_PATH = ROOT / "data" / "scan-evidence-classes.json"
-SPEC_VERSION = "scan-evidence-class-v1"
+SPEC_VERSION = "scan-evidence-level-v1"
 README_MIN_BYTES = 400
 SECTION_SIGNALS = ("installation", "usage", "requirements", "examples", "license-section")
 
@@ -40,7 +29,7 @@ def now_utc() -> str:
 
 
 def classify(record: dict) -> dict:
-    """Return one scan entry; never assign Class 0 from scan metadata."""
+    """Return one scan entry; use the README evidence rubric."""
     signals = {str(value) for value in (record.get("readme_signals") or [])}
     bytes_count = record.get("readme_bytes")
     scanned = record.get("scan_status") == "readme-scanned" and isinstance(bytes_count, int)
@@ -55,19 +44,23 @@ def classify(record: dict) -> dict:
     if not scanned:
         evidence_class = None
         evidence_status = "unknown"
+        unknown_reason = "unreadable"
         reason = "automated scan did not record a readable README"
     elif not docs:
-        evidence_class = 3
+        evidence_class = None
         evidence_status = "observed"
+        unknown_reason = "notes"
         reason = "README is missing or shorter than the documentation threshold"
     elif not (install and usage):
         evidence_class = 2
         evidence_status = "observed"
+        unknown_reason = None
         missing = " and ".join(name for name, present in (("installation", install), ("usage", usage)) if not present)
         reason = f"README documentation exists, but {missing} guidance was not found"
     else:
         evidence_class = 1
         evidence_status = "observed"
+        unknown_reason = None
         reason = ("README documents installation and usage; release assets, demo media and "
                   "buildability were not observed by the scan")
 
@@ -76,6 +69,7 @@ def classify(record: dict) -> dict:
         "full_name": record.get("full_name") or record.get("name") or record["id"],
         "url": record["url"],
         "evidence_class": evidence_class,
+        "unknown_reason": unknown_reason,
         "basis": "scan-metadata",
         "signals": {
             "code": True,
@@ -147,7 +141,7 @@ def main() -> int:
         raise SystemExit("Scan record IDs must be unique")
 
     entries = [classify(record) for record in records]
-    counts = {str(value): 0 for value in range(4)}
+    counts = {str(value): 0 for value in range(1, 3)}
     unknown = 0
     for entry in entries:
         if entry["evidence_class"] is None:
@@ -165,30 +159,24 @@ def main() -> int:
             "entry_count": len(entries),
             "class_counts": counts,
             "unknown_count": unknown,
-            "class_zero_count": 0,
-            "method": ("Coarse documentation-evidence classes from the committed automated README scan. "
-                       "The scan records README size, heading count and section signals, but not release "
-                       "assets, demo images or runtime behaviour. The mapping is kept separately from the "
-                       "scan record and from the curated evidence classes."),
+            "method": ("Coarse documentation-evidence levels from the committed automated README scan. "
+                       "The scan records README size, heading count and section signals."),
             "rubric": {
-                "0": "Never assigned automatically. Class 0 requires a manual curated review.",
                 "1": "README documents both installation and usage. Demo, release assets and buildability remain unobserved.",
                 "2": "README documentation exists, but installation or usage guidance was not found.",
-                "3": "No usable README documentation was found by the scan.",
-                "unknown": "The automated scan did not record a readable README.",
+                "unknown": "Notes-only or unreadable source.",
             },
             "limits": [
-                "Classes describe README documentation; builds, runs and target matches were not observed by the scan.",
+                "Levels describe README documentation.",
                 "Section signals come from README headings and keywords.",
-                "Release assets, demo media and reconstruction scope were not collected for the scan.",
-                "Class 0 comes only from a manual curated review; this mapping assigns C1–C3.",
+                "The automated mapping assigns Level 1, Level 2 or unknown.",
             ],
         },
         "entries": entries,
     }
     args.output.write_text(json.dumps(document, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"wrote {len(entries)} scan classes to {args.output.relative_to(ROOT)}")
-    print("  " + ", ".join(f"class {key}: {value}" for key, value in counts.items()) + f", unknown: {unknown}")
+    print(f"wrote {len(entries)} scan evidence levels to {args.output.relative_to(ROOT)}")
+    print("  " + ", ".join(f"Level {key}: {value}" for key, value in counts.items()) + f", Unknown: {unknown}")
     return 0
 
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Collect one demo screenshot URL for every Class 0/1 entry.
+"""Collect one demo screenshot URL for every Levels 0 and 1 entry.
 
-Class 0 and Class 1 entries are the ones whose public sources carry an image or
+Level 0 and Level 1 entries are the ones whose public sources carry an image or
 video demo. This script reads those entries from data/evidence-classes.json and
 records the first usable demo image for each: a README/page image, or the
 YouTube thumbnail when the demo is a video. Entries without usable media are
@@ -349,7 +349,7 @@ def main() -> int:
             "missing_count": len(missing),
             "missing": sorted(missing),
             "method": ("First usable README/page demo image, or the YouTube poster image when the "
-                       "demo is a video, for every Class 0/1 entry. URLs are resolved against the "
+                       "demo is a video, for every Levels 0 and 1 entry. URLs are resolved against the "
                        "repository revision observed at generation time. Images are downloaded at "
                        "build time and served from the site itself."),
         },

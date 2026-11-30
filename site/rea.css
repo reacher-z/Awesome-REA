@@ -153,7 +153,7 @@ html:lang(zh-CN) .hero-title em { font-style: normal; }
   gap: 4px 14px; max-width: 270px; padding-top: 3px; margin-right: 12px; color: var(--ink); font-size: .875rem; line-height: 1.4; }
 .card-targets li { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
 .card-targets .i { width: 15px; height: 15px; }
-/* Evidence class rides on the name line: a coloured dot and C0–C3, with the class spelled out in the title. */
+/* Evidence class rides on the name line: a coloured dot and L0–L2, with the class spelled out in the title. */
 .card-class { position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 5px; margin-left: 9px; padding: 1px 6px 1px 5px;
   border: 1px solid var(--line-strong); border-radius: 2px; background: var(--surface-2); color: var(--ink-2-panel);
   font: 500 .6875rem/1.5 var(--font-mono); letter-spacing: .03em; vertical-align: 2px; white-space: nowrap; cursor: help; }
@@ -207,7 +207,6 @@ html:lang(zh-CN) .hero-title em { font-style: normal; }
 .overview-0 { fill: var(--class-0); }
 .overview-1 { fill: var(--class-1); }
 .overview-2 { fill: var(--class-2); }
-.overview-3 { fill: var(--class-3); }
 .overview-unknown { fill: var(--ink-2); }
 .overview-unclassified { fill: var(--ink-2); fill-opacity: .4; }
 .overview-name { font: 500 1rem/1 var(--font-body); fill: var(--ink-2); pointer-events: none; }
@@ -567,7 +566,7 @@ html:lang(zh-CN) .hero-title em { font-style: normal; }
 :root[data-site="rea"][data-theme="dark"] { --band-1: #CDB6BE; --band-2: #F4ACB7; --band-3: #A9BDB2; --band-4: #8F7A7F; --band-5: #D98E9B; --band-6: #9EA3B0; }
 @media (prefers-color-scheme: dark) { :root[data-site="rea"]:not([data-theme="light"]) { --band-1: #CDB6BE; --band-2: #F4ACB7; --band-3: #A9BDB2; --band-4: #8F7A7F; --band-5: #D98E9B; --band-6: #9EA3B0; } }
 
-/* evidence class dots (C0–C3); same four hues as the /explore/ legend */
+/* evidence class dots (L0–L2); same hues as the /explore/ legend */
 :root[data-site="rea"] { --class-0: #35704A; --class-1: #8A6A14; --class-2: #3B6694; --class-3: #5F6878; }
 :root[data-site="rea"][data-theme="dark"] { --class-0: #5BC987; --class-1: #D3AC4E; --class-2: #79ABE0; --class-3: #9EA6B4; }
 @media (prefers-color-scheme: dark) { :root[data-site="rea"]:not([data-theme="light"]) { --class-0: #5BC987; --class-1: #D3AC4E; --class-2: #79ABE0; --class-3: #9EA6B4; } }

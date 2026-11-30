@@ -43,7 +43,7 @@ const byClass = (node, name) => descendants(node).filter(child => hasClass(child
 
 /* Each element with an id or data attribute in the homepage markup (plus optional extra markup) becomes a stub
    node, so querySelectorAll returns what the real page provides instead of an empty list. */
-function setup(query = '', {catalog, browser, extraMarkup = '', turkishLocale = false} = {}) {
+function setup(query = '', {catalog, browser, scanClasses, extraMarkup = '', turkishLocale = false} = {}) {
   const document = {baseURI: 'https://awesomerea.org/', documentElement: {dataset: {}}, title: '', listeners: {}};
   const make = tag => new Element(document, tag);
   document.activeElement = make('body'); document.activeElement.tagName = 'BODY';
@@ -76,11 +76,12 @@ function setup(query = '', {catalog, browser, extraMarkup = '', turkishLocale = 
 
   const location = new URL('https://awesomerea.org/' + query);
   location.assign = next => { location.lastNavigation = String(next); };
-  const responses = {catalog, browser};
+  const responses = {catalog, browser, scanClasses};
   const context = {document, location, URL, URLSearchParams, console, window: {addEventListener() {}},
     history: {replaceState(_, __, next) { location.href = String(next); location.search = new URL(next).search; }, pushState(_, __, next) { location.href = String(next); }},
     fetch: async url => {
-      const body = responses[/^\/catalog(-index)?\.json$/.test(new URL(url).pathname) ? 'catalog' : 'browser'];
+      const pathname = new URL(url).pathname;
+      const body = responses[pathname === '/scan-classes.json' ? 'scanClasses' : /^\/catalog(-index)?\.json$/.test(pathname) ? 'catalog' : 'browser'];
       return body === undefined ? {ok: false, status: 503} : {ok: true, json: async () => clone(body)};
     }};
   vm.createContext(context);
@@ -144,21 +145,32 @@ const urlParam = (app, key) => new URL(app.location.href).searchParams.get(key);
     assert.deepEqual(Array.from(app.api.filtered(), record => record.id), ['curated-2']);
     assert.deepEqual(names(app.api.sourceFiltered()), ['example/Istanbul']);
   }
-  // Evidence-class filtering uses the curated C0–C3 value and the Unknown state separately.
+  // Evidence-level filtering combines both reasons for Unknown.
   {
     const classified = catalogOf([
       curatedRecord(1, {evidence_class: 0, evidence_status: 'observed'}),
       curatedRecord(2, {evidence_class: 2, evidence_status: 'observed'}),
       curatedRecord(3, {evidence_class: null, evidence_status: 'unknown'}),
+      curatedRecord(4, {evidence_class: null, evidence_status: 'observed'}),
     ]);
     const app = await loaded('?class=0', {catalog: classified, browser: valid});
     assert.deepEqual(Array.from(app.api.filtered(), record => record.id), ['curated-1']);
     app.api.state.class = '2';
     assert.deepEqual(Array.from(app.api.filtered(), record => record.id), ['curated-2']);
     app.api.state.class = 'unknown';
-    assert.deepEqual(Array.from(app.api.filtered(), record => record.id), ['curated-3']);
+    assert.deepEqual(Array.from(app.api.filtered(), record => record.id), ['curated-3', 'curated-4']);
     app.api.state.class = 'all';
-    assert.deepEqual(Array.from(app.api.filtered(), record => record.id), ['curated-1', 'curated-2', 'curated-3']);
+    assert.deepEqual(Array.from(app.api.filtered(), record => record.id), ['curated-1', 'curated-2', 'curated-3', 'curated-4']);
+  }
+  {
+    const browser = browserOf([repository('valid/one'), repository('valid/two'), repository('valid/missing')]);
+    const scanClasses = {schema_version: 1, classes: {'valid-one': 1, 'valid-two': null}};
+    const app = await loaded('?view=repositories&source-class=unknown', {catalog: curated, browser, scanClasses});
+    assert.deepEqual(names(app.api.sourceFiltered()), ['valid/two']);
+    assert.equal(byClass(app.element('source-results'), 'evidence-class-unknown')[0].textContent, '?');
+    app.element('source-class').emit('change', '1');
+    assert.deepEqual(names(app.api.sourceFiltered()), ['valid/one']);
+    assert.equal(byClass(app.element('source-results'), 'evidence-class-1')[0].textContent, 'L1');
   }
   // The compact repository introduction does not wait for a network response, and follows the real view.
   for (const query of ['?view=source-index', '?view=repositories']) {

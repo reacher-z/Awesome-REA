@@ -16,7 +16,7 @@ class OverviewTests(unittest.TestCase):
         self.records = [
             resource('game-full', **{'class': 'game'}, evidence_class=0, evidence_status='observed'),
             resource('game-partial', **{'class': 'game'}, evidence_class=1, evidence_status='observed'),
-            resource('game-notes', **{'class': 'game'}, evidence_class=3, evidence_status='observed'),
+            resource('game-notes', **{'class': 'game'}, evidence_class=None, evidence_status='observed'),
             resource('website-docs', targets=['website'], **{'class': 'website'}, evidence_class=2, evidence_status='observed'),
             resource('software-gone', **{'class': 'software'}, evidence_class=None, evidence_status='unknown'),
         ]
@@ -29,6 +29,7 @@ class OverviewTests(unittest.TestCase):
     def test_evidence_bucket_separates_unreadable_and_unclassified_records(self):
         self.assertEqual(evidence_bucket(self.records[0]), '0')
         self.assertEqual(evidence_bucket(self.records[3]), '2')
+        self.assertEqual(evidence_bucket(self.records[2]), 'unknown')
         self.assertEqual(evidence_bucket(self.records[4]), 'unknown')
         self.assertEqual(evidence_bucket(self.papers[0]), 'unclassified')
 
@@ -38,15 +39,15 @@ class OverviewTests(unittest.TestCase):
         self.assertEqual(tiles, {'Software': '1', 'Game': '4', 'Website': '1'})
         self.assertIn('class="overview-total" x="320" y="314" text-anchor="middle">6</text>', html)
         self.assertEqual(re.findall(r'class="overview-band overview-(\w+)"', html),
-                         ['unknown', '0', '1', '3', 'unclassified', '2'])
-        self.assertIn('aria-label="Game: 4 data points. C0 1, C1 1, C2 0, C3 1, ? 0, – 1"', html)
+                         ['unknown', '0', '1', 'unknown', 'unclassified', '2'])
+        self.assertIn('aria-label="Game: 4 data points. L0 1, L1 1, L2 0, ? 1, – 1"', html)
 
     def test_details_show_every_evidence_bucket(self):
         html = _overview(self.records, self.papers, 'en')
         self.assertEqual(html.count('data-overview-detail='), 3)
         self.assertRegex(html, r'data-overview-detail="software">')
-        for label in ('full software reconstruction', 'partial scope or analysis entry', 'code &amp; docs, no demo or download',
-                      'notes only', 'source unavailable or unreadable', 'benchmark &amp; dataset papers'):
+        for label in ('full computer-use environment for long-horizon tasks', 'reinforcement-learning environment', 'reproduction without a usable environment',
+                      'notes only or source unreadable', 'benchmark &amp; dataset papers'):
             self.assertIn(f'<span class="od-label">{label}</span>', html)
         self.assertIn('class="card-class card-class-none">–</span>', html)
 

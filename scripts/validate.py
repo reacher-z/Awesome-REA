@@ -1317,7 +1317,7 @@ def read_array(path, errors):
 
 
 def validate_evidence_classes(records, errors):
-    """Curated C0–C3 and scan C1–C3 mappings must cover exactly the current data."""
+    """Curated Level 0-2 and scan Level 1-2 mappings must cover exactly the current data."""
     catalog = {record.get('id'): record for record in records}
     try:
         document = strict_json.load_path(ROOT / 'data/evidence-classes.json')
@@ -1338,16 +1338,16 @@ def validate_evidence_classes(records, errors):
         value = entry.get('evidence_class')
         if value is None:
             unknown += 1
-        elif value not in (0, 1, 2, 3):
+        elif value not in (0, 1, 2):
             errors.append(f"Invalid evidence class for {entry.get('id')}: {value}")
         else:
             counts[str(value)] = counts.get(str(value), 0) + 1
     meta = document.get('meta', {})
-    if meta.get('spec_version') != 'evidence-class-v4':
-        errors.append('Evidence class spec_version must be evidence-class-v4')
+    if meta.get('spec_version') != 'evidence-level-v1':
+        errors.append('Evidence level spec_version must be evidence-level-v1')
     if meta.get('entry_count') != len(entries):
         errors.append('Evidence class entry_count does not match its entries')
-    if {str(value): counts.get(str(value), 0) for value in range(4)} != meta.get('class_counts'):
+    if {str(value): counts.get(str(value), 0) for value in range(3)} != meta.get('class_counts'):
         errors.append('Evidence class class_counts do not match its entries')
     if meta.get('unknown_count') != unknown:
         errors.append('Evidence class unknown_count does not match its entries')
@@ -1355,13 +1355,13 @@ def validate_evidence_classes(records, errors):
     full_reviews = {identifier for identifier, review in reviews.items() if review.get('scope') == 'full'}
     class_zero = {entry.get('id') for entry in entries if entry.get('evidence_class') == 0}
     if class_zero != full_reviews:
-        errors.append('Every Class 0 entry needs a scope=full review, and every full review must be Class 0')
+        errors.append('Every Level 0 entry needs a scope=full review, and every full review must be Level 0')
     for identifier in full_reviews:
         record = catalog.get(identifier)
         if not record:
-            errors.append(f'Class 0 review names an unknown resource: {identifier}')
+            errors.append(f'Level 0 review names an unknown resource: {identifier}')
         elif record.get('kind') != 'case-study' or 'binary' in (record.get('targets') or []):
-            errors.append(f'Class 0 must be a non-binary case study: {identifier}')
+            errors.append(f'Level 0 must be a non-binary case study: {identifier}')
 
     scan_path = ROOT / 'data' / 'scan-evidence-classes.json'
     source_path = ROOT / 'data' / 'source-index.json'
@@ -1387,14 +1387,14 @@ def validate_evidence_classes(records, errors):
     scan_ids = [entry.get('id') for entry in scan_entries]
     if len(scan_ids) != len(set(scan_ids)) or set(scan_ids) != expected:
         errors.append('data/scan-evidence-classes.json must cover exactly the scanned repositories')
-    if any(entry.get('evidence_class') is not None and entry.get('evidence_class') not in (1, 2, 3)
+    if any(entry.get('evidence_class') is not None and entry.get('evidence_class') not in (1, 2)
            for entry in scan_entries):
-        errors.append('Scan evidence classes may only assign C1, C2, C3 or unknown')
+        errors.append('Scan evidence levels may only assign Level 1, Level 2 or unknown')
     scan_meta = scan_document.get('meta', {})
-    if scan_meta.get('spec_version') != 'scan-evidence-class-v1':
-        errors.append('Scan evidence class spec_version must be scan-evidence-class-v1')
-    if scan_meta.get('class_zero_count') != 0:
-        errors.append('Scan evidence classes must never assign Class 0')
+    if scan_meta.get('spec_version') != 'scan-evidence-level-v1':
+        errors.append('Scan evidence level spec_version must be scan-evidence-level-v1')
+    if scan_meta.get('class_zero_count') is not None:
+        errors.append('Scan evidence levels must not carry class_zero_count')
     if scan_meta.get('entry_count') != len(scan_entries):
         errors.append('Scan evidence class entry_count does not match its entries')
 

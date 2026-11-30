@@ -41,7 +41,7 @@
       "world-driver-championship-recompiled-case",
       "x64dbgmcp"
     ],
-    "method": "First usable README/page demo image, or the YouTube poster image when the demo is a video, for every Class 0/1 entry. URLs are resolved against the repository revision observed at generation time. Images are downloaded at build time and served from the site itself."
+    "method": "First usable README/page demo image, or the YouTube poster image when the demo is a video, for every Level 0/1 entry. URLs are resolved against the repository revision observed at generation time. Images are downloaded at build time and served from the site itself."
   },
   "entries": [
     {

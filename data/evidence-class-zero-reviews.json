@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
  "meta": {
-  "spec_version": "evidence-class-zero-v1",
+  "spec_version": "evidence-level-zero-v1",
   "reviewed_at": "2026-11-02",
-  "method": "Manual review of reproduction scope, target version and primary evidence. Only scope=full entries become Class 0; the automatic rubric caps at Class 1. Every Class 0 entry must appear here as scope=full. Binary-targeted entries never become Class 0."
+  "method": "Level 0 requires a manual review that the project reproduces a full computer-use task environment."
  },
  "entries": [
   {

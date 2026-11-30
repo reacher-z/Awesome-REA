@@ -285,7 +285,7 @@ async function homepageClassFilter(page, language, viewport) {
   }, {timeout: 15000});
   const classes = await page.$$eval('[data-cards] > .card .card-class', nodes => nodes.map(node => node.textContent.trim()));
   assert(classes.length > 0, `${label}: rows render`);
-  assert(classes.every(text => text === 'C0'), `${label}: only C0 rows remain`);
+  assert(classes.every(text => text === 'L0'), `${label}: only Level 0 rows remain`);
   assert.equal(await page.$eval('[data-class-select]', select => select.value), '0', `${label}: the select keeps its choice`);
   await page.click('.info-btn');
   assert.equal(await page.$eval('.info-btn', button => button.getAttribute('aria-expanded')), 'true', `${label}: the info button opens the class criteria`);
