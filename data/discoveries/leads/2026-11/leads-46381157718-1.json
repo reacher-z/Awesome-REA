@@ -1,0 +1,3240 @@
+{
+  "schema_version": 1,
+  "kind": "automated-lead-batch",
+  "batch_id": "leads-46381157718-1",
+  "review_status": "unreviewed",
+  "collected_at": "2026-11-30T08:22:46Z",
+  "provenance": {
+    "repository": "reacher-z/Awesome-REA",
+    "workflow_path": ".github/workflows/discovery-leads.yml",
+    "run_id": 46381157718,
+    "run_attempt": 1,
+    "event": "schedule",
+    "head_sha": "0652f23caefecbabcdaf28a1028b4adc7ca76200",
+    "registry_sha256": "2ece348fd9d6608e2c4bd280526001659254bbd0fea862d1e0b1e184fa7a810f"
+  },
+  "selection": {
+    "policy": "followed-source-leads-v1",
+    "order": "source-round-robin",
+    "record_limit": 2000,
+    "eligible_count": 42,
+    "selected_count": 42,
+    "selected_ids": [
+      "lead-e2e8ec32f69021f4deaffb18",
+      "lead-fcfb23cabe1815581db56606",
+      "lead-76b61171268ae8a7002bbcd0",
+      "lead-115860e4b6669cb6d69ba7be",
+      "lead-2b3006a136ac0be5e3bbe396",
+      "lead-81e346d4c0b94a4d0b89f81e",
+      "lead-950b44e290d570037d6e652b",
+      "lead-73310330825522eb73466ff7",
+      "lead-1d67016c93d808ae1c3bc9e9",
+      "lead-03d597e9b54ffcc0541e4318",
+      "lead-eae72b30bf39f31741f7d2cd",
+      "lead-d9d49a80af8d7e074dff349b",
+      "lead-23fdf03613c1e0d1c4ae1405",
+      "lead-e38204670887cf2ed0d90969",
+      "lead-6026562c7323413079e4c166",
+      "lead-bcf3507f4db4f009d75eeb0b",
+      "lead-bd1ec80f69d3af79cf1e17b5",
+      "lead-0f76ebce8d39f6ec10ede8d3",
+      "lead-e90bc519389610d132a3c8cb",
+      "lead-b211eeaafa49ee8c30e1fce9",
+      "lead-4ac568516c9391f20e5e3a6e",
+      "lead-8e0e730f24531a82bf103eb0",
+      "lead-5abf1766c9404db37e6c416d",
+      "lead-d1b4cab5d866bba85e945ea0",
+      "lead-e81e968e4108f1d30607b402",
+      "lead-c49a7347c152a2739449770a",
+      "lead-259266e794b6278df3be3e7b",
+      "lead-8babf8b999ec75b752c39b49",
+      "lead-45bdc920663148a2e12683ae",
+      "lead-1d0ea030dbc2e234617c9a75",
+      "lead-fd47f35129161d0d5a3363cc",
+      "lead-58e995f362a5c73efe836457",
+      "lead-6de53a75e1500c0cabb1b746",
+      "lead-62d16d2ff038e8392c744b36",
+      "lead-1582737a7c72ef77a693f678",
+      "lead-1e96bf69f53847ac62abbb33",
+      "lead-b05d362330c9219eada54f6b",
+      "lead-34672cffb24a2ff259bf8c28",
+      "lead-20c7f6cc5ca259c174bb41e6",
+      "lead-ca960180141d28541be25f35",
+      "lead-19484a28f41111e8efac8324",
+      "lead-a78d1fda85e7067f674b598e"
+    ],
+    "record_sha256": {
+      "lead-e2e8ec32f69021f4deaffb18": "4cb0b30946b0652e964e9a183c1b154dc9216ddff4183102ddb8792b6cdf92be",
+      "lead-fcfb23cabe1815581db56606": "aaebaac7fabb961915871882f087e3fb51d004bb713c6b1fd4ef0e20614cec08",
+      "lead-76b61171268ae8a7002bbcd0": "c15f429ee60f2e34b5e40e07009e55bb7e543205ae9273e1ab8751d19fd4e1fb",
+      "lead-115860e4b6669cb6d69ba7be": "da164e1480d934429ace1779b62be9638be5f2e975c56e5c39f86af2fd706330",
+      "lead-2b3006a136ac0be5e3bbe396": "407d8877f435e36d83c02ec84743e63da4e1a46e1999bab2b0412d2276341647",
+      "lead-81e346d4c0b94a4d0b89f81e": "c36f541ea4ea50a1a885362dd1f998d36e82236e85ed558ca9d1267bbc00c0b9",
+      "lead-950b44e290d570037d6e652b": "69c7f2c4a675e57155e6d6b4d3960886565f7beffe08831d98113e8cfb66359c",
+      "lead-73310330825522eb73466ff7": "ec6b6cf80ed76141150a25ed127d7671ea1afeefd1e4ae78156932f4f772674f",
+      "lead-1d67016c93d808ae1c3bc9e9": "88916b02a03e1e528bafc1115a2919e3de3a5e5d696b9aadaea848bc69961e51",
+      "lead-03d597e9b54ffcc0541e4318": "a043c8eb93f697fbcef048c26a526f0f6bbf307e61de9d21e565ab19188d68e7",
+      "lead-eae72b30bf39f31741f7d2cd": "6d9ad56f8b0e030df441fba0b2c32ab0b5e114f75f0afc44be7935479223606e",
+      "lead-d9d49a80af8d7e074dff349b": "3e629384458a7c2748520d6a77fcc24399f0a1671bc1271ef77b3f336506a95a",
+      "lead-23fdf03613c1e0d1c4ae1405": "b2fc6798efdba3043c14330873caeacbab88b5d3236d19ca42aa1332670d01da",
+      "lead-e38204670887cf2ed0d90969": "aad6aaafcd7787bcf70f71cdc4bc943f5f851de1f8862c95dc29a6ab3f4d0698",
+      "lead-6026562c7323413079e4c166": "8d0489e3d913f479bfb944fa321d2de594c62567584ccf8fdf09f92ac31488cc",
+      "lead-bcf3507f4db4f009d75eeb0b": "d4de9ac38c19da0a0a6b6ceddf034625fe95ecc0f6e864468ac521f5cb9ada60",
+      "lead-bd1ec80f69d3af79cf1e17b5": "26f6158761400936bd20f721064923cf660c617c8ce652224f6d496d116e4142",
+      "lead-0f76ebce8d39f6ec10ede8d3": "d6628d628d8fe86fbeca0f5b003f69e8f68fd452be6b8aea23366ac9495996b0",
+      "lead-e90bc519389610d132a3c8cb": "fd29f28df4aab41870458293a30557512b60ceba167f22ddb37ef34ccafff732",
+      "lead-b211eeaafa49ee8c30e1fce9": "3a9d0f1ec4cf2eaa05f883132b503ec2870861f25daa542d55518d78cd5d304a",
+      "lead-4ac568516c9391f20e5e3a6e": "79ea79d705b7e19676f8986275d93e418cdbaa8ea4e5e535c962294260f1c74e",
+      "lead-8e0e730f24531a82bf103eb0": "9bf81276f40943d59d68558418c33cb308d91150e184d559f79e37f7dc77aa44",
+      "lead-5abf1766c9404db37e6c416d": "d224c9d2ec4bd3f79620d1977f67429d0b91dceba8788d23bcb8cc7e8b99f7da",
+      "lead-d1b4cab5d866bba85e945ea0": "129ae40837301559438e5c3949cac31cbbfe3d3193f5e4f0d67457df6b75456c",
+      "lead-e81e968e4108f1d30607b402": "04b0239433c039123963cd61f43ba2e411028ccb338a5da7d6264a43f6e1a7e1",
+      "lead-c49a7347c152a2739449770a": "2afdbe18f4a090acb4258a4dad572753834b46a7d8b8e2ddd5274af542371be4",
+      "lead-259266e794b6278df3be3e7b": "cfe32af874e47f5949e4c4544ee19f55f6ccdfd2fa2d74b67bc75cc059307ad4",
+      "lead-8babf8b999ec75b752c39b49": "10d31ab68f4d55dc8c19433dc783636137c12f995ac95639d440cc61179794f8",
+      "lead-45bdc920663148a2e12683ae": "bb593aea4bb63637ffbe4625ddefec91a616b3fe588b08aec539b32e0df3eac1",
+      "lead-1d0ea030dbc2e234617c9a75": "a8f134b2e6801bd7c2784c47c42c10f99508aec6a654f2bedb95d3f233c9a490",
+      "lead-fd47f35129161d0d5a3363cc": "4c003e5173d613c5574bcf3c7d349ef3c4e9138355f11a371c739bb443eb0f1b",
+      "lead-58e995f362a5c73efe836457": "96f7672c6be0dae7dc60672e950ddbbbf373457b466653a1388555b77622dac2",
+      "lead-6de53a75e1500c0cabb1b746": "c3e5a21a4d9cccc99814dc6dbe0a1c60e86f9a8063fd5fa587520db77a426b9a",
+      "lead-62d16d2ff038e8392c744b36": "c5c1a6343fa1bea85840778d64c22cf1ef5cda73da10e42ca9af294eccdcf0b7",
+      "lead-1582737a7c72ef77a693f678": "fa80e23418000b7c0a306450a75e8a4636c4627666110877d3d311e90a5be3ad",
+      "lead-1e96bf69f53847ac62abbb33": "2d9c4e81b284c9eb6a3a01a33f27aeecd5e300aa7a6d0cb2d81c386acdc587b8",
+      "lead-b05d362330c9219eada54f6b": "08b7370b199db93fb390dcb36d62cbcb5d8fe72f25f97de51d879ce7c34bb3d5",
+      "lead-34672cffb24a2ff259bf8c28": "7975224b6b7593bcdd8b3a40b2c6a4589d724ff072d446ea055557295db4a9dc",
+      "lead-20c7f6cc5ca259c174bb41e6": "bacfc708b2b47147797c66e0f13c06a6fe3e5f8c0b5d6423d44079702a968ab1",
+      "lead-ca960180141d28541be25f35": "70d49d5bf97ba2ecb6875ec57b23bbca78dac608120b7156d643b26af0ea90c9",
+      "lead-19484a28f41111e8efac8324": "38ccefd3fbd05d23b505cbb406904cad50e402e8548fb876e7a58d153352cc7d",
+      "lead-a78d1fda85e7067f674b598e": "774801ec92677e329c5e8a5549e65c7420419ca40ec308b43bae9b5834544c3c"
+    },
+    "skipped_counts": {
+      "already-curated": 516,
+      "already-indexed": 207,
+      "already-discovered": 227,
+      "already-lead": 1895,
+      "case-lead": 0,
+      "scope-excluded": 0,
+      "unavailable": 60,
+      "privacy": 1,
+      "invalid": 0,
+      "over-limit": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "gmh5225-awesome-game-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/gmh5225/awesome-game-security/blob/3723fdd41cd15d4d18235e7e2023c4af8fd98c9f/README.md",
+      "revision": "3723fdd41cd15d4d18235e7e2023c4af8fd98c9f",
+      "content_sha256": "0e0d9c1ed209a017cd42ad3a63565443f90ef7122daa4339644dc9de99068c17",
+      "status": "captured",
+      "error": null,
+      "links": 5092,
+      "in_scope": 1043
+    },
+    {
+      "id": "charlottecross1998-awesome-game-decompilations",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/CharlotteCross1998/awesome-game-decompilations/blob/065a19cb4d4e44657a134da0cc95f9f9bce48aeb/README.md",
+      "revision": "065a19cb4d4e44657a134da0cc95f9f9bce48aeb",
+      "content_sha256": "02be80d421a81fa0b0491eb41734efe46f5ffac9114c68e868ec06cef9f7585f",
+      "status": "captured",
+      "error": null,
+      "links": 499,
+      "in_scope": 497
+    },
+    {
+      "id": "vector35-community-plugins",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/Vector35/community-plugins/blob/1834047ef1259806bc24ba063cb0c27951d492cc/README.md",
+      "revision": "1834047ef1259806bc24ba063cb0c27951d492cc",
+      "content_sha256": "ac329a6b130cc28c567614de10fce242c38f7dcb9a73fe608139ceeb3529e03d",
+      "status": "captured",
+      "error": null,
+      "links": 220,
+      "in_scope": 220
+    },
+    {
+      "id": "rshipp-awesome-malware-analysis",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/rshipp/awesome-malware-analysis/blob/179887b9bfb04bb736348b2dc9d331bc860c6ef7/README.md",
+      "revision": "179887b9bfb04bb736348b2dc9d331bc860c6ef7",
+      "content_sha256": "703cad9b8040555f116fe1d3105e65f147377ca0c36b6e870552416dd3028871",
+      "status": "captured",
+      "error": null,
+      "links": 422,
+      "in_scope": 236
+    },
+    {
+      "id": "onethawt-idaplugins-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/onethawt/idaplugins-list/blob/decddd9fc3125eee900ec7d1cd3e557acffd26c1/README.md",
+      "revision": "decddd9fc3125eee900ec7d1cd3e557acffd26c1",
+      "content_sha256": "de96571885ce852413cbb6370f57bccb1f40353d407dd681001a9c7c6f10d705",
+      "status": "captured",
+      "error": null,
+      "links": 216,
+      "in_scope": 208
+    },
+    {
+      "id": "dsasmblr-game-hacking",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/dsasmblr/game-hacking/blob/036026438ffd533338768bc29f0424c117e7c653/README.md",
+      "revision": "036026438ffd533338768bc29f0424c117e7c653",
+      "content_sha256": "7ff334781cdb9d149e64e45d43c7ebf7ede0762683b15d31bd4c8c4746266682",
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 123
+    },
+    {
+      "id": "tylerha97-awesome-reversing",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/tylerha97/awesome-reversing/blob/0b7bb2b40797e996578d5175408efc7d6aac5dca/README.md",
+      "revision": "0b7bb2b40797e996578d5175408efc7d6aac5dca",
+      "content_sha256": "831c13bd1ef4c0c86244a32e0aeab4fe101206aef3904437cb35fc81b85da698",
+      "status": "captured",
+      "error": null,
+      "links": 158,
+      "in_scope": 128
+    },
+    {
+      "id": "wtsxdev-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/wtsxDev/reverse-engineering/blob/b25498551c6d7110685896078afeb27097aa1e24/README.md",
+      "revision": "b25498551c6d7110685896078afeb27097aa1e24",
+      "content_sha256": "a1b8595a50c85a541661adbfe7c96220774f7882632f8b46fcb019557ffaf7ff",
+      "status": "captured",
+      "error": null,
+      "links": 149,
+      "in_scope": 121
+    },
+    {
+      "id": "morluto-awesome-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/morluto/awesome-reverse-engineering/blob/b32dcde24885a83eb8bddb1f453bded0ccfaedc4/README.md",
+      "revision": "b32dcde24885a83eb8bddb1f453bded0ccfaedc4",
+      "content_sha256": "11efbde3bd46f7175f55393402e165c7b43adb88129c48cc02d0271c81b09cc9",
+      "status": "captured",
+      "error": null,
+      "links": 223,
+      "in_scope": 215
+    },
+    {
+      "id": "ashishb-android-security-awesome",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/ashishb/android-security-awesome/blob/daec5546da1889baf1ed87a73b4cb2a451fb30f5/README.md",
+      "revision": "daec5546da1889baf1ed87a73b4cb2a451fb30f5",
+      "content_sha256": "810ae115427dcad3438782b3d54bc23447b59c47d8067f4f85fa20c18eb46212",
+      "status": "captured",
+      "error": null,
+      "links": 259,
+      "in_scope": 128
+    },
+    {
+      "id": "v33ru-awesome-connected-things-sec",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/V33RU/awesome-connected-things-sec/blob/0015dcee55cc0cd6eff3b4afbada2f22c245a9cc/README.md",
+      "revision": "0015dcee55cc0cd6eff3b4afbada2f22c245a9cc",
+      "content_sha256": "eb066e0680a3335e55686f67751c73ae4bd3d4d141055754edce69655f4174bd",
+      "status": "captured",
+      "error": null,
+      "links": 912,
+      "in_scope": 107
+    },
+    {
+      "id": "fkie-cad-awesome-embedded-and-iot-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/fkie-cad/awesome-embedded-and-iot-security/blob/fbd0301e6690a21d98ca8d565c0657aae0fba339/readme.md",
+      "revision": "fbd0301e6690a21d98ca8d565c0657aae0fba339",
+      "content_sha256": "d15bc2d469b35f9a517b053f5a8e6c7ee68491ca240afe62722e0e16bc9f845d",
+      "status": "captured",
+      "error": null,
+      "links": 134,
+      "in_scope": 91
+    },
+    {
+      "id": "techge-pre-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/techge/PRE-list/blob/9c18f7c8f00978ec70ba285a5f13b461ede12e93/README.md",
+      "revision": "9c18f7c8f00978ec70ba285a5f13b461ede12e93",
+      "content_sha256": "abad4bcd4a1ac7933d28188495ddbccf034a4746ba6436194493c297425cb9d1",
+      "status": "captured",
+      "error": null,
+      "links": 83,
+      "in_scope": 83
+    },
+    {
+      "id": "fr0gger-awesome-ida-x64-olly-plugin",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/fr0gger/awesome-ida-x64-olly-plugin/blob/7e76773e55563d53f41f71cf7397e6c4a6971b86/README.md",
+      "revision": "7e76773e55563d53f41f71cf7397e6c4a6971b86",
+      "content_sha256": "239e1b6d733b84c6ec597f7378865971c13347391b58602109782eed11b64ade",
+      "status": "captured",
+      "error": null,
+      "links": 125,
+      "in_scope": 118
+    },
+    {
+      "id": "idoka-awesome-canbus",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/iDoka/awesome-canbus/blob/4e53b316681f4bc4efd46b915d93f442198ca55a/README.md",
+      "revision": "4e53b316681f4bc4efd46b915d93f442198ca55a",
+      "content_sha256": "2edfcee29ac1733012b48b382eb1b43349f8fe77f0466125f203b69c3444bcc7",
+      "status": "captured",
+      "error": null,
+      "links": 274,
+      "in_scope": 66
+    },
+    {
+      "id": "dweinstein-awesome-frida",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/dweinstein/awesome-frida/blob/94c36ed4a0fa5a9d9dddaa894725887a9ff9702f/README.md",
+      "revision": "94c36ed4a0fa5a9d9dddaa894725887a9ff9702f",
+      "content_sha256": "3162c9376133f73ea218e06bdd089c1e8050fb4cfd9c795c4b045704afb87e34",
+      "status": "captured",
+      "error": null,
+      "links": 112,
+      "in_scope": 78
+    },
+    {
+      "id": "user1342-awesome-android-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/user1342/Awesome-Android-Reverse-Engineering/blob/0ade43d6b46ff19675ca4d8b8f1cc098e1af73b8/README.md",
+      "revision": "0ade43d6b46ff19675ca4d8b8f1cc098e1af73b8",
+      "content_sha256": "496697e295adfa484684510c3fd3f8a4d3fffd44a7fdca040da15335d18af92a",
+      "status": "captured",
+      "error": null,
+      "links": 91,
+      "in_scope": 74
+    },
+    {
+      "id": "allsafecybersecurity-awesome-ghidra",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/AllsafeCyberSecurity/awesome-ghidra/blob/9265b2f730a10f6261945ac22cb295c8f6038f87/README.md",
+      "revision": "9265b2f730a10f6261945ac22cb295c8f6038f87",
+      "content_sha256": "e908c2bd74d6f1a0bfd451e72d2a557ffd3aa23a596a775cd481dc47726805d2",
+      "status": "captured",
+      "error": null,
+      "links": 54,
+      "in_scope": 51
+    },
+    {
+      "id": "crowdere-awesome-re-mcp",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/crowdere/Awesome-RE-MCP/blob/e400b882965ef61302718c7fe7c4f1e2861bd664/README.md",
+      "revision": "e400b882965ef61302718c7fe7c4f1e2861bd664",
+      "content_sha256": "3581c57202acd3831d1ee254563456e7add2460ff80854773dbde7b0a7c41a5b",
+      "status": "captured",
+      "error": null,
+      "links": 42,
+      "in_scope": 30
+    },
+    {
+      "id": "darbra-awesome-ai-reverse",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/darbra/awesome-ai-reverse/blob/6459523eb2570a9f0da7b9589d9f7dfed54cead7/README.md",
+      "revision": "6459523eb2570a9f0da7b9589d9f7dfed54cead7",
+      "content_sha256": "230ad67f6b8bff2d9be853570f37a9fc798cbbb3a53657f5ea7a07426bcdffec",
+      "status": "captured",
+      "error": null,
+      "links": 36,
+      "in_scope": 29
+    },
+    {
+      "id": "punkpeye-awesome-mcp-servers",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/punkpeye/awesome-mcp-servers/blob/7778909ea110faf8fd1bafd8d4bec616906ebfa3/README.md",
+      "revision": "7778909ea110faf8fd1bafd8d4bec616906ebfa3",
+      "content_sha256": "80469cc1e127e973e616fa595aaf1639c65122ed409da7e831bfacec539c1276",
+      "status": "captured",
+      "error": null,
+      "links": 8923,
+      "in_scope": 22
+    },
+    {
+      "id": "ashishb-osx-and-ios-security-awesome",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/ashishb/osx-and-ios-security-awesome/blob/31853efed8a19a70f56f888fa0f3f88d72b9af53/README.md",
+      "revision": "31853efed8a19a70f56f888fa0f3f88d72b9af53",
+      "content_sha256": "0dfc999142aca7904d3afcf648933f7eda9d541bbc09dc6ea67ca5e9dc891d89",
+      "status": "captured",
+      "error": null,
+      "links": 80,
+      "in_scope": 11
+    },
+    {
+      "id": "vector35-plugins-json",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/Vector35/community-plugins/blob/1834047ef1259806bc24ba063cb0c27951d492cc/plugins.json",
+      "revision": "1834047ef1259806bc24ba063cb0c27951d492cc",
+      "content_sha256": "97425b244b9c446e39b9154622f9be6559e47b40075f50960a7ee4ecd69e983c",
+      "status": "captured",
+      "error": null,
+      "links": 219,
+      "in_scope": 219
+    },
+    {
+      "id": "radare2-pm",
+      "type": "github-directory",
+      "evidence_url": "https://github.com/radareorg/radare2-pm/tree/bb206e34d261c8041e0b92c25cd62b300973a32e/db",
+      "revision": "bb206e34d261c8041e0b92c25cd62b300973a32e",
+      "content_sha256": "fc221d6f0daca67f6fd97f58fd8906877e7311f86f967c9a4f73e9dae9f8aafe",
+      "status": "captured",
+      "error": null,
+      "links": 291,
+      "in_scope": 228
+    },
+    {
+      "id": "submitgame-games-json",
+      "type": "github-json-registry",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/reverse-engineering",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 163
+    },
+    {
+      "id": "github-topic-decompiler",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/decompiler",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 96
+    },
+    {
+      "id": "github-topic-binary-analysis",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-protocol-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-ida-pro",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ida-pro",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 300
+    },
+    {
+      "id": "github-topic-idapython",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-ida",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-binary-ninja",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binary-ninja",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 195,
+      "in_scope": 195
+    },
+    {
+      "id": "github-topic-binary-ninja-plugin",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binary-ninja-plugin",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 106,
+      "in_scope": 106
+    },
+    {
+      "id": "github-topic-binaryninja",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binaryninja",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 138,
+      "in_scope": 138
+    },
+    {
+      "id": "github-topic-x64dbg",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-x64dbg-plugin",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-debugger",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-malware",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/malware",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 100
+    },
+    {
+      "id": "github-topic-can-bus",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-game-hacking",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-recompilation",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-vmprotect",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/vmprotect",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 52,
+      "in_scope": 47
+    },
+    {
+      "id": "github-topic-yara",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-cheat-engine",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/cheat-engine",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 265,
+      "in_scope": 98
+    },
+    {
+      "id": "survey-sok-ai-binary-reversing",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "survey-evolution-binary-decompilation",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "survey-sok-source-recovery-reliability",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "survey-cortexm-emulation-sok",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "arxiv-reverse-engineering",
+      "type": "arxiv-query",
+      "evidence_url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.SE+OR+cat%3Acs.PL+OR+cat%3Acs.AR%29+AND+%28ti%3Adecompil%2A+OR+abs%3Adecompil%2A+OR+ti%3Adisassembl%2A+OR+abs%3A%22binary+analysis%22+OR+abs%3A%22reverse+engineering%22+OR+abs%3A%22binary+code+similarity%22+OR+abs%3A%22firmware+rehosting%22+OR+abs%3A%22protocol+reverse+engineering%22+OR+ti%3Adeobfuscat%2A+OR+abs%3A%22binary+lifting%22+OR+abs%3A%22stripped+binaries%22%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "revision": null,
+      "content_sha256": "d2885d9c4b209fdfc5eb0cedb01ebbe8f9bdc196b64100355db329746f5cea2c",
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 72
+    },
+    {
+      "id": "huggingface-models-decompil",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-datasets-decompil",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-models-ghidra",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/models?search=ghidra&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "969f5f9904204bc285c1fe3a93b53327743c9c008f6e011bb88101c55c40e084",
+      "status": "captured",
+      "error": null,
+      "links": 15,
+      "in_scope": 10
+    },
+    {
+      "id": "huggingface-datasets-ghidra",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-models-reverse-engineering",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/models?search=reverse-engineering&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "0c55e05bdff552a636b0db34098159594fafe9561fc771210d7c59373ab328db",
+      "status": "captured",
+      "error": null,
+      "links": 5,
+      "in_scope": 3
+    },
+    {
+      "id": "huggingface-datasets-reverse-engineering",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-datasets-binary-similarity",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "alexgaoth-re-tooling",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/759944a99f602db23c2e4ba7e390fa55b3550d12/categories/re-tooling.md",
+      "revision": "759944a99f602db23c2e4ba7e390fa55b3550d12",
+      "content_sha256": "084617164dc7feef3045a6b650855780c0bcc536333e0f3781bca848cc3b444e",
+      "status": "captured",
+      "error": null,
+      "links": 1171,
+      "in_scope": 1171
+    },
+    {
+      "id": "alexgaoth-firmware-embedded",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/759944a99f602db23c2e4ba7e390fa55b3550d12/categories/firmware-embedded.md",
+      "revision": "759944a99f602db23c2e4ba7e390fa55b3550d12",
+      "content_sha256": "e64d6b3c3eb01b00cb7a856eb32c31ffce4c8cd51429b96e1742a0c80b6eed5a",
+      "status": "captured",
+      "error": null,
+      "links": 537,
+      "in_scope": 537
+    },
+    {
+      "id": "alexgaoth-network-wire-protocols",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/759944a99f602db23c2e4ba7e390fa55b3550d12/categories/network-wire-protocols.md",
+      "revision": "759944a99f602db23c2e4ba7e390fa55b3550d12",
+      "content_sha256": "92d2f80ade43e14e705c767729a72664e5cd6a479f20ebde9adf046ba5dcadc0",
+      "status": "captured",
+      "error": null,
+      "links": 434,
+      "in_scope": 431
+    },
+    {
+      "id": "alexgaoth-file-formats",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/759944a99f602db23c2e4ba7e390fa55b3550d12/categories/file-formats.md",
+      "revision": "759944a99f602db23c2e4ba7e390fa55b3550d12",
+      "content_sha256": "c9226808dcade34f69368ad8269ca13065450cb908989f0175165f0200575d99",
+      "status": "captured",
+      "error": null,
+      "links": 445,
+      "in_scope": 445
+    },
+    {
+      "id": "alexgaoth-game-decompilations",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/759944a99f602db23c2e4ba7e390fa55b3550d12/categories/game-decompilations-reimplementations.md",
+      "revision": "759944a99f602db23c2e4ba7e390fa55b3550d12",
+      "content_sha256": "84a52f7576a683fbf2fa4d8a76a805a0d2b4b6ae2355ac33ebee916ed17a9380",
+      "status": "captured",
+      "error": null,
+      "links": 6067,
+      "in_scope": 6061
+    },
+    {
+      "id": "alphaseclab-awesome-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alphaSeclab/awesome-reverse-engineering/blob/1a7445d2c7e3e42350a2556c70b469fb3429d49a/Readme.md",
+      "revision": "1a7445d2c7e3e42350a2556c70b469fb3429d49a",
+      "content_sha256": "04b1937bbfe42d35554a09ceb7a6062635de454fa5ad885e083e4e60acf9e1a1",
+      "status": "captured",
+      "error": null,
+      "links": 1459,
+      "in_scope": 512
+    },
+    {
+      "id": "wangxiaoxiang5599-recompiled-games-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/7949aa6de401f030c554678159d3c8c00121978e/README.md",
+      "revision": "7949aa6de401f030c554678159d3c8c00121978e",
+      "content_sha256": "0fcfebc87b675dda4c730e07ea6c89fbd3be7d6bb441f9cf3b3769543615d3d2",
+      "status": "captured",
+      "error": null,
+      "links": 568,
+      "in_scope": 428
+    },
+    {
+      "id": "hexsecs-awesome-embedded-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/hexsecs/awesome-embedded-security/blob/641cd3d593ad5ccbe3f7dab8358b8e9fb84ae5c8/README.md",
+      "revision": "641cd3d593ad5ccbe3f7dab8358b8e9fb84ae5c8",
+      "content_sha256": "7982a7250f93747181edc5b621b1e37d6810598e33ba2b19393c606d9102509b",
+      "status": "captured",
+      "error": null,
+      "links": 325,
+      "in_scope": 322
+    },
+    {
+      "id": "nforest-awesome-decompilation",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/nforest/awesome-decompilation/blob/8731870b99d1816ed6979ab5745ae42b4bf73018/README.md",
+      "revision": "8731870b99d1816ed6979ab5745ae42b4bf73018",
+      "content_sha256": "7366a7d443023e226a05745815205f6b797f73a1ab1d82e8f2de05d59963f804",
+      "status": "captured",
+      "error": null,
+      "links": 45,
+      "in_scope": 45
+    },
+    {
+      "id": "systemsecuritystorm-awesome-binary-similarity",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/SystemSecurityStorm/Awesome-Binary-Similarity/blob/a800872318f202a0d726143acb378935d1dee311/README.md",
+      "revision": "a800872318f202a0d726143acb378935d1dee311",
+      "content_sha256": "24f76cadd50aba7e749d675df7f4303d171cc0ab05a2aae5ffcaa3b13035139e",
+      "status": "captured",
+      "error": null,
+      "links": 275,
+      "in_scope": 180
+    },
+    {
+      "id": "bin2own-awesome-info-inferring-binary",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/Bin2Own/Awesome-Info-Inferring-Binary/blob/664534bad7e2be68714a9724fdcf975fe53d854a/README.md",
+      "revision": "664534bad7e2be68714a9724fdcf975fe53d854a",
+      "content_sha256": "7f07aeeb6e7837b5ecb96e2b71330d195c51cc12c39f031c19e9130bb702ddcc",
+      "status": "captured",
+      "error": null,
+      "links": 111,
+      "in_scope": 54
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-e2e8ec32f69021f4deaffb18",
+      "identity": "arxiv:2611.35191",
+      "aliases": [
+        "title:ladareverseengineeringregistersthroughlayoutanddataflowanalysis"
+      ],
+      "url": "https://arxiv.org/abs/2611.35191",
+      "name": "LADA: Reverse Engineering Registers through Layout and Dataflow Analysis",
+      "kind_hint": "research",
+      "listings": [
+        {
+          "source_id": "arxiv-reverse-engineering",
+          "section": "arXiv query (newest submissions)",
+          "label": "LADA: Reverse Engineering Registers through Layout and Dataflow Analysis",
+          "evidence_url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.SE+OR+cat%3Acs.PL+OR+cat%3Acs.AR%29+AND+%28ti%3Adecompil%2A+OR+abs%3Adecompil%2A+OR+ti%3Adisassembl%2A+OR+abs%3A%22binary+analysis%22+OR+abs%3A%22reverse+engineering%22+OR+abs%3A%22binary+code+similarity%22+OR+abs%3A%22firmware+rehosting%22+OR+abs%3A%22protocol+reverse+engineering%22+OR+ti%3Adeobfuscat%2A+OR+abs%3A%22binary+lifting%22+OR+abs%3A%22stripped+binaries%22%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "paper": {
+        "title": "LADA: Reverse Engineering Registers through Layout and Dataflow Analysis",
+        "year": 2026,
+        "venue": "arXiv",
+        "arxiv_id": "2611.35191",
+        "doi": null,
+        "semantic_scholar_id": null
+      }
+    },
+    {
+      "id": "lead-fcfb23cabe1815581db56606",
+      "identity": "github:1477098982",
+      "aliases": [
+        "gh:y637f9qq2x/quick-rename"
+      ],
+      "url": "https://github.com/y637F9QQ2x/quick-rename",
+      "name": "y637F9QQ2x/quick-rename",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/quick-rename",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/quick-rename",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/quick-rename",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477098982,
+        "full_name": "y637F9QQ2x/quick-rename",
+        "description": "Binary Ninja extension that gives auto-named variables (var_18, rax_1, arg2) deterministic, rule-based names derived from surrounding code - no LLM, no network",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "decompiler",
+          "python",
+          "reverse-engineering",
+          "variable-renaming"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:00Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-76b61171268ae8a7002bbcd0",
+      "identity": "github:1476487455",
+      "aliases": [
+        "gh:y637f9qq2x/hashforge"
+      ],
+      "url": "https://github.com/y637F9QQ2x/hashforge",
+      "name": "y637F9QQ2x/hashforge",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/hashforge",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/hashforge",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/hashforge",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1476487455,
+        "full_name": "y637F9QQ2x/hashforge",
+        "description": "Binary Ninja extension that resolves API-hash constants offline (shellcode/malware API hashing) and renders the resolved names inline in decompiled code",
+        "topics": [
+          "api-hashing",
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "malware-analysis",
+          "reverse-engineering",
+          "shellcode",
+          "windows-api"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T04:04:17Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-115860e4b6669cb6d69ba7be",
+      "identity": "github:1477232671",
+      "aliases": [
+        "gh:y637f9qq2x/log-timeline"
+      ],
+      "url": "https://github.com/y637F9QQ2x/log-timeline",
+      "name": "y637F9QQ2x/log-timeline",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/log-timeline",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/log-timeline",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/log-timeline",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477232671,
+        "full_name": "y637F9QQ2x/log-timeline",
+        "description": "Binary Ninja plugin that records every log message with a timestamp and shows a filterable timeline by level, logger, session, thread and time, with text/CSV/JSON export and an optional rotating log file.",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "log-viewer",
+          "logging",
+          "python",
+          "reverse-engineering",
+          "timeline"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:59Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-2b3006a136ac0be5e3bbe396",
+      "identity": "github:1477098672",
+      "aliases": [
+        "gh:y637f9qq2x/coverage-explorer"
+      ],
+      "url": "https://github.com/y637F9QQ2x/coverage-explorer",
+      "name": "y637F9QQ2x/coverage-explorer",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/coverage-explorer",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/coverage-explorer",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/coverage-explorer",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477098672,
+        "full_name": "y637F9QQ2x/coverage-explorer",
+        "description": "Binary Ninja extension that loads code coverage (drcov, module+offset, addresses), highlights covered blocks, combines coverage sets with set algebra, and ranks the uncovered frontier.",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "code-coverage",
+          "coverage",
+          "drcov",
+          "dynamorio",
+          "fuzzing",
+          "reverse-engineering"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:00Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-81e346d4c0b94a4d0b89f81e",
+      "identity": "github:1477165087",
+      "aliases": [
+        "gh:y637f9qq2x/xref-inspector"
+      ],
+      "url": "https://github.com/y637F9QQ2x/xref-inspector",
+      "name": "y637F9QQ2x/xref-inspector",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/xref-inspector",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/xref-inspector",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/xref-inspector",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477165087,
+        "full_name": "y637F9QQ2x/xref-inspector",
+        "description": "Binary Ninja plugin that lists cross-references classified by access type (read, write, address taken, call), with field names, access widths, highlighting, JSON/CSV export and enum member uses",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "cross-references",
+          "python",
+          "reverse-engineering",
+          "static-analysis",
+          "xrefs"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:23Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-950b44e290d570037d6e652b",
+      "identity": "github:1477104799",
+      "aliases": [
+        "gh:y637f9qq2x/upx-unpacker"
+      ],
+      "url": "https://github.com/y637F9QQ2x/upx-unpacker",
+      "name": "y637F9QQ2x/upx-unpacker",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/upx-unpacker",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/upx-unpacker",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/upx-unpacker",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477104799,
+        "full_name": "y637F9QQ2x/upx-unpacker",
+        "description": "Binary Ninja extension that detects and unpacks UPX-packed PE and ELF binaries in pure Python, with output matching upx -d",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "elf",
+          "malware-analysis",
+          "pe",
+          "reverse-engineering",
+          "unpacker",
+          "unpacking",
+          "upx"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:24Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-73310330825522eb73466ff7",
+      "identity": "github:1477202574",
+      "aliases": [
+        "gh:y637f9qq2x/symbol-exporter"
+      ],
+      "url": "https://github.com/y637F9QQ2x/symbol-exporter",
+      "name": "y637F9QQ2x/symbol-exporter",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/symbol-exporter",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/symbol-exporter",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/symbol-exporter",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477202574,
+        "full_name": "y637F9QQ2x/symbol-exporter",
+        "description": "Binary Ninja extension that exports function/data names, types and sections as an ELF symbol file with DWARF debug info, an MSVC-style linker map, and GDB/LLDB loader scripts",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "debug-symbols",
+          "dwarf",
+          "elf",
+          "gdb",
+          "linker-map",
+          "lldb",
+          "reverse-engineering"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:34Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-1d67016c93d808ae1c3bc9e9",
+      "identity": "github:1477200371",
+      "aliases": [
+        "gh:y637f9qq2x/deep-search"
+      ],
+      "url": "https://github.com/y637F9QQ2x/deep-search",
+      "name": "y637F9QQ2x/deep-search",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/deep-search",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/deep-search",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/deep-search",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477200371,
+        "full_name": "y637F9QQ2x/deep-search",
+        "description": "Binary Ninja plugin for hex, YARA hex-string, regex, text, integer and IL/Pseudo C search with clickable result reports",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "hex-search",
+          "pattern-matching",
+          "regex",
+          "reverse-engineering",
+          "search",
+          "yara"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:13Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-03d597e9b54ffcc0541e4318",
+      "identity": "github:1477201462",
+      "aliases": [
+        "gh:y637f9qq2x/byte-atlas"
+      ],
+      "url": "https://github.com/y637F9QQ2x/byte-atlas",
+      "name": "y637F9QQ2x/byte-atlas",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/byte-atlas",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/byte-atlas",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/byte-atlas",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477201462,
+        "full_name": "y637F9QQ2x/byte-atlas",
+        "description": "Binary Ninja extension that draws Hilbert-curve maps of binary data coloured by entropy, byte class or value, plus a byte-pair map, and finds high-entropy (packed, compressed or encrypted) regions",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "entropy",
+          "hilbert-curve",
+          "malware-analysis",
+          "packer-detection",
+          "reverse-engineering",
+          "visualization"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:34Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-eae72b30bf39f31741f7d2cd",
+      "identity": "github:1476489357",
+      "aliases": [
+        "gh:y637f9qq2x/patch-ledger"
+      ],
+      "url": "https://github.com/y637F9QQ2x/patch-ledger",
+      "name": "y637F9QQ2x/patch-ledger",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/patch-ledger",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/patch-ledger",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/patch-ledger",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1476489357,
+        "full_name": "y637F9QQ2x/patch-ledger",
+        "description": "Binary Ninja extension to track, group, toggle and export byte patches, with scanning for untracked patches against the original file",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binary-patching",
+          "binaryninja",
+          "patch-management",
+          "patching",
+          "reverse-engineering"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T04:03:16Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-d9d49a80af8d7e074dff349b",
+      "identity": "github:1477101198",
+      "aliases": [
+        "gh:y637f9qq2x/string-decoder"
+      ],
+      "url": "https://github.com/y637F9QQ2x/string-decoder",
+      "name": "y637F9QQ2x/string-decoder",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/string-decoder",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/string-decoder",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/string-decoder",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477101198,
+        "full_name": "y637F9QQ2x/string-decoder",
+        "description": "Binary Ninja plugin that decodes encrypted or encoded strings using cipher/encoding/decompression recipes (XOR, RC4, AES, ChaCha20, TEA, Base64, zlib...), with XOR key brute-forcing and decryptor call-site decoding",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "cryptography",
+          "deobfuscation",
+          "malware-analysis",
+          "reverse-engineering",
+          "string-decryption",
+          "xor"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:00Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-23fdf03613c1e0d1c4ae1405",
+      "identity": "github:1477202711",
+      "aliases": [
+        "gh:y637f9qq2x/driver-triage"
+      ],
+      "url": "https://github.com/y637F9QQ2x/driver-triage",
+      "name": "y637F9QQ2x/driver-triage",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/driver-triage",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/driver-triage",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/driver-triage",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477202711,
+        "full_name": "y637F9QQ2x/driver-triage",
+        "description": "Binary Ninja plugin that triages Windows kernel drivers: recovers WDM/KMDF dispatch routines and IOCTL codes and flags IOCTL attack-surface risks",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "ioctl",
+          "kernel-driver",
+          "kmdf",
+          "reverse-engineering",
+          "vulnerability-research",
+          "wdm",
+          "windows-drivers"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T03:40:44Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-e38204670887cf2ed0d90969",
+      "identity": "github:1477165186",
+      "aliases": [
+        "gh:y637f9qq2x/string-recognizers"
+      ],
+      "url": "https://github.com/y637F9QQ2x/string-recognizers",
+      "name": "y637F9QQ2x/string-recognizers",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/string-recognizers",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/string-recognizers",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/string-recognizers",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477165186,
+        "full_name": "y637F9QQ2x/string-recognizers",
+        "description": "Binary Ninja plugin that recognizes Delphi, BSTR, UNICODE_STRING, std::string, PE string table and stack strings a plain string search misses, annotates them and renders them in HLIL",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "delphi",
+          "malware-analysis",
+          "reverse-engineering",
+          "stack-strings",
+          "string-decoding",
+          "strings"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T03:48:45Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-6026562c7323413079e4c166",
+      "identity": "github:1477166650",
+      "aliases": [
+        "gh:y637f9qq2x/ordinal-resolver"
+      ],
+      "url": "https://github.com/y637F9QQ2x/ordinal-resolver",
+      "name": "y637F9QQ2x/ordinal-resolver",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/ordinal-resolver",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/ordinal-resolver",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/ordinal-resolver",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477166650,
+        "full_name": "y637F9QQ2x/ordinal-resolver",
+        "description": "Binary Ninja plugin that resolves PE imports by ordinal (Ordinal_WS2_32_23 -> socket) to names and types, using bundled maps for 98 Windows DLLs or your own DLLs, .lib and .def files",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "imports",
+          "malware-analysis",
+          "ordinals",
+          "pe",
+          "reverse-engineering",
+          "windows"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T03:40:33Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-bcf3507f4db4f009d75eeb0b",
+      "identity": "github:1477201265",
+      "aliases": [
+        "gh:y637f9qq2x/magic-strings"
+      ],
+      "url": "https://github.com/y637F9QQ2x/magic-strings",
+      "name": "y637F9QQ2x/magic-strings",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/magic-strings",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/magic-strings",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/magic-strings",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477201265,
+        "full_name": "y637F9QQ2x/magic-strings",
+        "description": "Binary Ninja plugin that names unnamed functions from the debug and log strings they reference (assertions, log prefixes, __FUNCTION__/__PRETTY_FUNCTION__, __FILE__ paths), with preview, scores and undo",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "function-naming",
+          "reverse-engineering",
+          "strings",
+          "stripped-binaries",
+          "symbol-recovery"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T03:45:15Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-bd1ec80f69d3af79cf1e17b5",
+      "identity": "github:1477232324",
+      "aliases": [
+        "gh:y637f9qq2x/quick-actions"
+      ],
+      "url": "https://github.com/y637F9QQ2x/quick-actions",
+      "name": "y637F9QQ2x/quick-actions",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/quick-actions",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/quick-actions",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/quick-actions",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477232324,
+        "full_name": "y637F9QQ2x/quick-actions",
+        "description": "Binary Ninja plugin with keybindable quick actions: cycle constant displays (hex, decimal, char, binary, float, BOOL), edit and patch constants in place, and step through variable uses.",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binary-patching",
+          "binaryninja",
+          "disassembly",
+          "keybindings",
+          "productivity",
+          "reverse-engineering"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:58Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-0f76ebce8d39f6ec10ede8d3",
+      "identity": "github:1477234595",
+      "aliases": [
+        "gh:y637f9qq2x/plugin-devkit"
+      ],
+      "url": "https://github.com/y637F9QQ2x/plugin-devkit",
+      "name": "y637F9QQ2x/plugin-devkit",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/plugin-devkit",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/plugin-devkit",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/plugin-devkit",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477234595,
+        "full_name": "y637F9QQ2x/plugin-devkit",
+        "description": "Binary Ninja plugin for plugin authors: lints plugin.json and READMEs, checks release readiness, and scaffolds new plugins with a test kit that runs without Binary Ninja",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "developer-tools",
+          "linter",
+          "plugin-development",
+          "reverse-engineering",
+          "scaffolding"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:58Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-e90bc519389610d132a3c8cb",
+      "identity": "github:1477165238",
+      "aliases": [
+        "gh:y637f9qq2x/struct-merge"
+      ],
+      "url": "https://github.com/y637F9QQ2x/struct-merge",
+      "name": "y637F9QQ2x/struct-merge",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/struct-merge",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/struct-merge",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/struct-merge",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477165238,
+        "full_name": "y637F9QQ2x/struct-merge",
+        "description": "Binary Ninja plugin that finds and merges duplicate structure definitions, resolves member conflicts, and retypes everything that referenced the merged structs",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "data-structures",
+          "deduplication",
+          "reverse-engineering",
+          "structures",
+          "type-recovery"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:49Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-b211eeaafa49ee8c30e1fce9",
+      "identity": "github:1476501264",
+      "aliases": [
+        "gh:y637f9qq2x/syscall-resolver"
+      ],
+      "url": "https://github.com/y637F9QQ2x/syscall-resolver",
+      "name": "y637F9QQ2x/syscall-resolver",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/syscall-resolver",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/syscall-resolver",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/syscall-resolver",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1476501264,
+        "full_name": "y637F9QQ2x/syscall-resolver",
+        "description": "Binary Ninja plugin that finds direct and indirect Windows NT syscall stubs (hooked ntdll, Hell's Gate, WoW64) and names them using per-build SSN tables",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "hells-gate",
+          "malware-analysis",
+          "ntdll",
+          "reverse-engineering",
+          "syscalls",
+          "windows"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T04:03:19Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-4ac568516c9391f20e5e3a6e",
+      "identity": "github:1477199830",
+      "aliases": [
+        "gh:y637f9qq2x/entry-finder"
+      ],
+      "url": "https://github.com/y637F9QQ2x/entry-finder",
+      "name": "y637F9QQ2x/entry-finder",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/entry-finder",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/entry-finder",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/entry-finder",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477199830,
+        "full_name": "y637F9QQ2x/entry-finder",
+        "description": "Binary Ninja extension that follows CRT start-up code from the entry point to main, WinMain, DllMain or DriverEntry (also Go, Rust, Delphi, UEFI), including stripped binaries",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "crt",
+          "elf",
+          "entry-point",
+          "pe",
+          "reverse-engineering",
+          "windows-drivers"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:11Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-8e0e730f24531a82bf103eb0",
+      "identity": "github:1477167744",
+      "aliases": [
+        "gh:y637f9qq2x/autosave"
+      ],
+      "url": "https://github.com/y637F9QQ2x/autosave",
+      "name": "y637F9QQ2x/autosave",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/autosave",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/autosave",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/autosave",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477167744,
+        "full_name": "y637F9QQ2x/autosave",
+        "description": "Binary Ninja extension that periodically autosaves your .bndb databases and keeps rolling, verified timestamped backups",
+        "topics": [
+          "autosave",
+          "backup",
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "bndb",
+          "python",
+          "reverse-engineering"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:12Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-5abf1766c9404db37e6c416d",
+      "identity": "github:1477102170",
+      "aliases": [
+        "gh:y637f9qq2x/call-paths"
+      ],
+      "url": "https://github.com/y637F9QQ2x/call-paths",
+      "name": "y637F9QQ2x/call-paths",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/call-paths",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/call-paths",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/call-paths",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477102170,
+        "full_name": "y637F9QQ2x/call-paths",
+        "description": "Binary Ninja plugin that finds bounded call paths between functions: shortest and K-shortest paths, call cycles, entry-point reachability, and input-to-dangerous-sink chains.",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "call-graph",
+          "python",
+          "reverse-engineering",
+          "static-analysis",
+          "vulnerability-research"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T03:38:15Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-d1b4cab5d866bba85e945ea0",
+      "identity": "github:1477202750",
+      "aliases": [
+        "gh:y637f9qq2x/flirt-loader"
+      ],
+      "url": "https://github.com/y637F9QQ2x/flirt-loader",
+      "name": "y637F9QQ2x/flirt-loader",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/flirt-loader",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/flirt-loader",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/flirt-loader",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477202750,
+        "full_name": "y637F9QQ2x/flirt-loader",
+        "description": "Binary Ninja plugin that applies IDA FLIRT signatures (.sig and .pat) to identify and name library functions",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "flirt",
+          "flirt-signatures",
+          "function-identification",
+          "ida-pro",
+          "reverse-engineering",
+          "signature-matching"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:35Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-e81e968e4108f1d30607b402",
+      "identity": "github:1477201600",
+      "aliases": [
+        "gh:y637f9qq2x/pe-triage"
+      ],
+      "url": "https://github.com/y637F9QQ2x/pe-triage",
+      "name": "y637F9QQ2x/pe-triage",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/pe-triage",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/pe-triage",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/pe-triage",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477201600,
+        "full_name": "y637F9QQ2x/pe-triage",
+        "description": "Binary Ninja extension for first-look Windows PE triage: packer, protector and compiler detection, Rich header, imphash, TLS, resources, overlay and an anomaly score",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "imphash",
+          "malware-analysis",
+          "packer-detection",
+          "pe-file",
+          "reverse-engineering",
+          "rich-header",
+          "windows"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T04:05:02Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-c49a7347c152a2739449770a",
+      "identity": "github:1476514574",
+      "aliases": [
+        "gh:y637f9qq2x/anti-analysis-seeker"
+      ],
+      "url": "https://github.com/y637F9QQ2x/anti-analysis-seeker",
+      "name": "y637F9QQ2x/anti-analysis-seeker",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/anti-analysis-seeker",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/anti-analysis-seeker",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/anti-analysis-seeker",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1476514574,
+        "full_name": "y637F9QQ2x/anti-analysis-seeker",
+        "description": "Binary Ninja plugin that statically detects anti-debug, anti-VM and anti-sandbox checks and reports them grouped by category",
+        "topics": [
+          "anti-debugging",
+          "anti-sandbox",
+          "anti-vm",
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "malware-analysis",
+          "reverse-engineering",
+          "static-analysis"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T04:03:43Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-259266e794b6278df3be3e7b",
+      "identity": "github:1477166484",
+      "aliases": [
+        "gh:y637f9qq2x/nt-types"
+      ],
+      "url": "https://github.com/y637F9QQ2x/nt-types",
+      "name": "y637F9QQ2x/nt-types",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/nt-types",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/nt-types",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/nt-types",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477166484,
+        "full_name": "y637F9QQ2x/nt-types",
+        "description": "Binary Ninja extension that adds Windows NT native types (PEB, TEB, KPCR, PE headers), ntdll function prototypes and FS/GS segment access annotation",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "malware-analysis",
+          "ntdll",
+          "pe-format",
+          "peb",
+          "reverse-engineering",
+          "windows",
+          "windows-internals"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:49Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-8babf8b999ec75b752c39b49",
+      "identity": "github:1476524943",
+      "aliases": [
+        "gh:y637f9qq2x/bn-extensions"
+      ],
+      "url": "https://github.com/y637F9QQ2x/bn-extensions",
+      "name": "y637F9QQ2x/bn-extensions",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/bn-extensions",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/bn-extensions",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/bn-extensions",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1476524943,
+        "full_name": "y637F9QQ2x/bn-extensions",
+        "description": "A suite of Binary Ninja extensions (plugins) for reverse engineering - API/symbol resolution, strings, exceptions, coverage, PE/packers, types and more",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "plugins",
+          "reverse-engineering",
+          "reverse-engineering-tools"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T01:55:41Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-45bdc920663148a2e12683ae",
+      "identity": "github:1477098704",
+      "aliases": [
+        "gh:y637f9qq2x/exception-flow"
+      ],
+      "url": "https://github.com/y637F9QQ2x/exception-flow",
+      "name": "y637F9QQ2x/exception-flow",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/exception-flow",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/exception-flow",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/exception-flow",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477098704,
+        "full_name": "y637F9QQ2x/exception-flow",
+        "description": "Binary Ninja plugin that recovers SEH, MSVC C++ EH and DWARF/LSDA exception handlers and protected regions (x86, x64, ARM)",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "dwarf",
+          "exception-handling",
+          "msvc",
+          "reverse-engineering",
+          "seh",
+          "unwind"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T03:37:54Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-1d0ea030dbc2e234617c9a75",
+      "identity": "github:1477167381",
+      "aliases": [
+        "gh:y637f9qq2x/lib-fingerprint"
+      ],
+      "url": "https://github.com/y637F9QQ2x/lib-fingerprint",
+      "name": "y637F9QQ2x/lib-fingerprint",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/lib-fingerprint",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/lib-fingerprint",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/lib-fingerprint",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477167381,
+        "full_name": "y637F9QQ2x/lib-fingerprint",
+        "description": "Binary Ninja extension that detects statically linked libraries and their versions (zlib, OpenSSL, SQLite, and 100+ more) and exports a report or SBOM",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "fingerprinting",
+          "library-detection",
+          "reverse-engineering",
+          "sbom",
+          "software-composition-analysis",
+          "static-linking"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:49Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-fd47f35129161d0d5a3363cc",
+      "identity": "github:1477100088",
+      "aliases": [
+        "gh:y637f9qq2x/api-typer"
+      ],
+      "url": "https://github.com/y637F9QQ2x/api-typer",
+      "name": "y637F9QQ2x/api-typer",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/api-typer",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/api-typer",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/api-typer",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477100088,
+        "full_name": "y637F9QQ2x/api-typer",
+        "description": "Binary Ninja plugin that automatically names and types APIs resolved at run time via GetProcAddress-style calls",
+        "topics": [
+          "api-resolution",
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "getprocaddress",
+          "malware-analysis",
+          "reverse-engineering",
+          "type-recovery",
+          "windows"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:00Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-58e995f362a5c73efe836457",
+      "identity": "github:1477233783",
+      "aliases": [
+        "gh:y637f9qq2x/dataflow-labels"
+      ],
+      "url": "https://github.com/y637F9QQ2x/dataflow-labels",
+      "name": "y637F9QQ2x/dataflow-labels",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/dataflow-labels",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/dataflow-labels",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/dataflow-labels",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477233783,
+        "full_name": "y637F9QQ2x/dataflow-labels",
+        "description": "Binary Ninja plugin for user-defined taint propagation over MLIL SSA: labels data at sources, tracks it through memory and calls, and reports source-to-sink traces",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "dataflow-analysis",
+          "reverse-engineering",
+          "ssa",
+          "static-analysis",
+          "taint-analysis",
+          "vulnerability-research"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:59Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-6de53a75e1500c0cabb1b746",
+      "identity": "github:1477200009",
+      "aliases": [
+        "gh:y637f9qq2x/pe-rebuilder"
+      ],
+      "url": "https://github.com/y637F9QQ2x/pe-rebuilder",
+      "name": "y637F9QQ2x/pe-rebuilder",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/pe-rebuilder",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/pe-rebuilder",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/pe-rebuilder",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477200009,
+        "full_name": "y637F9QQ2x/pe-rebuilder",
+        "description": "Binary Ninja plugin that rebuilds a loadable PE file from a memory dump, reconstructing its import directory from the IAT - for dumping unpacked programs from the debugger",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "iat-rebuilder",
+          "malware-analysis",
+          "memory-dump",
+          "pe-file",
+          "reverse-engineering",
+          "unpacking",
+          "windows"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T03:50:27Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-62d16d2ff038e8392c744b36",
+      "identity": "github:1476514862",
+      "aliases": [
+        "gh:y637f9qq2x/ioc-harvester"
+      ],
+      "url": "https://github.com/y637F9QQ2x/ioc-harvester",
+      "name": "y637F9QQ2x/ioc-harvester",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/ioc-harvester",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/ioc-harvester",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/ioc-harvester",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1476514862,
+        "full_name": "y637F9QQ2x/ioc-harvester",
+        "description": "Binary Ninja extension that extracts and validates IOCs (URLs, domains, IPs, hashes, etc.) from binary strings and exports them as JSON, CSV or STIX 2.1",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "ioc",
+          "ioc-extractor",
+          "malware-analysis",
+          "reverse-engineering",
+          "stix",
+          "threat-intelligence"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T04:03:48Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-1582737a7c72ef77a693f678",
+      "identity": "github:1477102753",
+      "aliases": [
+        "gh:y637f9qq2x/go-recover"
+      ],
+      "url": "https://github.com/y637F9QQ2x/go-recover",
+      "name": "y637F9QQ2x/go-recover",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/go-recover",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/go-recover",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/go-recover",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477102753,
+        "full_name": "y637F9QQ2x/go-recover",
+        "description": "Binary Ninja extension that recovers Go function names, source lines, struct types and build info from Go binary metadata (pclntab, moduledata) in ELF, PE and Mach-O",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "go",
+          "golang",
+          "malware-analysis",
+          "pclntab",
+          "reverse-engineering",
+          "symbol-recovery"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:23Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-1e96bf69f53847ac62abbb33",
+      "identity": "github:1477166621",
+      "aliases": [
+        "gh:y637f9qq2x/com-guid-resolver"
+      ],
+      "url": "https://github.com/y637F9QQ2x/com-guid-resolver",
+      "name": "y637F9QQ2x/com-guid-resolver",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/com-guid-resolver",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/com-guid-resolver",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/com-guid-resolver",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477166621,
+        "full_name": "y637F9QQ2x/com-guid-resolver",
+        "description": "Binary Ninja plugin that names COM GUIDs (IIDs, CLSIDs, property keys) and types the interface pointers COM calls return, using win32metadata",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "com",
+          "guid",
+          "malware-analysis",
+          "reverse-engineering",
+          "win32metadata",
+          "windows"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:49Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-b05d362330c9219eada54f6b",
+      "identity": "github:1477103844",
+      "aliases": [
+        "gh:y637f9qq2x/il-rewrite-rules"
+      ],
+      "url": "https://github.com/y637F9QQ2x/il-rewrite-rules",
+      "name": "y637F9QQ2x/il-rewrite-rules",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/il-rewrite-rules",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/il-rewrite-rules",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/il-rewrite-rules",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477103844,
+        "full_name": "y637F9QQ2x/il-rewrite-rules",
+        "description": "Binary Ninja plugin for user-defined MLIL/HLIL simplification rules: verify rules for equivalence (exhaustive checks, optional z3 proofs), find matches, and optionally rewrite the IL to deobfuscate MBA and opaque predicates.",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "decompiler",
+          "deobfuscation",
+          "intermediate-representation",
+          "mixed-boolean-arithmetic",
+          "opaque-predicates",
+          "reverse-engineering",
+          "z3"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:22Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-34672cffb24a2ff259bf8c28",
+      "identity": "github:1477168778",
+      "aliases": [
+        "gh:y637f9qq2x/work-list"
+      ],
+      "url": "https://github.com/y637F9QQ2x/work-list",
+      "name": "y637F9QQ2x/work-list",
+      "kind_hint": "collection",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/work-list",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/work-list",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/work-list",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477168778,
+        "full_name": "y637F9QQ2x/work-list",
+        "description": "Binary Ninja extension that tracks structured analysis TODOs (work items linked to addresses and functions) inside the BNDB, with a sidebar, status tracking, search and export",
+        "topics": [
+          "annotations",
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "python",
+          "reverse-engineering",
+          "task-tracker",
+          "todo"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:12Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-20c7f6cc5ca259c174bb41e6",
+      "identity": "github:1477203402",
+      "aliases": [
+        "gh:y637f9qq2x/legacy-demangler"
+      ],
+      "url": "https://github.com/y637F9QQ2x/legacy-demangler",
+      "name": "y637F9QQ2x/legacy-demangler",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/legacy-demangler",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/legacy-demangler",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/legacy-demangler",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477203402,
+        "full_name": "y637F9QQ2x/legacy-demangler",
+        "description": "Binary Ninja plugin that demangles legacy C++ symbol names from Borland C++/C++Builder, Delphi, Watcom, Metrowerks CodeWarrior and GNU g++ 2.x",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "borland",
+          "codewarrior",
+          "cpp",
+          "delphi",
+          "demangler",
+          "name-mangling",
+          "reverse-engineering"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:34Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-ca960180141d28541be25f35",
+      "identity": "github:1477232878",
+      "aliases": [
+        "gh:y637f9qq2x/heap-lens"
+      ],
+      "url": "https://github.com/y637F9QQ2x/heap-lens",
+      "name": "y637F9QQ2x/heap-lens",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/heap-lens",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/heap-lens",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/heap-lens",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477232878,
+        "full_name": "y637F9QQ2x/heap-lens",
+        "description": "Binary Ninja plugin that analyzes the glibc ptmalloc heap in core dumps and debugger views: chunks, arenas, tcache, free lists and corruption checks",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "core-dump",
+          "glibc",
+          "heap",
+          "heap-exploitation",
+          "ptmalloc",
+          "reverse-engineering",
+          "tcache"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:32:58Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-19484a28f41111e8efac8324",
+      "identity": "github:1477100388",
+      "aliases": [
+        "gh:y637f9qq2x/container-pack"
+      ],
+      "url": "https://github.com/y637F9QQ2x/container-pack",
+      "name": "y637F9QQ2x/container-pack",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/container-pack",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/container-pack",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/container-pack",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477100388,
+        "full_name": "y637F9QQ2x/container-pack",
+        "description": "Binary Ninja plugin that identifies, lists and extracts entries from archive, firmware and installer containers (7-Zip, CAB, MSI, SquashFS, ISO/UDF, Android images, UF2, PyInstaller) in pure Python",
+        "topics": [
+          "7zip",
+          "archive-extraction",
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "file-format",
+          "firmware-analysis",
+          "reverse-engineering",
+          "squashfs",
+          "unpacking"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:00Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-a78d1fda85e7067f674b598e",
+      "identity": "github:1477167965",
+      "aliases": [
+        "gh:y637f9qq2x/boilerplate-hider"
+      ],
+      "url": "https://github.com/y637F9QQ2x/boilerplate-hider",
+      "name": "y637F9QQ2x/boilerplate-hider",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "gmh5225-awesome-game-security",
+          "section": "Cheat > Binary Ninja Plugins",
+          "label": "boilerplate-hider",
+          "evidence_url": "https://github.com/gmh5225/awesome-game-security/blob/3723fdd41cd15d4d18235e7e2023c4af8fd98c9f/README.md#L2269"
+        },
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/boilerplate-hider",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/boilerplate-hider",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/boilerplate-hider",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-11-30T08:22:46Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1477167965,
+        "full_name": "y637F9QQ2x/boilerplate-hider",
+        "description": "Binary Ninja plugin that hides compiler boilerplate (MSVC /GS stack cookies, GCC/Clang stack-protector canaries, Control Flow Guard checks, stack probes) from HLIL via a non-destructive render layer",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "control-flow-guard",
+          "decompiler",
+          "hlil",
+          "reverse-engineering",
+          "stack-canary",
+          "stack-protector"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-11-30T02:31:49Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    }
+  ]
+}
