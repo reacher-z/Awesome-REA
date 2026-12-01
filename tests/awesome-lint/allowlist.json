@@ -5,6 +5,11 @@
   "false_positives": [
     {
       "rule": "awesome-spell-check",
+      "reason": "Text \"IOS\" should be written as \"iOS\"",
+      "why": "Wii IOS is Nintendo system firmware, not the operating system."
+    },
+    {
+      "rule": "awesome-spell-check",
       "reason": "Text \"webpack\" should be written as \"Webpack\"",
       "why": "webpack is the bundler's own lowercase name."
     },
