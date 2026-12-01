@@ -4,6 +4,7 @@ import argparse
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
+import http.client
 import json
 from pathlib import Path
 import re
@@ -181,7 +182,7 @@ def fetch_once(url, timeout):
         result = {'http_status': error.code, 'final_url': error.url, 'error': error.reason}
         error.close()
         return result
-    except (URLError, TimeoutError, OSError, ValueError) as error:
+    except (URLError, TimeoutError, OSError, http.client.HTTPException, ValueError) as error:
         return {'http_status': None, 'error': str(error)}
 
 

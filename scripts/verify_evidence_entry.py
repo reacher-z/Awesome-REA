@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import http.client
 import json
 import re
 import struct
@@ -79,7 +80,7 @@ def probe(client, url: str) -> dict:
             }
     except urllib.error.HTTPError as error:
         return {"status": error.code, "content_type": error.headers.get("Content-Type", "") if error.headers else ""}
-    except (urllib.error.URLError, TimeoutError, OSError) as error:
+    except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException) as error:
         return {"status": None, "error": str(error)}
 
 
