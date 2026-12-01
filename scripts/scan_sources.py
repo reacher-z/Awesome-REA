@@ -13,6 +13,7 @@ from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 import datetime as dt
 import hashlib
 from functools import lru_cache
+import http.client
 import inspect
 import json
 from pathlib import Path
@@ -211,7 +212,7 @@ class GitHub:
                     time.sleep(min(5, 2 ** attempt))
                     continue
                 raise ScanError('http-' + str(status), status) from None
-            except (URLError, TimeoutError, OSError):
+            except (URLError, TimeoutError, OSError, http.client.HTTPException):
                 if attempt < 3:
                     time.sleep(min(5, 2 ** attempt))
                     continue

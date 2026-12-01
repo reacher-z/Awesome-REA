@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import hashlib
+import http.client
 import json
 import re
 import sys
@@ -155,7 +156,7 @@ def download(url: str) -> str:
                 return "too-large"
             if not body:
                 return "empty"
-    except (urllib.error.URLError, TimeoutError, OSError):
+    except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException):
         return "unreachable"
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     (CACHE_DIR / (cache_key(url) + extension)).write_bytes(body)

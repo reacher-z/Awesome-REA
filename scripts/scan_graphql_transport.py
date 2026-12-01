@@ -31,7 +31,7 @@ from __future__ import annotations
 import datetime as dt
 from email.utils import parsedate_to_datetime
 import hashlib
-from http.client import HTTPException
+import http.client
 import json
 import math
 import re
@@ -327,7 +327,7 @@ class GraphQLReadmeTransport:
                 raw = error.read(4096)
             finally:
                 error.close()
-        except (URLError, TimeoutError, OSError, HTTPException):
+        except (URLError, TimeoutError, OSError, http.client.HTTPException):
             receipt['reason'] = 'graphql-network-error'
             # Status may have arrived before a response-read exception. Keep
             # this context in the sidecar only; existing receipt metrics stay exact.
