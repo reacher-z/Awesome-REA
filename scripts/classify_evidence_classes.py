@@ -11,6 +11,7 @@ import base64
 import concurrent.futures
 import datetime as dt
 import hashlib
+import http.client
 import html as html_module
 import json
 import re
@@ -183,10 +184,10 @@ class HttpClient:
                     error = retry_error
                     body = retry_error.read() if retry_error.fp is not None else b""
                     headers = dict(retry_error.headers or {})
-                except (urllib.error.URLError, TimeoutError, OSError):
+                except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException):
                     return 0, b"", {}
             return error.code, body, headers
-        except (urllib.error.URLError, TimeoutError, OSError):
+        except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException):
             return 0, b"", {}
 
 

@@ -14,6 +14,7 @@ import datetime as dt
 import hashlib
 from functools import lru_cache
 import inspect
+import http.client
 import json
 from pathlib import Path
 import re
@@ -314,7 +315,7 @@ class GitHub:
                     time.sleep(min(5, 2 ** attempt))
                     continue
                 raise ScanError('http-' + str(status), status) from None
-            except (URLError, TimeoutError, OSError):
+            except (URLError, TimeoutError, OSError, http.client.HTTPException):
                 if attempt < 3:
                     time.sleep(min(5, 2 ** attempt))
                     continue

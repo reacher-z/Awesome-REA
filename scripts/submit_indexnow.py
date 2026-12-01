@@ -4,6 +4,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import hashlib
+import http.client
 import json
 from pathlib import Path, PurePosixPath
 import re
@@ -297,7 +298,7 @@ def main():
         except HTTPError as error:
             print(f'IndexNow returned HTTP {error.code}{part}; submission was not accepted.')
             return 1
-        except (URLError, TimeoutError, OSError):
+        except (URLError, TimeoutError, OSError, http.client.HTTPException):
             print(f'IndexNow receipt is unconfirmed{part}; response unavailable. No automatic retry was attempted.')
             return 1
         if status not in (200, 202):
