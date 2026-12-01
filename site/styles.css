@@ -30,10 +30,10 @@
   --badge-line:#e8e5f4;
   --faint:#fcfcfe;
   /* Evidence level and Unknown badge colors. */
-  --class-0:#2f8f4e;
-  --class-1:#b08a1e;
-  --class-2:#4a7fb5;
-  --class-3:#98a0ad;
+  --class-0:#3e2731;
+  --class-1:#7a4e5a;
+  --class-2:#b48a96;
+  --class-3:#9c8f8a;
   --mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;
 }
@@ -68,10 +68,10 @@
     --badge:#25243a;
     --badge-line:#36345a;
     --faint:#1e1f29;
-    --class-0:#5bc987;
-    --class-1:#d3ac4e;
-    --class-2:#79abe0;
-    --class-3:#818897;
+    --class-0:#f0cbd4;
+    --class-1:#cb97a4;
+    --class-2:#986b78;
+    --class-3:#8a7f85;
   }
 }
 *{box-sizing:border-box}
