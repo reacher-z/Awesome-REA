@@ -4,24 +4,24 @@
 
 [← Back to the README](../README.md#resources) · **English** · [简体中文](cases.zh-CN.md)
 
-**4025 case studies**, grouped by section.
+**4248 case studies**, grouped by section.
 
 ## Contents
 
-- [Website](#website) (76)
-- [Game](#game) (2832)
-- [App](#app) (233)
+- [Website](#website) (82)
+- [Game](#game) (3011)
+- [App](#app) (263)
 - [Native Binary](#native-binary) (64)
-- [Firmware and Hardware](#firmware) (175)
-- [Protocol](#protocol) (645)
+- [Firmware and Hardware](#firmware) (182)
+- [Protocol](#protocol) (646)
 
 <a id="website"></a>
-## Website (76)
+## Website (82)
 
 - [Case studies](cases/website.md)
 
 <a id="game"></a>
-## Game (2,832)
+## Game (3,011)
 
 - [Case studies, part 1](cases/game-1.md)
 - [Case studies, part 2](cases/game-2.md)
@@ -30,20 +30,20 @@
 - [Case studies, part 5](cases/game-5.md)
 
 <a id="game-matching-decompilation"></a>
-- [Matching decompilations and disassemblies](cases/game-1.md#game-matching-decompilation) (583)
+- [Matching decompilations and disassemblies](cases/game-1.md#game-matching-decompilation) (601)
 <a id="game-decompilation"></a>
-- [Non-matching decompilations](cases/game-1.md#game-decompilation) (343)
+- [Non-matching decompilations](cases/game-1.md#game-decompilation) (355)
 <a id="game-static-recompilation"></a>
-- [Static recompilations](cases/game-2.md#game-static-recompilation) (761)
+- [Static recompilations](cases/game-2.md#game-static-recompilation) (830)
 <a id="game-port"></a>
-- [Ports of reconstructed source](cases/game-3.md#game-port) (357)
+- [Ports of reconstructed source](cases/game-3.md#game-port) (404)
 <a id="game-engine-reimplementation"></a>
-- [Engine reimplementations](cases/game-4.md#game-engine-reimplementation) (467)
+- [Engine reimplementations](cases/game-4.md#game-engine-reimplementation) (494)
 <a id="game-other"></a>
-- [Other methods and analyses](cases/game-5.md#game-other) (321)
+- [Other methods and analyses](cases/game-5.md#game-other) (327)
 
 <a id="app"></a>
-## App (233)
+## App (263)
 
 - [Case studies](cases/app.md)
 
@@ -53,12 +53,12 @@
 - [Case studies](cases/native-binary.md)
 
 <a id="firmware"></a>
-## Firmware and Hardware (175)
+## Firmware and Hardware (182)
 
 - [Case studies](cases/firmware.md)
 
 <a id="protocol"></a>
-## Protocol (645)
+## Protocol (646)
 
 - [Case studies](cases/protocol.md)
 <!-- END GENERATED CASES -->
