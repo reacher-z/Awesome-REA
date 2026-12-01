@@ -21,6 +21,7 @@ RESOURCE_FIELDS = frozenset({
     'relationship', 'kind', 'class', 'evidence_url', 'additional_evidence_urls',
     'verified_at', 'verification', 'evidence_class', 'evidence_status',
     'scope', 'runtime_status', 'evidence_review', 'source_unavailable', 'preview_kind',
+    'platforms', 'platform_counts', 'platform_packages',
 })
 PAPER_FIELDS = frozenset({
     'id', 'title', 'title_zh', 'authors', 'authors_omitted', 'year', 'publication_date',
@@ -85,7 +86,7 @@ object per line. No authentication or JavaScript is required.
 
 - resources.json: curated resources as a JSON array, including English/Chinese
   descriptions, requirements, source evidence, review labels and the Level 0/1/2 + Unknown
-  evidence scale. Level 0 requires manual scope review.
+  evidence scale. Level 0 requires manual scope review. The export also includes release platforms.
 - papers.json: the separate bibliography, including authors, publication
   identity, English/Chinese summaries, research limits and source URLs. A paper
   with authors_omitted set to true has an empty authors list; its url lists them.
