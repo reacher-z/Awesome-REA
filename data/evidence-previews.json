@@ -2,11 +2,11 @@
   "schema_version": 1,
   "meta": {
     "spec_version": "evidence-preview-v1",
-    "generated_at": "2026-12-01T08:46:04+00:00",
-    "entry_count": 1254,
-    "class_entry_count": 1285,
+    "generated_at": "2026-12-04T13:18:22+00:00",
+    "entry_count": 1255,
+    "class_entry_count": 1286,
     "class_counts": {
-      "image": 1214,
+      "image": 1215,
       "video": 40
     },
     "missing_count": 31,
@@ -2988,6 +2988,15 @@
       "source_url": "https://github.com/firerpa/lamda",
       "revision": "cf05322043bd121b90e739cd22d9317946f0bdee",
       "checked_at": "2026-12-01T08:43:10+00:00"
+    },
+    {
+      "id": "fission",
+      "image_url": "https://raw.githubusercontent.com/fission-systems/Fission/3b159957e262d1fa33909d39f37f4a8ac2c77caf/docs/assets/demo/fission-demo.gif",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/fission-systems/Fission",
+      "revision": "3b159957e262d1fa33909d39f37f4a8ac2c77caf",
+      "checked_at": "2026-12-04T13:18:22+00:00"
     },
     {
       "id": "fitface-studio-case",
