@@ -647,6 +647,26 @@ class CandidateTest(unittest.TestCase):
         for lead in candidates:
             self.assertEqual(leads.lead_problems(lead), [], lead['identity'])
 
+    def test_class_scoped_sources_tag_leads_and_validate_accepted_classes(self):
+        repositories = {
+            'cad/app': repository_node('cad/app', 101),
+            'plain/tool': repository_node('plain/tool', 102),
+        }
+        rows = [
+            listing('github-topic-cad', 'https://github.com/cad/app', 'gh:cad/app'),
+            listing('list-a', 'https://github.com/plain/tool', 'gh:plain/tool'),
+        ]
+        candidates, unavailable = collect.candidates_from(rows, repositories, NOW)
+        self.assertEqual(unavailable, 0)
+        by_id = {lead['identity']: lead for lead in candidates}
+        self.assertEqual(by_id['github:101'].get('class'), '3d-design')
+        self.assertNotIn('class', by_id['github:102'])
+        for lead in candidates:
+            self.assertEqual(leads.lead_problems(lead), [], lead['identity'])
+        bad = deepcopy(by_id['github:101'])
+        bad['class'] = 'not-a-data-class'
+        self.assertIn('class must name a known Data class when present', leads.lead_problems(bad))
+
 
 class SelectionTest(unittest.TestCase):
     def test_skip_reasons_round_robin_and_limit(self):
@@ -934,6 +954,17 @@ class TrustedReviewTest(unittest.TestCase):
         upgraded = deepcopy(batch)
         upgraded['leads'][0]['review_status'] = 'source-reviewed'
         status, body = self.review([{'filename': name, 'status': 'added'}], {name: leads.batch_bytes(upgraded).decode()})
+        self.assertEqual(status, 1)
+        tagged_lead = github_lead(910_000_003, source='github-topic-cad')
+        tagged_batch = make_batch([tagged_lead], sources=('github-topic-cad',))
+        tagged_name = self.batch_file(tagged_batch)
+        status, body = self.review([{'filename': tagged_name, 'status': 'added'}],
+                                   {tagged_name: leads.batch_bytes(tagged_batch).decode()})
+        self.assertEqual(status, 0, body)
+        bad_class = deepcopy(tagged_batch)
+        bad_class['leads'][0]['class'] = 'invalid-class'
+        status, body = self.review([{'filename': tagged_name, 'status': 'added'}],
+                                   {tagged_name: leads.batch_bytes(bad_class).decode()})
         self.assertEqual(status, 1)
 
     def test_registry_changes_are_validated_with_base_rules(self):

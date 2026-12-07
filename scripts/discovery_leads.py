@@ -27,6 +27,8 @@ import re
 import sys
 from urllib.parse import parse_qs, unquote, urlsplit
 
+from data_classes import ACCEPTED_CLASSES
+
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = 'data/discoveries/leads'
 REGISTRY = 'data/discovery-sources.json'
@@ -67,7 +69,7 @@ SOURCE_RESULT_FIELDS = {'id', 'type', 'evidence_url', 'revision', 'content_sha25
                         'in_scope'}
 LEAD_FIELDS = {'id', 'identity', 'aliases', 'url', 'name', 'kind_hint', 'listings', 'observed_at', 'verification',
                'review_status'}
-OPTIONAL_LEAD_FIELDS = {'github', 'paper', 'huggingface'}
+OPTIONAL_LEAD_FIELDS = {'class', 'github', 'paper', 'huggingface'}
 LISTING_FIELDS = {'source_id', 'section', 'label', 'evidence_url'}
 GITHUB_FIELDS = {'id', 'full_name', 'description', 'topics', 'stars', 'pushed_at', 'archived', 'fork', 'parent',
                  'license', 'homepage'}
@@ -412,6 +414,8 @@ def lead_problems(lead, *, privacy: bool = True) -> list[str]:
         problems.append('name must be 1-200 characters of single-line text')
     if lead['kind_hint'] not in KINDS:
         problems.append('kind_hint must be a catalog kind')
+    if 'class' in lead and (not isinstance(lead['class'], str) or lead['class'] not in ACCEPTED_CLASSES):
+        problems.append('class must name a known Data class when present')
     if lead['verification'] != VERIFICATION or lead['review_status'] != REVIEW_STATUS:
         problems.append('leads stay automated and unreviewed')
     try:
