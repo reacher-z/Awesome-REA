@@ -1,0 +1,1658 @@
+{
+  "schema_version": 1,
+  "kind": "automated-lead-batch",
+  "batch_id": "leads-47864223399-1",
+  "review_status": "unreviewed",
+  "collected_at": "2026-12-07T16:15:52Z",
+  "provenance": {
+    "repository": "reacher-z/Awesome-REA",
+    "workflow_path": ".github/workflows/discovery-leads.yml",
+    "run_id": 47864223399,
+    "run_attempt": 1,
+    "event": "schedule",
+    "head_sha": "1b6e908fdcf5bad9983d3a7ce0872774247d15af",
+    "registry_sha256": "e4f68453d394bd2a22791d4f511744e1fee68a1b2c0152121cf0ff1fa0285736"
+  },
+  "selection": {
+    "policy": "followed-source-leads-v1",
+    "order": "source-round-robin",
+    "record_limit": 2000,
+    "eligible_count": 22,
+    "selected_count": 22,
+    "selected_ids": [
+      "lead-5174ffa7552cbca04fea22e8",
+      "lead-56d70f32bae25cc19b740803",
+      "lead-0eaffaafe28cf7ccfb9cb239",
+      "lead-1f1bfeed557643837010d8a2",
+      "lead-dc117c0f38d782c01e285bb6",
+      "lead-e1906501aa4ceb5df723523f",
+      "lead-ede9f8ad755e2e584ad8dcc3",
+      "lead-b096e62404f56d04a779e803",
+      "lead-328106b6482f55cd732cf0a8",
+      "lead-15cc10bd8c6322dbc3fa4fdb",
+      "lead-cc01b201f11697ab40f567f2",
+      "lead-2db66fefd35dd532dbab5221",
+      "lead-1e5e94994619745ae0730bdd",
+      "lead-a27dc82f7ccd9aab4e6624b6",
+      "lead-039133c7dd2d735532ee7151",
+      "lead-045d83f9dfe8ca81bd5b083a",
+      "lead-3e336e0df23ba213f5294ccf",
+      "lead-fb98e8684c9720410d590bf3",
+      "lead-c6c69c4990eeebbf342be0c2",
+      "lead-043861ef6fe2b0cbbd8e17ca",
+      "lead-9fcd8c089642331bec3d37ed",
+      "lead-adf708b13d9024ccd94d48a5"
+    ],
+    "record_sha256": {
+      "lead-5174ffa7552cbca04fea22e8": "1be92d30ed273d450ff92143a94bd39ead18f2dfce4f686570e8ced6d6de9fdd",
+      "lead-56d70f32bae25cc19b740803": "e95659960f9943215ed6d28636ce75d75fb466c0280329b403e9cb776cca9d3d",
+      "lead-0eaffaafe28cf7ccfb9cb239": "7839e518186db06eefc67cde2648e4ed9a4839650c5002b9053f576bbbd7d99d",
+      "lead-1f1bfeed557643837010d8a2": "9eda122a2b7fa86d2bc89ac6be28208ecfa767b3f2c52bdb755db24283f10a33",
+      "lead-dc117c0f38d782c01e285bb6": "916de52621b4aee9a357951b055ae83e15c6df478d6c680f7262dde105739544",
+      "lead-e1906501aa4ceb5df723523f": "bc16be197f49196dcc42410809320daecaa881176d750d246fba400e7a338703",
+      "lead-ede9f8ad755e2e584ad8dcc3": "28cf2bbc463fc9d459d4ada7f03f1a45e82aafb3d2136f6dd431e97dfff38fd9",
+      "lead-b096e62404f56d04a779e803": "5d13e5740a5f53224e4c211da178bc2db6e290bd879f4cd5cd97eded5c5d021b",
+      "lead-328106b6482f55cd732cf0a8": "e236c07c5ebb9313ff5d23e127354cae88eb1c10e370a133dd4a94f6bb993218",
+      "lead-15cc10bd8c6322dbc3fa4fdb": "5a770a336b796f15b01b24491806d5ce1cfc39d6de4412a760e0b166e8037f45",
+      "lead-cc01b201f11697ab40f567f2": "c78e6a20c70ab34413d75a07186f653acd200a171f433105708ea5cd8add1cf5",
+      "lead-2db66fefd35dd532dbab5221": "42d86cdd09283cc0d59453ebb8a486afca90566d835fbe52b3848ce42f6ddb6c",
+      "lead-1e5e94994619745ae0730bdd": "2b49204e7c7fdb096f88bcd2e6247e644fbef007d8c0c88e690e6d7c0343f4c3",
+      "lead-a27dc82f7ccd9aab4e6624b6": "4c45b8eed88e152c0a886846bc0b0073afa1bd649a24bc5c7efaa9e00ff05e9d",
+      "lead-039133c7dd2d735532ee7151": "4e378edb18e1cb04aa29882d8c09fc2bf6536f957b10b7d68957db03ba3e7421",
+      "lead-045d83f9dfe8ca81bd5b083a": "50838955757d7e19d87a0ca4af2ef3f1eae490a342924083775e9c4629b3c1eb",
+      "lead-3e336e0df23ba213f5294ccf": "f5b49745b57e98536bc1b995767d70771512c85e200d48faceb2fd04579a3aa5",
+      "lead-fb98e8684c9720410d590bf3": "73c2925883dc7859eb761ec61a3d2c544c5d99d1b4749e07c8413b14a2249422",
+      "lead-c6c69c4990eeebbf342be0c2": "fe128d1a320bfcc6b3eded0edeb96bd1ff3f634a777761dee2970c1e4f4d3657",
+      "lead-043861ef6fe2b0cbbd8e17ca": "7656d93560150560d1ce1b5d4a9b2d947f450f9317b5b37872e734c853d9599d",
+      "lead-9fcd8c089642331bec3d37ed": "75fb5f0007a0159b44cef3e9c0f2cb58c7cfa26e6237b77b12523f53ff6ec46f",
+      "lead-adf708b13d9024ccd94d48a5": "84a23ba2479be267b4c5e30a182e564e2a55d54bf58b3be7374fa388919a892d"
+    },
+    "skipped_counts": {
+      "already-curated": 613,
+      "already-indexed": 356,
+      "already-discovered": 272,
+      "already-lead": 3062,
+      "case-lead": 0,
+      "scope-excluded": 0,
+      "unavailable": 60,
+      "privacy": 1,
+      "invalid": 0,
+      "over-limit": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "gmh5225-awesome-game-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/gmh5225/awesome-game-security/blob/18e508058cecbe4cf1225292760fa2827b19e629/README.md",
+      "revision": "18e508058cecbe4cf1225292760fa2827b19e629",
+      "content_sha256": "86d23f6373a717c88aa4bce13f8ed2509bd5f282957fdfc5f20bd665182bb3b8",
+      "status": "captured",
+      "error": null,
+      "links": 5206,
+      "in_scope": 1072
+    },
+    {
+      "id": "charlottecross1998-awesome-game-decompilations",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/CharlotteCross1998/awesome-game-decompilations/blob/065a19cb4d4e44657a134da0cc95f9f9bce48aeb/README.md",
+      "revision": "065a19cb4d4e44657a134da0cc95f9f9bce48aeb",
+      "content_sha256": "02be80d421a81fa0b0491eb41734efe46f5ffac9114c68e868ec06cef9f7585f",
+      "status": "captured",
+      "error": null,
+      "links": 499,
+      "in_scope": 497
+    },
+    {
+      "id": "vector35-community-plugins",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/Vector35/community-plugins/blob/82427b4a7aebcd66052c00f3f78d430030639b83/README.md",
+      "revision": "82427b4a7aebcd66052c00f3f78d430030639b83",
+      "content_sha256": "26455219328ff1f1eca9b26e85af8b3c4b4681baf1226ae9176694afdb594ffc",
+      "status": "captured",
+      "error": null,
+      "links": 220,
+      "in_scope": 220
+    },
+    {
+      "id": "rshipp-awesome-malware-analysis",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/rshipp/awesome-malware-analysis/blob/179887b9bfb04bb736348b2dc9d331bc860c6ef7/README.md",
+      "revision": "179887b9bfb04bb736348b2dc9d331bc860c6ef7",
+      "content_sha256": "703cad9b8040555f116fe1d3105e65f147377ca0c36b6e870552416dd3028871",
+      "status": "captured",
+      "error": null,
+      "links": 422,
+      "in_scope": 236
+    },
+    {
+      "id": "onethawt-idaplugins-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/onethawt/idaplugins-list/blob/decddd9fc3125eee900ec7d1cd3e557acffd26c1/README.md",
+      "revision": "decddd9fc3125eee900ec7d1cd3e557acffd26c1",
+      "content_sha256": "de96571885ce852413cbb6370f57bccb1f40353d407dd681001a9c7c6f10d705",
+      "status": "captured",
+      "error": null,
+      "links": 216,
+      "in_scope": 208
+    },
+    {
+      "id": "dsasmblr-game-hacking",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/dsasmblr/game-hacking/blob/036026438ffd533338768bc29f0424c117e7c653/README.md",
+      "revision": "036026438ffd533338768bc29f0424c117e7c653",
+      "content_sha256": "7ff334781cdb9d149e64e45d43c7ebf7ede0762683b15d31bd4c8c4746266682",
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 123
+    },
+    {
+      "id": "tylerha97-awesome-reversing",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/tylerha97/awesome-reversing/blob/0b7bb2b40797e996578d5175408efc7d6aac5dca/README.md",
+      "revision": "0b7bb2b40797e996578d5175408efc7d6aac5dca",
+      "content_sha256": "831c13bd1ef4c0c86244a32e0aeab4fe101206aef3904437cb35fc81b85da698",
+      "status": "captured",
+      "error": null,
+      "links": 158,
+      "in_scope": 128
+    },
+    {
+      "id": "wtsxdev-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/wtsxDev/reverse-engineering/blob/b25498551c6d7110685896078afeb27097aa1e24/README.md",
+      "revision": "b25498551c6d7110685896078afeb27097aa1e24",
+      "content_sha256": "a1b8595a50c85a541661adbfe7c96220774f7882632f8b46fcb019557ffaf7ff",
+      "status": "captured",
+      "error": null,
+      "links": 149,
+      "in_scope": 121
+    },
+    {
+      "id": "morluto-awesome-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/morluto/awesome-reverse-engineering/blob/785ac4d78a18dda0aa2722dc1ccdd457552938b6/README.md",
+      "revision": "785ac4d78a18dda0aa2722dc1ccdd457552938b6",
+      "content_sha256": "a3cc95acc7a5a4a16b7d27942467bedaf8653b28f28c19bbe79fec7d93f5c19d",
+      "status": "captured",
+      "error": null,
+      "links": 229,
+      "in_scope": 221
+    },
+    {
+      "id": "ashishb-android-security-awesome",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/ashishb/android-security-awesome/blob/daec5546da1889baf1ed87a73b4cb2a451fb30f5/README.md",
+      "revision": "daec5546da1889baf1ed87a73b4cb2a451fb30f5",
+      "content_sha256": "810ae115427dcad3438782b3d54bc23447b59c47d8067f4f85fa20c18eb46212",
+      "status": "captured",
+      "error": null,
+      "links": 259,
+      "in_scope": 128
+    },
+    {
+      "id": "v33ru-awesome-connected-things-sec",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/V33RU/awesome-connected-things-sec/blob/0015dcee55cc0cd6eff3b4afbada2f22c245a9cc/README.md",
+      "revision": "0015dcee55cc0cd6eff3b4afbada2f22c245a9cc",
+      "content_sha256": "eb066e0680a3335e55686f67751c73ae4bd3d4d141055754edce69655f4174bd",
+      "status": "captured",
+      "error": null,
+      "links": 912,
+      "in_scope": 107
+    },
+    {
+      "id": "fkie-cad-awesome-embedded-and-iot-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/fkie-cad/awesome-embedded-and-iot-security/blob/fbd0301e6690a21d98ca8d565c0657aae0fba339/readme.md",
+      "revision": "fbd0301e6690a21d98ca8d565c0657aae0fba339",
+      "content_sha256": "d15bc2d469b35f9a517b053f5a8e6c7ee68491ca240afe62722e0e16bc9f845d",
+      "status": "captured",
+      "error": null,
+      "links": 134,
+      "in_scope": 91
+    },
+    {
+      "id": "techge-pre-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/techge/PRE-list/blob/9c18f7c8f00978ec70ba285a5f13b461ede12e93/README.md",
+      "revision": "9c18f7c8f00978ec70ba285a5f13b461ede12e93",
+      "content_sha256": "abad4bcd4a1ac7933d28188495ddbccf034a4746ba6436194493c297425cb9d1",
+      "status": "captured",
+      "error": null,
+      "links": 83,
+      "in_scope": 83
+    },
+    {
+      "id": "fr0gger-awesome-ida-x64-olly-plugin",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/fr0gger/awesome-ida-x64-olly-plugin/blob/7e76773e55563d53f41f71cf7397e6c4a6971b86/README.md",
+      "revision": "7e76773e55563d53f41f71cf7397e6c4a6971b86",
+      "content_sha256": "239e1b6d733b84c6ec597f7378865971c13347391b58602109782eed11b64ade",
+      "status": "captured",
+      "error": null,
+      "links": 125,
+      "in_scope": 118
+    },
+    {
+      "id": "idoka-awesome-canbus",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/iDoka/awesome-canbus/blob/4e53b316681f4bc4efd46b915d93f442198ca55a/README.md",
+      "revision": "4e53b316681f4bc4efd46b915d93f442198ca55a",
+      "content_sha256": "2edfcee29ac1733012b48b382eb1b43349f8fe77f0466125f203b69c3444bcc7",
+      "status": "captured",
+      "error": null,
+      "links": 274,
+      "in_scope": 66
+    },
+    {
+      "id": "dweinstein-awesome-frida",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/dweinstein/awesome-frida/blob/a16717d3b25a4337271fd4d0253bd161075dcbe8/README.md",
+      "revision": "a16717d3b25a4337271fd4d0253bd161075dcbe8",
+      "content_sha256": "e661befc814cfd953635b4834861ac9e963c6e3c611884906aa44a85f1ff9268",
+      "status": "captured",
+      "error": null,
+      "links": 113,
+      "in_scope": 79
+    },
+    {
+      "id": "user1342-awesome-android-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/user1342/Awesome-Android-Reverse-Engineering/blob/0ade43d6b46ff19675ca4d8b8f1cc098e1af73b8/README.md",
+      "revision": "0ade43d6b46ff19675ca4d8b8f1cc098e1af73b8",
+      "content_sha256": "496697e295adfa484684510c3fd3f8a4d3fffd44a7fdca040da15335d18af92a",
+      "status": "captured",
+      "error": null,
+      "links": 91,
+      "in_scope": 74
+    },
+    {
+      "id": "allsafecybersecurity-awesome-ghidra",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/AllsafeCyberSecurity/awesome-ghidra/blob/9265b2f730a10f6261945ac22cb295c8f6038f87/README.md",
+      "revision": "9265b2f730a10f6261945ac22cb295c8f6038f87",
+      "content_sha256": "e908c2bd74d6f1a0bfd451e72d2a557ffd3aa23a596a775cd481dc47726805d2",
+      "status": "captured",
+      "error": null,
+      "links": 54,
+      "in_scope": 51
+    },
+    {
+      "id": "crowdere-awesome-re-mcp",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/crowdere/Awesome-RE-MCP/blob/e400b882965ef61302718c7fe7c4f1e2861bd664/README.md",
+      "revision": "e400b882965ef61302718c7fe7c4f1e2861bd664",
+      "content_sha256": "3581c57202acd3831d1ee254563456e7add2460ff80854773dbde7b0a7c41a5b",
+      "status": "captured",
+      "error": null,
+      "links": 42,
+      "in_scope": 30
+    },
+    {
+      "id": "darbra-awesome-ai-reverse",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/darbra/awesome-ai-reverse/blob/6459523eb2570a9f0da7b9589d9f7dfed54cead7/README.md",
+      "revision": "6459523eb2570a9f0da7b9589d9f7dfed54cead7",
+      "content_sha256": "230ad67f6b8bff2d9be853570f37a9fc798cbbb3a53657f5ea7a07426bcdffec",
+      "status": "captured",
+      "error": null,
+      "links": 36,
+      "in_scope": 29
+    },
+    {
+      "id": "punkpeye-awesome-mcp-servers",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/punkpeye/awesome-mcp-servers/blob/3f1a2f85aab43017976abce7f986c697be8b7fce/README.md",
+      "revision": "3f1a2f85aab43017976abce7f986c697be8b7fce",
+      "content_sha256": "7b6d205b62cfec393911f7555483a41d92d25302d2a2a53b3602000a2cc05ce3",
+      "status": "captured",
+      "error": null,
+      "links": 8937,
+      "in_scope": 22
+    },
+    {
+      "id": "ashishb-osx-and-ios-security-awesome",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/ashishb/osx-and-ios-security-awesome/blob/31853efed8a19a70f56f888fa0f3f88d72b9af53/README.md",
+      "revision": "31853efed8a19a70f56f888fa0f3f88d72b9af53",
+      "content_sha256": "0dfc999142aca7904d3afcf648933f7eda9d541bbc09dc6ea67ca5e9dc891d89",
+      "status": "captured",
+      "error": null,
+      "links": 80,
+      "in_scope": 11
+    },
+    {
+      "id": "vector35-plugins-json",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/Vector35/community-plugins/blob/82427b4a7aebcd66052c00f3f78d430030639b83/plugins.json",
+      "revision": "82427b4a7aebcd66052c00f3f78d430030639b83",
+      "content_sha256": "adbfa564322795484c08e84ca3ac352784418a28471e4ae6d4e2f3377fda6c4b",
+      "status": "captured",
+      "error": null,
+      "links": 219,
+      "in_scope": 219
+    },
+    {
+      "id": "radare2-pm",
+      "type": "github-directory",
+      "evidence_url": "https://github.com/radareorg/radare2-pm/tree/01fcfe0ab8de1f0f586532fb1fa8408627590fb8/db",
+      "revision": "01fcfe0ab8de1f0f586532fb1fa8408627590fb8",
+      "content_sha256": "bbe0e364597fd707939b9470c7ab8153b378c13b25c18160756900f50dc9e38b",
+      "status": "captured",
+      "error": null,
+      "links": 297,
+      "in_scope": 234
+    },
+    {
+      "id": "submitgame-games-json",
+      "type": "github-json-registry",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/reverse-engineering",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 164
+    },
+    {
+      "id": "github-topic-decompiler",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/decompiler",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 97
+    },
+    {
+      "id": "github-topic-binary-analysis",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-protocol-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-ida-pro",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ida-pro",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 300
+    },
+    {
+      "id": "github-topic-idapython",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-ida",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-binary-ninja",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binary-ninja",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 196,
+      "in_scope": 196
+    },
+    {
+      "id": "github-topic-binary-ninja-plugin",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binary-ninja-plugin",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 106,
+      "in_scope": 106
+    },
+    {
+      "id": "github-topic-binaryninja",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binaryninja",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 137,
+      "in_scope": 137
+    },
+    {
+      "id": "github-topic-x64dbg",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-x64dbg-plugin",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-debugger",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-malware",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/malware",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 100
+    },
+    {
+      "id": "github-topic-can-bus",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-game-hacking",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-recompilation",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-vmprotect",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/vmprotect",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 53,
+      "in_scope": 48
+    },
+    {
+      "id": "github-topic-yara",
+      "type": "github-topic",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-cheat-engine",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/cheat-engine",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 283,
+      "in_scope": 101
+    },
+    {
+      "id": "survey-sok-ai-binary-reversing",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "survey-evolution-binary-decompilation",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "survey-sok-source-recovery-reliability",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "survey-cortexm-emulation-sok",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "arxiv-reverse-engineering",
+      "type": "arxiv-query",
+      "evidence_url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.SE+OR+cat%3Acs.PL+OR+cat%3Acs.AR%29+AND+%28ti%3Adecompil%2A+OR+abs%3Adecompil%2A+OR+ti%3Adisassembl%2A+OR+abs%3A%22binary+analysis%22+OR+abs%3A%22reverse+engineering%22+OR+abs%3A%22binary+code+similarity%22+OR+abs%3A%22firmware+rehosting%22+OR+abs%3A%22protocol+reverse+engineering%22+OR+ti%3Adeobfuscat%2A+OR+abs%3A%22binary+lifting%22+OR+abs%3A%22stripped+binaries%22%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "revision": null,
+      "content_sha256": "da21ec07393b7fdf2ea94bd56cf7eb29b4b693ddabaf964c8c4faf0c793aa840",
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 70
+    },
+    {
+      "id": "huggingface-models-decompil",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/models?search=decompil&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "e3a31527e4571e67fa676212e8eb41b920ae3f79e9f442bc74151c2f637380a5",
+      "status": "captured",
+      "error": null,
+      "links": 40,
+      "in_scope": 32
+    },
+    {
+      "id": "huggingface-datasets-decompil",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-models-ghidra",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-datasets-ghidra",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/datasets?search=ghidra&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "1cb1feb82635157fd60e32f193370ff7f4688956f73d38a3e3cd8246e10c6af9",
+      "status": "captured",
+      "error": null,
+      "links": 8,
+      "in_scope": 8
+    },
+    {
+      "id": "huggingface-models-reverse-engineering",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-datasets-reverse-engineering",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-datasets-binary-similarity",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "alexgaoth-re-tooling",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/405dae10017aa3b8548cc0cf33082a79ed6e20d3/categories/re-tooling.md",
+      "revision": "405dae10017aa3b8548cc0cf33082a79ed6e20d3",
+      "content_sha256": "9710ab2237adad96f074edb5874cbc43cdc6ec9bf908ede1c832545eef8f7775",
+      "status": "captured",
+      "error": null,
+      "links": 1171,
+      "in_scope": 1171
+    },
+    {
+      "id": "alexgaoth-firmware-embedded",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/405dae10017aa3b8548cc0cf33082a79ed6e20d3/categories/firmware-embedded.md",
+      "revision": "405dae10017aa3b8548cc0cf33082a79ed6e20d3",
+      "content_sha256": "d52a44c6c8e891041409b2d0c862c6d8ac26ce66203a379a4f2632c9dff804f3",
+      "status": "captured",
+      "error": null,
+      "links": 537,
+      "in_scope": 537
+    },
+    {
+      "id": "alexgaoth-network-wire-protocols",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/405dae10017aa3b8548cc0cf33082a79ed6e20d3/categories/network-wire-protocols.md",
+      "revision": "405dae10017aa3b8548cc0cf33082a79ed6e20d3",
+      "content_sha256": "4c54be37894d909c3b8f7dc20b28a125d41a36ae2c74c5ee2d0550ce30ea5e21",
+      "status": "captured",
+      "error": null,
+      "links": 434,
+      "in_scope": 431
+    },
+    {
+      "id": "alexgaoth-file-formats",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/405dae10017aa3b8548cc0cf33082a79ed6e20d3/categories/file-formats.md",
+      "revision": "405dae10017aa3b8548cc0cf33082a79ed6e20d3",
+      "content_sha256": "27c01bb99bc10fe580b6da8ebe414951bf0d7d5bce8cde66126f4597054f2bc9",
+      "status": "captured",
+      "error": null,
+      "links": 445,
+      "in_scope": 445
+    },
+    {
+      "id": "alexgaoth-game-decompilations",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/405dae10017aa3b8548cc0cf33082a79ed6e20d3/categories/game-decompilations-reimplementations.md",
+      "revision": "405dae10017aa3b8548cc0cf33082a79ed6e20d3",
+      "content_sha256": "b7ba110b57da1a95451417213366ab7dce42f9c82c2d35b75fcb986a28af69fa",
+      "status": "captured",
+      "error": null,
+      "links": 6055,
+      "in_scope": 6049
+    },
+    {
+      "id": "alphaseclab-awesome-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alphaSeclab/awesome-reverse-engineering/blob/1a7445d2c7e3e42350a2556c70b469fb3429d49a/Readme.md",
+      "revision": "1a7445d2c7e3e42350a2556c70b469fb3429d49a",
+      "content_sha256": "04b1937bbfe42d35554a09ceb7a6062635de454fa5ad885e083e4e60acf9e1a1",
+      "status": "captured",
+      "error": null,
+      "links": 1459,
+      "in_scope": 512
+    },
+    {
+      "id": "wangxiaoxiang5599-recompiled-games-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/48df25eec418c6a7ca1e9d1ee8ff398c1b89ba85/README.md",
+      "revision": "48df25eec418c6a7ca1e9d1ee8ff398c1b89ba85",
+      "content_sha256": "072bc091b8fd187c51486cf226fa54c3bc693cd12ee7ca4659f749fd01d4356f",
+      "status": "captured",
+      "error": null,
+      "links": 581,
+      "in_scope": 437
+    },
+    {
+      "id": "hexsecs-awesome-embedded-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/hexsecs/awesome-embedded-security/blob/3d8f60bc19e6685187a560c94bdcb1417bbf10b1/README.md",
+      "revision": "3d8f60bc19e6685187a560c94bdcb1417bbf10b1",
+      "content_sha256": "f272a6738f904200810d9728fb812b5ba5e1b39e1e1e884ea917eccfe156d2e6",
+      "status": "captured",
+      "error": null,
+      "links": 345,
+      "in_scope": 342
+    },
+    {
+      "id": "nforest-awesome-decompilation",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/nforest/awesome-decompilation/blob/8731870b99d1816ed6979ab5745ae42b4bf73018/README.md",
+      "revision": "8731870b99d1816ed6979ab5745ae42b4bf73018",
+      "content_sha256": "7366a7d443023e226a05745815205f6b797f73a1ab1d82e8f2de05d59963f804",
+      "status": "captured",
+      "error": null,
+      "links": 45,
+      "in_scope": 45
+    },
+    {
+      "id": "systemsecuritystorm-awesome-binary-similarity",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/SystemSecurityStorm/Awesome-Binary-Similarity/blob/a800872318f202a0d726143acb378935d1dee311/README.md",
+      "revision": "a800872318f202a0d726143acb378935d1dee311",
+      "content_sha256": "24f76cadd50aba7e749d675df7f4303d171cc0ab05a2aae5ffcaa3b13035139e",
+      "status": "captured",
+      "error": null,
+      "links": 275,
+      "in_scope": 180
+    },
+    {
+      "id": "bin2own-awesome-info-inferring-binary",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/Bin2Own/Awesome-Info-Inferring-Binary/blob/b04b9c5203c14166faae1043ed4b7d96f835ba2f/README.md",
+      "revision": "b04b9c5203c14166faae1043ed4b7d96f835ba2f",
+      "content_sha256": "f3804576ddfcef4a343a5c065a3d64a4c5ae7c6e9d4871a1d070fc32b99ef6bc",
+      "status": "captured",
+      "error": null,
+      "links": 113,
+      "in_scope": 55
+    },
+    {
+      "id": "github-topic-cad",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/cad",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 30
+    },
+    {
+      "id": "github-topic-3d-modeling",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/3d-modeling",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 25
+    },
+    {
+      "id": "github-topic-blender-addon",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/blender-addon",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 17
+    },
+    {
+      "id": "github-topic-gltf",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/gltf",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 19
+    },
+    {
+      "id": "github-topic-animation-tools",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/animation-tools",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 76,
+      "in_scope": 26
+    },
+    {
+      "id": "github-topic-flash",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/flash",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 21
+    },
+    {
+      "id": "github-topic-lottie",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/lottie",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 28
+    },
+    {
+      "id": "github-topic-live2d",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/live2d",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 4
+    },
+    {
+      "id": "github-topic-video-editing",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/video-editing",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 7
+    },
+    {
+      "id": "github-topic-video-processing",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/video-processing",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 13
+    },
+    {
+      "id": "github-topic-ffmpeg",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ffmpeg",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 1
+    },
+    {
+      "id": "github-topic-website-clone",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/website-clone",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 200
+    },
+    {
+      "id": "github-topic-screenshot-to-code",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/screenshot-to-code",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 65,
+      "in_scope": 65
+    },
+    {
+      "id": "github-topic-ios-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ios-reverse-engineering",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 14,
+      "in_scope": 14
+    },
+    {
+      "id": "github-topic-flutter",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/flutter",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 3
+    },
+    {
+      "id": "github-topic-source-port",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/source-port",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 198,
+      "in_scope": 198
+    },
+    {
+      "id": "github-topic-game-recompilation",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/game-recompilation",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 7,
+      "in_scope": 7
+    },
+    {
+      "id": "github-topic-electron",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/electron",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 1
+    },
+    {
+      "id": "github-topic-win32",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/win32",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 9
+    },
+    {
+      "id": "github-topic-firmware-analysis",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/firmware-analysis",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 200
+    },
+    {
+      "id": "github-topic-capcut",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/capcut",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 45
+    },
+    {
+      "id": "github-topic-malware-analysis",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/malware-analysis",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 75
+    },
+    {
+      "id": "fengyiqicoder-awesome-fable-works",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json",
+      "revision": "88b34af378feb424b1a43c292d8b5fdd85750997",
+      "content_sha256": "e10cb06729dfe7efd6ed62b98d1b6d5ab571656a6dea8cc014338c67466f3872",
+      "status": "captured",
+      "error": null,
+      "links": 297,
+      "in_scope": 297
+    },
+    {
+      "id": "fengyiqicoder-awesome-fable-video-posts",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json",
+      "revision": "88b34af378feb424b1a43c292d8b5fdd85750997",
+      "content_sha256": "e10cb06729dfe7efd6ed62b98d1b6d5ab571656a6dea8cc014338c67466f3872",
+      "status": "captured",
+      "error": null,
+      "links": 468,
+      "in_scope": 171
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-5174ffa7552cbca04fea22e8",
+      "identity": "github:1486392858",
+      "aliases": [
+        "gh:liebridunin1973/meshmuse"
+      ],
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "name": "liebridunin1973/meshmuse",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-3d-modeling",
+          "section": "topic:3d-modeling (most stars)",
+          "label": "liebridunin1973/meshmuse",
+          "evidence_url": "https://github.com/topics/3d-modeling"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1486392858,
+        "full_name": "liebridunin1973/meshmuse",
+        "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "topics": [
+          "3d-modeling",
+          "ai-3d",
+          "ai-assistant",
+          "automation",
+          "blender",
+          "blender-addon",
+          "blender-extension",
+          "creative-tools",
+          "lighting",
+          "llm",
+          "local-llm",
+          "materials",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "procedural-modeling",
+          "scene-generation",
+          "text-to-3d",
+          "windows"
+        ],
+        "stars": 233,
+        "pushed_at": "2026-12-07T01:17:01Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-56d70f32bae25cc19b740803",
+      "identity": "github:1487143809",
+      "aliases": [
+        "gh:haneeshraj/sahej"
+      ],
+      "url": "https://github.com/haneeshraj/sahej",
+      "name": "haneeshraj/sahej",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-animation-tools",
+          "section": "topic:animation-tools (most stars)",
+          "label": "haneeshraj/sahej",
+          "evidence_url": "https://github.com/topics/animation-tools"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1487143809,
+        "full_name": "haneeshraj/sahej",
+        "description": "Make it effortless. A free, open source motion design toolkit for Adobe After Effects: more than 80 tools in one dockable panel for animation, easing, layout, color and project work, plus Sahaj Mini, a slim favorites bar.",
+        "topics": [
+          "adobe",
+          "adobe-after-effects",
+          "adobe-cep",
+          "after-effects",
+          "aftereffects",
+          "animation",
+          "animation-tools",
+          "cep-extension",
+          "easing",
+          "extendscript",
+          "keyframes",
+          "mograph",
+          "motion-design",
+          "motion-graphics",
+          "preact",
+          "typescript"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-12-07T14:31:59Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-0eaffaafe28cf7ccfb9cb239",
+      "identity": "yt:O41eGitRlek",
+      "aliases": [],
+      "url": "https://youtu.be/O41eGitRlek",
+      "name": "Hardware in the loop: Reverse engineering a VR headset link",
+      "kind_hint": "learning-resource",
+      "listings": [
+        {
+          "source_id": "hexsecs-awesome-embedded-security",
+          "section": "Further Learning and Training > Conference Talks",
+          "label": "Hardware in the loop: Reverse engineering a VR headset link",
+          "evidence_url": "https://github.com/hexsecs/awesome-embedded-security/blob/3d8f60bc19e6685187a560c94bdcb1417bbf10b1/README.md#L462"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-1f1bfeed557643837010d8a2",
+      "identity": "yt:NTzKB5Gvrh0",
+      "aliases": [],
+      "url": "https://youtu.be/NTzKB5Gvrh0",
+      "name": "The Flash Chip Doesn't Lie: Firmware Supply-Chain Attacks and a CTF You Can Take Home",
+      "kind_hint": "learning-resource",
+      "listings": [
+        {
+          "source_id": "hexsecs-awesome-embedded-security",
+          "section": "Further Learning and Training > Conference Talks",
+          "label": "The Flash Chip Doesn't Lie: Firmware Supply-Chain Attacks and a CTF You Can Take Home",
+          "evidence_url": "https://github.com/hexsecs/awesome-embedded-security/blob/3d8f60bc19e6685187a560c94bdcb1417bbf10b1/README.md#L468"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-dc117c0f38d782c01e285bb6",
+      "identity": "yt:A-V8jzZEZ_8",
+      "aliases": [],
+      "url": "https://youtu.be/A-V8jzZEZ_8",
+      "name": "Two NICs, Zero Trust: Pulling Apart a PAC",
+      "kind_hint": "learning-resource",
+      "listings": [
+        {
+          "source_id": "hexsecs-awesome-embedded-security",
+          "section": "Further Learning and Training > Conference Talks",
+          "label": "Two NICs, Zero Trust: Pulling Apart a PAC",
+          "evidence_url": "https://github.com/hexsecs/awesome-embedded-security/blob/3d8f60bc19e6685187a560c94bdcb1417bbf10b1/README.md#L469"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-e1906501aa4ceb5df723523f",
+      "identity": "x:2129155502840099315",
+      "aliases": [],
+      "url": "https://x.com/chetaslua/status/2129155502840099315",
+      "name": "An anime made with pure code: shaders, GLSL math and a coded soundtrack",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-video-posts",
+          "section": "",
+          "label": "An anime made with pure code: shaders, GLSL math and a coded soundtrack",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-ede9f8ad755e2e584ad8dcc3",
+      "identity": "x:2129510365717565648",
+      "aliases": [],
+      "url": "https://x.com/Stefan_3D_AI/status/2129510365717565648",
+      "name": "A drivable bathtub buggy in Unity with zero Unity experience",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-video-posts",
+          "section": "",
+          "label": "A drivable bathtub buggy in Unity with zero Unity experience",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-b096e62404f56d04a779e803",
+      "identity": "x:2128693276610097267",
+      "aliases": [],
+      "url": "https://x.com/kevin_t_ngo/status/2128693276610097267",
+      "name": "A pixel animation in plain JavaScript with the pixelcore skill",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-video-posts",
+          "section": "",
+          "label": "A pixel animation in plain JavaScript with the pixelcore skill",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-328106b6482f55cd732cf0a8",
+      "identity": "x:2129361295195635842",
+      "aliases": [],
+      "url": "https://x.com/nakazakifam/status/2129361295195635842",
+      "name": "A low-cost real-time talking anime avatar, no video model",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-video-posts",
+          "section": "",
+          "label": "A low-cost real-time talking anime avatar, no video model",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-15cc10bd8c6322dbc3fa4fdb",
+      "identity": "x:2128992855536406533",
+      "aliases": [],
+      "url": "https://x.com/ryanvogel/status/2128992855536406533",
+      "name": "A full UI system generated and designed from scratch",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-video-posts",
+          "section": "",
+          "label": "A full UI system generated and designed from scratch",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-cc01b201f11697ab40f567f2",
+      "identity": "x:2128792460310528035",
+      "aliases": [],
+      "url": "https://x.com/withbassam/status/2128792460310528035",
+      "name": "An animation of human evolution, from clay to intelligence",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-video-posts",
+          "section": "",
+          "label": "An animation of human evolution, from clay to intelligence",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-2db66fefd35dd532dbab5221",
+      "identity": "url:spawn.co/@j/orrow",
+      "aliases": [],
+      "url": "https://www.spawn.co/@j/orrow",
+      "name": "Orrow — an open world built by 1,600 agents in a week",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "Orrow — an open world built by 1,600 agents in a week",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-1e5e94994619745ae0730bdd",
+      "identity": "github:1485275036",
+      "aliases": [
+        "gh:kevintngo/hollowcore",
+        "url:kevintngo.github.io/hollowcore"
+      ],
+      "url": "https://github.com/kevintngo/hollowcore",
+      "name": "HOLLOWCORE — an anime bullet-hell shooter",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "HOLLOWCORE — an anime bullet-hell shooter",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1485275036,
+        "full_name": "kevintngo/hollowcore",
+        "description": "",
+        "topics": [],
+        "stars": 55,
+        "pushed_at": "2026-12-06T22:27:29Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-a27dc82f7ccd9aab4e6624b6",
+      "identity": "github:1482476295",
+      "aliases": [
+        "gh:aureliengmz/cloud-surfing",
+        "url:aureliengmz.github.io/cloud-surfing"
+      ],
+      "url": "https://github.com/Aureliengmz/cloud-surfing",
+      "name": "Cloud Surfing",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "Cloud Surfing",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1482476295,
+        "full_name": "Aureliengmz/cloud-surfing",
+        "description": "",
+        "topics": [],
+        "stars": 75,
+        "pushed_at": "2026-12-04T16:26:37Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-039133c7dd2d735532ee7151",
+      "identity": "url:guizang.ai",
+      "aliases": [],
+      "url": "https://guizang.ai",
+      "name": "Guizang — a personal website",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "Guizang — a personal website",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-045d83f9dfe8ca81bd5b083a",
+      "identity": "github:1485588770",
+      "aliases": [
+        "gh:samg-coder/smartcore"
+      ],
+      "url": "https://github.com/SamG-Coder/SmartCore",
+      "name": "SmartCore — a lawn and volumetric clouds from photos",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "SmartCore — a lawn and volumetric clouds from photos",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1485588770,
+        "full_name": "SamG-Coder/SmartCore",
+        "description": "A procedural outdoors in C# / .NET 11 Native AOT with Vulkan 1.3: a lawn grown blade by blade under a sky of volumetric clouds",
+        "topics": [
+          "atmospheric-scattering",
+          "csharp",
+          "dotnet",
+          "graphics",
+          "native-aot",
+          "ray-tracing",
+          "real-time-rendering",
+          "silk-net",
+          "volumetric-clouds",
+          "vulkan"
+        ],
+        "stars": 35,
+        "pushed_at": "2026-12-07T07:36:56Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-3e336e0df23ba213f5294ccf",
+      "identity": "url:opengame.io/@fate/pot-hat-penguin-the-runaway-egg",
+      "aliases": [],
+      "url": "https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg",
+      "name": "Pot-Hat Penguin — a cozy side-scrolling platformer",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "Pot-Hat Penguin — a cozy side-scrolling platformer",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-fb98e8684c9720410d590bf3",
+      "identity": "url:tinynorthpole.com",
+      "aliases": [],
+      "url": "http://tinynorthpole.com",
+      "name": "Tiny North Pole — a tiny Santa's workshop",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "Tiny North Pole — a tiny Santa's workshop",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-c6c69c4990eeebbf342be0c2",
+      "identity": "url:noclipepe.com/matrix",
+      "aliases": [],
+      "url": "https://noclipepe.com/matrix",
+      "name": "Enter the Matrix — your webcam as falling green code",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "Enter the Matrix — your webcam as falling green code",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-043861ef6fe2b0cbbd8e17ca",
+      "identity": "url:playgeopin.netlify.app",
+      "aliases": [],
+      "url": "https://playgeopin.netlify.app/",
+      "name": "GeoPin — a daily geography game",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "GeoPin — a daily geography game",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-9fcd8c089642331bec3d37ed",
+      "identity": "url:thunder.3ditions.com",
+      "aliases": [],
+      "url": "https://thunder.3ditions.com",
+      "name": "Thunder Passage — a boat on a stormy ocean",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "Thunder Passage — a boat on a stormy ocean",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-adf708b13d9024ccd94d48a5",
+      "identity": "github:1459555063",
+      "aliases": [
+        "gh:nkondo-ft/photoreal-room-web",
+        "url:nkondo-ft.github.io/photoreal-room-web"
+      ],
+      "url": "https://github.com/nkondo-ft/photoreal-room-web",
+      "name": "Photoreal Room — a photorealistic room you can walk around in the browser",
+      "kind_hint": "project",
+      "listings": [
+        {
+          "source_id": "fengyiqicoder-awesome-fable-works",
+          "section": "",
+          "label": "Photoreal Room — a photorealistic room you can walk around in the browser",
+          "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/88b34af378feb424b1a43c292d8b5fdd85750997/data/works.json"
+        }
+      ],
+      "observed_at": "2026-12-07T16:15:52Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1459555063,
+        "full_name": "nkondo-ft/photoreal-room-web",
+        "description": "Blenderのフォトリアルな部屋を、ブラウザで歩き回れるthree.jsのサイト。光だけ頂点に焼き、PCとスマホに対応",
+        "topics": [],
+        "stars": 1,
+        "pushed_at": "2026-12-06T12:26:02Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": "https://nkondo-ft.github.io/photoreal-room-web/"
+      }
+    }
+  ]
+}
