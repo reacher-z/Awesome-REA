@@ -11,6 +11,7 @@ merge path be exercised without touching the data files.
 from __future__ import annotations
 
 import argparse
+import base64
 import json
 import os
 import re
@@ -205,8 +206,14 @@ def github_request(url: str, token: str | None, accept: str, timeout: int) -> by
 
 def fetch_readme(full_name: str, token: str | None, timeout: int) -> tuple[str, str, str]:
     """Return (raw text truncated to README_CHARS, html_url, evidence_url pinned to the head commit)."""
-    raw = github_request(f'{GITHUB_API}/repos/{full_name}/readme', token, README_ACCEPT, timeout)
-    payload = json.loads(raw.decode('utf-8'))
+    payload = json.loads(github_request(f'{GITHUB_API}/repos/{full_name}/readme', token,
+                                        'application/vnd.github+json', timeout).decode('utf-8'))
+    if payload.get('encoding') == 'base64' and payload.get('content'):
+        raw = base64.b64decode(payload['content'])
+    elif payload.get('download_url'):
+        raw = github_request(payload['download_url'], None, 'text/plain', timeout)
+    else:
+        raise RuntimeError('readme metadata carried neither content nor download_url')
     text = raw.decode('utf-8', errors='replace')[:README_CHARS]
     html_url = payload.get('html_url') or f'https://github.com/{full_name}'
     return text, html_url, html_url
