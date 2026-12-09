@@ -22602,5 +22602,49 @@
     "date_basis_zh": "DOI 的 Crossref 记录中的发表日期。",
     "metadata_notes_zh": "发表场所和日期来自该 DOI 的 Crossref 记录。",
     "added_at": "2026-11-10"
+  },
+  {
+    "id": "paper-webharbor",
+    "class": "website",
+    "title": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
+    "title_zh": "WebHarbor：面向演化型 GUI 智能体环境的真实网站停泊镜像套件",
+    "authors": [],
+    "authors_omitted": true,
+    "year": 2026,
+    "publication_date": "2026-11-02",
+    "date_precision": "day",
+    "date_basis": "Original arXiv first-submission date for v1.",
+    "date_basis_zh": "采用 arXiv v1 首次提交日期。",
+    "venue": "arXiv",
+    "publication_status": "preprint",
+    "arxiv_id": "2611.03634",
+    "arxiv_version_reviewed": "v1",
+    "first_arxiv_date": "2026-11-02",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2611.03634",
+    "pdf_url": "https://arxiv.org/pdf/2611.03634v1",
+    "code_url": "https://github.com/aiming-lab/WebHarbor",
+    "project_url": "https://aiming-lab.github.io/WebHarbor/",
+    "targets": [
+      "website"
+    ],
+    "description_en": "Introduces task-driven docking to reconstruct 153 real websites into self-contained Dockerized Flask and SQLite mirrors with 201,946 bundled images and 3,518 Harbor tasks for GUI web-agent evaluation and offline reinforcement learning.",
+    "description_zh": "提出任务驱动停泊范式，将 153 个真实网站重建为包含 201,946 张本地图片与 SQLite 后端的独立 Docker 镜像及 3,518 个 Harbor 任务，用于 GUI 网页智能体评测与离线强化学习。",
+    "scope_limitations_en": "Mirrors approximate client-heavy widgets such as interactive maps and live tickers with static surrogates; RL validation trained one 4B model family with a GPT-4.1 reward, and the 306-task test split approaches saturation for frontier models.",
+    "scope_limitations_zh": "镜像对交互地图与实时行情等强客户端组件使用静态替代；离线强化学习实验仅在单个 4B 模型家族上配合 GPT-4.1 奖励验证，且 306 题测试集对前沿超大模型已趋近饱和。",
+    "why_fits_en": "Documents a five-stage browser-capture and human-audited workflow for reconstructing functional local replicas of 153 production websites.",
+    "why_fits_zh": "记录了通过浏览器采集、五阶段技能流水线与人工审计重建 153 个真实网站可运行本地副本的工程方法。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2611.03634v1",
+      "https://github.com/aiming-lab/WebHarbor/blob/db506e3a28d8829a8295a2bb5f06c299e1db47f6/README.md",
+      "https://aiming-lab.github.io/WebHarbor/"
+    ],
+    "metadata_notes": "Technical report preprint on arXiv (v1, 2026-11-02); prebuilt Docker images and Hugging Face task datasets accompany the repository.",
+    "metadata_notes_zh": "arXiv 技术报告预印本（v1，2026-11-02）；仓库配套提供预构建 Docker 镜像与 Hugging Face 任务数据集。",
+    "kind": "research",
+    "verified_at": "2026-12-09",
+    "added_at": "2026-12-09",
+    "verification": "source-reviewed",
+    "runtime_tested": false
   }
 ]

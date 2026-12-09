@@ -4,7 +4,7 @@
 
 [← 返回 README](../README.zh-CN.md#papers) · [English](papers.md) · **简体中文**
 
-**442 篇论文**，按主题分组，组内按年份从新到旧排列。每行列出摘要首句、英文原题、发表场所、状态与第一作者，中文标题为译名。
+**443 篇论文**，按主题分组，组内按年份从新到旧排列。每行列出摘要首句、英文原题、发表场所、状态与第一作者，中文标题为译名。
 
 [浏览论文目录](https://awesomerea.org/zh/papers/) · [完整书目 JSON](../data/papers.json) · [推荐论文](https://github.com/reacher-z/Awesome-REA/issues/new?template=paper.yml)
 
@@ -12,7 +12,7 @@
 
 - [逆向工程智能体评测](#papers-agent-evaluation) (14)
 - [反编译与符号恢复](#papers-decompilation) (272)
-- [网站重建](#papers-website-reconstruction) (31)
+- [网站重建](#papers-website-reconstruction) (32)
 - [游戏重建与逆向工程](#papers-game-reconstruction) (15)
 - [应用重建与分析](#papers-app-reconstruction) (22)
 - [固件分析与重托管](#papers-firmware-analysis) (55)
@@ -323,6 +323,7 @@
 
 [↑ 返回目录](#目录)
 
+- [**WebHarbor：面向演化型 GUI 智能体环境的真实网站停泊镜像套件**](https://arxiv.org/abs/2611.03634) - 提出任务驱动停泊范式，将 153 个真实网站重建为包含 201,946 张本地图片与 SQLite 后端的独立 Docker 镜像及 3,518 个 Harbor 任务，用于 GUI 网页智能体评测与离线强化学习。 <sub>原题：*WebHarbor: Docking Real Websites for Evolving GUI Agent Environments* · arXiv 2026 · 预印本 · [作者：见原文](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634v1) · [代码](https://github.com/aiming-lab/WebHarbor) · [完整条目](https://awesomerea.org/zh/papers/paper-webharbor/)</sub>
 - [**PrismaCoder：通过分解式评分准则生成提升开放多模态代码能力**](https://arxiv.org/abs/2610.20538) - 以代码与渲染结果的独立评分准则筛选数据并训练视觉代码模型，相关评测包括根据图像重建网页、图表和矢量图。 <sub>原题：*PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis* · arXiv 2026 · 预印本 · Qiushi Sun 等 · [PDF](https://arxiv.org/pdf/2610.20538v1) · [完整条目](https://awesomerea.org/zh/papers/paper-prismacoder/)</sub>
 - [**从视觉原型与需求生成可部署网站的状态感知方法**](https://arxiv.org/abs/2610.17861) - VisStateCoder 以项目状态图连接视觉原型元素、项目文件、交互需求与渲染证据，据此生成网站，并将后续修复限制在选定文件内。 <sub>原题：*State-Aware Generation of Deployable Websites from Visual Prototypes and Requirements* · arXiv 2026 · 预印本 · Ruwei Pan 等 · [PDF](https://arxiv.org/pdf/2610.17861v1) · [完整条目](https://awesomerea.org/zh/papers/paper-visstatecoder/)</sub>
 - [**TaoD2C-Bench：超越视觉相似度的工业界面代码生成评测**](https://arxiv.org/abs/2610.10374) - TaoD2C-Bench 根据设计图、图层元数据与组件库文档重建界面，将需求推断与代码实现分别评测，并结合源码、运行时结构及渲染结果检查组件选择与布局关系。 <sub>原题：*TaoD2C-Bench: Benchmarking MLLMs for Industrial UI Code Generation Beyond Visual Fidelity* · arXiv 2026 · 预印本 · Chengwei Shi 等 · [PDF](https://arxiv.org/pdf/2610.10374v1) · [完整条目](https://awesomerea.org/zh/papers/paper-taod2c-bench/)</sub>
