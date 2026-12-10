@@ -44864,24 +44864,31 @@
       "app",
       "protocol"
     ],
-    "description_en": "The EasyKit investigation reconstructs local access to a BTicino / Legrand door station from companion-app analysis and SIP-TLS traffic. Its scripts recover the owner's TLS client identity; the author reports a successful handshake and accepted SIP registration. The author also reports a separate home service for ring photos and lock release, whose implementation remains unpublished.",
-    "description_zh": "EasyKit 调查通过分析配套 Android 应用和 SIP-TLS 通信，还原 BTicino / Legrand 门禁机的本地访问方式。脚本提取设备所有者的 TLS 客户端身份；作者报告已成功完成握手并获得 SIP 注册响应。作者还报告在家中运行来铃拍照和开锁服务，其实现尚未公开。",
-    "evidence_url": "https://github.com/cerealkiller57540/bticino-easykit-reclaim/blob/21430004a4ae902aa646a3d4138ba36924b83803/README.md",
-    "verified_at": "2026-11-06",
+    "description_en": "The EasyKit project reconstructs local SIP-TLS communication with a BTicino / Legrand door station and publishes a reference service for Home Assistant. The author reports ring detection, visitor photos, on-demand live view and an answering machine on their own installation.",
+    "description_zh": "EasyKit 项目还原 BTicino / Legrand 门禁机的本地 SIP-TLS 通信，并公开了面向 Home Assistant 的参考服务。作者报告在自有设备上实现了来铃检测、访客拍照、按需实时查看和留言录制。",
+    "evidence_url": "https://github.com/cerealkiller57540/bticino-easykit-reclaim/blob/8ec79b2243c5525af0b33a07038a16d015e632fd/README.md",
+    "verified_at": "2026-12-09",
     "added_at": "2026-11-08",
     "verification": "source-reviewed",
     "requirements": [
       "An owned EasyKit door station, its companion app and LAN access are required.",
       "The documented environment uses jadx, Frida, mbedTLS 3.6.x and PJSIP 2.17.",
-      "The always-on ring, photo and lock-release service is not published.",
-      "No licence file in the repository."
+      "Visitor photos, the answering machine and live view require the project's pjsua patch. Ring detection works with stock pjsua.",
+      "The service is a reference implementation for one home and one door station.",
+      "The service and documentation use the MIT license. The pjsua patch uses GPL-2.0-or-later."
     ],
     "class": "hardware",
     "requirement_facets": [
       "prerequisites",
       "prerequisites",
+      "prerequisites",
       "limits",
       "license"
+    ],
+    "additional_evidence_urls": [
+      "https://github.com/cerealkiller57540/bticino-easykit-reclaim/blob/8ec79b2243c5525af0b33a07038a16d015e632fd/service/README.md#what-it-does",
+      "https://github.com/cerealkiller57540/bticino-easykit-reclaim/blob/8ec79b2243c5525af0b33a07038a16d015e632fd/LICENSE",
+      "https://github.com/cerealkiller57540/bticino-easykit-reclaim/blob/8ec79b2243c5525af0b33a07038a16d015e632fd/pjsua-patch/README.md#license"
     ]
   },
   {
