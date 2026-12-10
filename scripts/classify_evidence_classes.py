@@ -29,6 +29,16 @@ CACHE_DIR = ROOT / ".cache" / "evidence-scan"
 OUTPUT_PATH = ROOT / "data" / "evidence-classes.json"
 C0_REVIEWS_PATH = ROOT / "data" / "evidence-class-zero-reviews.json"
 SPEC_VERSION = "evidence-level-v1"
+PUBLISH_BRANCH = "automation/evidence-classes"
+REFRESH_BATCH_LIMIT = 25
+PUBLISH_TITLE = "Refresh {count} unreadable or uncovered evidence levels"
+PUBLISH_BODY = (
+    "Automated evidence-class refresh from [run]({run_url}).\n\n"
+    "Re-checks {count} catalog records in [data/evidence-classes.json](../data/evidence-classes.json) "
+    "that were missing or marked `unreadable`: {ids}. Automatic classification caps at Level 1 and "
+    "preserves manual Level 0 reviews; attempt {attempt}. Validation and review run as for the discovery "
+    "ingest, and this pull request merges itself when both pass."
+)
 README_MIN_BYTES = 400
 # Very long READMEs (curated awesome lists) make the link/install regular
 # expressions needlessly expensive; the first window is enough to observe
@@ -729,6 +739,262 @@ def load_c0_reviews() -> dict[str, dict]:
     return {entry["id"]: entry for entry in document.get("entries", [])}
 
 
+
+def generated_at(path: Path = OUTPUT_PATH) -> str | None:
+    """Generation timestamp of the committed evidence-classes snapshot, if readable."""
+    if not path.is_file():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8")).get("meta", {}).get("generated_at")
+    except (OSError, ValueError):
+        return None
+
+
+def select_refresh_ids(
+    document: dict | None,
+    catalog: list[dict],
+    c0_reviews: dict[str, dict],
+    *,
+    limit: int = REFRESH_BATCH_LIMIT,
+) -> list[str]:
+    """Select missing IDs first, then a bounded oldest-checked batch of unreadable non-Level-0 entries."""
+    catalog_ids = {record["id"] for record in catalog}
+    existing = {
+        entry.get("id"): entry
+        for entry in (document or {}).get("entries", [])
+        if isinstance(entry, dict) and isinstance(entry.get("id"), str)
+    }
+    missing = sorted(catalog_ids - existing.keys())
+    unreadable = []
+    for identifier, entry in existing.items():
+        if identifier not in catalog_ids or identifier in c0_reviews or entry.get("evidence_class") == 0:
+            continue
+        if entry.get("evidence_class") is None and entry.get("unknown_reason") == "unreadable":
+            unreadable.append((str(entry.get("checked_at") or ""), identifier))
+    unreadable.sort()
+    selected = list(missing)
+    for _, identifier in unreadable:
+        if len(selected) >= max(limit, len(missing)):
+            break
+        selected.append(identifier)
+    return selected
+
+
+def equivalent_levels(new_bytes: bytes, old_bytes: bytes | None) -> bool:
+    """Compare two evidence files while ignoring generation and per-entry checked_at timestamps."""
+    if old_bytes is None:
+        return False
+
+    def stable(raw: bytes) -> str:
+        document = json.loads(raw.decode("utf-8"))
+        document.get("meta", {}).pop("generated_at", None)
+        for entry in document.get("entries", []):
+            if isinstance(entry, dict):
+                entry.pop("checked_at", None)
+        return json.dumps(document, sort_keys=True, ensure_ascii=False)
+
+    return stable(new_bytes) == stable(old_bytes)
+
+
+def sync_previews_for_refresh(
+    old_doc: dict | None,
+    new_doc: dict,
+    candidate_ids: list[str],
+    previews_path: Path,
+    token: str | None,
+) -> bool:
+    """Sync data/evidence-previews.json if any refreshed ID entered Level 0 or 1."""
+    if not previews_path.is_file():
+        return False
+    old_levels = {entry.get("id"): entry.get("evidence_class") for entry in (old_doc or {}).get("entries", [])}
+    new_entries = new_doc.get("entries", [])
+    new_levels = {entry.get("id"): entry.get("evidence_class") for entry in new_entries}
+    all_targets = [entry for entry in new_entries if entry.get("evidence_class") in (0, 1)]
+    all_target_ids = {entry["id"] for entry in all_targets}
+
+    previous_doc = json.loads(previews_path.read_text(encoding="utf-8"))
+    previous = {entry["id"]: entry for entry in previous_doc.get("entries", []) if entry.get("id") in all_target_ids}
+    existing_missing = set(previous_doc.get("meta", {}).get("missing") or []) & all_target_ids
+    needs_collect_ids = {
+        identifier for identifier in candidate_ids
+        if new_levels.get(identifier) in (0, 1) and old_levels.get(identifier) not in (0, 1)
+    } | (all_target_ids - set(previous) - existing_missing)
+
+    dropped_entries = set(entry["id"] for entry in previous_doc.get("entries", [])) - all_target_ids
+    stale_missing = set(previous_doc.get("meta", {}).get("missing") or []) - all_target_ids
+    if not needs_collect_ids and not dropped_entries and not stale_missing:
+        return False
+
+    import build_evidence_previews as previews
+
+    client = previews.HttpClient(token, "awesome-rea-preview-classifier") if needs_collect_ids else None
+    for entry in all_targets:
+        identifier = entry["id"]
+        if identifier not in needs_collect_ids:
+            continue
+        try:
+            preview = previews.collect(entry, client, True)
+        except Exception as error:  # keep going; one bad source must not stop the refresh
+            print(f"warning: preview {identifier}: {error}", file=sys.stderr)
+            preview = None
+        if preview:
+            chosen = {
+                "id": identifier,
+                "image_url": preview["image_url"],
+                "kind": preview["kind"],
+                "basis": preview["basis"],
+                "source_url": preview["source_url"],
+                **({"revision": preview["revision"]} if preview.get("revision") else {}),
+                "checked_at": previews.utc_now(),
+            }
+            previous[identifier] = chosen
+        else:
+            existing_missing.add(identifier)
+
+    merged_entries = sorted(previous.values(), key=lambda item: item["id"])
+    missing = sorted(all_target_ids - set(previous))
+    counts = {
+        "image": sum(item["kind"] == "image" for item in merged_entries),
+        "video": sum(item["kind"] == "video" for item in merged_entries),
+    }
+    output = {
+        "schema_version": 1,
+        "meta": {
+            "spec_version": previews.SPEC_VERSION,
+            "generated_at": previews.utc_now(),
+            "entry_count": len(merged_entries),
+            "class_entry_count": len(all_targets),
+            "class_counts": counts,
+            "missing_count": len(missing),
+            "missing": missing,
+            "method": previous_doc.get("meta", {}).get("method") or (
+                "First usable README/page demo image, or the YouTube poster image when the "
+                "demo is a video, for every Levels 0 and 1 entry. URLs are resolved against the "
+                "repository revision observed at generation time. Images are downloaded at "
+                "build time and served from the site itself."
+            ),
+        },
+        "entries": merged_entries,
+    }
+    previews_path.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return True
+
+
+def commit_evidence(github, base_sha: str, file_contents: dict[str, bytes], message: str) -> str:
+    """One commit on ``base_sha`` replacing changed evidence files; the refresh branch points at it."""
+    import base64
+
+    base_commit = github.get(f"git/commits/{base_sha}")
+    tree_entries = []
+    for rel_path, content in file_contents.items():
+        blob = github.call(
+            "POST",
+            "git/blobs",
+            {"content": base64.b64encode(content).decode("ascii"), "encoding": "base64"},
+        )[1]
+        tree_entries.append({"path": rel_path, "mode": "100644", "type": "blob", "sha": blob["sha"]})
+    tree = github.call("POST", "git/trees", {"base_tree": base_commit["tree"]["sha"], "tree": tree_entries})[1]
+    commit = github.call("POST", "git/commits", {"message": message, "tree": tree["sha"], "parents": [base_sha]})[1]
+    status, _ = github.call(
+        "PATCH", f"git/refs/heads/{PUBLISH_BRANCH}", {"sha": commit["sha"], "force": True}, expected=(200, 422)
+    )
+    if status == 422:
+        github.call("POST", "git/refs", {"ref": f"refs/heads/{PUBLISH_BRANCH}", "sha": commit["sha"]})
+    return commit["sha"]
+
+
+def publish() -> int:
+    """Scheduled refresh: re-check bounded unreadable/uncovered entries and publish changes via checked PR."""
+    import os
+    import subprocess
+    import time
+
+    import build_evidence_previews as previews
+    import ingest_discoveries as ingest
+
+    repository, token = os.environ["GITHUB_REPOSITORY"], os.environ["GH_TOKEN"]
+    default_branch = os.environ["DEFAULT_BRANCH"]
+    if os.environ.get("GITHUB_REF") != f"refs/heads/{default_branch}":
+        raise ValueError("The evidence-class refresh runs only from the default branch")
+    run_url = f"https://github.com/{repository}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
+    starting = OUTPUT_PATH.read_bytes() if OUTPUT_PATH.is_file() else None
+    starting_doc = json.loads(starting.decode("utf-8")) if starting else None
+    selected = select_refresh_ids(starting_doc, load_catalog(), load_c0_reviews())
+    if not selected:
+        ingest.output("status", "unchanged")
+        ingest.step_summary(["Evidence classes: no uncovered or unreadable records to refresh."])
+        return 0
+
+    started, number = time.monotonic(), None
+    previews_path = previews.OUTPUT_PATH
+    for attempt in range(1, ingest.MAX_ATTEMPTS + 1):
+        if attempt > 1 and time.monotonic() - started > ingest.JOB_SECONDS - ingest.ATTEMPT_SECONDS:
+            raise RuntimeError(f"The default branch kept moving and no time is left for attempt {attempt} (PR #{number}).")
+        base_sha = ingest.refresh_tree(default_branch)
+        if (OUTPUT_PATH.read_bytes() if OUTPUT_PATH.is_file() else None) != starting:
+            raise RuntimeError("The evidence levels on the default branch changed during this run; the next run refreshes from them.")
+        old_argv = sys.argv
+        try:
+            sys.argv = [sys.argv[0], "--ids", ",".join(selected), "--merge", "--fresh"]
+            main()
+        finally:
+            sys.argv = old_argv
+        content = OUTPUT_PATH.read_bytes()
+        if equivalent_levels(content, starting):
+            subprocess.run(["git", "checkout", "--quiet", "--", OUTPUT_PATH.relative_to(ROOT).as_posix()],
+                           cwd=ROOT, check=True)
+            ingest.output("status", "unchanged")
+            ingest.step_summary([f"Evidence classes: re-checking {len(selected)} records changed no evidence level."])
+            return 0
+        new_doc = json.loads(content.decode("utf-8"))
+        changed_files = {OUTPUT_PATH.relative_to(ROOT).as_posix(): content}
+        previews_updated = sync_previews_for_refresh(
+            starting_doc, new_doc, selected, previews_path, os.environ.get("GITHUB_TOKEN") or token
+        )
+        if previews_updated:
+            changed_files[previews_path.relative_to(ROOT).as_posix()] = previews_path.read_bytes()
+
+        github = ingest.GitHub(repository, token)
+        title = PUBLISH_TITLE.format(count=len(selected))
+        try:
+            ingest.run_validators(ROOT)
+        finally:
+            subprocess.run(
+                ["git", "checkout", "--quiet", "--", *changed_files.keys()],
+                cwd=ROOT, check=True,
+            )
+        head_sha = commit_evidence(github, base_sha, changed_files, title)
+        ids = ", ".join(selected[:20]) + (", ..." if len(selected) > 20 else "")
+        body = PUBLISH_BODY.format(count=len(selected), run_url=run_url, attempt=attempt, ids=ids)
+        owner = repository.split("/")[0]
+        pulls = github.get(f"pulls?state=open&head={owner}:{PUBLISH_BRANCH}&base={default_branch}&per_page=10")
+        if pulls:
+            number = pulls[0]["number"]
+            github.call("PATCH", f"pulls/{number}", {"title": title, "body": body})
+        else:
+            number = github.call("POST", "pulls", {"title": title, "head": PUBLISH_BRANCH,
+                                                   "base": default_branch, "body": body})[1]["number"]
+        ingest.log(f"PULL_REQUEST number={number} head={head_sha[:12]}")
+        github.call("POST", "actions/workflows/validate.yml/dispatches", {"ref": PUBLISH_BRANCH})
+        github.call("POST", "actions/workflows/review.yml/dispatches",
+                    {"ref": default_branch, "inputs": {"pr_number": str(number), "head_sha": head_sha}})
+        try:
+            results = ingest.wait_for_checks(github, head_sha, default_branch, base_sha)
+            ingest.log(f"CHECKS {results}")
+            if any(conclusion != "success" for _, conclusion in results.values()):
+                raise RuntimeError(f"Required checks failed on {head_sha[:12]}: {results}")
+            ingest.wait_until_mergeable(github, number, head_sha, default_branch, base_sha)
+            merged = ingest.merge(github, number, head_sha, title, default_branch, base_sha)
+        except ingest.Retry as reason:
+            ingest.log(f"RETRY attempt={attempt}: {reason}")
+            continue
+        github.call("DELETE", f"git/refs/heads/{PUBLISH_BRANCH}", expected=(204, 422))
+        for name, value in (("status", "merged"), ("pr", number), ("merge_sha", merged)):
+            ingest.output(name, value)
+        ingest.step_summary([f"Evidence classes merged #{number} ({merged[:12]}): refreshed {len(selected)} records."])
+        return 0
+    raise RuntimeError(f"The default branch kept moving; gave up after {ingest.MAX_ATTEMPTS} attempts (PR #{number}).")
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--token", help="GitHub token; defaults to the gh CLI token or GITHUB_TOKEN.")
@@ -739,7 +1005,11 @@ def main() -> None:
                         help="Merge an --ids run into the existing output instead of writing a partial file.")
     parser.add_argument("--output", type=Path, default=OUTPUT_PATH,
                         help="Output path; useful for an incremental partial run.")
+    parser.add_argument("command", nargs="?", choices=("publish",),
+                        help="publish: scheduled workflow path refreshing unreadable or uncovered records")
     args = parser.parse_args()
+    if args.command == "publish":
+        raise SystemExit(publish())
     if args.merge and not args.ids:
         raise SystemExit("--merge requires --ids")
     if args.ids and not args.merge and args.output == OUTPUT_PATH:
