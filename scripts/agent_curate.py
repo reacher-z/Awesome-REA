@@ -24,9 +24,11 @@ from pathlib import Path
 from urllib.parse import quote
 
 import strict_json
-from build_readme import RECONSTRUCTION_METHODS, TARGETS
+from build_readme import METHOD_SECTIONS, RECONSTRUCTION_METHODS, TARGETS, collection_section
+from curated_translations import validate_curated_translations
 from data_classes import DATA_CLASSES
-from validate import validate_resources
+from review_disclaimers import banned_sentences, defensive_sentences
+from validate import normalized_url, validate_requirement_facets, validate_resources
 
 RESOURCE_FILE = 'data/tool-resources.json'
 TRANSLATIONS_FILE = 'site/translations.zh-CN.json'
@@ -71,8 +73,8 @@ If you keep the candidate, output one JSON object with this exact shape (no mark
    "relationship": "independent-reconstruction",
    "kind": "case-study",
    "class": "<one of: %(classes)s>",
-   "targets": "<nonempty array from: %(targets)s>",
-   "reconstruction_method": "<required when targets contains game; one of: %(methods)s>",
+   "targets": "<nonempty array of unique labels from: %(targets)s>",
+   "reconstruction_method": "<required when game is the primary target and listed under Game; omit otherwise; one of: %(methods)s>",
    "description_en": "<one or two sentences: what is reproduced, how, and what it runs on>",
    "description_zh": "<the same in Chinese, one or two sentences>",
    "requirements": "<English array of 2-4 nonempty strings: what a user needs to build/run/use it>",
@@ -226,7 +228,25 @@ def text_errors(value, where: str) -> list[str]:
     return errors
 
 
-def validate_record(record, candidate: dict, existing_ids: set[str], run_ids: set[str]) -> tuple[dict, dict, list[str]]:
+def _in_game_section(record: dict) -> bool:
+    return collection_section({
+        'id': record.get('id', ''),
+        'category': CASE_FIELDS['category'],
+        'relationship': CASE_FIELDS['relationship'],
+        'kind': CASE_FIELDS['kind'],
+        'targets': record.get('targets', []),
+    }) in METHOD_SECTIONS
+
+
+def validate_record(
+    record,
+    candidate: dict,
+    existing_ids: set[str],
+    run_ids: set[str],
+    *,
+    existing_urls: set[tuple] | None = None,
+    run_urls: set[tuple] | None = None,
+) -> tuple[dict, dict, list[str]]:
     """Check one LLM record against the catalog rules; return (clean record, translations entry, errors)."""
     errors: list[str] = []
     if not isinstance(record, dict):
@@ -245,22 +265,31 @@ def validate_record(record, candidate: dict, existing_ids: set[str], run_ids: se
         errors.append(f'record.id: {identifier!r} was already kept in this run')
     if record['url'] != candidate['url']:
         errors.append(f"record.url: {record['url']!r} does not match the candidate url {candidate['url']!r}")
+    elif isinstance(record['url'], str) and record['url'].strip():
+        canonical = normalized_url(record['url'])
+        if existing_urls and canonical in existing_urls:
+            errors.append(f"record.url: {record['url']!r} canonical URL already exists in the catalog")
+        elif run_urls and canonical in run_urls:
+            errors.append(f"record.url: {record['url']!r} canonical URL was already kept in this run")
     for field, value in CASE_FIELDS.items():
         if record[field] != value:
             errors.append(f'record.{field}: use {value}')
     if record['class'] not in CLASSES:
         errors.append(f"record.class: {record['class']!r} is not one of {', '.join(CLASSES)}")
     targets = record['targets']
-    if not isinstance(targets, list) or not targets or not all(isinstance(target, str) and target in TARGETS for target in targets):
-        errors.append(f"record.targets: must be a nonempty array from {', '.join(TARGETS)}")
+    if (not isinstance(targets, list) or not targets
+            or not all(isinstance(target, str) and target in TARGETS for target in targets)
+            or len(set(targets)) != len(targets)):
+        errors.append(f"record.targets: must be a nonempty array of unique labels from {', '.join(TARGETS)}")
     else:
+        game_section = _in_game_section(record)
         method = record.get('reconstruction_method')
         valid_method = isinstance(method, str) and method in RECONSTRUCTION_METHODS
-        if 'game' in targets and not valid_method:
-            errors.append(f"record.reconstruction_method: required when targets contains game; "
+        if game_section and not valid_method:
+            errors.append(f"record.reconstruction_method: required when listed under Game; "
                           f"use one of {', '.join(RECONSTRUCTION_METHODS)}")
-        elif 'game' not in targets and 'reconstruction_method' in record:
-            errors.append('record.reconstruction_method: only game cases take this field')
+        elif not game_section and method is not None:
+            errors.append('record.reconstruction_method: only case studies listed under Game take this field')
     if not isinstance(record['name'], str) or ': ' not in record['name']:
         errors.append('record.name: must be "<Name>: <short gloss>"')
     errors.extend(text_errors(record['name'], 'record.name'))
@@ -299,7 +328,7 @@ def make_record_entry(record: dict, zh_entry: dict, evidence_url: str, today: st
     """Attach evidence and dates to the validated record and drop the LLM-only zh fields."""
     stored = {field: record[field] for field in
               ('id', 'name', 'url', 'category', 'relationship', 'kind', 'class', 'targets')}
-    if record.get('reconstruction_method') in RECONSTRUCTION_METHODS:
+    if _in_game_section(record) and record.get('reconstruction_method') in RECONSTRUCTION_METHODS:
         stored['reconstruction_method'] = record['reconstruction_method']
     stored.update({'description_en': record['description_en'], 'description_zh': record['description_zh'],
                    'evidence_url': evidence_url, 'verified_at': today,
@@ -308,10 +337,30 @@ def make_record_entry(record: dict, zh_entry: dict, evidence_url: str, today: st
     return stored, dict(zh_entry)
 
 
-def curate_candidate(candidate: dict, provider: dict | None, args, token: str | None,
-                     existing_ids: set[str], run_ids: set[str], today: str) -> tuple[dict, dict, list[dict]]:
+def validate_catalog_entries(records: list[dict], translations: dict, errors: list[str]) -> None:
+    """Run every curated record and translation validator expected by validate.py."""
+    validate_resources(records, errors)
+    validate_requirement_facets(records, translations, errors)
+    validate_curated_translations(records, translations, errors)
+    for identifier, field, _ in banned_sentences(records, translations, []):
+        errors.append(f'{identifier}: {field} uses banned catalog review phrasing')
+    for identifier, field, _ in defensive_sentences(records, translations, []):
+        errors.append(f'{identifier}: {field} uses defensive or disclaimer phrasing')
+
+
+def curate_candidate(
+    candidate: dict,
+    provider: dict | None,
+    args,
+    token: str | None,
+    existing_ids: set[str],
+    run_ids: set[str],
+    today: str,
+    *,
+    existing_urls: set[tuple] | None = None,
+    run_urls: set[tuple] | None = None,
+) -> tuple[dict, dict, list[dict]]:
     """Return (kept entry or {}, skipped entry or {}, skipped entries list) for one candidate."""
-    skipped: list[dict] = []
     url = candidate.get('url', '')
 
     def skip(reason: str) -> tuple[dict, dict, list[dict]]:
@@ -352,14 +401,23 @@ def curate_candidate(candidate: dict, provider: dict | None, args, token: str | 
     if 'record' not in answer:
         return skip('agent kept the candidate but returned no record')
 
-    record, zh_entry, errors = validate_record(answer['record'], candidate, existing_ids, run_ids)
+    record, zh_entry, errors = validate_record(
+        answer['record'],
+        candidate,
+        existing_ids,
+        run_ids,
+        existing_urls=existing_urls,
+        run_urls=run_urls,
+    )
     if errors:
         return skip('record validation failed: ' + '; '.join(errors))
     stored, translation = make_record_entry(record, zh_entry, evidence_url, today)
-    validate_resources([stored], errors)
+    validate_catalog_entries([stored], {stored['id']: translation}, errors)
     if errors:
         return skip('catalog validation failed: ' + '; '.join(errors))
     run_ids.add(stored['id'])
+    if run_urls is not None:
+        run_urls.add(normalized_url(stored['url']))
     return ({'id': stored['id'], 'url': stored['url']}, {'id': stored['id'], 'record': stored, 'translation': translation}, [])
 
 
@@ -391,7 +449,9 @@ def write_summary(path: str, text: str) -> None:
     if path == '-':
         sys.stdout.write(text)
     else:
-        Path(path).write_text(text, encoding='utf-8')
+        target = Path(path)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text, encoding='utf-8')
 
 
 SELFTEST_CANDIDATES = (
@@ -436,12 +496,14 @@ def run_selftest(args) -> int:
     today = datetime.now(timezone.utc).date().isoformat()
     root = Path(args.root).resolve()
     records = strict_json.load_path(root / RESOURCE_FILE)
+    rea_records = strict_json.load_path(root / REA_RESOURCE_FILE)
     translations = strict_json.load_path(root / TRANSLATIONS_FILE)
-    existing_ids = {record['id'] for record in records}
+    existing_ids = {record['id'] for record in [*records, *rea_records]} | translations.keys()
+    existing_urls = {normalized_url(record['url']) for record in [*records, *rea_records] if isinstance(record.get('url'), str)}
     provider = {'name': 'selftest', 'key_env': 'SELFTEST', 'base': '', 'model': 'selftest-model'}
 
     failures: list[str] = []
-    kept, run_ids = [], set()
+    kept, run_ids, run_urls = [], set(), set()
     skipped: list[dict] = []
     originals = (call_llm, github_request)
     sha = '1' * 40
@@ -460,13 +522,24 @@ def run_selftest(args) -> int:
 
         globals()['call_llm'], globals()['github_request'] = fake_call, fake_github_request
         try:
-            keep, merged, entries = curate_candidate(candidate, provider, args, None, existing_ids, run_ids, today)
+            keep, merged, entries = curate_candidate(
+                candidate,
+                provider,
+                args,
+                None,
+                existing_ids,
+                run_ids,
+                today,
+                existing_urls=existing_urls,
+                run_urls=run_urls,
+            )
         finally:
             globals()['call_llm'], globals()['github_request'] = originals
         kept.append(keep)
         skipped.extend(entries)
         if merged:
             existing_ids.add(merged['id'])
+            existing_urls.add(normalized_url(merged['record']['url']))
             records.append(merged['record'])
             translations[merged['id']] = merged['translation']
 
@@ -480,18 +553,19 @@ def run_selftest(args) -> int:
         for marker in ("apostrophe", 'negative phrasing'):
             if marker not in reason:
                 failures.append(f'skip reason does not mention {marker}: {reason}')
-    stored = [record for record in records if record['id'] == 'selftest-quake-c-port-case']
+    written_only = [record for record in records if record['id'] == 'selftest-quake-c-port-case']
     with tempfile.TemporaryDirectory() as directory:
         output = Path(directory)
         (output / RESOURCE_FILE).parent.mkdir()
         (output / TRANSLATIONS_FILE).parent.mkdir()
-        write_documents(output, stored, {
+        write_documents(output, written_only, {
             identifier: translations[identifier] for identifier in ('selftest-quake-c-port-case',)
             if identifier in translations
         })
         stored = strict_json.load_path(output / RESOURCE_FILE)
         written_translations = strict_json.load_path(output / TRANSLATIONS_FILE)
-        validate_resources(stored, failures)
+        validate_catalog_entries(stored, written_translations, failures)
+        validate_catalog_entries([*rea_records, *records], translations, failures)
     if not stored:
         failures.append('valid record was not appended to the in-memory document')
     elif stored[0].get('evidence_url') != f'https://github.com/example/quake-c-port/blob/{sha}/docs/README.md':
@@ -542,12 +616,12 @@ def main() -> int:
         if not getattr(args, required.lstrip('-').replace('-', '_')):
             parser.error(f'{required} is required')
 
+    if not 1 <= args.max <= 40:
+        parser.error('--max must be between 1 and 40')
+
     root = Path(args.root).resolve()
     shortlist = strict_json.load_path(Path(args.shortlist))
     candidates = [entry for entry in shortlist.get('candidates', []) if entry.get('stars', 0) >= args.min_stars]
-    candidates = candidates[:args.max]
-    if not 1 <= args.max <= 40:
-        parser.error('--max must be between 1 and 40')
     token = args.token or os.environ.get('GITHUB_TOKEN')
     today = datetime.now(timezone.utc).date().isoformat()
 
@@ -555,6 +629,7 @@ def main() -> int:
     translations = strict_json.load_path(root / TRANSLATIONS_FILE)
     rea_records = strict_json.load_path(root / REA_RESOURCE_FILE)
     existing_ids = {record['id'] for record in [*records, *rea_records]} | translations.keys()
+    existing_urls = {normalized_url(record['url']) for record in [*records, *rea_records] if isinstance(record.get('url'), str)}
 
     provider = select_provider()
     if provider is None:
@@ -565,11 +640,26 @@ def main() -> int:
     kept: list[dict] = []
     skipped: list[dict] = []
     run_ids: set[str] = set()
-    for candidate in candidates:
-        keep, merged, entries = curate_candidate(candidate, provider, args, token, existing_ids, run_ids, today)
+    run_urls: set[tuple] = set()
+    review_candidates = candidates if provider is not None else candidates[:args.max]
+    for candidate in review_candidates:
+        if len(kept) >= args.max:
+            break
+        keep, merged, entries = curate_candidate(
+            candidate,
+            provider,
+            args,
+            token,
+            existing_ids,
+            run_ids,
+            today,
+            existing_urls=existing_urls,
+            run_urls=run_urls,
+        )
         skipped.extend(entries)
         if keep:
             existing_ids.add(keep['id'])
+            existing_urls.add(normalized_url(keep['url']))
             records.append(merged['record'])
             translations[keep['id']] = merged['translation']
             kept.append(keep)
@@ -578,7 +668,9 @@ def main() -> int:
               'provider': provider['name'] if provider else None,
               'model': (os.environ.get(provider['model_env']) or provider['model']) if provider else None}
     if args.report:
-        Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        report_path = Path(args.report)
+        report_path.parent.mkdir(parents=True, exist_ok=True)
+        report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     if args.summary:
         write_summary(args.summary, build_summary(kept, skipped, report['provider'], report['model']))
     if not args.dry_run and kept:

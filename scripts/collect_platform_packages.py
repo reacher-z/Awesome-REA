@@ -278,7 +278,16 @@ def main() -> int:
     parser.add_argument("--fresh", action="store_true", help="Ignore the local package cache and refetch.")
     parser.add_argument("--classes", default=",".join(DEFAULT_CLASSES),
                         help="Comma-separated data classes to collect; defaults to " + ",".join(DEFAULT_CLASSES) + ".")
+    parser.add_argument("--ids", help="Comma-separated catalog IDs to collect; default every scoped record.")
+    parser.add_argument("--merge", action="store_true",
+                        help="Merge an --ids run into the existing output instead of writing a partial file.")
+    parser.add_argument("--output", type=Path, default=OUTPUT_PATH,
+                        help="Output path; useful for an incremental partial run.")
     args = parser.parse_args()
+    if args.merge and not args.ids:
+        raise SystemExit("--merge requires --ids")
+    if args.ids and not args.merge and args.output == OUTPUT_PATH:
+        raise SystemExit("Refusing to overwrite the full platform packages with a partial --ids run; pass --merge.")
 
     classes = [value.strip() for value in args.classes.split(",") if value.strip()]
     unknown = [value for value in classes if value not in DATA_CLASSES]
@@ -296,41 +305,54 @@ def main() -> int:
     if len({record["id"] for record in software}) != len(software):
         raise SystemExit("Curated data IDs must be unique")
 
+    target_records = software
+    if args.ids:
+        wanted = {identifier.strip() for identifier in args.ids.split(",") if identifier.strip()}
+        known = {record["id"] for record in records}
+        missing_wanted = sorted(wanted - known)
+        if missing_wanted:
+            raise SystemExit("Unknown catalog IDs: " + ", ".join(missing_wanted))
+        target_records = [record for record in software if record["id"] in wanted]
+
+    existing_doc = None
+    if args.merge:
+        existing_doc = json.loads(args.output.read_text(encoding="utf-8"))
+        if not target_records:
+            existing_ids = {entry.get("id") for entry in existing_doc.get("entries", [])}
+            if all(record["id"] in existing_ids for record in software):
+                print("no scoped platform-package entries to update")
+                return 0
+
     slugs = {}
-    for record in software:
+    for record in target_records:
         slug = github_repo_slug(record["url"])
         if slug:
             slugs.setdefault(slug, record["id"])
     # A repository read for an ordinary class keeps its README evidence even when
     # the same slug also appears under a releases-only class.
-    record_classes = {record["id"]: record.get("class") for record in software}
+    record_classes = {record["id"]: record.get("class") for record in target_records}
     readme_slugs = {slug for slug, identifier in slugs.items()
                     if record_classes[identifier] not in RELEASES_ONLY_CLASSES}
-    client = HttpClient(args.token or os_environ_token(), "awesome-rea-platform-packages")
     payloads: dict[str, dict] = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
-        futures = {pool.submit(fetch_repo, client, slug, include_readme=slug in readme_slugs): slug
-                   for slug in slugs}
-        for done, future in enumerate(concurrent.futures.as_completed(futures), start=1):
-            slug = futures[future]
-            try:
-                payloads[slug] = future.result()
-            except Exception as error:  # one bad repository must not stop the snapshot
-                print(f"warning: {slug}: {error}", file=sys.stderr)
-                payloads[slug] = {"unavailable": True, "fetched_at": now_utc()}
-            if done % 25 == 0 or done == len(futures):
-                print(f"fetched {done}/{len(futures)}", file=sys.stderr)
+    if slugs:
+        client = HttpClient(args.token or os_environ_token(), "awesome-rea-platform-packages")
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
+            futures = {pool.submit(fetch_repo, client, slug, include_readme=slug in readme_slugs): slug
+                       for slug in slugs}
+            for done, future in enumerate(concurrent.futures.as_completed(futures), start=1):
+                slug = futures[future]
+                try:
+                    payloads[slug] = future.result()
+                except Exception as error:  # one bad repository must not stop the snapshot
+                    print(f"warning: {slug}: {error}", file=sys.stderr)
+                    payloads[slug] = {"unavailable": True, "fetched_at": now_utc()}
+                if done % 25 == 0 or done == len(futures):
+                    print(f"fetched {done}/{len(futures)}", file=sys.stderr)
 
     entries = []
-    platform_entry_counts = {key: 0 for key in PLATFORM_ORDER}
-    platform_package_counts = {key: 0 for key in PLATFORM_ORDER}
-    collected = 0
-    unavailable = 0
-    non_github = 0
-    for record in software:
+    for record in target_records:
         slug = github_repo_slug(record["url"])
         if not slug:
-            non_github += 1
             entries.append({
                 "id": record["id"], "name": record["name"], "url": record["url"],
                 "class": record.get("class"), "repo": None, "source": "not-collected", "checked_at": now_utc(),
@@ -340,7 +362,6 @@ def main() -> int:
             continue
         payload = payloads.get(slug) or {"unavailable": True, "fetched_at": now_utc()}
         if payload.get("unavailable"):
-            unavailable += 1
             entries.append({
                 "id": record["id"], "name": record["name"], "url": record["url"],
                 "class": record.get("class"), "repo": slug, "source": "unavailable",
@@ -352,11 +373,6 @@ def main() -> int:
         include_readme = record.get("class") not in RELEASES_ONLY_CLASSES
         platforms, reason = package_descriptors(record, payload, include_readme=include_readme)
         keys = [key for key in PLATFORM_ORDER if platforms.get(key)]
-        if keys:
-            collected += 1
-            for key in keys:
-                platform_entry_counts[key] += 1
-                platform_package_counts[key] += len(platforms[key])
         entries.append({
             "id": record["id"], "name": record["name"], "url": record["url"],
             "class": record.get("class"), "repo": slug,
@@ -366,6 +382,32 @@ def main() -> int:
             "platforms": platforms, "platform_keys": keys, "reason": reason,
         })
 
+    if args.merge:
+        merged = {entry["id"]: entry for entry in existing_doc.get("entries", [])}
+        for entry in entries:
+            merged[entry["id"]] = entry
+        missing_scoped = [record["id"] for record in software if record["id"] not in merged]
+        if missing_scoped:
+            raise SystemExit("Merged platform packages are missing scoped catalog IDs: " + ", ".join(missing_scoped[:5]))
+        entries = [merged[record["id"]] for record in software]
+
+    platform_entry_counts = {key: 0 for key in PLATFORM_ORDER}
+    platform_package_counts = {key: 0 for key in PLATFORM_ORDER}
+    collected = 0
+    unavailable = 0
+    non_github = 0
+    for entry in entries:
+        if entry.get("source") == "not-collected":
+            non_github += 1
+        elif entry.get("source") == "unavailable":
+            unavailable += 1
+        if entry.get("platform_keys"):
+            collected += 1
+        for key, items in (entry.get("platforms") or {}).items():
+            if items:
+                platform_entry_counts[key] += 1
+                platform_package_counts[key] += len(items)
+
     document = {
         "schema_version": 1,
         "meta": {
@@ -374,8 +416,8 @@ def main() -> int:
             "scope_classes": classes,
             "release_only_classes": sorted(RELEASES_ONLY_CLASSES & set(classes)),
             "entry_count": len(entries),
-            "data_entry_count": len(software),
-            "github_entry_count": len(software) - non_github,
+            "data_entry_count": len(entries),
+            "github_entry_count": len(entries) - non_github,
             "collected_entry_count": collected,
             "unavailable_entry_count": unavailable,
             "non_github_entry_count": non_github,
@@ -398,12 +440,15 @@ def main() -> int:
         },
         "entries": entries,
     }
-    OUTPUT_PATH.write_text(json.dumps(document, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"wrote {len(entries)} entries to {OUTPUT_PATH.relative_to(ROOT)}")
+    args.output.write_text(json.dumps(document, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    try:
+        shown = args.output.relative_to(ROOT)
+    except ValueError:
+        shown = args.output
+    print(f"wrote {len(entries)} entries to {shown}")
     print("  platforms: " + ", ".join(f"{key}={platform_entry_counts[key]}" for key in PLATFORM_ORDER))
     print(f"  collected={collected}, unavailable={unavailable}, non-GitHub={non_github}")
     return 0
-
 
 if __name__ == "__main__":
     raise SystemExit(main())

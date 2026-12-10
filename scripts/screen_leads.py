@@ -10,10 +10,13 @@ Usage:
 """
 import argparse
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
 import discovery_leads as dl
+from discovery_classes import read_classes
+from discovery_reviews import read_reviews
 from source_scope import read_scope
 
 # Wording that marks a project as detection evasion, anti-analysis or piracy tooling, which the
@@ -25,6 +28,13 @@ BLOCKED_TERMS = (
     'cheat', 'aimbot', 'esp hack', 'wallhack', 'game cheat',
 )
 
+# Text cues that strongly indicate a specific reconstruction, decompilation or port project
+# so case candidates rank ahead of high-star generic tools in the shortlist.
+STRONG_RE = re.compile(
+    r'\b(?:decompil\w*|recompil\w*|re-?implement\w*|reconstruct\w*|reverse[\s-]engineer\w*|clean[\s-]?room|disassembl\w*|port(?:ed)?\s+to)\b',
+    re.I,
+)
+
 
 def license_name(value):
     """The batch stores the SPDX id as a string; tolerate the GitHub API object shape too."""
@@ -33,6 +43,11 @@ def license_name(value):
     if isinstance(value, dict):
         return value.get('spdx_id')
     return None
+
+
+def identifier_key(identifier: str) -> str:
+    """Normalize a scan- or lead-prefixed registry key for matching against discovery leads."""
+    return 'github:' + identifier.removeprefix('scan-') if identifier.startswith('scan-') else identifier
 
 
 def main() -> int:
@@ -54,19 +69,42 @@ def main() -> int:
 
     known = dl.existing_keys(args.root, batches=[])['known']
     curated = {key for key, reason in known.items() if reason == 'already-curated'}
-    excluded = {'github:' + identifier.removeprefix('scan-') for identifier in read_scope(args.root)}
+    excluded = {identifier_key(identifier) for identifier in read_scope(args.root)}
+    review_excluded = {
+        identifier_key(identifier)
+        for identifier, entry in read_reviews(args.root).items()
+        if isinstance(entry, dict) and entry.get('decision') in ('exclude', 'hold')
+    }
+    classes = read_classes(args.root)
+    outside_data = {
+        identifier_key(identifier)
+        for identifier, entry in classes.items()
+        if isinstance(entry, dict) and entry.get('decision') == 'outside'
+    }
+    data_marked = {
+        identifier_key(identifier)
+        for identifier, entry in classes.items()
+        if isinstance(entry, dict) and entry.get('decision') == 'data'
+    }
 
     reasons = {}
-    candidates = []
+    scored_candidates = []
     seen = set()
     for batch in reversed(batches):
         for lead in batch['leads']:
             keys = dl.match_keys(lead)
+            lead_keys = keys | ({lead['id']} if lead.get('id') else set())
             if keys & curated:
                 reasons['already-curated'] = reasons.get('already-curated', 0) + 1
                 continue
-            if keys & excluded:
+            if lead_keys & excluded:
                 reasons['scope-excluded'] = reasons.get('scope-excluded', 0) + 1
+                continue
+            if lead_keys & review_excluded:
+                reasons['review-excluded'] = reasons.get('review-excluded', 0) + 1
+                continue
+            if lead_keys & outside_data:
+                reasons['outside-data'] = reasons.get('outside-data', 0) + 1
                 continue
             if keys & seen:
                 reasons['duplicate-lead'] = reasons.get('duplicate-lead', 0) + 1
@@ -97,24 +135,33 @@ def main() -> int:
                 reasons['blocked-topic'] = reasons.get('blocked-topic', 0) + 1
                 continue
 
-            candidates.append({
-                'lead_id': lead['id'],
-                'url': lead['url'],
-                'name': lead.get('name') or gh.get('full_name'),
-                'full_name': gh.get('full_name'),
-                'description': gh.get('description') or '',
-                'stars': stars,
-                'license': spdx,
-                'pushed_at': gh.get('pushed_at'),
-                'topics': gh.get('topics') or [],
-                'kind_hint': lead.get('kind_hint'),
-                'source_class': lead.get('class'),
-                'homepage': gh.get('homepage'),
-                'observed_at': lead.get('observed_at'),
-                'sources': [item['source_id'] for item in lead['listings']],
-            })
+            scored_candidates.append((
+                (
+                    bool(lead_keys & data_marked),
+                    lead.get('kind_hint') == 'case-study',
+                    bool(STRONG_RE.search(text)),
+                    stars,
+                ),
+                {
+                    'lead_id': lead['id'],
+                    'url': lead['url'],
+                    'name': lead.get('name') or gh.get('full_name'),
+                    'full_name': gh.get('full_name'),
+                    'description': gh.get('description') or '',
+                    'stars': stars,
+                    'license': spdx,
+                    'pushed_at': gh.get('pushed_at'),
+                    'topics': gh.get('topics') or [],
+                    'kind_hint': lead.get('kind_hint'),
+                    'source_class': lead.get('class'),
+                    'homepage': gh.get('homepage'),
+                    'observed_at': lead.get('observed_at'),
+                    'sources': [item['source_id'] for item in lead['listings']],
+                },
+            ))
 
-    candidates.sort(key=lambda item: (-item['stars'], item['full_name'] or ''))
+    scored_candidates.sort(key=lambda pair: (-pair[0][0], -pair[0][1], -pair[0][2], -pair[0][3], pair[1]['full_name'] or ''))
+    candidates = [candidate for _, candidate in scored_candidates]
     offset = (args.round_number - 1) * args.review_limit % max(1, len(candidates))
     kept = (candidates[offset:] + candidates[:offset])[:args.limit]
     payload = {

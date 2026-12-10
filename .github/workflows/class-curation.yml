@@ -66,14 +66,16 @@ jobs:
           echo "base=$base" >> "$GITHUB_OUTPUT"
           if git ls-remote --exit-code --heads origin "refs/heads/$CURATION_BRANCH" > /dev/null; then
             git fetch origin "$CURATION_BRANCH" --quiet
-            pending="origin/$CURATION_BRANCH"
+            pending=$(git rev-parse "origin/$CURATION_BRANCH")
             git diff --quiet "$base...$pending" -- . \
               ':!data/tool-resources.json' ':!data/evidence-classes.json' ':!data/evidence-previews.json' \
-              ':!site/translations.zh-CN.json' ':!README.md' ':!README.zh-CN.md' \
+              ':!data/platform-packages.json' ':!site/translations.zh-CN.json' \
+              ':!README.md' ':!README.zh-CN.md' \
               ':!docs/cases.md' ':!docs/cases.zh-CN.md' ':!docs/cases/' ':!docs/repositories/' \
               || { echo "::error::Unexpected files on the curation branch."; exit 1; }
+            echo "pending=$pending" >> "$GITHUB_OUTPUT"
             git switch --detach "$pending"
-            git merge --no-edit "$base"
+            git rebase "$base" || { git rebase --abort; echo "::error::Rebase conflict updating $CURATION_BRANCH onto $DEFAULT_BRANCH."; exit 1; }
           else
             status=$?
             if [ "$status" -ne 2 ]; then exit "$status"; fi
@@ -125,18 +127,40 @@ jobs:
           CURATED_IDS: ${{ steps.curate.outputs.ids }}
         run: python3 scripts/classify_evidence_classes.py --ids "$CURATED_IDS" --merge
 
+      - name: Update platform package links
+        if: ${{ steps.curate.outputs.ids != '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          CURATED_IDS: ${{ steps.curate.outputs.ids }}
+        run: python3 scripts/collect_platform_packages.py --ids "$CURATED_IDS" --merge
+
+      - name: Restore downloaded preview images
+        if: ${{ steps.curate.outputs.ids != '' }}
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/previews
+          key: previews-${{ hashFiles('data/evidence-previews.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            previews-${{ hashFiles('data/evidence-previews.json') }}-
+            previews-
+
       - name: Rebuild and validate the catalog
         if: ${{ steps.curate.outputs.ids != '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          CURATED_IDS: ${{ steps.curate.outputs.ids }}
         run: |
           python3 scripts/build_readme.py
           python3 scripts/build_repository_index.py
-          python3 scripts/build_evidence_previews.py
+          python3 scripts/build_evidence_previews.py --ids "$CURATED_IDS" --merge
           python3 scripts/build_production.py
           git restore -- data/scan-evidence-classes.json
 
       - name: Run the unit tests
         if: ${{ steps.curate.outputs.ids != '' }}
-        run: python3 -m unittest discover -s tests -v
+        run: |
+          python3 -m compileall -q scripts tests
+          python3 -m unittest discover -s tests -v
 
       - name: Commit changed catalog files
         if: ${{ inputs.dry_run != true && steps.curate.outputs.ids != '' }}
@@ -144,7 +168,7 @@ jobs:
           CURATED_IDS: ${{ steps.curate.outputs.ids }}
         run: |
           git add -A -- data/tool-resources.json data/evidence-classes.json data/evidence-previews.json \
-            site/translations.zh-CN.json README.md README.zh-CN.md \
+            data/platform-packages.json site/translations.zh-CN.json README.md README.zh-CN.md \
             docs/cases.md docs/cases.zh-CN.md docs/cases/ docs/repositories/
           git commit -m "Add curated records from the discovery queue" -m "$CURATED_IDS"
 
@@ -153,6 +177,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           BASE_SHA: ${{ steps.branch.outputs.base }}
+          PENDING_SHA: ${{ steps.branch.outputs.pending }}
           CURATED_IDS: ${{ steps.curate.outputs.ids }}
         run: |
           if git diff --quiet "$BASE_SHA" HEAD; then
@@ -160,8 +185,20 @@ jobs:
             exit 0
           fi
           head=$(git rev-parse HEAD)
-          git push origin "HEAD:refs/heads/$CURATION_BRANCH"
           number=$(gh pr list --head "$CURATION_BRANCH" --base "$DEFAULT_BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$PENDING_SHA" ]; then
+            if [ "$head" = "$PENDING_SHA" ] && [ -z "$CURATED_IDS" ] && [ -n "$number" ]; then
+              passed=$(gh api "repos/$GITHUB_REPOSITORY/commits/$head/status" --jq \
+                '[.statuses[] | select(.state == "success" and (.context == "validate" or .context == "review")) | .context] | unique | length')
+              if [ "$passed" -eq 2 ]; then
+                echo "Pending curation branch is already current and checked."
+                exit 0
+              fi
+            fi
+            git push --force-with-lease="refs/heads/$CURATION_BRANCH:$PENDING_SHA" origin "HEAD:refs/heads/$CURATION_BRANCH"
+          else
+            git push origin "HEAD:refs/heads/$CURATION_BRANCH"
+          fi
           if [ -z "$number" ]; then
             gh pr create --base "$DEFAULT_BRANCH" --head "$CURATION_BRANCH" \
               --title "Add curated records from the discovery queue" \
@@ -169,10 +206,5 @@ jobs:
             number=$(gh pr list --head "$CURATION_BRANCH" --base "$DEFAULT_BRANCH" --state open --json number --jq '.[0].number // empty')
           fi
           test -n "$number"
-          if [ -z "$CURATED_IDS" ]; then
-            pending=$(gh api "repos/$GITHUB_REPOSITORY/commits/$head/status" --jq \
-              '[.statuses[] | select(.state == "success" and (.context == "validate" or .context == "review")) | .context] | unique | length')
-            if [ "$pending" -eq 2 ]; then exit 0; fi
-          fi
           gh workflow run validate.yml --ref "$CURATION_BRANCH"
           gh workflow run review.yml --ref "$DEFAULT_BRANCH" -f "pr_number=$number" -f "head_sha=$head"
