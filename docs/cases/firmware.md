@@ -6,7 +6,7 @@
 
 [简体中文](firmware.zh-CN.md)
 
-**182 case studies**
+**183 case studies**
 
 - [**free60: reviving an abandoned 360-degree camera without its app**](https://github.com/frostyoni/free60) - Reverse-engineers the MADV Mini USB-C panoramic camera so it works again on Linux without the discontinued Android app or the dead cloud endpoint, streaming its own H.264 video through a local web interface. <sub>Case study · [Full entry](https://awesomerea.org/resources/free60-camera-case/)</sub>
 - [**rtl51: emulating Realtek switch firmware on a laptop**](https://github.com/brennoo/rtl51) - Emulates the DW8051 SoC and L2 switch fabric of Realtek RTL8372 and RTL8373 switches, booting unmodified vendor firmware in about two seconds with a serial console, Web UI, VLAN and STP forwarding, UDP port tunnels and packet capture. <sub>Case study · [Full entry](https://awesomerea.org/resources/rtl51-case/)</sub>
@@ -190,4 +190,5 @@
 - [**Supermodel: initial Real3D Pro-1000 image-generator emulation**](https://github.com/trzy/Supermodel) - Adds emulation of Real3D’s Pro-1000, the SCSI-attached image generator from which Sega’s Model 3 graphics hardware derives, to the Supermodel arcade emulator. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/supermodel-real3d-pro1000-emulation-case/)</sub>
 - [**flipper-telink: replacement firmware for Tuya Zigbee remotes**](https://github.com/ngxson/flipper-telink) - A Flipper Zero app that bit-bangs Telink’s SWire debug interface to dump and reflash TLSR825x Zigbee devices, with static-analysis notes on the dumps and freshly written firmware for two of them. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/flipper-telink-tuya-remote-firmware-case/)</sub>
 - [**ThinkPad IMX471: recovering camera tuning for Linux**](https://github.com/cschalle/mipi-fixes-x1-aura) - Recovers selected camera-tuning structures from an Intel Windows driver package and uses them to repair Linux image capture on one ThinkPad model. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/thinkpad-imx471-camera-case/)</sub>
+- [**OpenPetCam: correcting the video clock on a Cinnado D1 camera**](https://github.com/crimeacs/OpenPetCam) - OpenPetCam documents a self-hosted Cinnado D1 camera setup on Thingino and fixes timestamp drift in the prudynt-t streamer on the Ingenic T23. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openpetcam-t23-picture-clock-case/)</sub>
 <!-- END GENERATED CASES -->
