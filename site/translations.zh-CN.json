@@ -34369,7 +34369,7 @@
   "chronostorm": {
     "name": "ChronoStorm：重实现《红色警戒 2》及《尤里的复仇》引擎",
     "requirements": [
-      "需要 Python 3.10 或更新版本，以及 Pygame 2.5 或更新版本。玩家提供自己的 MIX 资源文件。",
+      "需要 Python 3.10 或更新版本、Pygame 2.5 或更新版本，以及 requirements.txt 所列的 PyCryptodome 3.23。原版资源模式需要合法拥有的 RA2/YR 游戏文件；无资源原型模式不需要游戏文件。",
       "许可证：MIT。"
     ]
   },
