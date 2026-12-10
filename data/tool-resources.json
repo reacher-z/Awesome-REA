@@ -166095,5 +166095,754 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "aladdin-snes-decomp-recase",
+    "name": "Aladdin SNES Decompilation: a byte-exact reconstruction with a native remaster",
+    "url": "https://github.com/jeff-strutb/aladdinsvhc",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "matching-decompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Rebuilds Disney’s Aladdin for the Super Nintendo as commented C source that reproduces the shipped cartridge byte for byte, then runs that source natively through a custom SHVC engine that emulates no processor, PPU, DMA, sound chip or bus. The author reports a complete playthrough from the title screen to the end.",
+    "description_zh": "把超级任天堂版《阿拉丁》重建为带注释的 C 源码，逐字节还原原版卡带，再通过自研 SHVC 引擎以原生方式运行：不模拟处理器、PPU、DMA、音频芯片或总线。作者报告已从标题画面完整通关至结局。",
+    "evidence_url": "https://github.com/jeff-strutb/aladdinsvhc/blob/92b465c09e6ae0453175ef771e60ea3be2b4439e/README.md",
+    "verified_at": "2026-12-02",
+    "added_at": "2026-12-02",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the original cartridge to verify the rebuilt ROM.",
+      "Runs natively on macOS, Windows and Linux through the author’s nativeshvc engine.",
+      "CC0-1.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "mgs-twin-snakes-recomp-case",
+    "name": "Twin Snakes Recomp: a static recompilation of the GameCube port for PC, Linux, macOS and Android",
+    "url": "https://github.com/gminustwo/mgs-snakes",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "static-recompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Translates the GameCube release’s PowerPC code, including the game module it links at start, into C++ ahead of time and runs it on a native runtime that stands in for the console hardware. Ships Windows, Linux, macOS and experimental Android builds that carry the recompiled code and none of the game data; widescreen, save states, texture packs and a self-contained disc-switch are included.",
+    "description_zh": "把 GameCube 版的 PowerPC 代码（含启动时加载的游戏模块）静态翻译为 C++，运行在替代主机硬件的原生运行时上。提供 Windows、Linux、macOS 与实验性 Android 版本，只含重编译代码、不含游戏数据；支持宽屏、存档状态、材质包，并可在游戏内自动切换第二张光盘。",
+    "evidence_url": "https://github.com/gminustwo/mgs-snakes/blob/472f53f92291d71fbbcff14f076c345f825bf657/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-02",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own disc images of the USA release GGSEA4 revision 0, both discs, in RVZ, ISO/GCM, WIA or GCZ form.",
+      "The Windows build needs a CPU with AVX2, such as Intel Haswell or AMD Ryzen.",
+      "Buildable from source with the Visual C++ toolchain, or by recompiling from your own disc 1.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "tssm-pc-port-case",
+    "name": "The SpongeBob SquarePants Movie PC port: the GameCube decompilation built as a native Windows game",
+    "url": "https://github.com/aidp2/tssm-ports",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "port",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Builds the matching decompilation of the GameCube game as a native Windows title: the decompiled game code keeps its behaviour while a new platform layer replaces the GameCube one, drawing through librw on Direct3D 9, Direct3D 11 or OpenGL 3 and using SDL 3 for the window, controllers and sound. Adds widescreen at any resolution, high frame rates, mods and save exchange with Dolphin, and can switch on the Xbox release’s lighting, water and crowd extras level by level.",
+    "description_zh": "把 GameCube 版《海绵宝宝大电影》游戏的匹配反编译构建为原生 Windows 版本：反编译出的游戏代码保持原有行为，新增平台层替代 GameCube 平台层，经 librw 走 Direct3D 9、Direct3D 11 或 OpenGL 3 渲染，窗口、手柄与声音使用 SDL 3。支持任意分辨率宽屏、高帧率、模组，并可与 Dolphin 及 GameCube 互导存档；还能逐关开启 Xbox 版的光照、水面与鱼群特效。",
+    "evidence_url": "https://github.com/aidp2/tssm-ports/blob/c8e32a1e886707074a81b2ca9baa0ce7bbeb5f2b/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-02",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own disc image of the GameCube release to build or play.",
+      "The Windows build is 64-bit or 32-bit; the Linux and macOS paths exist but are untested.",
+      "A GPU and driver supporting Direct3D 9, Direct3D 11 or OpenGL 3.",
+      "CC0-1.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "conker-ps3-port-case",
+    "name": "Conker PS3 Port: a static recompilation of Conker’s Bad Fur Day running on the PlayStation 3",
+    "url": "https://github.com/MattyKen619/Conker-PS3-Port",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "port",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Carries a static recompilation of the Nintendo 64 game onto the PlayStation 3 as PSL1GHT homebrew: the game’s code is translated to C with N64Recomp and compiled for the Cell, while the N64 display lists are interpreted on an SPU and drawn by the RSX at up to 1080 lines, and the audio microcode runs on an SPU. Reports a steady 30 frames a second with the original, or 60 with in-between frames, including the four-player multiplayer modes.",
+    "description_zh": "把任天堂 64 版《Conker’s Bad Fur Day》的静态重编译带到 PlayStation 3，以 PSL1GHT 自制程序形式运行：游戏代码经 N64Recomp 翻译为 C 并为 Cell 编译，N64 显示列表在 SPU 上解释后由 RSX 绘制、最高 1080 线，音频微码也在 SPU 上运行。作者报告可稳定 30 帧运行，或通过插帧达到 60 帧，并含四人多人模式。",
+    "evidence_url": "https://github.com/MattyKen619/Conker-PS3-Port/blob/2fdb4d2491f82bf1d2133e998b49b265d55e0baa/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-02",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Runs on a PlayStation 3 with custom firmware, tested on Evilnat 4.92.",
+      "Requires your own copy of the Nintendo 64 game to supply its data.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "kotor-reconstruction-case",
+    "name": "swkotor1-reconstruction: Knights of the Old Republic rebuilt as source, with a playable build and a byte-identical track",
+    "url": "https://github.com/mattlgroff/swkotor1-reconstruction",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "decompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Reconstructs the GOG Windows 1.03 build of Star Wars: Knights of the Old Republic from its executable, carrying two decompilations of the same binary: one built with Visual Studio 2022 for a playable modern build, and one built against the original Visual Studio .NET 2002 toolchain so the output matches byte for byte. Ships no game resources; the build reads them from your own copy, identified by the exact executable SHA-256 the README lists.",
+    "description_zh": "从可执行文件重建 GOG Windows 1.03 版《星球大战：旧共和国武士》，同一份二进制带两套反编译：一套用 Visual Studio 2022 构建出可玩的现代版本，另一套用原版 Visual Studio .NET 2002 工具链构建，产物逐字节一致。仓库不含游戏资源，构建时从自备副本读取，项目说明书给出了原版可执行文件的 SHA-256 用于校验。",
+    "evidence_url": "https://github.com/mattlgroff/swkotor1-reconstruction/blob/ac462c8c2cabd937fe97f918df8a4d317668b6fe/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-02",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires a lawfully purchased copy of the English GOG Windows 1.03 release of the game.",
+      "The matching track needs Visual Studio .NET 2002; the modern build uses Visual Studio 2022.",
+      "The build generates a local CRT math dependency from your own executable, which the repository does not ship.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "jak-quest-vr-case",
+    "name": "Jak and Daxter Quest VR: the PlayStation 2 trilogy running natively on Meta Quest",
+    "url": "https://github.com/moistman42069/JakAndDaxter-Quest-VR",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "port",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Runs all three Jak and Daxter games natively on Meta Quest and on PC VR headsets through OpenGOAL, by way of Precursor, OpenGOAL’s Android fork, with a shared launcher for both targets. Adds motion control to the gun turrets, the fishing game and Jak 3’s maze game, and documents every release against a checklist of what changed and how each part was checked.",
+    "description_zh": "借助 OpenGOAL 及其 Android 分支 Precursor，让《杰克与达斯特》三部曲在 Meta Quest 与 PC VR 头显上原生运行，两种目标共用同一启动器。为炮塔、钓鱼小游戏与《杰克 3》的迷宫加入体感操作，并为每个版本列出改动清单与逐项验证方式。",
+    "evidence_url": "https://github.com/moistman42069/JakAndDaxter-Quest-VR/blob/54039503eefe5ab914e07fb78713ec8fe3c1ae59/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-02",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copies of the three PlayStation 2 discs.",
+      "Runs standalone on Meta Quest, or on a PC VR headset from the same launcher.",
+      "The current release is a test build whose main purpose is collecting logs, tested with a simulated headset.",
+      "GPL-3.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "horizon-android-minecraft-rewrite-case",
+    "name": "Horizon Android: Minecraft Java Edition rewritten in Rust for Android",
+    "url": "https://github.com/GoyDevv/Horizon-Android",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "engine-reimplementation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Rewrites Minecraft: Java Edition 26.3 in Rust with wgpu over Vulkan and OpenGL ES, as a native Android application rather than a launcher around the Java game. Provides storage access through the Android framework, a Material 3 launcher, an in-app updater and Java multiplayer, and reports an uncapped frame rate.",
+    "description_zh": "用 Rust 重写《我的世界》Java 版 26.3，通过 wgpu 走 Vulkan 与 OpenGL ES，直接作为原生 Android 应用运行，而不用壳层去启动 Java 版。提供基于 Android 框架的存储访问、Material 3 启动器、应用内更新与 Java 版多人联机，并报告帧率不设上限。",
+    "evidence_url": "https://github.com/GoyDevv/Horizon-Android/blob/5ad955a955f3c8ab63da3b7e0cbd26924f38e964/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-02",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires Android 9 or newer, API level 28 to 35.",
+      "Needs a device supporting Vulkan 1.0 or OpenGL ES 3.0.",
+      "The APK is published per ABI: arm64-v8a, armeabi-v7a, x86 and x86_64.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "god-of-war-sons-of-sparta-pc-case",
+    "name": "God of War: Sons of Sparta PC Port: the PS4 build run natively on Windows and Linux",
+    "url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "static-recompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Runs the PlayStation 4 version’s own x86-64 game code on the PC against replacement PS4 system libraries and a Vulkan renderer derived from shadPS4, without emulating the console. Adds ultrawide and up to 4K rendering, frame rates to 240, the game’s local two-player challenge mode from the start, local trophies and a launcher with save backups.",
+    "description_zh": "让 PlayStation 4 版的原生 x86-64 游戏代码直接在 PC 上运行，配套替代的 PS4 系统库与基于 shadPS4 的 Vulkan 渲染器，走原生执行而非模拟。支持超宽屏与最高 4K 渲染、最高 240 帧、开局即可进入的本地双人挑战模式、本地奖杯，以及带存档备份的启动器。",
+    "evidence_url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc/blob/e211a28c6dde5024e30eca6bd7d188cb3f64f880/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-02",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own legally obtained PlayStation 4 package of God of War: Sons of Sparta.",
+      "Windows builds are 64-bit; Linux and Steam Deck are experimental.",
+      "A Vulkan-capable GPU is required for the renderer.",
+      "GPL-2.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "infamous2-pc-port-case",
+    "name": "inFAMOUS 2 native PC port: the PS3 game rebuilt as a Windows and Linux title",
+    "url": "https://github.com/SamiEnazi/infamous2-port",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "static-recompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Rebuilds the PlayStation 3 game as a native PC program that runs its own x86-64 code, with an installer that recompiles the user’s copy, rendering up to 4K with DLSS, DLAA and FSR, mod support and plug-and-play controllers. Releases Windows and Linux builds.",
+    "description_zh": "把 PlayStation 3 版重建为原生 PC 程序，直接运行其 x86-64 代码，安装程序会重编译用户自备的副本；支持最高 4K 渲染并可选 DLSS、DLAA 与 FSR，支持模组与即插即用手柄，提供 Windows 与 Linux 版本。",
+    "evidence_url": "https://github.com/SamiEnazi/infamous2-port/blob/e6876ab1f44bc9502ca75dc7ca12d75ad840d866/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own PlayStation 3 copy of inFAMOUS 2.",
+      "Ships Windows 10 and 11 builds and a separate Linux and Steam Deck build.",
+      "DLSS and DLAA need an NVIDIA GPU; FSR works on other cards.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "ff7-android-recomp-case",
+    "name": "FF7Recomp: Final Fantasy VII statically recompiled to native Android",
+    "url": "https://github.com/bhuiyah/ff7-recomp-android",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "static-recompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Statically recompiles the Steam release of Final Fantasy VII to native ARM64 Android, rendering through FFNx on Vulkan or OpenGL ES, with a mod launcher in the style of 7th Heaven and a dual-screen layout for handhelds. The app recompiles the user’s own executable on the device and publishes no derived game content.",
+    "description_zh": "把 Steam 版《最终幻想 VII》静态重编译为原生 ARM64 Android 应用，经 FFNx 在 Vulkan 或 OpenGL ES 上渲染，带 7th Heaven 风格的模组启动器，并为双屏掌机做了布局。应用在设备上重编译用户自备的可执行文件，不发布任何衍生的游戏内容。",
+    "evidence_url": "https://github.com/bhuiyah/ff7-recomp-android/blob/c8202c6dee609958ede7f7871b72602675a2a9db/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own Steam copy of Final Fantasy VII.",
+      "Targets ARM64 Android and a Vulkan or OpenGL ES 3 capable GPU.",
+      "Built for the AYN Thor dual-screen handheld and meant for other Android devices.",
+      "GPL-3.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "sf3-cps3-recomp-case",
+    "name": "SF3comp: Street Fighter III on the CPS-3 running natively",
+    "url": "https://github.com/tmcleroy/sf3comp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "static-recompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Statically recompiles the CPS-3 arcade code of Street Fighter III into native builds for Windows, Linux, macOS and Android, supplying the board hardware the game expects around it. Publishes checksummed release archives for each platform.",
+    "description_zh": "把街机 CPS-3 版《街霸 III》的代码静态重编译为 Windows、Linux、macOS 与 Android 原生程序，并在外围补齐游戏所依赖的基板硬件。每个平台都提供带校验和的发布包。",
+    "evidence_url": "https://github.com/tmcleroy/sf3comp/blob/25a1883f59a4dbc41ac19e401a9c2b04796871a6/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of the arcade game to supply its data.",
+      "Publishes Windows, Linux, macOS and Android builds; releases are beta versions.",
+      "GPL-3.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "crash-woc-nuworld-case",
+    "name": "CrashWOC: NuWorld, a native PC port of Crash Bandicoot: The Wrath of Cortex",
+    "url": "https://github.com/denzi-gh/crashwoc-nuworld",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "port",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Brings the PlayStation 2 platformer to the PC as a native program rather than an emulated one, with its own settings and controls, and publishes Windows and Linux builds with checksums and a signed checksum file.",
+    "description_zh": "把 PlayStation 2 版《古惑狼：皮质的愤怒》以原生程序形式带到 PC，而非通过模拟运行，自带设置与控制选项，并提供带校验和与签名校验文件的 Windows 与 Linux 版本。",
+    "evidence_url": "https://github.com/denzi-gh/crashwoc-nuworld/blob/b8d1c2c24688e003c6a37663da0efed10e1db286/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own PlayStation 2 copy of the game.",
+      "Publishes Windows x64 and Linux x86-64 builds.",
+      "GPL-3.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "gow-psp-duology-recomp-case",
+    "name": "God of War PSP native ports: Chains of Olympus and Ghost of Sparta recompiled for Windows",
+    "url": "https://github.com/DrummingBird1/gow-psp-recomp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "static-recompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Recompiles both PSP God of War titles from the user’s own disc image into native Windows programs, played through a single launcher that adds 4K rendering, MSAA, HDR and uncapped frame rates. Ships as one ZIP with no installation step, and publishes nothing derived from the game.",
+    "description_zh": "把两部 PSP 版《战神》从用户自备的光盘镜像重编译为原生 Windows 程序，通过同一启动器运行，并加入 4K 渲染、MSAA、HDR 与不限帧率。以单个 ZIP 分发，无需安装，不发布任何源于游戏本身的内容。",
+    "evidence_url": "https://github.com/DrummingBird1/gow-psp-recomp/blob/63f16a04065bf21ac1d444fda1324af38a0194f9/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own legally dumped disc images of Chains of Olympus and Ghost of Sparta in .chd or .iso form.",
+      "Releases a Windows launcher; everything built from the disc stays on the local machine.",
+      "GPL-3.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "bayonetta3-recomp-case",
+    "name": "Bayonetta 3 Recomp: the Switch game statically recompiled for Windows, Linux and Android",
+    "url": "https://github.com/aoxzh/bayo3-recomp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "static-recompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Translates the Switch release’s ARM code into C++ and builds it as native x86-64 and ARM64 programs, with graphics through Vulkan and no emulator involved. Ships a desktop launcher and a phone launcher so settings and performance profiles need no config files, and runs with a controller, keyboard and mouse, or touch.",
+    "description_zh": "把 Switch 版的 ARM 代码静态翻译为 C++，构建成原生 x86-64 与 ARM64 程序，图形经 Vulkan 渲染，全程不使用模拟器。桌面与手机各有启动器，常用设置与性能档无需改配置文件；支持手柄、键鼠与触屏操作。",
+    "evidence_url": "https://github.com/aoxzh/bayo3-recomp/blob/ae66f1fdb7518d0eeac6bb830867185266991724/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own copy of Bayonetta 3 for Nintendo Switch, version 1.2.0.",
+      "Publishes Windows x64, Linux x86-64 and Android arm64 builds.",
+      "Needs a Vulkan-capable GPU.",
+      "GPL-3.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "deception4-ps4-recomp-case",
+    "name": "Deception IV: The Nightmare Princess recompiled from PS4 to PC",
+    "url": "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "static-recompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Runs the PlayStation 4 build’s own x86-64 code directly on Windows and Linux, with the PS4 system libraries it calls reimplemented and its GPU commands drawn through Vulkan. Releases Windows and Linux packages and includes no game files.",
+    "description_zh": "让 PlayStation 4 版的原生 x86-64 代码直接在 Windows 与 Linux 上运行，重新实现其调用的 PS4 系统库，并把 GPU 命令经 Vulkan 绘制。提供 Windows 与 Linux 发布包，不含任何游戏文件。",
+    "evidence_url": "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp/blob/33ab64d996a6c2377c30bca559b3c9817b263187/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires your own PlayStation 4 copy of Deception IV: The Nightmare Princess.",
+      "Needs a Vulkan-capable GPU.",
+      "Publishes Windows and Linux builds.",
+      "GPL-2.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "psyq-sdk-decomp-case",
+    "name": "psy-q-decomp: a matching decompilation of the PlayStation PSY-Q SDK libraries",
+    "url": "https://github.com/sozud/psy-q-decomp",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "matching-decompilation",
+    "kind": "case-study",
+    "targets": [
+      "game"
+    ],
+    "description_en": "Rebuilds the PlayStation SDK libraries as matching C source, currently targeting version 3.5 with more versions planned. It is the console SDK a large share of the platform’s games were built against, reconstructed rather than taken from any leaked source.",
+    "description_zh": "把 PlayStation 的 PSY-Q SDK 库重建为匹配的 C 源码，当前针对 3.5 版，后续计划覆盖更多版本。这套 SDK 是当年大量 PS1 游戏构建所依赖的官方库，项目以重建方式还原，而非取自任何泄露源码。",
+    "evidence_url": "https://github.com/sozud/psy-q-decomp/blob/a3f7da2fa389e904d2a5b67e70cdbb68ca549310/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Work in progress, currently covering PSY-Q 3.5.",
+      "Builds against a PlayStation toolchain to compare output with the original libraries.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "limits",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "openwifipass-protocol-case",
+    "name": "OpenWifiPass: an open implementation of the grantor side of Apple Wi-Fi Password Sharing",
+    "url": "https://github.com/seemoo-lab/openwifipass",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "targets": [
+      "protocol"
+    ],
+    "description_en": "Reimplements the grantor role of Apple Wi-Fi Password Sharing, the handshake that sends a saved Wi-Fi password from one Apple device to another, from the phone owner’s side. Runs on a Bluetooth Low Energy radio such as a Raspberry Pi 4 and belongs to the same reverse-engineering line as the OpenDrop AirDrop implementation.",
+    "description_zh": "从手机一侧重新实现 Apple Wi-Fi 密码共享中的授权方角色，也就是在一台 Apple 设备向另一台发送已保存 Wi-Fi 密码时完成的那套握手。可在 Raspberry Pi 4 一类低功耗蓝牙适配器上运行，与同实验室的 OpenDrop AirDrop 实现同属一条逆向线路。",
+    "evidence_url": "https://github.com/seemoo-lab/openwifipass/blob/5519de5e6a8aee7c63e8be3ec66351259484dd40/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Needs a Bluetooth Low Energy radio, such as the one on a Raspberry Pi 4.",
+      "The author states the implementation is experimental, untested and incomplete, and it does not verify the identity of the requester.",
+      "Intended for documentary and educational use with non-sensitive credentials.",
+      "GPL-3.0 licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "limits",
+      "license"
+    ],
+    "class": "hardware"
+  },
+  {
+    "id": "mikusb-server-emulator-case",
+    "name": "MikuSB: an open server emulator for a dungeon anime game",
+    "url": "https://github.com/MikuLeaks/MikuSB",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "targets": [
+      "game",
+      "protocol"
+    ],
+    "description_en": "Reimplements the game’s SDK server and game server in one .NET application, with an optional local HTTP proxy, so a client can talk to a self-hosted copy of the service instead of the official one. The protocol has to be reconstructed from observed traffic, since the operator publishes neither specification nor source.",
+    "description_zh": "用同一个 .NET 应用重新实现该游戏的 SDK 服务端与游戏服务端，并可选带一个本地 HTTP 代理，让客户端连到自建的替代服务而非官方服务。官方既未公开协议规范也未公开源码，因此这套服务端协议来自对通信过程的逆向重建。",
+    "evidence_url": "https://github.com/MikuLeaks/MikuSB/blob/6eaf5fad740962c07c9f9ce84603a0e6b6237d09/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Runs as a single .NET 9 application containing the SDK server, the game server and an optional local proxy.",
+      "Requires a game client build whose protocol this server implements.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev",
+    "reconstruction_method": "other"
+  },
+  {
+    "id": "aaidrive-android-auto-case",
+    "name": "AAIdrive: Android Auto features reimplemented as an unofficial BMW and Mini Connected App",
+    "url": "https://github.com/BimmerGestalt/AAIdrive",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "targets": [
+      "protocol"
+    ],
+    "description_en": "Builds the core Android Auto experience on top of the Connected Apps protocol that BMW and Mini head units already support, so notifications, music and navigation appear on the car screen over USB or Bluetooth without modifying the car or the phone. The protocol was reconstructed to run inside an ordinary phone app rather than the car manufacturer’s own integration.",
+    "description_zh": "在宝马与 Mini 车机本就支持的 Connected Apps 协议之上实现 Android Auto 的核心体验，让通知、音乐与导航经 USB 或蓝牙显示在车机屏幕上，无需改动车辆或手机。项目逆向并重建该协议，使整套功能能跑在普通手机应用里，而非车厂自己的集成中。",
+    "evidence_url": "https://github.com/BimmerGestalt/AAIdrive/blob/cc81d8e44563fa3fcd60ffe7f8be32c6e5a63940/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Needs a 2014 or newer BMW or Mini with NBT or NBT Evo and the BMW Apps or Mini Connected option.",
+      "Requires an active BMW ConnectedDrive subscription and the MyBMW or MINI app for the car.",
+      "Connects over USB, or Bluetooth on 2017 and newer models.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ],
+    "class": "hardware"
+  },
+  {
+    "id": "openfusion-server-case",
+    "name": "OpenFusion: a reverse-engineered server for the FusionFall client",
+    "url": "https://github.com/OpenFusionProject/OpenFusion",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "other",
+    "kind": "case-study",
+    "targets": [
+      "game",
+      "protocol"
+    ],
+    "description_en": "Reimplements the game server the FusionFall client expects, targeting the beta-20100104 and beta-20111013 client builds with limited support for others. The server protocol was recovered from the client and observed traffic, so the original service can be replaced by a self-hosted one.",
+    "description_zh": "重新实现 FusionFall 客户端所连接的游戏服务端，主要针对 beta-20100104 与 beta-20111013 两个客户端版本，并对其他版本提供有限支持。服务端协议由客户端与通信过程还原而来，因此可以用自建服务替代原服务。",
+    "evidence_url": "https://github.com/OpenFusionProject/OpenFusion/blob/a83e331707a1551d0526036493b5ab62843c6e92/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires a FusionFall client matching one of the supported beta builds.",
+      "Publishes Windows and Linux server packages.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "newserv-pso-server-case",
+    "name": "newserv: a Phantasy Star Online game server, proxy and reverse-engineering toolkit",
+    "url": "https://github.com/fuzziqersoftware/newserv",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "other",
+    "kind": "case-study",
+    "targets": [
+      "game",
+      "protocol"
+    ],
+    "description_en": "Rebuilds the server side of Phantasy Star Online from network sessions captured during the game’s official support period and from disassembling the public clients, so players can connect to a self-hosted service. Ships a proxy for inspecting live sessions and carries the protocol work as its own tooling.",
+    "description_zh": "依据官方运营期间截获的网络会话与对公开客户端的反汇编，重建《梦幻之星在线》的服务端，让玩家可以连到自建服务。同时提供用于检查实时会话的代理，并把协议层面的工作沉淀为随附工具。",
+    "evidence_url": "https://github.com/fuzziqersoftware/newserv/blob/000c8adab70d66b6a3c29657a40bd6fc36651180/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-03",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires a Phantasy Star Online client that matches the protocol versions the server supports.",
+      "The server, the session proxy and the reverse-engineering tooling ship together as one release archive.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "openaptx-case",
+    "name": "openaptx: a reverse-engineered implementation of the apt-X and apt-X HD Bluetooth audio codecs",
+    "url": "https://github.com/arkq/openaptx",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "targets": [
+      "protocol"
+    ],
+    "description_en": "Reverse-engineered implementation of Qualcomm’s apt-X and apt-X HD Bluetooth audio codecs alongside selectable FFmpeg, libfreeaptx, or stub backends. Builds C codec libraries derived from Android encoder binaries and ships the aptxenc and aptxhdenc command-line utilities.",
+    "description_zh": "提供高通 apt-X 与 apt-X HD 蓝牙音频编解码器的逆向实现，并支持选择 FFmpeg、libfreeaptx 或 stub 后端。基于 Android 编码器二进制构建 C 编解码库，并附带 aptxenc 与 aptxhdenc 命令行工具。",
+    "evidence_url": "https://github.com/arkq/openaptx/blob/65326354fcb188ee45b6568d97c8636a87b2171f/README.md",
+    "verified_at": "2026-12-10",
+    "added_at": "2026-12-06",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Builds from source with CMake 3.22 or newer; FFmpeg, libfreeaptx and libsndfile serve as optional back-ends for the command-line tools.",
+      "Binaries built from this source are for research use only; redistributing them requires a separate patent licence from Qualcomm.",
+      "The source code is MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "software"
+  },
+  {
+    "id": "zone-internet-games-server-case",
+    "name": "Zone Internet Games Server: rebuilding the Windows XP/ME and Windows 7 Internet Games online service",
+    "url": "https://github.com/provigz/ZoneInternetGamesServer",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "other",
+    "kind": "case-study",
+    "targets": [
+      "game",
+      "protocol"
+    ],
+    "description_en": "Rebuilds the server side of the Internet Games bundled with Windows XP/ME and Windows 7 (Internet Backgammon, Checkers, Spades, Hearts and Reversi) after Microsoft shut the official servers down in 2019-2020, and ships a client DLL plus injector that redirect the original game clients to a self-hosted server.",
+    "description_zh": "在微软于 2019–2020 年关闭官方服务器之后，重建 Windows XP/ME 与 Windows 7 自带网络游戏（Internet 双陆棋、西洋跳棋、黑桃、红心与黑白棋）的服务端，并提供客户端 DLL 与注入器，把原版游戏客户端重定向到自建服务器。",
+    "evidence_url": "https://github.com/provigz/ZoneInternetGamesServer/blob/4c345ace95ffc0c5c3d263df1d829c521d26b686/README.md",
+    "verified_at": "2026-12-06",
+    "added_at": "2026-12-06",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Needs the original Internet Games client from Windows XP/ME or Windows 7; a bundled DLL and injector redirect the client to a hosted server.",
+      "Windows 7 games connect through the x64 release package, while XP/ME games use the x86 package and its dedicated client DLL.",
+      "AGPL-3.0-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "scope",
+      "license"
+    ],
+    "class": "game-dev"
+  },
+  {
+    "id": "brovan-nt-abi-case",
+    "name": "Brovan: a user-mode NT and Linux kernel emulator that runs real Windows and Linux binaries",
+    "url": "https://github.com/AdvDebug/Brovan",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "targets": [
+      "app",
+      "binary"
+    ],
+    "description_en": "Implements the user-mode side of the Windows NT and Linux kernel interfaces so genuine Windows DLLs and executables, taken from an existing installation or ISO, run sandboxed on Windows, Linux and Android. The kernel layer is written in C# on top of the Unicorn CPU emulator, with a Vulkan bridge for GPU rendering and live syscall tracing and patching.",
+    "description_zh": "自研实现 Windows NT 与 Linux 内核的用户态接口，让来自既有系统安装或 ISO 的真实 Windows DLL 与可执行文件在 Windows、Linux、Android 上沙箱化运行。内核层用 C# 编写并基于 Unicorn CPU 模拟器，附 Vulkan 桥接做 GPU 渲染，支持实时跟踪与修改系统调用。",
+    "evidence_url": "https://github.com/AdvDebug/Brovan/blob/ebc223b9f9f2fcdee18bf458f6ca62f63237df47/README.md",
+    "verified_at": "2026-12-06",
+    "added_at": "2026-12-06",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires genuine Windows system files: on Windows it copies the local registry after one administrator prompt, and on Linux it extracts them from a Windows 11 ISO.",
+      "Runs fastest with Windows Hypervisor Platform enabled on Windows or /dev/kvm access on Linux, and installs DXVK for most games.",
+      "MIT-licensed. The project is in early development: many games and programs already run while coverage keeps expanding."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "software"
+  },
+  {
+    "id": "m365-copilot-proxy-case",
+    "name": "m365-copilot-proxy: an OpenAI-compatible bridge to Microsoft 365 Copilot’s undocumented WebSocket API",
+    "url": "https://github.com/cramt/m365-copilot-proxy",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "targets": [
+      "protocol"
+    ],
+    "description_en": "Reconstructs Microsoft 365 Copilot’s undocumented enterprise WebSocket API — SignalR framing, MSAL PKCE authentication, model tones, throttling and the Disengaged filter — and exposes it as an OpenAI-compatible endpoint with emulated tool calling, so coding agents can drive a Copilot seat. The proxy ships alongside a full protocol write-up.",
+    "description_zh": "重建 Microsoft 365 Copilot 面向企业的未公开 WebSocket API——SignalR 帧、MSAL PKCE 认证、模型档位、限流与 Disengaged 过滤行为——并封装为 OpenAI 兼容接口，以模拟方式支持工具调用，让编码智能体可以直接驱动 Copilot 席位。代理之外还附带完整的协议逆向文档。",
+    "evidence_url": "https://github.com/cramt/m365-copilot-proxy/blob/4aa827af94f3af64ac522a97c7eb40e740c70ee5/README.md",
+    "verified_at": "2026-12-06",
+    "added_at": "2026-12-06",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Needs Node.js 24+, pnpm 10+ and a work or school Entra ID account with M365 Copilot Chat; the proxy talks to the enterprise M365 Copilot service.",
+      "Authenticates with Azure MSAL and PKCE through silent token refresh or an automated headless login, speaking to Microsoft with the user’s own credentials.",
+      "MIT-licensed. Tool calling is emulated through prompt framing plus a Copilot Studio agent, and lean toolsets work best because large tool payloads trigger empty Disengaged responses."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "class": "software"
   }
 ]

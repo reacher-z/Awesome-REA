@@ -2,11 +2,11 @@
   "schema_version": 1,
   "meta": {
     "spec_version": "evidence-preview-v1",
-    "generated_at": "2026-12-01T08:46:04+00:00",
-    "entry_count": 1254,
-    "class_entry_count": 1285,
+    "generated_at": "2026-12-10T18:24:15+00:00",
+    "entry_count": 1268,
+    "class_entry_count": 1299,
     "class_counts": {
-      "image": 1214,
+      "image": 1228,
       "video": 40
     },
     "missing_count": 31,
@@ -126,6 +126,15 @@
       "source_url": "https://github.com/EstebanPdN/zelda-alttp-3ds",
       "revision": "8ba2f4f2a7d8fd0d209f8b3df3f509ab61788d50",
       "checked_at": "2026-12-01T08:45:03+00:00"
+    },
+    {
+      "id": "aaidrive-android-auto-case",
+      "image_url": "https://bimmergestalt.github.io/AAIdrive/images/screenshot-connection.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/BimmerGestalt/AAIdrive",
+      "revision": "cc81d8e44563fa3fcd60ffe7f8be32c6e5a63940",
+      "checked_at": "2026-12-10T18:24:15+00:00"
     },
     {
       "id": "aare-android-auto-phone-case",
@@ -297,6 +306,15 @@
       "source_url": "https://github.com/hcristosm/ak820-linux",
       "revision": "36d11e774d2da4a9f2d813343d375c7488adc5be",
       "checked_at": "2026-11-08T22:27:09+00:00"
+    },
+    {
+      "id": "aladdin-snes-decomp-recase",
+      "image_url": "https://raw.githubusercontent.com/jeff-strutb/aladdinsvhc/92b465c09e6ae0453175ef771e60ea3be2b4439e/docs/aladdin/native/shots/remaster-market.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/jeff-strutb/aladdinsvhc",
+      "revision": "92b465c09e6ae0453175ef771e60ea3be2b4439e",
+      "checked_at": "2026-12-10T18:24:14+00:00"
     },
     {
       "id": "albw-native-case",
@@ -767,6 +785,15 @@
       "checked_at": "2026-12-01T08:44:10+00:00"
     },
     {
+      "id": "bayonetta3-recomp-case",
+      "image_url": "https://raw.githubusercontent.com/aoxzh/bayo3-recomp/ae66f1fdb7518d0eeac6bb830867185266991724/docs/images/chapter8-gameplay.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/aoxzh/bayo3-recomp",
+      "revision": "ae66f1fdb7518d0eeac6bb830867185266991724",
+      "checked_at": "2026-12-10T18:24:15+00:00"
+    },
+    {
       "id": "bbtools",
       "image_url": "https://raw.githubusercontent.com/JonMagon/BBTools/882b124dc4ec553362fef30147a2a387f5d3aa5a/screenshots/bbmissioneditor.png",
       "kind": "image",
@@ -1098,6 +1125,15 @@
       "source_url": "https://github.com/Coaltergeist/Brothership-Recomp",
       "revision": "129894dfdd8ec19c9362c69e3d3af43ab68140ec",
       "checked_at": "2026-12-01T08:46:00+00:00"
+    },
+    {
+      "id": "brovan-nt-abi-case",
+      "image_url": "https://raw.githubusercontent.com/AdvDebug/Brovan/00bf40ac796147cf273df3a1ed88c48ecdc5553a/docs/images/silksong.jpg",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/AdvDebug/Brovan",
+      "revision": "00bf40ac796147cf273df3a1ed88c48ecdc5553a",
+      "checked_at": "2026-12-10T18:24:15+00:00"
     },
     {
       "id": "bt4-decomp",
@@ -1649,6 +1685,15 @@
       "checked_at": "2026-12-01T08:45:19+00:00"
     },
     {
+      "id": "crash-woc-nuworld-case",
+      "image_url": "https://raw.githubusercontent.com/denzi-gh/crashwoc-nuworld/b8d1c2c24688e003c6a37663da0efed10e1db286/docs/images/movement-profiles.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/denzi-gh/crashwoc-nuworld",
+      "revision": "b8d1c2c24688e003c6a37663da0efed10e1db286",
+      "checked_at": "2026-12-10T18:24:14+00:00"
+    },
+    {
       "id": "crashlens-rea-crash-triage",
       "image_url": "https://raw.githubusercontent.com/mingleiw/crashlens/1c9457567f24fcb3c056c5e911120e25f0a2b776/docs/images/app.png",
       "kind": "image",
@@ -1917,6 +1962,15 @@
       "source_url": "https://github.com/Noelo-Lab/decbench",
       "revision": "6654da72b4e5362f8c376603d75262f20753efd3",
       "checked_at": "2026-12-01T08:44:35+00:00"
+    },
+    {
+      "id": "deception4-ps4-recomp-case",
+      "image_url": "https://raw.githubusercontent.com/rcostanza/Deception-IV-NightmarePrincess-recomp/33ab64d996a6c2377c30bca559b3c9817b263187/res/deception.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp",
+      "revision": "33ab64d996a6c2377c30bca559b3c9817b263187",
+      "checked_at": "2026-12-10T18:24:15+00:00"
     },
     {
       "id": "deckcraft-case",
@@ -2864,6 +2918,15 @@
       "checked_at": "2026-12-01T08:45:58+00:00"
     },
     {
+      "id": "ff7-android-recomp-case",
+      "image_url": "https://raw.githubusercontent.com/bhuiyah/ff7-recomp-android/c8202c6dee609958ede7f7871b72602675a2a9db/docs/images/dual-screen-field.jpg",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/bhuiyah/ff7-recomp-android",
+      "revision": "c8202c6dee609958ede7f7871b72602675a2a9db",
+      "checked_at": "2026-12-10T18:24:14+00:00"
+    },
+    {
       "id": "fh2mp-case",
       "image_url": "https://raw.githubusercontent.com/Charelene/FH2MP/371a5c62572d80b1d3bbe1818a38afba17424238/assets/demo-free-roam.jpg",
       "kind": "image",
@@ -3566,6 +3629,15 @@
       "checked_at": "2026-12-01T08:45:40+00:00"
     },
     {
+      "id": "god-of-war-sons-of-sparta-pc-case",
+      "image_url": "https://github.com/user-attachments/assets/08df1988-706b-437a-bb17-773cad726463",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc",
+      "revision": "e211a28c6dde5024e30eca6bd7d188cb3f64f880",
+      "checked_at": "2026-12-10T18:24:14+00:00"
+    },
+    {
       "id": "godot-re-tools",
       "image_url": "https://raw.githubusercontent.com/GDRETools/gdsdecomp/e2780fcc73ab14083967d3945e513d1f6af1dbd0/images/screenshot.png",
       "kind": "image",
@@ -3645,6 +3717,15 @@
       "source_url": "https://github.com/Vnnc1/gow-native-pc",
       "revision": "3ee49adab4bcc76f19956ce843029ea70373b4cc",
       "checked_at": "2026-12-01T08:44:34+00:00"
+    },
+    {
+      "id": "gow-psp-duology-recomp-case",
+      "image_url": "https://raw.githubusercontent.com/DrummingBird1/gow-psp-recomp/63f16a04065bf21ac1d444fda1324af38a0194f9/docs/images/launcher-advanced.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/DrummingBird1/gow-psp-recomp",
+      "revision": "63f16a04065bf21ac1d444fda1324af38a0194f9",
+      "checked_at": "2026-12-10T18:24:14+00:00"
     },
     {
       "id": "gradius-rebirth-recomp-case",
@@ -3998,6 +4079,15 @@
       "checked_at": "2026-11-10T02:57:21+00:00"
     },
     {
+      "id": "horizon-android-minecraft-rewrite-case",
+      "image_url": "https://raw.githubusercontent.com/GoyDevv/Horizon-Android/5ad955a955f3c8ab63da3b7e0cbd26924f38e964/docs/media/android/joystick-fox.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/GoyDevv/Horizon-Android",
+      "revision": "5ad955a955f3c8ab63da3b7e0cbd26924f38e964",
+      "checked_at": "2026-12-10T18:24:14+00:00"
+    },
+    {
       "id": "horizon-minecraft-rust-rewrite-case",
       "image_url": "https://raw.githubusercontent.com/ludovic111/horizon/599ed14267276123d94767c31482b8095d55fe6c/docs/media/readme/valley.webp",
       "kind": "image",
@@ -4239,6 +4329,15 @@
       "source_url": "https://github.com/erikomis/infamous2-recomp",
       "revision": "028938f83708f3505383f89c08fb120909aa78fd",
       "checked_at": "2026-12-01T08:45:13+00:00"
+    },
+    {
+      "id": "infamous2-pc-port-case",
+      "image_url": "https://raw.githubusercontent.com/SamiEnazi/infamous2-port/e6876ab1f44bc9502ca75dc7ca12d75ad840d866/docs/social-preview.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/SamiEnazi/infamous2-port",
+      "revision": "e6876ab1f44bc9502ca75dc7ca12d75ad840d866",
+      "checked_at": "2026-12-10T18:24:14+00:00"
     },
     {
       "id": "initial-d-arcade-stage-3",
@@ -5769,6 +5868,15 @@
       "source_url": "https://github.com/TeamNewPipe/NewPipe",
       "revision": "61c004ef6eb4313df3d9fcf4caabf572baa947a2",
       "checked_at": "2026-12-01T08:44:18+00:00"
+    },
+    {
+      "id": "newserv-pso-server-case",
+      "image_url": "https://raw.githubusercontent.com/fuzziqersoftware/newserv/000c8adab70d66b6a3c29657a40bd6fc36651180/static/s-newserv.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/fuzziqersoftware/newserv",
+      "revision": "000c8adab70d66b6a3c29657a40bd6fc36651180",
+      "checked_at": "2026-12-10T18:24:15+00:00"
     },
     {
       "id": "nexmon",
@@ -8902,6 +9010,15 @@
       "checked_at": "2026-11-10T05:20:10+00:00"
     },
     {
+      "id": "sf3-cps3-recomp-case",
+      "image_url": "https://github.com/user-attachments/assets/16e71b6d-c4bf-48a9-a300-9d661f491c4b",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/tmcleroy/sf3comp",
+      "revision": "25a1883f59a4dbc41ac19e401a9c2b04796871a6",
+      "checked_at": "2026-12-10T18:24:14+00:00"
+    },
+    {
       "id": "sf33rdsxbrecompo-case",
       "image_url": "https://raw.githubusercontent.com/Manya3084/SF33RDSXBRecompo/8c6ded1adf5fd0af56a03b6051759d428d5134c4/docs/images/super.png",
       "kind": "image",
@@ -11303,6 +11420,15 @@
       "source_url": "https://github.com/moshferatu/zombies-ate-my-neighbors-pc-port",
       "revision": "d4f2adc70ab1d773e5a8f5c68c7fcb8fb900eecb",
       "checked_at": "2026-11-09T02:41:36+00:00"
+    },
+    {
+      "id": "zone-internet-games-server-case",
+      "image_url": "https://raw.githubusercontent.com/provigz/ZoneInternetGamesServer/4c345ace95ffc0c5c3d263df1d829c521d26b686/docs/img/README_ServerPreview.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/provigz/ZoneInternetGamesServer",
+      "revision": "4c345ace95ffc0c5c3d263df1d829c521d26b686",
+      "checked_at": "2026-12-10T18:24:15+00:00"
     },
     {
       "id": "zt1-engine-case",
