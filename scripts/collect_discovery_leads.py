@@ -36,6 +36,7 @@ import xml.etree.ElementTree as ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import discovery_leads as leads  # noqa: E402
+from scan_sources import SOURCE_CLASSES  # noqa: E402
 
 CACHE = ROOT / '.cache/discovery-leads'
 USER_AGENT = 'AwesomeREA-Discovery/1.0 (+https://github.com/reacher-z/Awesome-REA)'
@@ -979,6 +980,9 @@ def candidates_from(listings: list[dict], repositories: dict[str, dict | None], 
             'kind_hint': kind, 'listings': list(listings_by_source.values())[:leads.MAX_LISTINGS],
             'observed_at': observed_at, 'verification': leads.VERIFICATION, 'review_status': leads.REVIEW_STATUS,
         }
+        source_class = next((SOURCE_CLASSES[s] for s in sorted(listings_by_source) if s in SOURCE_CLASSES), None)
+        if source_class:
+            lead['class'] = source_class
         lead['name'] = single_line(lead['name'], NAME_LIMIT) or identity[:NAME_LIMIT]
         if node is not None:
             lead['github'] = github_snapshot(node)
