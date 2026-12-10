@@ -47002,5 +47002,192 @@
       "软件渲染由测试关卡与 C 参考实现逐像素比对，GLQuake 观感则通过 OpenGL 3.3 渲染器提供。",
       "采用 GPL-2.0 许可证，LibreQuake 数据为 BSD-3-Clause。"
     ]
+  },
+  "aladdin-snes-decomp-recase": {
+    "requirements": [
+      "需要自备原版卡带，用来逐字节校验重建出的 ROM。",
+      "通过作者自研的 nativeshvc 引擎，可在 macOS、Windows 和 Linux 上原生运行。",
+      "采用 CC0-1.0 许可。"
+    ]
+  },
+  "mgs-twin-snakes-recomp-case": {
+    "requirements": [
+      "需要自备美版 GGSEA4 revision 0 的两张光盘镜像，格式为 RVZ、ISO/GCM、WIA 或 GCZ。",
+      "Windows 版需要支持 AVX2 的处理器，例如 Intel Haswell 或 AMD Ryzen。",
+      "可用 Visual C++ 工具链从源码构建，或用自备的第一张光盘重新编译。",
+      "采用 MIT 许可。"
+    ]
+  },
+  "tssm-pc-port-case": {
+    "requirements": [
+      "需要自备 GameCube 版光盘镜像，才能构建或游玩。",
+      "Windows 版提供 64 位与 32 位构建；Linux 与 macOS 路径存在但尚未测试。",
+      "需要支持 Direct3D 9、Direct3D 11 或 OpenGL 3 的显卡与驱动。",
+      "采用 CC0-1.0 许可。"
+    ]
+  },
+  "conker-ps3-port-case": {
+    "requirements": [
+      "需要在已刷自制固件的 PlayStation 3 上运行，作者在 Evilnat 4.92 上测试。",
+      "需要自备任天堂 64 版游戏来提供数据。",
+      "采用 MIT 许可。"
+    ]
+  },
+  "kotor-reconstruction-case": {
+    "requirements": [
+      "需要合法购买英语版 GOG Windows 1.03 发行版。",
+      "逐字节一致轨道需要 Visual Studio .NET 2002；现代构建使用 Visual Studio 2022。",
+      "构建时会从自备的可执行文件生成一份本地 CRT 数学依赖，仓库不提供该文件。",
+      "采用 MIT 许可。"
+    ]
+  },
+  "jak-quest-vr-case": {
+    "requirements": [
+      "需要自备三部曲的 PlayStation 2 光盘。",
+      "可在 Meta Quest 上独立运行，或用同一启动器在 PC VR 头显上运行。",
+      "当前版本是测试版，主要用途是收集日志，已在模拟头显上测试。",
+      "采用 GPL-3.0 许可。"
+    ]
+  },
+  "horizon-android-minecraft-rewrite-case": {
+    "requirements": [
+      "需要 Android 9 或更新版本，API 级别 28 至 35。",
+      "设备需支持 Vulkan 1.0 或 OpenGL ES 3.0。",
+      "APK 按 ABI 分发：arm64-v8a、armeabi-v7a、x86 与 x86_64。",
+      "采用 MIT 许可。"
+    ]
+  },
+  "god-of-war-sons-of-sparta-pc-case": {
+    "requirements": [
+      "需要合法拥有的《战神：斯巴达之子》PlayStation 4 版安装包。",
+      "Windows 版为 64 位；Linux 与 Steam Deck 支持属实验性质。",
+      "渲染器需要支持 Vulkan 的显卡。",
+      "采用 GPL-2.0 许可。"
+    ]
+  },
+  "infamous2-pc-port-case": {
+    "requirements": [
+      "需要自备 PlayStation 3 版《inFAMOUS 2》。",
+      "提供 Windows 10 与 11 版本，另有独立的 Linux 与 Steam Deck 版本。",
+      "DLSS 与 DLAA 需要 NVIDIA 显卡；FSR 可用于其他显卡。",
+      "采用 MIT 许可。"
+    ]
+  },
+  "ff7-android-recomp-case": {
+    "requirements": [
+      "需要自备 Steam 版《最终幻想 VII》。",
+      "目标平台为 ARM64 Android，需要支持 Vulkan 或 OpenGL ES 3 的 GPU。",
+      "针对 AYN Thor 双屏掌机设计，也可用于其他 Android 设备。",
+      "采用 GPL-3.0 许可。"
+    ]
+  },
+  "sf3-cps3-recomp-case": {
+    "requirements": [
+      "需要自备街机版游戏以提供数据。",
+      "提供 Windows、Linux、macOS 与 Android 构建，当前发布为 beta 版本。",
+      "采用 GPL-3.0 许可。"
+    ]
+  },
+  "crash-woc-nuworld-case": {
+    "requirements": [
+      "需要自备 PlayStation 2 版游戏。",
+      "提供 Windows x64 与 Linux x86-64 版本。",
+      "采用 GPL-3.0 许可。"
+    ]
+  },
+  "gow-psp-duology-recomp-case": {
+    "requirements": [
+      "需要自备《奥林匹斯之链》与《斯巴达之魂》的合法光盘镜像，格式为 .chd 或 .iso。",
+      "发布 Windows 启动器；由光盘构建出的内容全部保留在本机。",
+      "采用 GPL-3.0 许可。"
+    ]
+  },
+  "bayonetta3-recomp-case": {
+    "requirements": [
+      "需要自备任天堂 Switch 版《猎天使魔女 3》，版本 1.2.0。",
+      "提供 Windows x64、Linux x86-64 与 Android arm64 版本。",
+      "需要支持 Vulkan 的显卡。",
+      "采用 GPL-3.0 许可。"
+    ]
+  },
+  "deception4-ps4-recomp-case": {
+    "requirements": [
+      "需要自备 PlayStation 4 版《影牢 IV：噩梦公主》。",
+      "需要支持 Vulkan 的显卡。",
+      "提供 Windows 与 Linux 版本。",
+      "采用 GPL-2.0 许可。"
+    ]
+  },
+  "psyq-sdk-decomp-case": {
+    "requirements": [
+      "项目仍在进行中，当前覆盖 PSY-Q 3.5。",
+      "需要 PlayStation 工具链来构建，并与原始库逐项比对。",
+      "采用 MIT 许可。"
+    ]
+  },
+  "openwifipass-protocol-case": {
+    "requirements": [
+      "需要低功耗蓝牙适配器，例如 Raspberry Pi 4 板载的那一款。",
+      "作者说明该实现属实验性质，未经测试且不完整，也不校验请求方身份。",
+      "面向文档与教学用途，请配合同样不敏感的凭据使用。",
+      "采用 GPL-3.0 许可。"
+    ]
+  },
+  "mikusb-server-emulator-case": {
+    "requirements": [
+      "以单个 .NET 9 应用运行，内含 SDK 服务端、游戏服务端与可选的本地代理。",
+      "需要一份协议与之对应的游戏客户端版本。",
+      "采用 MIT 许可。"
+    ]
+  },
+  "aaidrive-android-auto-case": {
+    "requirements": [
+      "需要 2014 年或更新的宝马或 Mini 车型，配备 NBT 或 NBT Evo 以及 BMW Apps 或 Mini Connected 选项。",
+      "需要有效的 BMW ConnectedDrive 订阅，并在车上安装 MyBMW 或 MINI 应用。",
+      "通过 USB 连接，2017 年及之后的车型也可用蓝牙。",
+      "采用 MIT 许可。"
+    ]
+  },
+  "openfusion-server-case": {
+    "requirements": [
+      "需要与该服务端支持的 beta 版本相匹配的 FusionFall 客户端。",
+      "提供 Windows 与 Linux 服务端发布包。",
+      "采用 MIT 许可。"
+    ]
+  },
+  "newserv-pso-server-case": {
+    "requirements": [
+      "需要与该服务端支持的协议版本相匹配的《梦幻之星在线》客户端。",
+      "服务端、会话代理与逆向工具一同打包在单个发布归档中。",
+      "采用 MIT 许可。"
+    ]
+  },
+  "openaptx-case": {
+    "requirements": [
+      "使用 CMake 3.22 或更新版本从源码构建；FFmpeg、libfreeaptx、libsndfile 作为命令行工具的可选后端。",
+      "编译出的二进制仅限研究用途；再分发需向高通另行取得专利许可。",
+      "源码采用 MIT 许可。"
+    ]
+  },
+  "zone-internet-games-server-case": {
+    "requirements": [
+      "需要 Windows XP/ME 或 Windows 7 自带的原版网络游戏客户端；附带的 DLL 与注入器把客户端重定向到自建服务器。",
+      "Windows 7 游戏使用 x64 发布包连接；XP/ME 游戏使用 x86 发布包及其专用客户端 DLL。",
+      "采用 AGPL-3.0 许可。"
+    ]
+  },
+  "brovan-nt-abi-case": {
+    "requirements": [
+      "需要真实的 Windows 系统文件：Windows 上经一次管理员授权复制本机注册表；Linux 上从 Windows 11 ISO 提取。",
+      "Windows 开启 Windows 虚拟机监控程序平台或 Linux 具备 /dev/kvm 访问权限时运行最快；多数游戏需安装 DXVK。",
+      "采用 MIT 许可。项目处于早期阶段，大量游戏与程序已经可以运行，覆盖范围仍在扩展。"
+    ]
+  },
+  "m365-copilot-proxy-case": {
+    "requirements": [
+      "需要 Node.js 24+、pnpm 10+，以及带有 M365 Copilot Chat 的企业或学校 Entra ID 账户；代理对接的是企业版 M365 Copilot 服务。",
+      "通过 Azure MSAL 与 PKCE 完成认证：默认走缓存令牌的静默刷新，也可由无头浏览器自动登录；以用户自己的凭据与微软服务通信。",
+      "采用 MIT 许可。工具调用经提示词框架与 Copilot Studio 代理模拟实现；过大的工具负载会触发空的 Disengaged 响应，精简工具集效果最佳。"
+    ]
   }
 }

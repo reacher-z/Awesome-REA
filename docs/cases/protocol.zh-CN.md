@@ -6,8 +6,12 @@
 
 [English](protocol.md)
 
-**646 个案例**
+**650 个案例**
 
+- [**m365-copilot-proxy: an OpenAI-compatible bridge to Microsoft 365 Copilot’s undocumented WebSocket API**](https://github.com/cramt/m365-copilot-proxy) - 重建 Microsoft 365 Copilot 面向企业的未公开 WebSocket API——SignalR 帧、MSAL PKCE 认证、模型档位、限流与 Disengaged 过滤行为——并封装为 OpenAI 兼容接口，以模拟方式支持工具调用，让编码智能体可以直接驱动 Copilot 席位。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/m365-copilot-proxy-case/)</sub>
+- [**openaptx: a reverse-engineered implementation of the apt-X and apt-X HD Bluetooth audio codecs**](https://github.com/arkq/openaptx) - 提供高通 apt-X 与 apt-X HD 蓝牙音频编解码器的逆向实现，并支持选择 FFmpeg、libfreeaptx 或 stub 后端。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openaptx-case/)</sub>
+- [**AAIdrive: Android Auto features reimplemented as an unofficial BMW and Mini Connected App**](https://github.com/BimmerGestalt/AAIdrive) - 在宝马与 Mini 车机本就支持的 Connected Apps 协议之上实现 Android Auto 的核心体验，让通知、音乐与导航经 USB 或蓝牙显示在车机屏幕上，无需改动车辆或手机。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/aaidrive-android-auto-case/)</sub>
+- [**OpenWifiPass: an open implementation of the grantor side of Apple Wi-Fi Password Sharing**](https://github.com/seemoo-lab/openwifipass) - 从手机一侧重新实现 Apple Wi-Fi 密码共享中的授权方角色，也就是在一台 Apple 设备向另一台发送已保存 Wi-Fi 密码时完成的那套握手。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openwifipass-protocol-case/)</sub>
 - [**tdxdata：用 Python 重建通达信 2026 行情协议**](https://github.com/ShanNing-YU/a-share-tdxdata) - 纯 Python 库，重建通达信 2026 新版 A 股行情协议，无需官方客户端即可获取行情数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/tdxdata-case/)</sub>
 - [**433home：重建 REV 插座遥控信号**](https://github.com/jadeaffenjaeger/433home) - 433home 还原了 REV 无线插座的 433 MHz 控制信号。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/433home-case/)</sub>
 - [**A-OK：重建 433.92 MHz 遥控协议**](https://github.com/akirjavainen/A-OK) - A-OK 实现 AC114-01B 卷帘及投影幕遥控器使用的 433.92 MHz 协议。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/a-ok-rf-protocol-case/)</sub>
