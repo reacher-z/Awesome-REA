@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
-"""Screen a class-scan pool into a shortlist for the curation agent or a human reviewer.
+"""Screen the committed discovery queue into a shortlist for curation.
 
 Mechanical filter only: this script never decides what gets curated. It removes leads that
 cannot become a record (already curated, archived, forked, unlicensed, no traction, off-topic
 or evasion tooling) and prints the survivors with the metadata a curator needs.
 
 Usage:
-  python3 scripts/screen_leads.py --root . --pool .cache/class-scan-pool \
-      --output .cache/shortlist.json [--min-stars 1] [--limit 60]
+  python3 scripts/screen_leads.py --root . --output .cache/shortlist.json [--min-stars 1] [--limit 60]
 """
 import argparse
-import glob
 import json
-import os
-import sys
+from datetime import datetime, timezone
 from pathlib import Path
+
+import discovery_leads as dl
+from source_scope import read_scope
 
 # Wording that marks a project as detection evasion, anti-analysis or piracy tooling, which the
 # catalog does not carry regardless of quality.
@@ -38,35 +38,40 @@ def license_name(value):
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument('--root', type=Path, required=True, help='curation worktree')
-    parser.add_argument('--pool', type=Path, required=True, help='class-scan pool root')
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--min-stars', type=int, default=1)
     parser.add_argument('--limit', type=int, default=60, help='keep at most this many candidates')
     parser.add_argument('--include-no-license', action='store_true')
+    parser.add_argument('--round-number', type=int, default=1, help='select the next window on repeated runs')
+    parser.add_argument('--review-limit', type=int, default=4, help='candidates reviewed per round')
     args = parser.parse_args()
+    if args.round_number < 1 or not 1 <= args.review_limit <= 40:
+        parser.error('round number must be positive and review limit must be between 1 and 40')
 
-    sys.path.insert(0, str(args.root / 'scripts'))
-    import discovery_leads as dl
+    batches, problems = dl.load_batches(args.root)
+    if problems:
+        parser.exit(1, 'Invalid discovery queue: ' + '; '.join(problems[:3]) + '\n')
 
-    # existing_keys() returns {'known': {key: reason}, 'records': n, 'bytes': n}; the keys are nested.
-    known = dl.existing_keys(args.root)['known']
-    known_keys = set(known)
+    known = dl.existing_keys(args.root, batches=[])['known']
+    curated = {key for key, reason in known.items() if reason == 'already-curated'}
+    excluded = {'github:' + identifier.removeprefix('scan-') for identifier in read_scope(args.root)}
 
     reasons = {}
     candidates = []
     seen = set()
-
-    for path in sorted(glob.glob(str(args.pool / '*' / '*.json'))):
-        batch = json.loads(Path(path).read_text(encoding='utf-8'))
-        for lead in batch.get('leads', []):
-            keys = dl.match_keys(lead) | seen
-            if dl.match_keys(lead) & known_keys:
+    for batch in reversed(batches):
+        for lead in batch['leads']:
+            keys = dl.match_keys(lead)
+            if keys & curated:
                 reasons['already-curated'] = reasons.get('already-curated', 0) + 1
                 continue
-            if dl.match_keys(lead) & seen:
+            if keys & excluded:
+                reasons['scope-excluded'] = reasons.get('scope-excluded', 0) + 1
+                continue
+            if keys & seen:
                 reasons['duplicate-lead'] = reasons.get('duplicate-lead', 0) + 1
                 continue
-            seen |= dl.match_keys(lead)
+            seen.update(keys)
 
             gh = lead.get('github') or {}
             if not gh:
@@ -103,21 +108,24 @@ def main() -> int:
                 'pushed_at': gh.get('pushed_at'),
                 'topics': gh.get('topics') or [],
                 'kind_hint': lead.get('kind_hint'),
+                'source_class': lead.get('class'),
                 'homepage': gh.get('homepage'),
                 'observed_at': lead.get('observed_at'),
-                'sources': [f"{item.get('source_id')}" for item in lead.get('listings', [])],
+                'sources': [item['source_id'] for item in lead['listings']],
             })
 
     candidates.sort(key=lambda item: (-item['stars'], item['full_name'] or ''))
-    kept = candidates[:args.limit]
+    offset = (args.round_number - 1) * args.review_limit % max(1, len(candidates))
+    kept = (candidates[offset:] + candidates[:offset])[:args.limit]
     payload = {
-        'generated_at': __import__('datetime').datetime.now(__import__('datetime').timezone.utc).isoformat(),
-        'pool_files': len(glob.glob(str(args.pool / '*' / '*.json'))),
+        'generated_at': datetime.now(timezone.utc).isoformat(),
+        'queue_batches': len(batches),
         'eligible': len(candidates),
         'returned': len(kept),
         'rejected': reasons,
         'candidates': kept,
     }
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print(json.dumps({k: v for k, v in payload.items() if k != 'candidates'}, ensure_ascii=False))
     return 0

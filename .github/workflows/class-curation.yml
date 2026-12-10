@@ -1,15 +1,7 @@
 name: Class discovery curation
 
-# One round of the curation pipeline: collect a class-scoped discovery batch, screen it
-# down to eligible candidates, let a configured LLM agent do the editorial curation
-# (at most a few records per round), assign evidence levels, rebuild the generated
-# pages, run the unit shards, and push the result to the curation branch whose pull
-# request the maintainers review. The agent step runs only when one of the provider
-# secrets is configured; without one the round still reports its screened shortlist.
-#
-# Secrets (first configured one wins): ANTHROPIC_API_KEY, OPENAI_API_KEY (optionally
-# OPENAI_BASE_URL and OPENAI_MODEL), DEEPSEEK_API_KEY (optionally DEEPSEEK_MODEL),
-# ZHIPUAI_API_KEY (optionally ZHIPUAI_MODEL).
+# Draft catalog records from the published discovery queue and send them for review.
+# A configured provider is optional for a shortlist-only run.
 
 on:
   workflow_dispatch:
@@ -20,7 +12,7 @@ on:
         type: number
         default: 4
       dry_run:
-        description: Screen, curate and build without committing or pushing
+        description: Screen, curate and run checks without committing or pushing
         required: false
         type: boolean
         default: false
@@ -39,49 +31,66 @@ concurrency:
 
 jobs:
   curate:
-    if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    if: ${{ !github.event.repository.fork && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
     runs-on: ubuntu-latest
     timeout-minutes: 150
     permissions:
       contents: write
       pull-requests: write
+      actions: write
+      statuses: read
+    env:
+      CURATION_BRANCH: automation/class-curation
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      MAX_RECORDS: ${{ inputs.max_records }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          persist-credentials: true # the round pushes the curation branch; only repository code runs here
+          fetch-depth: 0
+          persist-credentials: true
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
 
-      - name: Check out the curation branch
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '26'
+
+      - name: Prepare the curation worktree
+        id: branch
         run: |
-          git fetch origin main --quiet
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if git ls-remote --exit-code --heads origin auto/class-curation >/dev/null 2>&1; then
-            git fetch origin auto/class-curation --quiet
-            git checkout -B auto/class-curation origin/auto/class-curation
+          git fetch origin "$DEFAULT_BRANCH" --quiet
+          base=$(git rev-parse "origin/$DEFAULT_BRANCH")
+          echo "base=$base" >> "$GITHUB_OUTPUT"
+          if git ls-remote --exit-code --heads origin "refs/heads/$CURATION_BRANCH" > /dev/null; then
+            git fetch origin "$CURATION_BRANCH" --quiet
+            pending="origin/$CURATION_BRANCH"
+            git diff --quiet "$base...$pending" -- . \
+              ':!data/tool-resources.json' ':!data/evidence-classes.json' ':!data/evidence-previews.json' \
+              ':!site/translations.zh-CN.json' ':!README.md' ':!README.zh-CN.md' \
+              ':!docs/cases.md' ':!docs/cases.zh-CN.md' ':!docs/cases/' ':!docs/repositories/' \
+              || { echo "::error::Unexpected files on the curation branch."; exit 1; }
+            git switch --detach "$pending"
+            git merge --no-edit "$base"
           else
-            git checkout -B auto/class-curation origin/main
+            status=$?
+            if [ "$status" -ne 2 ]; then exit "$status"; fi
+            git switch --detach "$base"
           fi
-          # Keep the branch up to date so its pull request stays mergeable; a conflict
-          # fails the round loudly rather than stacking more work onto a stale base.
-          git merge --no-edit origin/main
 
-      - name: Collect one discovery round
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GITHUB_TOKEN: ${{ github.token }}
-        run: python3 scripts/collect_round_batch.py --pool .cache/class-scan-pool
-
-      - name: Screen the pool
+      - name: Screen the committed discovery queue
         run: |
-          python3 scripts/screen_leads.py --root . --pool .cache/class-scan-pool \
-            --output .cache/shortlist.json --limit 40
+          python3 scripts/screen_leads.py --root . --output .cache/shortlist.json --limit 40 \
+            --round-number "$GITHUB_RUN_NUMBER" --review-limit "${MAX_RECORDS:-4}"
 
       - name: Curate with the configured agent
+        id: curate
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_BASE_URL: ${{ secrets.ANTHROPIC_BASE_URL }}
+          ANTHROPIC_MODEL: ${{ secrets.ANTHROPIC_MODEL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
           OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
@@ -92,9 +101,11 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/agent_curate.py --root . --shortlist .cache/shortlist.json \
-            --max "${{ inputs.max_records || 4 }}" \
+            --max "${MAX_RECORDS:-4}" \
             --report .cache/curate-report.json --summary .cache/curate-summary.txt
-          cat .cache/curate-summary.txt >> "$GITHUB_STEP_SUMMARY" || true
+          cat .cache/curate-summary.txt >> "$GITHUB_STEP_SUMMARY"
+          ids=$(python3 -c "import json;print(','.join(r['id'] for r in json.load(open('.cache/curate-report.json'))['kept']))")
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
 
       - name: Upload the round artifacts
         if: always()
@@ -108,60 +119,60 @@ jobs:
           retention-days: 14
 
       - name: Assign evidence levels
-        if: ${{ inputs.dry_run != true }}
+        if: ${{ steps.curate.outputs.ids != '' }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          IDS=$(python3 -c "import json;print(','.join(r['id'] for r in json.load(open('.cache/curate-report.json'))['kept']))")
-          if [ -z "$IDS" ]; then echo "No records to classify"; exit 0; fi
-          python3 scripts/classify_evidence_classes.py --ids "$IDS" --merge
+          CURATED_IDS: ${{ steps.curate.outputs.ids }}
+        run: python3 scripts/classify_evidence_classes.py --ids "$CURATED_IDS" --merge
 
-      - name: Rebuild the generated pages
-        if: ${{ inputs.dry_run != true }}
+      - name: Rebuild and validate the catalog
+        if: ${{ steps.curate.outputs.ids != '' }}
         run: |
           python3 scripts/build_readme.py
+          python3 scripts/build_repository_index.py
           python3 scripts/build_evidence_previews.py
           python3 scripts/build_production.py
-          # build_production stamps a timestamp into the scan evidence snapshot; a curation
-          # round does not change that data, so the noise is reverted before committing.
-          git checkout -- data/scan-evidence-classes.json 2>/dev/null || true
+          git restore -- data/scan-evidence-classes.json
 
-      - name: Run the unit shards
-        if: ${{ inputs.dry_run != true }}
+      - name: Run the unit tests
+        if: ${{ steps.curate.outputs.ids != '' }}
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Commit changed catalog files
+        if: ${{ inputs.dry_run != true && steps.curate.outputs.ids != '' }}
+        env:
+          CURATED_IDS: ${{ steps.curate.outputs.ids }}
         run: |
-          for shard in 0 1 2 3; do
-            echo "unit shard $shard"
-            CI_TEST_SHARD=$shard CI_TEST_SHARDS=4 python3 tests/unit_shards.py || exit 1
-          done
+          git add -A -- data/tool-resources.json data/evidence-classes.json data/evidence-previews.json \
+            site/translations.zh-CN.json README.md README.zh-CN.md \
+            docs/cases.md docs/cases.zh-CN.md docs/cases/ docs/repositories/
+          git commit -m "Add curated records from the discovery queue" -m "$CURATED_IDS"
 
-      - name: Commit the round
-        id: commit
+      - name: Publish the curation pull request for review
         if: ${{ inputs.dry_run != true }}
-        run: |
-          git add -A -- ':!data/discoveries/leads' ':!.cache'
-          if git diff --cached --quiet; then
-            echo "Nothing to commit"
-            echo "committed=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          NAMES=$(python3 -c "import json;print('; '.join(r['id'] for r in json.load(open('.cache/curate-report.json'))['kept']))")
-          COUNT=$(python3 -c "import json;print(len(json.load(open('.cache/curate-report.json'))['kept']))")
-          git commit -m "Add $COUNT curated records from the class discovery pool" -m "$NAMES"
-          echo "committed=true" >> "$GITHUB_OUTPUT"
-
-      - name: Push and update the pull request
-        if: ${{ inputs.dry_run != true && steps.commit.outputs.committed == 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
-          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          BASE_SHA: ${{ steps.branch.outputs.base }}
+          CURATED_IDS: ${{ steps.curate.outputs.ids }}
         run: |
-          git push origin auto/class-curation
-          python3 -c "import json;r=json.load(open('.cache/curate-report.json'));kept=''.join('- [%s](%s)\n' % (k['id'], k['url']) for k in r['kept']);open('.cache/pr-body.md','w').write('Adds curated records found by the class discovery pipeline: screened by `scripts/screen_leads.py`, selected and written by `scripts/agent_curate.py`, classified and rebuilt by the scheduled curation workflow.\n\n## Records this push adds\n\n'+kept+'\n## Codex review\n\nReviewed by the repository rule-based reviewer on each pushed head commit.\n')"
-          NUMBER=$(gh pr list --head auto/class-curation --state open --json number --jq '.[0].number')
-          if [ -z "$NUMBER" ]; then
-            gh pr create --base "$DEFAULT_BRANCH" --head auto/class-curation \
-              --title "Add curated records from the class discovery pool" \
-              --body-file .cache/pr-body.md
-          else
-            gh pr edit "$NUMBER" --body-file .cache/pr-body.md
+          if git diff --quiet "$BASE_SHA" HEAD; then
+            echo "No catalog changes to publish."
+            exit 0
           fi
+          head=$(git rev-parse HEAD)
+          git push origin "HEAD:refs/heads/$CURATION_BRANCH"
+          number=$(gh pr list --head "$CURATION_BRANCH" --base "$DEFAULT_BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -z "$number" ]; then
+            gh pr create --base "$DEFAULT_BRANCH" --head "$CURATION_BRANCH" \
+              --title "Add curated records from the discovery queue" \
+              --body "Proposes catalog entries from the followed-source discovery queue. See the commits for the record IDs and the Actions run for the shortlist and candidate decisions: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID."
+            number=$(gh pr list --head "$CURATION_BRANCH" --base "$DEFAULT_BRANCH" --state open --json number --jq '.[0].number // empty')
+          fi
+          test -n "$number"
+          if [ -z "$CURATED_IDS" ]; then
+            pending=$(gh api "repos/$GITHUB_REPOSITORY/commits/$head/status" --jq \
+              '[.statuses[] | select(.state == "success" and (.context == "validate" or .context == "review")) | .context] | unique | length')
+            if [ "$pending" -eq 2 ]; then exit 0; fi
+          fi
+          gh workflow run validate.yml --ref "$CURATION_BRANCH"
+          gh workflow run review.yml --ref "$DEFAULT_BRANCH" -f "pr_number=$number" -f "head_sha=$head"
