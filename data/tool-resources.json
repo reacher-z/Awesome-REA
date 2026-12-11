@@ -166095,5 +166095,39 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "openpetcam-t23-picture-clock-case",
+    "name": "OpenPetCam: correcting the video clock on a Cinnado D1 camera",
+    "url": "https://github.com/crimeacs/OpenPetCam",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "hardware",
+    "targets": [
+      "firmware"
+    ],
+    "description_en": "OpenPetCam documents a self-hosted Cinnado D1 camera setup on Thingino and fixes timestamp drift in the prudynt-t streamer on the Ingenic T23. In an 11-minute run on the reference camera, the author reports 16,499 pictures and 16,499 RTP timestamp groups, with a 34.5 ms difference between the elapsed video and audio times.",
+    "description_zh": "OpenPetCam 记录了基于 Thingino 的 Cinnado D1 相机自托管方案，并修正了 Ingenic T23 上 prudynt-t 串流程序的时间戳漂移。作者报告，参考相机在 11 分钟内产生了 16,499 帧图像和 16,499 组 RTP 时间戳，视频与音频的累计时长相差 34.5 毫秒。",
+    "evidence_url": "https://github.com/crimeacs/OpenPetCam/blob/c30329a3ae8f9b9f8256c175f180da15c4d743b2/tools/firmware/prudynt-timestamps/README.md",
+    "verified_at": "2026-12-09",
+    "verification": "source-reviewed",
+    "requirements": [
+      "The reference setup uses a Cinnado D1 with an Ingenic T23N SoC, Thingino firmware and a Linux server.",
+      "The firmware patch targets prudynt-t commit 6afc440 on the T23 with SDK 1.3.0.",
+      "Hardware results cover one Cinnado D1. The host tests cover multislice pictures with synthetic inputs.",
+      "OpenPetCam publishes an Apache-2.0 license. Its patch notes state that prudynt-t publishes no license."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "testing",
+      "license"
+    ],
+    "additional_evidence_urls": [
+      "https://github.com/crimeacs/OpenPetCam/blob/c30329a3ae8f9b9f8256c175f180da15c4d743b2/README.md",
+      "https://github.com/crimeacs/OpenPetCam/blob/c30329a3ae8f9b9f8256c175f180da15c4d743b2/docs/camera-thingino.md",
+      "https://github.com/crimeacs/OpenPetCam/blob/c30329a3ae8f9b9f8256c175f180da15c4d743b2/LICENSE"
+    ]
   }
 ]

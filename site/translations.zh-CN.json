@@ -47002,5 +47002,14 @@
       "软件渲染由测试关卡与 C 参考实现逐像素比对，GLQuake 观感则通过 OpenGL 3.3 渲染器提供。",
       "采用 GPL-2.0 许可证，LibreQuake 数据为 BSD-3-Clause。"
     ]
+  },
+  "openpetcam-t23-picture-clock-case": {
+    "name": "OpenPetCam：修正 Cinnado D1 相机的视频时钟",
+    "requirements": [
+      "参考方案使用搭载 Ingenic T23N 的 Cinnado D1 相机、Thingino 固件和一台 Linux 服务器。",
+      "固件补丁面向 T23 上使用 SDK 1.3.0 的 prudynt-t 提交 6afc440。",
+      "硬件结果来自一台 Cinnado D1。主机测试使用合成输入覆盖多切片图像。",
+      "OpenPetCam 发布了 Apache-2.0 许可证。补丁说明记载，prudynt-t 未公布许可证。"
+    ]
   }
 }
