@@ -47002,5 +47002,21 @@
       "软件渲染由测试关卡与 C 参考实现逐像素比对，GLQuake 观感则通过 OpenGL 3.3 渲染器提供。",
       "采用 GPL-2.0 许可证，LibreQuake 数据为 BSD-3-Clause。"
     ]
+  },
+  "webharbor": {
+    "name": "WebHarbor 真实网站 Docker 镜像基准",
+    "requirements": [
+      "需要 Docker 运行预构建镜像 wildawm/webharbor:latest（全部 153 个站点约 20 GB，映射端口 40000-40152 与 :8101 重置控制面）或单站 <site>-v1 镜像；Harbor 任务数据集托管在 Hugging Face。",
+      "交互式地图、实时行情等强客户端组件采用静态替代实现；镜像参考第三方网站布局与素材，仅供非商业科研使用。",
+      "仓库根目录当前未提供 LICENSE 文件，再分发前需核对上游条款。"
+    ]
+  },
+  "harnessbench": {
+    "name": "HarnessBench 智能体框架评测基准",
+    "requirements": [
+      "需要 Python 3.10+、uv 及 Docker 或 Podman；可通过 PyPI 安装 harness-bench，并复用 ClawBench 的基础容器镜像与五层录制栈。",
+      "云端框架（stagehand 与 coze-studio）为可选启用，缺少凭证时自动跳过；仓库 README 中的完整矩阵排行榜数据仍标注为进行中。",
+      "本仓库采用 Apache-2.0 许可；各内置框架适配器分别指向遵循各自许可证的上游项目。"
+    ]
   }
 }

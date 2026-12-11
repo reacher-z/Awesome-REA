@@ -4,7 +4,7 @@
 
 [← 返回 README](../README.zh-CN.md#website) · [English](README-website.md) · **简体中文**
 
-**34 个工具**（本分区前 20 个见 README）。
+**35 个工具**（本分区前 20 个见 README）。
 
 - [**synchrony JavaScript 反混淆工具**](https://github.com/relative/synchrony) - 主要面向 javascript-obfuscator（obfuscator.io）输出的 JavaScript 清理与反混淆工具。 <sub>工具 · [完整条目](https://awesomerea.org/zh/resources/synchrony/)</sub>
 - [**sourcemapper 源映射源码还原工具**](https://github.com/denandz/sourcemapper) - Go 编写的命令行工具，可根据 webpack 等打包工具生成的源映射（source map）重建网站前端原有的 JavaScript 源码目录树，并把映射中内嵌的每个源文件写到其记录的路径下。 <sub>工具 · [完整条目](https://awesomerea.org/zh/resources/sourcemapper/)</sub>
@@ -40,4 +40,5 @@
 - [**go-mitmproxy HTTP 流量分析代理**](https://github.com/lqqyt2423/go-mitmproxy) - go-mitmproxy 是用 Go 编写的代理，可检查和修改 HTTP/HTTPS 流量。 <sub>工具 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/go-mitmproxy/)</sub>
 - [**AutomatiQ：面向 AI 智能体的 Web 逆向自动化**](https://github.com/StoneSteel27/AutomatiQ) - 为 AI 智能体简化 Web 逆向的 Python 工具包，把浏览器活动转换为可复用的自动化配方，用于检查与驱动 Web 服务。 <sub>工具 · [完整条目](https://awesomerea.org/zh/resources/automatiq/)</sub>
 - [**ghostwire：面向恶意前端 JavaScript 的隐蔽插桩**](https://github.com/sofianeelhor/ghostwire) - 用于逆向恶意前端 JavaScript（反机器人、验证码、指纹、欺诈与支付 SDK）的隐蔽运行时插桩与 CDP 工具：挂钩函数、跟踪页面/Worker/iframe 图并观察运行时的实际取值，且不向页面注入代码。 <sub>工具 · [完整条目](https://awesomerea.org/zh/resources/ghostwire/)</sub>
+- [**WebHarbor 真实网站 Docker 镜像基准**](https://github.com/aiming-lab/WebHarbor) - 包含 153 个本地 Docker 化真实网站镜像（内置实景图片与 SQLite 后端）与 3,518 个 Harbor 任务的基准套件，用于评测和强化学习训练需要登录态与状态变更的网页智能体。 <sub>项目 · [完整条目](https://awesomerea.org/zh/resources/webharbor/)</sub>
 <!-- END GENERATED SECTION -->

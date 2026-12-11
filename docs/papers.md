@@ -4,7 +4,7 @@
 
 [← Back to the README](../README.md#papers) · **English** · [简体中文](papers.zh-CN.md)
 
-**442 papers**, grouped by topic and ordered newest first. Each line shows the study’s opening sentence, venue, publication status and first author.
+**443 papers**, grouped by topic and ordered newest first. Each line shows the study’s opening sentence, venue, publication status and first author.
 
 [Browse the paper directory](https://awesomerea.org/papers/) · [Complete bibliography JSON](../data/papers.json) · [Suggest a paper](https://github.com/reacher-z/Awesome-REA/issues/new?template=paper.yml)
 
@@ -12,7 +12,7 @@
 
 - [Reverse-engineering agent evaluation](#reverse-engineering-agent-evaluation) (14)
 - [Decompilation and symbol recovery](#decompilation-and-symbol-recovery) (272)
-- [Website reconstruction](#website-reconstruction) (31)
+- [Website reconstruction](#website-reconstruction) (32)
 - [Game reconstruction and reverse engineering](#game-reconstruction-and-reverse-engineering) (15)
 - [App reconstruction and analysis](#app-reconstruction-and-analysis) (22)
 - [Firmware analysis and rehosting](#firmware-analysis-and-rehosting) (55)
@@ -323,6 +323,7 @@ Each paper’s “Full entry” holds its complete summary, scope and limitation
 
 [↑ Contents](#contents)
 
+- [**WebHarbor: Docking Real Websites for Evolving GUI Agent Environments**](https://arxiv.org/abs/2611.03634) - Introduces task-driven docking to reconstruct 153 real websites into self-contained Dockerized Flask and SQLite mirrors with 201,946 bundled images and 3,518 Harbor tasks for GUI web-agent evaluation and offline reinforcement learning. <sub>arXiv 2026 · Preprint · [Authors: see the paper](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634v1) · [Code](https://github.com/aiming-lab/WebHarbor) · [Full entry](https://awesomerea.org/papers/paper-webharbor/)</sub>
 - [**PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis**](https://arxiv.org/abs/2610.20538) - Trains visual-code models using separate code and rendered-output rubrics for data filtering and reinforcement learning. <sub>arXiv 2026 · Preprint · Qiushi Sun et al. · [PDF](https://arxiv.org/pdf/2610.20538v1) · [Full entry](https://awesomerea.org/papers/paper-prismacoder/)</sub>
 - [**State-Aware Generation of Deployable Websites from Visual Prototypes and Requirements**](https://arxiv.org/abs/2610.17861) - VisStateCoder links visual prototype elements, project files, interaction requirements and render evidence in a project state graph, then uses those links to generate websites and limit subsequent repairs to selected files. <sub>arXiv 2026 · Preprint · Ruwei Pan et al. · [PDF](https://arxiv.org/pdf/2610.17861v1) · [Full entry](https://awesomerea.org/papers/paper-visstatecoder/)</sub>
 - [**TaoD2C-Bench: Benchmarking MLLMs for Industrial UI Code Generation Beyond Visual Fidelity**](https://arxiv.org/abs/2610.10374) - TaoD2C-Bench reconstructs interfaces from design images, layer metadata and component-library documentation. <sub>arXiv 2026 · Preprint · Chengwei Shi et al. · [PDF](https://arxiv.org/pdf/2610.10374v1) · [Full entry](https://awesomerea.org/papers/paper-taod2c-bench/)</sub>

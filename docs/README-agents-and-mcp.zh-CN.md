@@ -4,7 +4,7 @@
 
 [← 返回 README](../README.zh-CN.md#agents-and-mcp) · [English](README-agents-and-mcp.md) · **简体中文**
 
-**84 个工具**（本分区前 20 个见 README）。
+**85 个工具**（本分区前 20 个见 README）。
 
 - [**RevEng.AI Ghidra 插件**](https://github.com/RevEngAI/plugin-ghidra) - 将 Ghidra 接入 RevEng.AI，用于函数相似性匹配、名称恢复、AI 解释及辅助标注。 <sub>集成 · 独立智能体 · 目标：二进制 · [完整条目](https://awesomerea.org/zh/resources/revengai-ghidra/)</sub>
 - [**LLDB MCP**](https://lldb.llvm.org/use/mcp.html) - LLDB 官方 MCP 接口提供调试会话与命令，使智能体可以设置断点、检查内存和单步执行。 <sub>集成 · 独立 MCP · 目标：应用、二进制 · [完整条目](https://awesomerea.org/zh/resources/lldb-mcp/)</sub>
@@ -90,4 +90,5 @@
 - [**dcc-mcp-blender：Blender 的 MCP 插件**](https://github.com/dcc-mcp/dcc-mcp-blender) - Blender 的 MCP 插件，让 AI 智能体通过 DCC-MCP 生态的类型化工具建模、编辑网格与 UV、绑定骨架、构建材质并渲染场景。 <sub>工具 · 目标：应用 · [完整条目](https://awesomerea.org/zh/resources/dcc-mcp-blender/)</sub>
 - [**cc-blender-skill：用技能包驱动 Blender**](https://github.com/RobLe3/cc-blender-skill) - 可移植的智能体技能包，让 Codex、Claude Code 及兼容宿主通过自然语言像资深 3D 艺术家一样使用 Blender，包含可链式加载的建模、材质、灯光、动画与导出技能。 <sub>工具 · 目标：应用 · [完整条目](https://awesomerea.org/zh/resources/cc-blender-skill/)</sub>
 - [**CAN 总线逆向技能：把原始 CAN 解码成 DBC 文件**](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills) - Claude Code 技能集，配合 python-can 脚本把原始 CAN 总线数据逆向为 DBC 解码文件，识别哪些 CAN ID 与数据位对应车速、转速、电量等真实数值。 <sub>工具 · 目标：协议 · [完整条目](https://awesomerea.org/zh/resources/can-bus-re-skills/)</sub>
+- [**HarnessBench 智能体框架评测基准**](https://github.com/reacher-z/HarnessBench) - 多运行时智能体框架评测基准：在固定基础模型的前提下，于独立容器中横向对比六个浏览器智能体框架在 153 项日常真实网站任务上的表现。 <sub>项目 · 目标：网站 · [完整条目](https://awesomerea.org/zh/resources/harnessbench/)</sub>
 <!-- END GENERATED SECTION -->

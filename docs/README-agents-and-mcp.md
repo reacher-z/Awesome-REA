@@ -4,7 +4,7 @@
 
 [← Back to the README](../README.md#agents-and-mcp) · **English** · [简体中文](README-agents-and-mcp.zh-CN.md)
 
-**84 more tools** in this section, after the first 20 in the README.
+**85 more tools** in this section, after the first 20 in the README.
 
 - [**RevEng.AI Ghidra Plugin**](https://github.com/RevEngAI/plugin-ghidra) - Connects Ghidra to RevEng.AI for function similarity, recovered names, AI explanations and agent-assisted annotation. <sub>Integration · Independent agent · Targets: Binary · [Full entry](https://awesomerea.org/resources/revengai-ghidra/)</sub>
 - [**LLDB MCP**](https://lldb.llvm.org/use/mcp.html) - LLDB's official MCP interface gives agents debugger sessions and commands for breakpoints, memory inspection and stepping. <sub>Integration · Independent MCP · Targets: App, Binary · [Full entry](https://awesomerea.org/resources/lldb-mcp/)</sub>
@@ -90,4 +90,5 @@
 - [**dcc-mcp-blender: an MCP addon for Blender**](https://github.com/dcc-mcp/dcc-mcp-blender) - A Blender MCP addon that lets AI agents model, edit meshes and UVs, rig, build materials and render scenes through typed tools in the DCC-MCP ecosystem. <sub>Tool · Targets: App · [Full entry](https://awesomerea.org/resources/dcc-mcp-blender/)</sub>
 - [**cc-blender-skill: driving Blender from an agent skill pack**](https://github.com/RobLe3/cc-blender-skill) - A portable agent skill pack that lets Codex, Claude Code and compatible hosts use Blender like a senior 3D artist through natural language, with chain-loadable modeling, material, lighting, animation and export skills. <sub>Tool · Targets: App · [Full entry](https://awesomerea.org/resources/cc-blender-skill/)</sub>
 - [**CAN bus reverse engineering skills: decoding raw CAN into DBC files**](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills) - Claude Code skills that help reverse engineer raw CAN bus data into DBC decoding files with python-can scripts, identifying which CAN IDs and bits encode real-world values such as speed or state of charge. <sub>Tool · Targets: Protocol · [Full entry](https://awesomerea.org/resources/can-bus-re-skills/)</sub>
+- [**HarnessBench**](https://github.com/reacher-z/HarnessBench) - Multi-runtime harness evaluation suite that holds a base model fixed and compares six browser-agent harnesses across 153 everyday live-website tasks in isolated containers. <sub>Project · Targets: Website · [Full entry](https://awesomerea.org/resources/harnessbench/)</sub>
 <!-- END GENERATED SECTION -->

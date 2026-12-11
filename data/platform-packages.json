@@ -15,9 +15,9 @@
   "release_only_classes": [
    "game-dev"
   ],
-  "entry_count": 3389,
-  "data_entry_count": 3389,
-  "github_entry_count": 3289,
+  "entry_count": 3390,
+  "data_entry_count": 3390,
+  "github_entry_count": 3290,
   "collected_entry_count": 1493,
   "unavailable_entry_count": 16,
   "non_github_entry_count": 100,
@@ -105000,6 +105000,19 @@
     "linux"
    ],
    "reason": "2 package/install signals across windows, linux"
+  },
+  {
+   "id": "webharbor",
+   "name": "WebHarbor",
+   "url": "https://github.com/aiming-lab/WebHarbor",
+   "class": "website",
+   "repo": "aiming-lab/WebHarbor",
+   "source": "github-releases+readme",
+   "checked_at": "2026-12-09T05:48:46+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {},
+   "platform_keys": [],
+   "reason": "no release assets or target install commands were found"
   }
  ]
 }
