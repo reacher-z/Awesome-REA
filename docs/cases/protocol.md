@@ -6,7 +6,7 @@
 
 [简体中文](protocol.zh-CN.md)
 
-**646 case studies**
+**647 case studies**
 
 - [**tdxdata: the 2026 TongDaXin market-data protocol rebuilt in Python**](https://github.com/ShanNing-YU/a-share-tdxdata) - A pure-Python library that reconstructs the 2026 TongDaXin A-share market-data protocol so quotes can be fetched without the official client. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/tdxdata-case/)</sub>
 - [**433home: reconstructing REV power-switch radio commands**](https://github.com/jadeaffenjaeger/433home) - 433home reconstructs the 433 MHz control signals of REV wireless power sockets. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/433home-case/)</sub>
@@ -654,4 +654,5 @@
 - [**hw-harness: scanner USB protocol investigation**](https://github.com/cschalle/hw-harness) - Documents an author-reported scanner investigation comparing vendor-driver USB control transfers with Linux-driver traces to infer initialization, timing and resolution parameters. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/hw-harness-reference-case/)</sub>
 - [**NJFE: a Soulear camera protocol bridge for desktop inspection**](https://github.com/WildweaselMS/NJFE) - Reuses otoscope's reverse-engineered i4season/Soulear protocol in an ESP32-C3 bridge and Python desktop viewer. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/njfe-ear-camera-bridge-case/)</sub>
 - [**open-appleremote: Siri Remote protocol reconstruction**](https://github.com/a-funk/open-appleremote) - Reconstructs first-generation Siri Remote Bluetooth reports for Linux, decoding buttons, touch and tvOS-style gestures. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/open-appleremote-case/)</sub>
+- [**Calvados: updating AirPods Pro 3 and A3122 case firmware from Linux**](https://gist.github.com/labodj/f1f7458316ed953df1ed0b9c4c87a8f5) - Calvados documents separate Bluetooth firmware update paths for AirPods Pro 3 earbuds and their A3122 charging case on Linux. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/calvados-airpods-pro-3-firmware-case/)</sub>
 <!-- END GENERATED CASES -->

@@ -166095,5 +166095,41 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "calvados-airpods-pro-3-firmware-case",
+    "name": "Calvados: updating AirPods Pro 3 and A3122 case firmware from Linux",
+    "url": "https://gist.github.com/labodj/f1f7458316ed953df1ed0b9c4c87a8f5",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "hardware",
+    "targets": [
+      "protocol"
+    ],
+    "description_en": "Calvados documents separate Bluetooth firmware update paths for AirPods Pro 3 earbuds and their A3122 charging case on Linux. The author reports updating one set from 8B34 to 9B47 on CachyOS and reading the new active version from the case in a fresh Bluetooth session.",
+    "description_zh": "Calvados 记录了在 Linux 上通过蓝牙分别更新 AirPods Pro 3 耳机和 A3122 充电盒固件的方法。作者报告在 CachyOS 上将一套设备从 8B34 更新至 9B47，并在更新后另开蓝牙会话读取了充电盒当前运行的固件版本。",
+    "evidence_url": "https://github.com/labodj/calvados/blob/a07c4ff938728e5e0cf7de42fce954c190e1b250/docs/a3122-case-relay.md#hardware-observations",
+    "verified_at": "2026-12-11",
+    "verification": "source-reviewed",
+    "requirements": [
+      "The case update used Bluetooth on Linux, paired AirPods Pro 3 earbuds docked in an A3122 case, USB-C power, the original A3064 and A3122 firmware archives, and access to Apple's signing service.",
+      "Author-reported hardware results cover one A3063/A3064 set with an A3122 case and the 8B34 to 9B47 update. Other case models, recovery after a failed update, and Android hardware updates remain outside the reported test scope.",
+      "Both update implementations were under review in upstream Calvados pull requests on the review date.",
+      "The Rust workspace declares an MIT license. Apple firmware is obtained separately."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "testing",
+      "scope",
+      "license"
+    ],
+    "additional_evidence_urls": [
+      "https://gist.github.com/labodj/f1f7458316ed953df1ed0b9c4c87a8f5/2e0e13c1b07ae3dfe5ae6e9def91fc2bd936a122",
+      "https://github.com/labodj/calvados/blob/ff75b1b2004f63ad02aec73931400b04c1163f9b/docs/update-host.md",
+      "https://github.com/labodj/calvados/blob/a07c4ff938728e5e0cf7de42fce954c190e1b250/Cargo.toml",
+      "https://github.com/kronerm/calvados/pull/2",
+      "https://github.com/kronerm/calvados/pull/3"
+    ]
   }
 ]
