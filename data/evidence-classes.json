@@ -2,12 +2,12 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "evidence-level-v1",
-  "generated_at": "2026-12-01T08:19:49+00:00",
-  "entry_count": 5588,
+  "generated_at": "2026-12-12T09:09:03+00:00",
+  "entry_count": 5589,
   "class_counts": {
    "0": 15,
    "1": 1270,
-   "2": 4096
+   "2": 4097
   },
   "unknown_count": 207,
   "c0_review_count": 15,
@@ -162559,6 +162559,38 @@
    "c0_candidate": false,
    "evidence_class": 1,
    "scope": "partial",
+   "unknown_reason": null
+  },
+  {
+   "id": "xref-cli",
+   "url": "https://github.com/alex09x/xref",
+   "basis": "github-rest",
+   "signals": {
+    "code": true,
+    "code_basis": "repo",
+    "docs": true,
+    "docs_bytes": 55065,
+    "docs_full": true,
+    "download": "release-assets",
+    "release_count": 24,
+    "release_asset_count": 122,
+    "demo": [],
+    "media_count": 0,
+    "download_links": [
+     "cargo install xref-code",
+     "brew install xref",
+     "brew install alex09x/apps/xref"
+    ],
+    "archived": false,
+    "unavailable": false
+   },
+   "reason": "code and docs only: no demo",
+   "checked_at": "2026-12-12T09:08:56+00:00",
+   "evidence_status": "observed",
+   "runtime_status": "not-run",
+   "c0_candidate": false,
+   "evidence_class": 2,
+   "scope": "unknown",
    "unknown_reason": null
   }
  ]

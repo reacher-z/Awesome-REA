@@ -166095,5 +166095,40 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "xref-cli",
+    "name": "XRef",
+    "url": "https://github.com/alex09x/xref",
+    "category": "native-analysis",
+    "relationship": "foundation",
+    "kind": "tool",
+    "targets": [
+      "binary",
+      "game"
+    ],
+    "description_en": "Inspects compiled programs from the command line, finding cross-references and call relationships and rendering functions as pseudo-C or pseudo-C#. XRef reads ELF, Mach-O, PE, .NET assemblies and Unity IL2CPP builds, with structured JSON output and a local read-only MCP interface.",
+    "description_zh": "在命令行中检查已编译程序，查找交叉引用和函数调用关系，并以伪 C 或伪 C# 显示函数。XRef 支持 ELF、Mach-O、PE、.NET 程序集和 Unity IL2CPP 构建，提供结构化 JSON 输出和本地只读 MCP 接口。",
+    "evidence_url": "https://github.com/alex09x/xref/blob/56f83980ca1517e9f035420fc14fe9dbbcf93a66/README.md",
+    "verified_at": "2026-12-12",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Version 0.14.0 provides prebuilt archives for Linux, macOS and Windows on x86-64 and ARM64. The GNU Linux archives require glibc 2.34 or later. A Linux x86-64 musl archive is also available.",
+      "Supported architectures vary by input format. The documented i386 inputs are ELF32 and PE32. Unity IL2CPP analysis requires the matching global-metadata.dat alongside the native binary.",
+      "Live process inspection is documented for Linux x86-64, and CPU profile recording also supports Apple Silicon macOS. The Windows release supports static analysis.",
+      "Licensed under MIT or Apache-2.0."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "scope",
+      "license"
+    ],
+    "additional_evidence_urls": [
+      "https://github.com/alex09x/xref/blob/56f83980ca1517e9f035420fc14fe9dbbcf93a66/docs/il2cpp.md",
+      "https://github.com/alex09x/xref/blob/56f83980ca1517e9f035420fc14fe9dbbcf93a66/docs/dotnet.md",
+      "https://github.com/alex09x/xref/blob/56f83980ca1517e9f035420fc14fe9dbbcf93a66/Cargo.toml",
+      "https://github.com/alex09x/xref/releases/tag/v0.14.0"
+    ]
   }
 ]
