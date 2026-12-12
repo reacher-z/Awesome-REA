@@ -166095,5 +166095,26 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "fission",
+    "name": "Fission",
+    "url": "https://github.com/fission-systems/Fission",
+    "category": "native-analysis",
+    "relationship": "foundation",
+    "kind": "tool",
+    "targets": [
+      "binary"
+    ],
+    "description_en": "Command-line decompiler written in Rust that turns ELF, PE and Mach-O binaries, or raw images given a language and base address, into C. It reads Ghidra's Sleigh processor specifications as data but does its own IR, type recovery, structuring and C output without running Ghidra. Every command can emit one versioned JSON envelope with typed exit codes for agents and scripts, and its verify command interprets a decompiled function and runs the original machine code in Fission's emulator on the same inputs, comparing return values, calls and stores.",
+    "description_zh": "用 Rust 编写的命令行反编译器，可把 ELF、PE 和 Mach-O 二进制文件（或指定语言与基址的原始镜像）转换为 C。它把 Ghidra 的 Sleigh 处理器规范当作数据读取，但中间表示、类型恢复、结构化和 C 输出均由自身实现，不运行 Ghidra。每条命令都可输出带版本的 JSON 信封和类型化退出码，便于智能体和脚本调用；其 verify 命令用相同输入解释反编译函数，并在 Fission 的模拟器中运行原始机器码，比较返回值、调用和内存写入。",
+    "evidence_url": "https://github.com/fission-systems/Fission/blob/b21fc12e4f55fba620ac7af5b8a40f1d5a988814/README.md",
+    "verified_at": "2026-12-04",
+    "added_at": "2026-12-04",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Prebuilt release archives for Linux x86-64 and arm64, macOS, Windows x64 and Android arm64, plus Homebrew, deb/rpm, Nix and Cargo installs; Android needs --resource-root.",
+      "The README lists ELF x86-64, x86-32 and ARM32 and PE x64 and x86 as tested; other Sleigh architectures are best-effort. There is no GUI by design. Apache-2.0."
+    ]
   }
 ]
