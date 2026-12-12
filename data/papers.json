@@ -20249,13 +20249,23 @@
     "year": 2022,
     "publication_date": "2022-01-17",
     "date_precision": "day",
-    "date_basis": "Publication date in the Crossref record for the DOI.",
+    "date_basis": "Online publication date deposited by ACM in Crossref.",
     "venue": "ACM Computing Surveys",
     "publication_status": "journal-article",
     "arxiv_id": null,
     "arxiv_version_reviewed": null,
     "first_arxiv_date": null,
     "doi": "10.1145/3486860",
+    "citation": {
+      "container_title": "ACM Computing Surveys",
+      "volume": "55",
+      "issue": "1",
+      "pages": "1-41",
+      "publisher": "Association for Computing Machinery (ACM)",
+      "sources": [
+        "https://api.crossref.org/works/10.1145/3486860"
+      ]
+    },
     "url": "https://doi.org/10.1145/3486860",
     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3486860",
     "code_url": null,
@@ -20273,14 +20283,14 @@
       "https://doi.org/10.1145/3486860",
       "https://api.crossref.org/works/10.1145/3486860"
     ],
-    "metadata_notes": "The venue and date come from the Crossref record for the DOI.",
+    "metadata_notes": "Crossref also records January 31, 2023 as the print publication date for volume 55, issue 1.",
     "kind": "research",
-    "verified_at": "2026-11-09",
+    "verified_at": "2026-12-11",
     "verification": "source-reviewed",
     "runtime_tested": false,
     "title_zh": "二进制代码指纹识别方法综述：分类、方法与特征",
-    "date_basis_zh": "DOI 的 Crossref 记录中的发表日期。",
-    "metadata_notes_zh": "发表场所和日期来自该 DOI 的 Crossref 记录。",
+    "date_basis_zh": "ACM 向 Crossref 提交的在线发表日期。",
+    "metadata_notes_zh": "Crossref 另记载第 55 卷第 1 期的印刷出版日期为 2023 年 1 月 31 日。",
     "added_at": "2026-11-10"
   },
   {
