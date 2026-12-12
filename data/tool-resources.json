@@ -166095,5 +166095,35 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "resource-cracker",
+    "name": "Resource Cracker",
+    "url": "https://www.pelock.com/products/resource-cracker",
+    "category": "native-analysis",
+    "relationship": "foundation",
+    "description_en": "Windows resource viewer and editor for PE32/PE64+, 16-bit NE and .NET images, WinMD and netmodule files, MUI/MUN files, compiled RES files and RC scripts, with command-line and script modes.",
+    "description_zh": "Windows 资源查看与编辑工具，支持 PE32/PE64+、16 位 NE 和 .NET 映像、WinMD 与 netmodule 文件、MUI/MUN 文件、已编译的 RES 文件及 RC 脚本，并提供命令行和脚本模式。",
+    "evidence_url": "https://www.pelock.com/products/resource-cracker",
+    "additional_evidence_urls": [
+      "https://www.pelock.com/products/resource-cracker/download",
+      "https://www.pelock.com/products/resource-cracker/history"
+    ],
+    "verified_at": "2026-12-12",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Resource Cracker 1.0 supports Windows 7 SP1, 8, 8.1, 10 and 11 (32-bit or 64-bit); it requires .NET Framework 4.8, 512 MB RAM and 80 MB free disk space.",
+      ".NET IL, ReadyToRun and Native AOT modes edit Win32 resources; managed .NET resources are listed but cannot be rewritten. NE saves are refused for resource layouts outside the documented limits, leaving the original file unchanged.",
+      "PELock lists the program as free. The product page does not identify a software-license type."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ],
+    "targets": [
+      "binary"
+    ],
+    "kind": "tool"
   }
 ]
