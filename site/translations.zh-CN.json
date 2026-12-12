@@ -47002,5 +47002,14 @@
       "软件渲染由测试关卡与 C 参考实现逐像素比对，GLQuake 观感则通过 OpenGL 3.3 渲染器提供。",
       "采用 GPL-2.0 许可证，LibreQuake 数据为 BSD-3-Clause。"
     ]
+  },
+  "xref-cli": {
+    "name": "XRef 命令行二进制分析工具",
+    "requirements": [
+      "0.14.0 版为 Linux、macOS 和 Windows 的 x86-64 与 ARM64 架构提供预编译包。GNU Linux 包要求 glibc 2.34 或更新版本，Linux x86-64 另有 musl 版本。",
+      "支持的架构因输入格式而异。文档列出的 i386 输入为 ELF32 和 PE32。分析 Unity IL2CPP 构建需要原生二进制文件及对应的 global-metadata.dat。",
+      "文档中的运行中进程检查面向 Linux x86-64，CPU 性能剖析也可在 Apple Silicon macOS 上录制。Windows 发行版支持静态分析。",
+      "采用 MIT 或 Apache-2.0 许可证。"
+    ]
   }
 }
