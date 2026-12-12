@@ -47002,5 +47002,12 @@
       "软件渲染由测试关卡与 C 参考实现逐像素比对，GLQuake 观感则通过 OpenGL 3.3 渲染器提供。",
       "采用 GPL-2.0 许可证，LibreQuake 数据为 BSD-3-Clause。"
     ]
+  },
+  "rewynth": {
+    "name": "Rewynth",
+    "requirements": [
+      "本地分析需要 macOS 或 Linux 及 Python 3.11 以上版本，输入为带有命名代码符号的单架构、小端序 ARM64 Mach-O 或 ELF 文件。比较范围由受支持的指令和声明的输入域决定。",
+      "浏览器教程运行预先生成的 C 模型。项目原创代码采用 MIT 许可证，随附的第三方代码片段保留各自的许可证声明。"
+    ]
   }
 }

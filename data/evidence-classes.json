@@ -2,11 +2,11 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "evidence-level-v1",
-  "generated_at": "2026-12-01T08:19:49+00:00",
-  "entry_count": 5588,
+  "generated_at": "2026-12-12T09:35:18+00:00",
+  "entry_count": 5589,
   "class_counts": {
    "0": 15,
-   "1": 1270,
+   "1": 1271,
    "2": 4096
   },
   "unknown_count": 207,
@@ -162559,6 +162559,36 @@
    "c0_candidate": false,
    "evidence_class": 1,
    "scope": "partial",
+   "unknown_reason": null
+  },
+  {
+   "id": "rewynth",
+   "url": "https://github.com/nazeeh111/Rewynth",
+   "basis": "github-rest",
+   "signals": {
+    "code": true,
+    "code_basis": "repo",
+    "docs": true,
+    "docs_bytes": 16532,
+    "docs_full": false,
+    "download": "release-assets",
+    "release_count": 4,
+    "release_asset_count": 14,
+    "demo": [
+     "image"
+    ],
+    "media_count": 2,
+    "download_links": [],
+    "archived": false,
+    "unavailable": false
+   },
+   "reason": "download and demo exist, but the described scope is a partial feature or patch",
+   "checked_at": "2026-12-12T09:33:55+00:00",
+   "evidence_status": "observed",
+   "runtime_status": "not-run",
+   "c0_candidate": false,
+   "evidence_class": 1,
+   "scope": "analysis",
    "unknown_reason": null
   }
  ]
