@@ -249,7 +249,7 @@ def schema_document(site_url: str) -> dict:
     resource = {
         'type': 'object', 'additionalProperties': False,
         'required': ['id', 'record_type', 'name', 'name_zh', 'url', 'kind', 'category', 'relationship', 'targets',
-                     'description_en', 'description_zh', 'requirements', 'requirements_zh', 'evidence_url', 'added_at',
+                     'description_en', 'description_zh', 'requirements', 'requirements_zh', 'evidence_url',
                      'verified_at', 'verification', *entry_urls],
         'properties': {
             'id': identifier, 'record_type': {'const': 'resource'}, 'name': string, 'name_zh': string, 'url': url,
