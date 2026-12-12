@@ -4,7 +4,7 @@
 
 [← Back to the README](../README.md#resources) · **English** · [简体中文](cases.zh-CN.md)
 
-**4248 case studies**, grouped by section.
+**4249 case studies**, grouped by section.
 
 ## Contents
 
@@ -13,7 +13,7 @@
 - [App](#app) (263)
 - [Native Binary](#native-binary) (64)
 - [Firmware and Hardware](#firmware) (182)
-- [Protocol](#protocol) (646)
+- [Protocol](#protocol) (647)
 
 <a id="website"></a>
 ## Website (82)
@@ -58,7 +58,7 @@
 - [Case studies](cases/firmware.md)
 
 <a id="protocol"></a>
-## Protocol (646)
+## Protocol (647)
 
 - [Case studies](cases/protocol.md)
 <!-- END GENERATED CASES -->
