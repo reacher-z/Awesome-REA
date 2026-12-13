@@ -2,12 +2,12 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "evidence-level-v1",
-  "generated_at": "2026-12-01T08:19:49+00:00",
-  "entry_count": 5588,
+  "generated_at": "2026-12-13T03:26:28+00:00",
+  "entry_count": 5589,
   "class_counts": {
    "0": 15,
    "1": 1270,
-   "2": 4096
+   "2": 4097
   },
   "unknown_count": 207,
   "c0_review_count": 15,
@@ -5825,6 +5825,36 @@
    },
    "reason": "code and docs only: no download method and no demo",
    "checked_at": "2026-12-01T05:33:42+00:00",
+   "evidence_status": "observed",
+   "runtime_status": "not-run",
+   "c0_candidate": false,
+   "evidence_class": 2,
+   "scope": "unknown",
+   "unknown_reason": null
+  },
+  {
+   "id": "rea-software-specific-guides",
+   "url": "https://reverse-engineer-anything.com/",
+   "basis": "page-fetch",
+   "signals": {
+    "code": true,
+    "code_basis": "linked-repo",
+    "docs": true,
+    "docs_bytes": 10972,
+    "docs_full": false,
+    "download": null,
+    "release_count": 0,
+    "release_asset_count": 0,
+    "demo": [
+     "image"
+    ],
+    "media_count": 1,
+    "download_links": [],
+    "archived": false,
+    "unavailable": false
+   },
+   "reason": "code and docs only: no download method",
+   "checked_at": "2026-12-13T03:26:27+00:00",
    "evidence_status": "observed",
    "runtime_status": "not-run",
    "c0_candidate": false,

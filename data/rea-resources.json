@@ -6310,5 +6310,42 @@
     ],
     "kind": "case-study",
     "class": "analysis"
+  },
+  {
+    "id": "rea-software-specific-guides",
+    "name": "Reverse Engineer Anything",
+    "url": "https://reverse-engineer-anything.com/",
+    "category": "community-labs",
+    "relationship": "community-learning-resource",
+    "kind": "learning-resource",
+    "targets": [
+      "app"
+    ],
+    "description_en": "Software-specific SKILL.md guides add application versions, file formats, plugins and input requirements to an AI agent's REA investigation workflow. Guides cover Photoshop, ZBrush, Geneious, AutoCAD and SOLIDWORKS, alongside a free 2048 preview. The public Photoshop excerpt describes PSD/PSB and UXP inspection, document metadata and comparisons of a minimal edit against reference output.",
+    "description_zh": "面向具体软件的 SKILL.md 指南，为 AI 智能体的 REA 调查流程补充应用版本、文件格式、插件和输入要求。指南覆盖 Photoshop、ZBrush、Geneious、AutoCAD 和 SOLIDWORKS，并提供免费的 2048 预览。公开的 Photoshop 节选介绍 PSD/PSB 与 UXP 检查、文档元数据记录，以及将最小编辑结果与参考输出进行比较的步骤。",
+    "evidence_url": "https://reverse-engineer-anything.com/software/photoshop",
+    "additional_evidence_urls": [
+      "https://reverse-engineer-anything.com/",
+      "https://reverse-engineer-anything.com/software/2048",
+      "https://reverse-engineer-anything.com/pricing",
+      "https://reverse-engineer-anything.com/terms-of-service",
+      "https://reverse-engineer-anything.com/about"
+    ],
+    "verified_at": "2026-12-13T03:23:23Z",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Use an AI coding agent that can read the extracted SKILL.md and reference notes, with REA installed separately. Native comparisons require the relevant application and authorized input files.",
+      "Premium guides require an account and one credit per unlock, with free repeat downloads on that account. New accounts receive one free credit valid for seven days; paid credit packs are listed as opening soon.",
+      "The 2048 preview is free and can be downloaded without an account.",
+      "Guide instructions are in English; the website offers English and Traditional Chinese interfaces.",
+      "Site terms license unlocked guides for the user's own work and prohibit resale, republication or sharing of paid guides as a substitute for purchasing them. Target software and analysis tools retain their own license requirements."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "scope",
+      "scope",
+      "license"
+    ]
   }
 ]
