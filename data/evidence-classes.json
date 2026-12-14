@@ -2,14 +2,14 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "evidence-level-v1",
-  "generated_at": "2026-12-01T08:19:49+00:00",
-  "entry_count": 5588,
+  "generated_at": "2026-12-12T12:20:57+00:00",
+  "entry_count": 5589,
   "class_counts": {
    "0": 15,
    "1": 1270,
    "2": 4096
   },
-  "unknown_count": 207,
+  "unknown_count": 208,
   "c0_review_count": 15,
   "c0_review_file": "data/evidence-class-zero-reviews.json",
   "method": "GitHub REST API observations (repo meta, releases, README) for GitHub URLs; page observations for other hosts. The automatic rubric caps at Level 1. Level 0 requires a manual review of scope, version and primary evidence in data/evidence-class-zero-reviews.json. Notes-only and unreadable sources are marked Unknown. Each entry keeps its own checked_at; Level 0 reviews may pin a later README commit than the signal observation.",
@@ -162560,6 +162560,36 @@
    "evidence_class": 1,
    "scope": "partial",
    "unknown_reason": null
+  },
+  {
+   "id": "resource-cracker",
+   "url": "https://www.pelock.com/products/resource-cracker",
+   "basis": "page-fetch",
+   "signals": {
+    "code": false,
+    "code_basis": null,
+    "docs": true,
+    "docs_bytes": 23413,
+    "docs_full": true,
+    "download": null,
+    "release_count": 0,
+    "release_asset_count": 0,
+    "demo": [
+     "image"
+    ],
+    "media_count": 33,
+    "download_links": [],
+    "archived": false,
+    "unavailable": false
+   },
+   "reason": "no code behind the entry URL",
+   "checked_at": "2026-12-12T12:20:57+00:00",
+   "evidence_status": "observed",
+   "runtime_status": "not-run",
+   "c0_candidate": false,
+   "evidence_class": null,
+   "scope": "notes",
+   "unknown_reason": "notes"
   }
  ]
 }

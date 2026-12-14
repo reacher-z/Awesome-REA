@@ -47002,5 +47002,13 @@
       "软件渲染由测试关卡与 C 参考实现逐像素比对，GLQuake 观感则通过 OpenGL 3.3 渲染器提供。",
       "采用 GPL-2.0 许可证，LibreQuake 数据为 BSD-3-Clause。"
     ]
+  },
+  "resource-cracker": {
+    "name": "Resource Cracker 资源查看与编辑器",
+    "requirements": [
+      "Resource Cracker 1.0 支持 Windows 7 SP1、8、8.1、10 和 11（32 位或 64 位）；需要 .NET Framework 4.8、512 MB 内存和 80 MB 可用磁盘空间。",
+      ".NET IL、ReadyToRun 和 Native AOT 模式用于编辑 Win32 资源；工具会列出托管 .NET 资源，但无法重写。遇到超出文档所列资源布局限制的 NE 文件时会拒绝保存，并保留原文件。",
+      "PELock 将该程序列为免费软件。产品页未注明软件许可证类型。"
+    ]
   }
 }
