@@ -166095,5 +166095,38 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "rust-anything",
+    "name": "Rust Anything",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "category": "agent-workflows",
+    "relationship": "independent-agent-integration",
+    "kind": "tool",
+    "targets": [
+      "app"
+    ],
+    "description_en": "Rust Anything is a CLI, MCP server and agent skill for porting an application to Rust one function at a time: it records what the original code returns, throws and prints, replays those cases against the Rust your coding agent writes, and passes the port only when every recorded case matches.",
+    "description_zh": "Rust Anything 是一个命令行工具、MCP 服务器和智能体技能，用于把应用逐个函数移植到 Rust：它记录原始代码的返回值、抛出的错误和输出，把这些用例回放到编码智能体编写的 Rust 代码上，只有所有记录的用例都一致时才判定移植通过。",
+    "evidence_url": "https://github.com/erkamyaman/rust-anything/blob/ebf0a933856c3a5aa826f5556e6fa63ba22700ef/README.md",
+    "verified_at": "2026-12-12",
+    "added_at": "2026-12-12",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Installs with cargo, npm, Homebrew, Scoop, a .deb package or Nix; rust-anything setup adds it to Claude Code, Codex, Cursor, Gemini CLI and OpenCode, and other MCP clients can run rust-anything mcp.",
+      "Needs the original application's source, the runtimes it uses and a coding agent to write the Rust; recording runs the original's real code, with an optional no-network sandbox.",
+      "Verified on real projects in TypeScript/JavaScript, Python, Go, Ruby, Java, C, C# and PHP; Kotlin, PowerShell and Swift are covered by the repository's fixture tests. The one-command go flow profiles TS/JS, Python, Go, Ruby and Java.",
+      "Whole CLIs and HTTP servers move over unit by unit behind a Rust front door that sends unported requests to the original.",
+      "A passing gate means the port matched the original on every recorded case, plus cargo fmt, clippy, cargo test, an unsafe check and a stub check.",
+      "MIT-licensed."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "scope",
+      "scope",
+      "testing",
+      "license"
+    ]
   }
 ]

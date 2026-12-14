@@ -47002,5 +47002,16 @@
       "软件渲染由测试关卡与 C 参考实现逐像素比对，GLQuake 观感则通过 OpenGL 3.3 渲染器提供。",
       "采用 GPL-2.0 许可证，LibreQuake 数据为 BSD-3-Clause。"
     ]
+  },
+  "rust-anything": {
+    "name": "Rust Anything",
+    "requirements": [
+      "可通过 cargo、npm、Homebrew、Scoop、.deb 安装包或 Nix 安装；rust-anything setup 会把它添加到 Claude Code、Codex、Cursor、Gemini CLI 和 OpenCode，其他 MCP 客户端可运行 rust-anything mcp。",
+      "需要原始应用的源码、它所用的运行时，以及一个编写 Rust 代码的编码智能体；录制会运行原始代码，可选启用无网络沙箱。",
+      "已在 TypeScript/JavaScript、Python、Go、Ruby、Java、C、C# 和 PHP 的真实项目上验证；Kotlin、PowerShell 和 Swift 由仓库的测试夹具覆盖。一键 go 流程可对 TS/JS、Python、Go、Ruby 和 Java 做性能分析。",
+      "完整的命令行程序和 HTTP 服务器可在 Rust 前门之后逐个单元迁移，尚未移植的请求交给原始程序处理。",
+      "gate 通过表示移植在所有记录的用例上与原始程序一致，并通过 cargo fmt、clippy、cargo test、unsafe 检查和桩代码检查。",
+      "采用 MIT 许可证。"
+    ]
   }
 }
