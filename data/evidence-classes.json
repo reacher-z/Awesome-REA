@@ -2,12 +2,12 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "evidence-level-v1",
-  "generated_at": "2026-12-01T08:19:49+00:00",
-  "entry_count": 5588,
+  "generated_at": "2026-12-11T08:32:34+00:00",
+  "entry_count": 5589,
   "class_counts": {
    "0": 15,
    "1": 1270,
-   "2": 4096
+   "2": 4097
   },
   "unknown_count": 207,
   "c0_review_count": 15,
@@ -162559,6 +162559,34 @@
    "c0_candidate": false,
    "evidence_class": 1,
    "scope": "partial",
+   "unknown_reason": null
+  },
+  {
+   "id": "calvados-airpods-pro-3-firmware-case",
+   "url": "https://gist.github.com/labodj/f1f7458316ed953df1ed0b9c4c87a8f5",
+   "basis": "page-fetch",
+   "signals": {
+    "code": true,
+    "code_basis": "linked-repo",
+    "docs": true,
+    "docs_bytes": 8442,
+    "docs_full": false,
+    "download": null,
+    "release_count": 0,
+    "release_asset_count": 0,
+    "demo": [],
+    "media_count": 0,
+    "download_links": [],
+    "archived": false,
+    "unavailable": false
+   },
+   "reason": "code and docs only: no download method and no demo",
+   "checked_at": "2026-12-11T08:32:33+00:00",
+   "evidence_status": "observed",
+   "runtime_status": "not-run",
+   "c0_candidate": false,
+   "evidence_class": 2,
+   "scope": "unknown",
    "unknown_reason": null
   }
  ]

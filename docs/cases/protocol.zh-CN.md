@@ -6,7 +6,7 @@
 
 [English](protocol.md)
 
-**646 个案例**
+**647 个案例**
 
 - [**tdxdata：用 Python 重建通达信 2026 行情协议**](https://github.com/ShanNing-YU/a-share-tdxdata) - 纯 Python 库，重建通达信 2026 新版 A 股行情协议，无需官方客户端即可获取行情数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/tdxdata-case/)</sub>
 - [**433home：重建 REV 插座遥控信号**](https://github.com/jadeaffenjaeger/433home) - 433home 还原了 REV 无线插座的 433 MHz 控制信号。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/433home-case/)</sub>
@@ -654,4 +654,5 @@
 - [**hw-harness：扫描仪 USB 协议调查**](https://github.com/cschalle/hw-harness) - 记录作者报告的扫描仪调查：比较厂商驱动的 USB 控制传输与 Linux 驱动的记录，推断初始化、时序及分辨率参数。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/hw-harness-reference-case/)</sub>
 - [**NJFE：用于电脑检查的 Soulear 相机协议桥接**](https://github.com/WildweaselMS/NJFE) - 在 ESP32-C3 桥接器与 Python 电脑查看器中复用 otoscope 经逆向得到的 i4season／Soulear 协议。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/njfe-ear-camera-bridge-case/)</sub>
 - [**open-appleremote：Siri Remote 协议重建**](https://github.com/a-funk/open-appleremote) - 重建第一代 Siri Remote 在 Linux 上的蓝牙报告，解析按键、触摸与 tvOS 风格手势。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/open-appleremote-case/)</sub>
+- [**Calvados：在 Linux 上更新 AirPods Pro 3 耳机和 A3122 充电盒固件**](https://gist.github.com/labodj/f1f7458316ed953df1ed0b9c4c87a8f5) - Calvados 记录了在 Linux 上通过蓝牙分别更新 AirPods Pro 3 耳机和 A3122 充电盒固件的方法。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/calvados-airpods-pro-3-firmware-case/)</sub>
 <!-- END GENERATED CASES -->

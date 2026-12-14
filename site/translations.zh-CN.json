@@ -47002,5 +47002,14 @@
       "软件渲染由测试关卡与 C 参考实现逐像素比对，GLQuake 观感则通过 OpenGL 3.3 渲染器提供。",
       "采用 GPL-2.0 许可证，LibreQuake 数据为 BSD-3-Clause。"
     ]
+  },
+  "calvados-airpods-pro-3-firmware-case": {
+    "name": "Calvados：在 Linux 上更新 AirPods Pro 3 耳机和 A3122 充电盒固件",
+    "requirements": [
+      "充电盒更新使用带蓝牙的 Linux 主机、已配对且放入 A3122 充电盒的 AirPods Pro 3 耳机、USB-C 供电、Apple 原版 A3064 与 A3122 固件包，以及对 Apple 签名服务的网络访问。",
+      "作者报告的硬件结果覆盖一套 A3063/A3064 耳机及其 A3122 充电盒从 8B34 更新至 9B47 的过程。其他充电盒型号、更新失败后的恢复及 Android 实机更新超出此次测试范围。",
+      "复核时，两条更新实现均在 Calvados 上游的 PR 中等待审阅。",
+      "Rust 工作区声明采用 MIT 许可证。Apple 固件需另行获取。"
+    ]
   }
 }
