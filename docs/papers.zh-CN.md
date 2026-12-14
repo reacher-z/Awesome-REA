@@ -4,7 +4,7 @@
 
 [← 返回 README](../README.zh-CN.md#papers) · [English](papers.md) · **简体中文**
 
-**442 篇论文**，按主题分组，组内按年份从新到旧排列。每行列出摘要首句、英文原题、发表场所、状态与第一作者，中文标题为译名。
+**443 篇论文**，按主题分组，组内按年份从新到旧排列。每行列出摘要首句、英文原题、发表场所、状态与第一作者，中文标题为译名。
 
 [浏览论文目录](https://awesomerea.org/zh/papers/) · [完整书目 JSON](../data/papers.json) · [推荐论文](https://github.com/reacher-z/Awesome-REA/issues/new?template=paper.yml)
 
@@ -16,7 +16,7 @@
 - [游戏重建与逆向工程](#papers-game-reconstruction) (15)
 - [应用重建与分析](#papers-app-reconstruction) (22)
 - [固件分析与重托管](#papers-firmware-analysis) (55)
-- [协议推断与分析](#papers-protocol-analysis) (33)
+- [协议推断与分析](#papers-protocol-analysis) (34)
 
 每篇论文的“完整条目”提供完整摘要、研究范围与局限、全部作者和引文。
 
@@ -489,6 +489,7 @@
 - [**基于连续片段相似性的二进制网络协议消息类型识别**](https://doi.org/10.1109/infocom41043.2020.9155275) - 该方法比较基于字段的特征向量，结合 Hirschberg 对齐与 DBSCAN，并自动配置分析参数。 <sub>原题：*Message Type Identification of Binary Network Protocols using Continuous Segment Similarity* · IEEE INFOCOM 2020 - IEEE Conference on Computer Communications · 会议论文 · Stephan Kleber 等 · [PDF](https://arxiv.org/pdf/2002.03391) · [完整条目](https://awesomerea.org/zh/papers/paper-message-type-identification-of-binary-network/)</sub>
 - [**LibreCAN：自动化 CAN 报文翻译器**](https://dl.acm.org/doi/10.1145/3319535.3363190) - LibreCAN 在没有整车厂 DBC 翻译文件的情况下，根据在车辆 OBD-II 接口记录的流量逆向专有的 CAN 报文格式。 <sub>原题：*LibreCAN: Automated CAN Message Translator* · ACM CCS 2019 · 会议论文 · Mert D. Pesé 等 · [PDF](https://rtcl.eecs.umich.edu/rtclweb/assets/publications/2019/fv075-peseA.pdf) · [完整条目](https://awesomerea.org/zh/papers/paper-librecan/)</sub>
 - [**无线协议自动逆向工程**](https://www.usenix.org/conference/woot19/presentation/pohl) - 从解调后的物理层捕获数据推断专有无线协议的报文格式：先依据前导码和同步字对齐报文，再结合 RSSI 与专用引擎标注长度、地址、序列号和校验和字段，并可利用已知地址或字段位置等先验信息。 <sub>原题：*Automatic Wireless Protocol Reverse Engineering* · 13th USENIX Workshop on Offensive Technologies (WOOT 19) 2019 · 会议论文 · Johannes Pohl 等 · [PDF](https://www.usenix.org/system/files/woot19-paper_pohl.pdf) · [代码](https://github.com/jopohl/urh) · [完整条目](https://awesomerea.org/zh/papers/paper-wireless-protocol-re/)</sub>
+- [**协议逆向工程算法综述：静态流量分析工具的分解**](https://doi.org/10.1109/COMST.2018.2867544) - 将协议推断工具拆解为统一的八步流程，比较各步骤如何从已记录的网络流量中恢复协议结构与行为。 <sub>原题：*Survey of Protocol Reverse Engineering Algorithms: Decomposition of Tools for Static Traffic Analysis* · IEEE Communications Surveys &amp; Tutorials 2019 · 期刊论文 · Stephan Kleber 等 · [PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8449079) · [完整条目](https://awesomerea.org/zh/papers/paper-pre-survey-kleber/)</sub>
 - [**基于连续序列模式算法的协议规范提取**](https://doi.org/10.1109/access.2019.2905353) - 采用连续序列模式算法推断协议字段、消息和交互流程的格式，以及协议语义和有限状态机；用 HTTP 和 DNS 评估消息格式推断。 <sub>原题：*Protocol Specification Extraction Based on Contiguous Sequential Pattern Algorithm* · IEEE Access 2019 · 期刊论文 · Young-Hoon Goo 等 · [PDF](https://ieeexplore.ieee.org/ielx7/6287639/8600701/08667834.pdf) · [完整条目](https://awesomerea.org/zh/papers/paper-protocol-specification-extraction-based-on-contiguous/)</sub>
 - [**NEMESYS：通过分析单条报文的内在结构逆向推断网络报文语法**](https://www.usenix.org/conference/woot18/presentation/kleber) - 根据单条二进制协议报文内比特一致性的变化，推断近似字段边界，并提出格式匹配分数，将推断的分段结果与已知协议解析器进行比较。 <sub>原题：*NEMESYS: Network Message Syntax Reverse Engineering by Analysis of the Intrinsic Structure of Individual Messages* · 12th USENIX Workshop on Offensive Technologies (WOOT 18) 2018 · 会议论文 · Stephan Kleber 等 · [PDF](https://www.usenix.org/system/files/conference/woot18/woot18-paper-kleber.pdf) · [代码](https://github.com/vs-uulm/nemesys) · [完整条目](https://awesomerea.org/zh/papers/paper-nemesys/)</sub>
 - [**定制协议剖析：基于 IEEE 802.15.4 的定制协议自动分析**](https://doi.org/10.1145/2939918.2939921) - WASp对采集的数据包分组，将基于IEEE 802.15.4的定制协议重构到字节级，并生成数据包用于验证分析结果或实施伪装。 <sub>原题：*Dissecting Customized Protocols: Automatic Analysis for Customized Protocols based on IEEE 802.15.4* · WiSec'16 2016 · 会议论文 · Kibum Choi 等 · [PDF](https://dl.acm.org/doi/pdf/10.1145/2939918.2939921) · [完整条目](https://awesomerea.org/zh/papers/paper-dissecting-customized-protocols/)</sub>

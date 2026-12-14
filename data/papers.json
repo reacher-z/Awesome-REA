@@ -22602,5 +22602,62 @@
     "date_basis_zh": "DOI 的 Crossref 记录中的发表日期。",
     "metadata_notes_zh": "发表场所和日期来自该 DOI 的 Crossref 记录。",
     "added_at": "2026-11-10"
+  },
+  {
+    "id": "paper-pre-survey-kleber",
+    "title": "Survey of Protocol Reverse Engineering Algorithms: Decomposition of Tools for Static Traffic Analysis",
+    "authors": [
+      "Stephan Kleber",
+      "Lisa Maile",
+      "Frank Kargl"
+    ],
+    "year": 2019,
+    "publication_date": null,
+    "date_precision": "year",
+    "date_basis": "The publisher-deposited Crossref record gives 2019 for the published journal issue.",
+    "venue": "IEEE Communications Surveys & Tutorials",
+    "publication_status": "journal-article",
+    "arxiv_id": null,
+    "arxiv_version_reviewed": null,
+    "first_arxiv_date": null,
+    "doi": "10.1109/COMST.2018.2867544",
+    "url": "https://doi.org/10.1109/COMST.2018.2867544",
+    "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8449079",
+    "code_url": null,
+    "project_url": null,
+    "targets": [
+      "protocol"
+    ],
+    "description_en": "Decomposes protocol-inference tools into a common eight-step workflow and compares their algorithms for recovering protocol structure and behavior from recorded network traffic.",
+    "description_zh": "将协议推断工具拆解为统一的八步流程，比较各步骤如何从已记录的网络流量中恢复协议结构与行为。",
+    "scope_limitations_en": "Focuses on offline static traffic-trace analysis through 2018, before LLM-based inference, with binary-assisted and active inference outside its scope. Limited public implementations constrain reproducibility.",
+    "scope_limitations_zh": "聚焦截至 2018 年的离线静态流量轨迹分析，早于基于大语言模型的推断研究；范围限于静态流量，不涵盖二进制辅助分析和主动推断。公开实现较少，限制了研究的可复现性。",
+    "why_fits_en": "Organizes protocol reverse-engineering algorithms by inference task.",
+    "why_fits_zh": "按推断任务组织协议逆向工程算法。",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1109/COMST.2018.2867544",
+      "https://kleber.space/en/research",
+      "https://research.tue.nl/en/publications/survey-of-protocol-reverse-engineering-algorithms-decomposition-o/",
+      "https://doi.org/10.18725/OPARU-11021"
+    ],
+    "metadata_notes": "Crossref and the institutional bibliography identify volume 21, issue 1, pages 526-561 (2019). The author's research page links a 2018 repository version under the separate DOI 10.18725/OPARU-11021.",
+    "kind": "research",
+    "verified_at": "2026-12-13",
+    "verification": "source-reviewed",
+    "runtime_tested": false,
+    "title_zh": "协议逆向工程算法综述：静态流量分析工具的分解",
+    "date_basis_zh": "出版商提交至 Crossref 的记录将正式期刊卷期年份标为 2019 年。",
+    "metadata_notes_zh": "Crossref 与机构书目确认正式卷期为第 21 卷第 1 期，526–561 页（2019 年）。作者研究页面另附机构存档版本，其年份为 2018 年，使用独立 DOI 10.18725/OPARU-11021。",
+    "citation": {
+      "container_title": "IEEE Communications Surveys & Tutorials",
+      "volume": "21",
+      "issue": "1",
+      "pages": "526-561",
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "sources": [
+        "https://api.crossref.org/works/10.1109/COMST.2018.2867544",
+        "https://research.tue.nl/en/publications/survey-of-protocol-reverse-engineering-algorithms-decomposition-o/"
+      ]
+    }
   }
 ]
