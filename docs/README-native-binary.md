@@ -4,7 +4,7 @@
 
 [← Back to the README](../README.md#native-binary) · **English** · [简体中文](README-native-binary.zh-CN.md)
 
-**462 more tools** in this section, after the first 20 in the README.
+**463 more tools** in this section, after the first 20 in the README.
 
 - [**Decompiler Explorer**](https://dogbolt.org) - Web service at dogbolt.org that runs one small uploaded executable through many decompilers and shows their C-like output side by side, described as Compiler Explorer in reverse. <sub>Tool · [Full entry](https://awesomerea.org/resources/decompiler-explorer/)</sub>
 - [**pwndbg**](https://github.com/pwndbg/pwndbg) - Python plug-in that loads into GDB, or runs as a REPL around LLDB, to make live program state easier to inspect. <sub>Tool · [Full entry](https://awesomerea.org/resources/pwndbg/)</sub>
@@ -468,4 +468,5 @@
 - [**PureRef-format: generating and converting .pur reference boards**](https://github.com/FyorDev/PureRef-format) - A Python tool and module built from a reverse-engineered PureRef .pur file format: it generates organised reference boards from folders of images and converts .pur files to or from other formats. <sub>Tool · Also: App · [Full entry](https://awesomerea.org/resources/pureref-format/)</sub>
 - [**KN Win32 API Monitor: a modern API monitoring workstation**](https://github.com/kernullist/KnWin32ApiMonitor) - A modern Windows 10 and 11 API monitoring workstation for security engineering, reverse engineering, debugging and anti-cheat research, rebuilt around a modern desktop UI, native helper contracts and generated API metadata. <sub>Tool · [Full entry](https://awesomerea.org/resources/kn-win32-api-monitor/)</sub>
 - [**LyScript: dynamic debugging and analysis for x32/x64dbg**](https://github.com/lyshark/LyScript) - A dynamic debugging and analysis component for x32dbg and x64dbg that works as an AI-driven copilot for reverse engineering, vulnerability research and malware analysis. <sub>Tool · [Full entry](https://awesomerea.org/resources/lyscript/)</sub>
+- [**XRef**](https://github.com/alex09x/xref) - Inspects compiled programs from the command line, finding cross-references and call relationships and rendering functions as pseudo-C or pseudo-C#. <sub>Tool · Also: Game · [Full entry](https://awesomerea.org/resources/xref-cli/)</sub>
 <!-- END GENERATED SECTION -->

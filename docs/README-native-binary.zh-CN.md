@@ -4,7 +4,7 @@
 
 [← 返回 README](../README.zh-CN.md#native-binary) · [English](README-native-binary.md) · **简体中文**
 
-**462 个工具**（本分区前 20 个见 README）。
+**463 个工具**（本分区前 20 个见 README）。
 
 - [**Decompiler Explorer 反编译器对比服务**](https://dogbolt.org) - 位于 dogbolt.org 的网络服务：将上传的单个小型可执行文件交给多款反编译器处理，并排显示它们输出的类 C 代码，自称“反向的 Compiler Explorer”。 <sub>工具 · [完整条目](https://awesomerea.org/zh/resources/decompiler-explorer/)</sub>
 - [**pwndbg GDB/LLDB 调试增强插件**](https://github.com/pwndbg/pwndbg) - 可加载到 GDB 中、或作为 LLDB 外层 REPL 运行的 Python 插件，使运行中程序的状态更易检查。 <sub>工具 · [完整条目](https://awesomerea.org/zh/resources/pwndbg/)</sub>
@@ -468,4 +468,5 @@
 - [**PureRef-format：生成与转换 .pur 参考板**](https://github.com/FyorDev/PureRef-format) - 基于逆向出的 PureRef .pur 文件格式编写的 Python 工具与模块：可从图片目录自动生成排布好的参考板，也能在 .pur 与其他格式之间转换。 <sub>工具 · 也适用：应用 · [完整条目](https://awesomerea.org/zh/resources/pureref-format/)</sub>
 - [**KN Win32 API Monitor：现代 API 监控工作台**](https://github.com/kernullist/KnWin32ApiMonitor) - 面向 Windows 10/11 的现代 API 监控工作台，用于安全工程、逆向、调试与反作弊研究，围绕现代桌面界面、原生辅助进程契约与自动生成的 API 元数据重建。 <sub>工具 · [完整条目](https://awesomerea.org/zh/resources/kn-win32-api-monitor/)</sub>
 - [**LyScript：x32/x64dbg 的动态调试与分析**](https://github.com/lyshark/LyScript) - 面向 x32dbg 与 x64dbg 的动态调试与分析组件，作为逆向、漏洞挖掘与恶意软件分析的 AI 辅助驾驶工具。 <sub>工具 · [完整条目](https://awesomerea.org/zh/resources/lyscript/)</sub>
+- [**XRef 命令行二进制分析工具**](https://github.com/alex09x/xref) - 在命令行中检查已编译程序，查找交叉引用和函数调用关系，并以伪 C 或伪 C# 显示函数。 <sub>工具 · 也适用：游戏 · [完整条目](https://awesomerea.org/zh/resources/xref-cli/)</sub>
 <!-- END GENERATED SECTION -->
