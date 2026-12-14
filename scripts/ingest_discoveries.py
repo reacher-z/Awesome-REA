@@ -427,6 +427,7 @@ TRACKERS = {
     'readme-discovery': 'Scheduled README discovery and discovery ingest are failing',
     'artifact-leads': 'Public artifact lead discovery is failing',
     'discovery-leads': 'Followed-source lead discovery and lead ingest are failing',
+    'evidence-classes': 'The evidence class refresh is failing',
     'repository-metadata': 'The repository metadata refresh is failing',
 }
 FAILED_RESULTS = {'failure', 'cancelled'}
@@ -436,6 +437,10 @@ TRACKER_NOTES = {
            'Open the latest run for the failing step. Scan failures keep the previous checkpoint; an ingest failure '
            'leaves its pull request open for inspection, and the next successful run supersedes it.',
            'automated-discovery-ingest'),
+    'evidence-classes': ('Evidence classes on main generated at',
+                         'Open the latest run for the failing step. A failed refresh commits nothing to main, so the '
+                         'committed evidence levels stay as they were; a refresh pull request left open is updated by '
+                         'the next run.', 'evidence-class-refresh'),
     'repository-metadata': ('Snapshot on main observed at',
                             'Open the latest run for the failing step. A failed refresh commits nothing to main, so the '
                             'pages keep the previous snapshot and its date; a refresh pull request left open is updated '
@@ -494,6 +499,9 @@ def report(key: str, results: dict) -> int:
         if key == 'discovery-leads':
             import discovery_leads
             last_ingest = discovery_leads.summary(ROOT)['last_successful_collection_at']
+        elif key == 'evidence-classes':
+            import classify_evidence_classes
+            last_ingest = classify_evidence_classes.generated_at()
         elif key == 'repository-metadata':
             import repository_metadata
             last_ingest = repository_metadata.observed_at()
