@@ -120793,14 +120793,14 @@
     ],
     "reconstruction_method": "engine-reimplementation",
     "class": "game-dev",
-    "description_en": "ChronoStorm reimplements the engines of Command & Conquer: Red Alert 2 and Yuri's Revenge in Python and Pygame. It extracts MIX archives and renders SHP sprites and VXL voxels. Map parsing and the isometric grid are still open.",
-    "description_zh": "ChronoStorm 用 Python 和 Pygame 重实现《命令与征服：红色警戒2》和《尤里的复仇》的引擎。它可以提取 MIX 包，并渲染 SHP 精灵和 VXL 体素。地图解析和等距网格仍未完成。",
+    "description_en": "ChronoStorm reimplements the engines of Command & Conquer: Red Alert 2 and Yuri's Revenge in Python and Pygame. It mounts encrypted original MIX archives, discovers multiplayer maps, and enters original RA2 maps with terrain, SHP buildings, sidebar, shroud, and construction UI. Prototype movement, combat, production, economy, and configurable skirmish systems are under active development, while rendering fidelity, retail skirmish acceptance, and Yuri's Revenge support remain in progress.",
+    "description_zh": "ChronoStorm 用 Python 和 Pygame 重实现《命令与征服：红色警戒2》和《尤里的复仇》的引擎。它可以挂载加密的原版 MIX 档案、发现多人地图，并进入原版 RA2 地图，显示地形、SHP 建筑、侧边栏、战争迷雾和建造界面。移动、战斗、生产、经济和可配置遭遇战系统仍处于原型开发阶段，渲染保真度、零售资源遭遇战验收和《尤里的复仇》支持也在继续完善。",
     "requirements": [
-      "Python 3.10 or newer and Pygame 2.5 or newer. The player supplies their own MIX asset files.",
+      "Python 3.10 or newer, Pygame 2.5 or newer, and PyCryptodome 3.23 as listed in requirements.txt. Original-resource mode requires legally owned RA2/YR game files; the asset-free prototype mode does not.",
       "License: MIT."
     ],
-    "evidence_url": "https://github.com/cookgreen/ChronoStorm/blob/60293d628c7632eafca97359bd220ead17effba1/README.md",
-    "verified_at": "2026-11-07",
+    "evidence_url": "https://github.com/cookgreen/ChronoStorm/blob/32edb5a315c131c7d8503cf3134d7dc3dfa84a57/README.md",
+    "verified_at": "2026-12-06",
     "verification": "source-reviewed",
     "added_at": "2026-11-09"
   },
