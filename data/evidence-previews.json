@@ -2,11 +2,11 @@
   "schema_version": 1,
   "meta": {
     "spec_version": "evidence-preview-v1",
-    "generated_at": "2026-12-01T08:46:04+00:00",
-    "entry_count": 1254,
-    "class_entry_count": 1285,
+    "generated_at": "2026-12-09T06:53:53+00:00",
+    "entry_count": 1255,
+    "class_entry_count": 1286,
     "class_counts": {
-      "image": 1214,
+      "image": 1215,
       "video": 40
     },
     "missing_count": 31,
@@ -3825,6 +3825,15 @@
       "source_url": "https://github.com/MikeCoder96/HappyLighting-py",
       "revision": "82fdd49742486d27410fad2b526853c849d07207",
       "checked_at": "2026-11-09T01:38:42+00:00"
+    },
+    {
+      "id": "harnessbench",
+      "image_url": "https://github.com/reacher-z.png",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/reacher-z/HarnessBench",
+      "revision": "77bf32c29a2bda1b3407d6acccb09275dfd66890",
+      "checked_at": "2026-12-09T06:53:53+00:00"
     },
     {
       "id": "harvest-moon-snes-c",

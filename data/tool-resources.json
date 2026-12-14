@@ -166095,5 +166095,68 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "webharbor",
+    "name": "WebHarbor",
+    "url": "https://github.com/aiming-lab/WebHarbor",
+    "category": "web-analysis",
+    "relationship": "learning",
+    "kind": "project",
+    "class": "website",
+    "targets": [
+      "website"
+    ],
+    "description_en": "Suite of 153 Dockerized mirrors of real websites with bundled imagery, SQLite backends, and 3,518 Harbor tasks for evaluating and training browser agents on authenticated and stateful web workflows.",
+    "description_zh": "包含 153 个本地 Docker 化真实网站镜像（内置实景图片与 SQLite 后端）与 3,518 个 Harbor 任务的基准套件，用于评测和强化学习训练需要登录态与状态变更的网页智能体。",
+    "evidence_url": "https://github.com/aiming-lab/WebHarbor/blob/db506e3a28d8829a8295a2bb5f06c299e1db47f6/README.md",
+    "additional_evidence_urls": [
+      "https://arxiv.org/abs/2611.03634",
+      "https://aiming-lab.github.io/WebHarbor/"
+    ],
+    "verified_at": "2026-12-09",
+    "added_at": "2026-12-09",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires Docker to run the prebuilt wildawm/webharbor:latest image (about 20 GB for all 153 sites, exposing ports 40000-40152 and the :8101 reset control plane) or per-site <site>-v1 images; Harbor task datasets are hosted on Hugging Face.",
+      "Client-heavy dynamic widgets such as interactive maps and live tickers use static surrogates; mirrors reference third-party website layouts and assets for non-commercial research use.",
+      "Repository root currently has no LICENSE file; check upstream terms before redistribution."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
+    "id": "harnessbench",
+    "name": "HarnessBench",
+    "url": "https://github.com/reacher-z/HarnessBench",
+    "category": "agent-workflows",
+    "relationship": "learning",
+    "kind": "project",
+    "class": "analysis",
+    "targets": [
+      "website"
+    ],
+    "description_en": "Multi-runtime harness evaluation suite that holds a base model fixed and compares six browser-agent harnesses across 153 everyday live-website tasks in isolated containers.",
+    "description_zh": "多运行时智能体框架评测基准：在固定基础模型的前提下，于独立容器中横向对比六个浏览器智能体框架在 153 项日常真实网站任务上的表现。",
+    "evidence_url": "https://github.com/reacher-z/HarnessBench/blob/77bf32c29a2bda1b3407d6acccb09275dfd66890/README.md",
+    "additional_evidence_urls": [
+      "https://harness-eval.com"
+    ],
+    "verified_at": "2026-12-09",
+    "added_at": "2026-12-09",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires Python 3.10+, uv, and Docker or Podman; installs via PyPI as harness-bench and reuses ClawBench's shared container base image and five-layer recording stack.",
+      "Cloud-hosted harnesses (stagehand and coze-studio) are opt-in and auto-skip when their API credentials are absent; initial full-matrix leaderboard scores are marked work in progress in the repository README.",
+      "Apache-2.0 for the repository; bundled harness adapters link to upstream projects under their own licenses."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
   }
 ]

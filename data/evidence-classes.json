@@ -2,12 +2,12 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "evidence-level-v1",
-  "generated_at": "2026-12-01T08:19:49+00:00",
-  "entry_count": 5588,
+  "generated_at": "2026-12-09T05:37:42+00:00",
+  "entry_count": 5590,
   "class_counts": {
    "0": 15,
-   "1": 1270,
-   "2": 4096
+   "1": 1271,
+   "2": 4097
   },
   "unknown_count": 207,
   "c0_review_count": 15,
@@ -162559,6 +162559,67 @@
    "c0_candidate": false,
    "evidence_class": 1,
    "scope": "partial",
+   "unknown_reason": null
+  },
+  {
+   "id": "webharbor",
+   "url": "https://github.com/aiming-lab/WebHarbor",
+   "basis": "github-rest",
+   "signals": {
+    "code": true,
+    "code_basis": "repo",
+    "docs": true,
+    "docs_bytes": 18335,
+    "docs_full": true,
+    "download": null,
+    "release_count": 0,
+    "release_asset_count": 0,
+    "demo": [],
+    "media_count": 0,
+    "download_links": [],
+    "archived": false,
+    "unavailable": false
+   },
+   "reason": "code and docs only: no download method and no demo",
+   "checked_at": "2026-12-09T05:37:36+00:00",
+   "evidence_status": "observed",
+   "runtime_status": "not-run",
+   "c0_candidate": false,
+   "evidence_class": 2,
+   "scope": "unknown",
+   "unknown_reason": null
+  },
+  {
+   "id": "harnessbench",
+   "url": "https://github.com/reacher-z/HarnessBench",
+   "basis": "github-rest",
+   "signals": {
+    "code": true,
+    "code_basis": "repo",
+    "docs": true,
+    "docs_bytes": 27484,
+    "docs_full": true,
+    "download": "package",
+    "release_count": 0,
+    "release_asset_count": 0,
+    "demo": [
+     "image"
+    ],
+    "media_count": 9,
+    "download_links": [
+     "uv tool install harness-bench",
+     "uv run harness-bench"
+    ],
+    "archived": false,
+    "unavailable": false
+   },
+   "reason": "complete evidence for a tool, integration, guide or analysis entry",
+   "checked_at": "2026-12-09T05:37:37+00:00",
+   "evidence_status": "observed",
+   "runtime_status": "not-run",
+   "c0_candidate": false,
+   "evidence_class": 1,
+   "scope": "analysis",
    "unknown_reason": null
   }
  ]
