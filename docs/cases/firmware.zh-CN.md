@@ -6,7 +6,7 @@
 
 [English](firmware.md)
 
-**182 个案例**
+**183 个案例**
 
 - [**free60：在没有官方应用的情况下让一台被放弃的 360 度相机复活**](https://github.com/frostyoni/free60) - 逆向 MADV Mini 这款 USB-C 全景相机，使其在 Linux 上重新可用：不依赖已下架的 Android 应用与失效的云服务，通过本地网页界面直接串流相机自带的 H.264 视频。 <sub>案例 · [完整条目](https://awesomerea.org/zh/resources/free60-camera-case/)</sub>
 - [**rtl51：在笔记本上模拟 Realtek 交换机固件**](https://github.com/brennoo/rtl51) - 模拟 Realtek RTL8372 与 RTL8373 交换机的 DW8051 芯片与二层交换结构，可在约两秒内启动未修改的厂商固件，并提供串口控制台、Web 界面、VLAN 与 STP 转发、UDP 端口隧道与抓包。 <sub>案例 · [完整条目](https://awesomerea.org/zh/resources/rtl51-case/)</sub>
@@ -190,4 +190,5 @@
 - [**Supermodel：Real3D Pro-1000 图像生成器的初步模拟**](https://github.com/trzy/Supermodel) - 为 Supermodel 街机模拟器加入对 Real3D Pro-1000 的模拟。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/supermodel-real3d-pro1000-emulation-case/)</sub>
 - [**flipper-telink：Tuya Zigbee 遥控器的替换固件**](https://github.com/ngxson/flipper-telink) - 一款 Flipper Zero 应用，以位操作驱动 Telink 的 SWire 调试接口，用于转储并重刷 TLSR825x Zigbee 设备；仓库还附有对转储固件的静态分析笔记，以及为其中两款设备全新编写的固件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/flipper-telink-tuya-remote-firmware-case/)</sub>
 - [**ThinkPad IMX471：为 Linux 恢复相机调校信息**](https://github.com/cschalle/mipi-fixes-x1-aura) - 从 Intel Windows 驱动包中恢复选定的相机调校结构，用于修复一个 ThinkPad 型号在 Linux 下的图像采集。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/thinkpad-imx471-camera-case/)</sub>
+- [**OpenPetCam：修正 Cinnado D1 相机的视频时钟**](https://github.com/crimeacs/OpenPetCam) - OpenPetCam 记录了基于 Thingino 的 Cinnado D1 相机自托管方案，并修正了 Ingenic T23 上 prudynt-t 串流程序的时间戳漂移。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openpetcam-t23-picture-clock-case/)</sub>
 <!-- END GENERATED CASES -->

@@ -4,7 +4,7 @@
 
 [← Back to the README](../README.md#resources) · **English** · [简体中文](cases.zh-CN.md)
 
-**4248 case studies**, grouped by section.
+**4249 case studies**, grouped by section.
 
 ## Contents
 
@@ -12,7 +12,7 @@
 - [Game](#game) (3011)
 - [App](#app) (263)
 - [Native Binary](#native-binary) (64)
-- [Firmware and Hardware](#firmware) (182)
+- [Firmware and Hardware](#firmware) (183)
 - [Protocol](#protocol) (646)
 
 <a id="website"></a>
@@ -53,7 +53,7 @@
 - [Case studies](cases/native-binary.md)
 
 <a id="firmware"></a>
-## Firmware and Hardware (182)
+## Firmware and Hardware (183)
 
 - [Case studies](cases/firmware.md)
 

@@ -4,7 +4,7 @@
 
 [← 返回 README](../README.zh-CN.md#资源) · [English](cases.md) · **简体中文**
 
-**4248 个案例**，按分区列出。
+**4249 个案例**，按分区列出。
 
 ## 目录
 
@@ -12,7 +12,7 @@
 - [Game · 游戏](#game) (3011)
 - [App · 应用](#app) (263)
 - [Native Binary · 原生二进制](#native-binary) (64)
-- [Firmware and Hardware · 固件与硬件](#firmware) (182)
+- [Firmware and Hardware · 固件与硬件](#firmware) (183)
 - [Protocol · 协议](#protocol) (646)
 
 <a id="website"></a>
@@ -53,7 +53,7 @@
 - [案例列表](cases/native-binary.zh-CN.md)
 
 <a id="firmware"></a>
-## Firmware and Hardware · 固件与硬件 (182)
+## Firmware and Hardware · 固件与硬件 (183)
 
 - [案例列表](cases/firmware.zh-CN.md)
 
