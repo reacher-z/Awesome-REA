@@ -166095,5 +166095,29 @@
       "scope",
       "license"
     ]
+  },
+  {
+    "id": "rewynth",
+    "name": "Rewynth",
+    "url": "https://github.com/nazeeh111/Rewynth",
+    "category": "native-analysis",
+    "relationship": "foundation",
+    "description_en": "Local workbench that recovers models of supported ARM64 functions and compares edits for differences in return values and declared memory state.",
+    "description_zh": "在本地恢复受支持的 ARM64 函数模型，并比较编辑前后的返回值和已声明的内存状态。",
+    "evidence_url": "https://github.com/nazeeh111/Rewynth/blob/14798c29980edb82fd2ab97ab2616a85912c97b6/README.md",
+    "additional_evidence_urls": [
+      "https://github.com/nazeeh111/Rewynth/blob/14798c29980edb82fd2ab97ab2616a85912c97b6/pyproject.toml",
+      "https://github.com/nazeeh111/Rewynth/blob/14798c29980edb82fd2ab97ab2616a85912c97b6/LICENSE"
+    ],
+    "verified_at": "2026-12-12",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Local analysis uses Python 3.11+ on macOS or Linux and accepts thin, little-endian ARM64 Mach-O or ELF files with named code symbols. Comparisons cover supported instructions and the declared input domain.",
+      "The browser lesson runs prepared C models. Original project code is MIT, and bundled excerpts retain their third-party license notices."
+    ],
+    "targets": [
+      "binary"
+    ],
+    "kind": "tool"
   }
 ]
