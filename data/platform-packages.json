@@ -2,7 +2,7 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "platform-packages-v2",
-  "generated_at": "2026-12-01T09:43:48+00:00",
+  "generated_at": "2026-12-10T18:24:12+00:00",
   "scope_classes": [
    "software",
    "website",
@@ -15,33 +15,33 @@
   "release_only_classes": [
    "game-dev"
   ],
-  "entry_count": 3389,
-  "data_entry_count": 3389,
-  "github_entry_count": 3289,
-  "collected_entry_count": 1493,
+  "entry_count": 3412,
+  "data_entry_count": 3412,
+  "github_entry_count": 3312,
+  "collected_entry_count": 1512,
   "unavailable_entry_count": 16,
   "non_github_entry_count": 100,
   "platform_entry_counts": {
-   "windows": 991,
-   "macos": 478,
-   "linux": 710,
-   "android": 243,
+   "windows": 1004,
+   "macos": 483,
+   "linux": 722,
+   "android": 251,
    "ios": 57,
    "web": 42,
    "freebsd": 20,
    "source": 122,
-   "other": 570
+   "other": 575
   },
   "platform_package_counts": {
-   "windows": 1519,
-   "macos": 800,
-   "linux": 1681,
-   "android": 315,
+   "windows": 1538,
+   "macos": 806,
+   "linux": 1697,
+   "android": 327,
    "ios": 65,
    "web": 51,
    "freebsd": 36,
    "source": 172,
-   "other": 1298
+   "other": 1307
   },
   "release_scope": "latest-stable+latest-prerelease",
   "method": "GitHub REST assets from the latest stable release and the latest prerelease, plus README download links/install commands where the class is not releases-only, for curated data points in the selected application classes. Asset names and install managers map to the platform key. Non-GitHub entries are retained as not-collected; unavailable repositories are not treated as having no packages.",
@@ -105000,6 +105000,968 @@
     "linux"
    ],
    "reason": "2 package/install signals across windows, linux"
+  },
+  {
+   "id": "aladdin-snes-decomp-recase",
+   "name": "Aladdin SNES Decompilation: a byte-exact reconstruction with a native remaster",
+   "url": "https://github.com/jeff-strutb/aladdinsvhc",
+   "class": "game-dev",
+   "repo": "jeff-strutb/aladdinsvhc",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "AladdinBuilder-1.04-Windows.zip",
+      "url": "https://github.com/jeff-strutb/aladdinsvhc/releases/download/v1.04/AladdinBuilder-1.04-Windows.zip",
+      "kind": "release-asset",
+      "tag": "v1.04",
+      "published_at": "2026-12-01T00:43:27Z"
+     }
+    ],
+    "macos": [
+     {
+      "platform": "macos",
+      "name": "AladdinBuilder-1.04-macOS.zip",
+      "url": "https://github.com/jeff-strutb/aladdinsvhc/releases/download/v1.04/AladdinBuilder-1.04-macOS.zip",
+      "kind": "release-asset",
+      "tag": "v1.04",
+      "published_at": "2026-12-01T00:43:27Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "AladdinBuilder-1.04-Linux-arm64.tar.gz",
+      "url": "https://github.com/jeff-strutb/aladdinsvhc/releases/download/v1.04/AladdinBuilder-1.04-Linux-arm64.tar.gz",
+      "kind": "release-asset",
+      "tag": "v1.04",
+      "published_at": "2026-12-01T00:43:27Z"
+     },
+     {
+      "platform": "linux",
+      "name": "AladdinBuilder-1.04-Linux-x86_64.tar.gz",
+      "url": "https://github.com/jeff-strutb/aladdinsvhc/releases/download/v1.04/AladdinBuilder-1.04-Linux-x86_64.tar.gz",
+      "kind": "release-asset",
+      "tag": "v1.04",
+      "published_at": "2026-12-01T00:43:27Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "reason": "4 package/install signals across windows, macos, linux"
+  },
+  {
+   "id": "mgs-twin-snakes-recomp-case",
+   "name": "Twin Snakes Recomp: a static recompilation of the GameCube port for PC, Linux, macOS and Android",
+   "url": "https://github.com/gminustwo/mgs-snakes",
+   "class": "game-dev",
+   "repo": "gminustwo/mgs-snakes",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:11+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "TwinSnakesRecomp-v1.1.2-windows-x64-compat.zip",
+      "url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-windows-x64-compat.zip",
+      "kind": "release-asset",
+      "tag": "v1.1.2",
+      "published_at": "2026-12-09T07:50:49Z"
+     },
+     {
+      "platform": "windows",
+      "name": "TwinSnakesRecomp-v1.1.2-windows-x64.zip",
+      "url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-windows-x64.zip",
+      "kind": "release-asset",
+      "tag": "v1.1.2",
+      "published_at": "2026-12-09T07:50:49Z"
+     }
+    ],
+    "macos": [
+     {
+      "platform": "macos",
+      "name": "TwinSnakesRecomp-v1.1.2-macos-arm64.zip",
+      "url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-macos-arm64.zip",
+      "kind": "release-asset",
+      "tag": "v1.1.2",
+      "published_at": "2026-12-09T07:50:49Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "TwinSnakesRecomp-v1.1.2-linux-aarch64.AppImage",
+      "url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-linux-aarch64.AppImage",
+      "kind": "release-asset",
+      "tag": "v1.1.2",
+      "published_at": "2026-12-09T07:50:49Z"
+     },
+     {
+      "platform": "linux",
+      "name": "TwinSnakesRecomp-v1.1.2-linux-x86_64-compat.AppImage",
+      "url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-linux-x86_64-compat.AppImage",
+      "kind": "release-asset",
+      "tag": "v1.1.2",
+      "published_at": "2026-12-09T07:50:49Z"
+     },
+     {
+      "platform": "linux",
+      "name": "TwinSnakesRecomp-v1.1.2-linux-x86_64.AppImage",
+      "url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-linux-x86_64.AppImage",
+      "kind": "release-asset",
+      "tag": "v1.1.2",
+      "published_at": "2026-12-09T07:50:49Z"
+     }
+    ],
+    "android": [
+     {
+      "platform": "android",
+      "name": "TwinSnakesRecomp-v1.1.2-android-arm64.apk",
+      "url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-android-arm64.apk",
+      "kind": "release-asset",
+      "tag": "v1.1.2",
+      "published_at": "2026-12-09T07:50:49Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+   ],
+   "reason": "7 package/install signals across windows, macos, linux, android"
+  },
+  {
+   "id": "tssm-pc-port-case",
+   "name": "The SpongeBob SquarePants Movie PC port: the GameCube decompilation built as a native Windows game",
+   "url": "https://github.com/aidp2/tssm-ports",
+   "class": "game-dev",
+   "repo": "aidp2/tssm-ports",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "TSSM-Dehydrated-0.9.9-Windows-x64.zip",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Windows-x64.zip",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     },
+     {
+      "platform": "windows",
+      "name": "TSSM-Dehydrated-0.9.9-Windows-x86.zip",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Windows-x86.zip",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     }
+    ],
+    "macos": [
+     {
+      "platform": "macos",
+      "name": "TSSM-Dehydrated-0.9.9-macOS.dmg",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-macOS.dmg",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     },
+     {
+      "platform": "macos",
+      "name": "TSSM-Dehydrated-0.9.9-macOS.zip",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-macOS.zip",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "TSSM-Dehydrated-0.9.9-Linux-x86_64.tar.gz",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Linux-x86_64.tar.gz",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     }
+    ],
+    "android": [
+     {
+      "platform": "android",
+      "name": "TSSM-Dehydrated-0.9.9-Android-32bit.apk",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Android-32bit.apk",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     },
+     {
+      "platform": "android",
+      "name": "TSSM-Dehydrated-0.9.9-Android.apk",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Android.apk",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     }
+    ],
+    "other": [
+     {
+      "platform": "other",
+      "name": "FFmpeg-n9.0.2.tar.gz",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/FFmpeg-n9.0.2.tar.gz",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     },
+     {
+      "platform": "other",
+      "name": "LEGAL-NOTICE.md",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/LEGAL-NOTICE.md",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     },
+     {
+      "platform": "other",
+      "name": "TSSM-Dehydrated-0.9.9-3DS.3dsx",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-3DS.3dsx",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     },
+     {
+      "platform": "other",
+      "name": "TSSM-Dehydrated-0.9.9-3DS.cia",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-3DS.cia",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     },
+     {
+      "platform": "other",
+      "name": "TSSM-Dehydrated-0.9.9-Switch.nro",
+      "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Switch.nro",
+      "kind": "release-asset",
+      "tag": "v0.9.9",
+      "published_at": "2026-12-09T06:34:05Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "other"
+   ],
+   "reason": "12 package/install signals across windows, macos, linux, android, other"
+  },
+  {
+   "id": "conker-ps3-port-case",
+   "name": "Conker PS3 Port: a static recompilation of Conker’s Bad Fur Day running on the PlayStation 3",
+   "url": "https://github.com/MattyKen619/Conker-PS3-Port",
+   "class": "game-dev",
+   "repo": "MattyKen619/Conker-PS3-Port",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:11+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "macos": [
+     {
+      "platform": "macos",
+      "name": "ConkersBadFurDay_PS3_2.0.pkg",
+      "url": "https://github.com/MattyKen619/Conker-PS3-Port/releases/download/2.0/ConkersBadFurDay_PS3_2.0.pkg",
+      "kind": "release-asset",
+      "tag": "2.0",
+      "published_at": "2026-11-27T21:06:22Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "macos"
+   ],
+   "reason": "1 package/install signals across macos"
+  },
+  {
+   "id": "kotor-reconstruction-case",
+   "name": "swkotor1-reconstruction: Knights of the Old Republic rebuilt as source, with a playable build and a byte-identical track",
+   "url": "https://github.com/mattlgroff/swkotor1-reconstruction",
+   "class": "game-dev",
+   "repo": "mattlgroff/swkotor1-reconstruction",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:11+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {},
+   "platform_keys": [],
+   "reason": "no release assets or target install commands were found"
+  },
+  {
+   "id": "jak-quest-vr-case",
+   "name": "Jak and Daxter Quest VR: the PlayStation 2 trilogy running natively on Meta Quest",
+   "url": "https://github.com/moistman42069/JakAndDaxter-Quest-VR",
+   "class": "game-dev",
+   "repo": "moistman42069/JakAndDaxter-Quest-VR",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "JakQuestVR-0.1.9-windows.zip",
+      "url": "https://github.com/moistman42069/JakAndDaxter-Quest-VR/releases/download/v0.1.9/JakQuestVR-0.1.9-windows.zip",
+      "kind": "release-asset",
+      "tag": "v0.1.9",
+      "published_at": "2026-11-23T16:24:45Z"
+     }
+    ],
+    "android": [
+     {
+      "platform": "android",
+      "name": "JakQuestVR-0.1.9.apk",
+      "url": "https://github.com/moistman42069/JakAndDaxter-Quest-VR/releases/download/v0.1.9/JakQuestVR-0.1.9.apk",
+      "kind": "release-asset",
+      "tag": "v0.1.9",
+      "published_at": "2026-11-23T16:24:45Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "android"
+   ],
+   "reason": "2 package/install signals across windows, android"
+  },
+  {
+   "id": "horizon-android-minecraft-rewrite-case",
+   "name": "Horizon Android: Minecraft Java Edition rewritten in Rust for Android",
+   "url": "https://github.com/GoyDevv/Horizon-Android",
+   "class": "game-dev",
+   "repo": "GoyDevv/Horizon-Android",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:11+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "android": [
+     {
+      "platform": "android",
+      "name": "Horizon-Android-v1.0.1-arm64-v8a.apk",
+      "url": "https://github.com/GoyDevv/Horizon-Android/releases/download/v1.0.1/Horizon-Android-v1.0.1-arm64-v8a.apk",
+      "kind": "release-asset",
+      "tag": "v1.0.1",
+      "published_at": "2026-11-10T21:04:22Z"
+     },
+     {
+      "platform": "android",
+      "name": "Horizon-Android-v1.0.1-armeabi-v7a.apk",
+      "url": "https://github.com/GoyDevv/Horizon-Android/releases/download/v1.0.1/Horizon-Android-v1.0.1-armeabi-v7a.apk",
+      "kind": "release-asset",
+      "tag": "v1.0.1",
+      "published_at": "2026-11-10T21:04:22Z"
+     },
+     {
+      "platform": "android",
+      "name": "Horizon-Android-v1.0.1-x86.apk",
+      "url": "https://github.com/GoyDevv/Horizon-Android/releases/download/v1.0.1/Horizon-Android-v1.0.1-x86.apk",
+      "kind": "release-asset",
+      "tag": "v1.0.1",
+      "published_at": "2026-11-10T21:04:22Z"
+     },
+     {
+      "platform": "android",
+      "name": "Horizon-Android-v1.0.1-x86_64.apk",
+      "url": "https://github.com/GoyDevv/Horizon-Android/releases/download/v1.0.1/Horizon-Android-v1.0.1-x86_64.apk",
+      "kind": "release-asset",
+      "tag": "v1.0.1",
+      "published_at": "2026-11-10T21:04:22Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "android"
+   ],
+   "reason": "4 package/install signals across android"
+  },
+  {
+   "id": "god-of-war-sons-of-sparta-pc-case",
+   "name": "God of War: Sons of Sparta PC Port: the PS4 build run natively on Windows and Linux",
+   "url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc",
+   "class": "game-dev",
+   "repo": "saulob/god-of-war-sons-of-sparta-pc",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:11+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "SonsOfSpartaPC-v0.2.0-windows-x64.zip",
+      "url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc/releases/download/v0.2.0/SonsOfSpartaPC-v0.2.0-windows-x64.zip",
+      "kind": "release-asset",
+      "tag": "v0.2.0",
+      "published_at": "2026-12-10T13:34:47Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "SonsOfSpartaPC-v0.2.0-x86_64.AppImage",
+      "url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc/releases/download/v0.2.0/SonsOfSpartaPC-v0.2.0-x86_64.AppImage",
+      "kind": "release-asset",
+      "tag": "v0.2.0",
+      "published_at": "2026-12-10T13:34:47Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "linux"
+   ],
+   "reason": "2 package/install signals across windows, linux"
+  },
+  {
+   "id": "infamous2-pc-port-case",
+   "name": "inFAMOUS 2 native PC port: the PS3 game rebuilt as a Windows and Linux title",
+   "url": "https://github.com/SamiEnazi/infamous2-port",
+   "class": "game-dev",
+   "repo": "SamiEnazi/infamous2-port",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "Infamous2-engine-win-x64.zip",
+      "url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.6.4/Infamous2-engine-win-x64.zip",
+      "kind": "release-asset",
+      "tag": "v0.6.4",
+      "published_at": "2026-12-02T06:58:00Z"
+     },
+     {
+      "platform": "windows",
+      "name": "inFAMOUS2-port-v0.6.4-Windows-x64.zip",
+      "url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.6.4/inFAMOUS2-port-v0.6.4-Windows-x64.zip",
+      "kind": "release-asset",
+      "tag": "v0.6.4",
+      "published_at": "2026-12-02T06:58:00Z"
+     },
+     {
+      "platform": "windows",
+      "name": "Setup.exe",
+      "url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.6.4/Setup.exe",
+      "kind": "release-asset",
+      "tag": "v0.6.4",
+      "published_at": "2026-12-02T06:58:00Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "inFAMOUS2-port-v0.6.4-Linux-x64.zip",
+      "url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.6.4/inFAMOUS2-port-v0.6.4-Linux-x64.zip",
+      "kind": "release-asset",
+      "tag": "v0.6.4",
+      "published_at": "2026-12-02T06:58:00Z"
+     }
+    ],
+    "other": [
+     {
+      "platform": "other",
+      "name": "Infamous2Game-module-profile.proftext.gz",
+      "url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.6.4/Infamous2Game-module-profile.proftext.gz",
+      "kind": "release-asset",
+      "tag": "v0.6.4",
+      "published_at": "2026-12-02T06:58:00Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "linux",
+    "other"
+   ],
+   "reason": "5 package/install signals across windows, linux, other"
+  },
+  {
+   "id": "ff7-android-recomp-case",
+   "name": "FF7Recomp: Final Fantasy VII statically recompiled to native Android",
+   "url": "https://github.com/bhuiyah/ff7-recomp-android",
+   "class": "game-dev",
+   "repo": "bhuiyah/ff7-recomp-android",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "android": [
+     {
+      "platform": "android",
+      "name": "FF7Recomp-2.0.39.apk",
+      "url": "https://github.com/bhuiyah/ff7-recomp-android/releases/download/v2.0.39/FF7Recomp-2.0.39.apk",
+      "kind": "release-asset",
+      "tag": "v2.0.39",
+      "published_at": "2026-12-10T06:55:21Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "android"
+   ],
+   "reason": "1 package/install signals across android"
+  },
+  {
+   "id": "sf3-cps3-recomp-case",
+   "name": "SF3comp: Street Fighter III on the CPS-3 running natively",
+   "url": "https://github.com/tmcleroy/sf3comp",
+   "class": "game-dev",
+   "repo": "tmcleroy/sf3comp",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "SF3comp-windows-x64.zip",
+      "url": "https://github.com/tmcleroy/sf3comp/releases/download/v0.3.0-beta.1/SF3comp-windows-x64.zip",
+      "kind": "release-asset",
+      "tag": "v0.3.0-beta.1",
+      "published_at": "2026-12-04T08:45:50Z"
+     }
+    ],
+    "macos": [
+     {
+      "platform": "macos",
+      "name": "SF3comp-macOS.zip",
+      "url": "https://github.com/tmcleroy/sf3comp/releases/download/v0.3.0-beta.1/SF3comp-macOS.zip",
+      "kind": "release-asset",
+      "tag": "v0.3.0-beta.1",
+      "published_at": "2026-12-04T08:45:50Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "SF3comp-linux-x86_64.tar.gz",
+      "url": "https://github.com/tmcleroy/sf3comp/releases/download/v0.3.0-beta.1/SF3comp-linux-x86_64.tar.gz",
+      "kind": "release-asset",
+      "tag": "v0.3.0-beta.1",
+      "published_at": "2026-12-04T08:45:50Z"
+     }
+    ],
+    "android": [
+     {
+      "platform": "android",
+      "name": "SF3comp-android.apk",
+      "url": "https://github.com/tmcleroy/sf3comp/releases/download/v0.3.0-beta.1/SF3comp-android.apk",
+      "kind": "release-asset",
+      "tag": "v0.3.0-beta.1",
+      "published_at": "2026-12-04T08:45:50Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+   ],
+   "reason": "4 package/install signals across windows, macos, linux, android"
+  },
+  {
+   "id": "crash-woc-nuworld-case",
+   "name": "CrashWOC: NuWorld, a native PC port of Crash Bandicoot: The Wrath of Cortex",
+   "url": "https://github.com/denzi-gh/crashwoc-nuworld",
+   "class": "game-dev",
+   "repo": "denzi-gh/crashwoc-nuworld",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:11+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "CrashWOC-NuWorld-v0.11.2-windows-x64.zip",
+      "url": "https://github.com/denzi-gh/crashwoc-nuworld/releases/download/v0.11.2/CrashWOC-NuWorld-v0.11.2-windows-x64.zip",
+      "kind": "release-asset",
+      "tag": "v0.11.2",
+      "published_at": "2026-12-06T12:59:41Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "CrashWOC-NuWorld-v0.11.2-linux-x86_64.tar.gz",
+      "url": "https://github.com/denzi-gh/crashwoc-nuworld/releases/download/v0.11.2/CrashWOC-NuWorld-v0.11.2-linux-x86_64.tar.gz",
+      "kind": "release-asset",
+      "tag": "v0.11.2",
+      "published_at": "2026-12-06T12:59:41Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "linux"
+   ],
+   "reason": "2 package/install signals across windows, linux"
+  },
+  {
+   "id": "gow-psp-duology-recomp-case",
+   "name": "God of War PSP native ports: Chains of Olympus and Ghost of Sparta recompiled for Windows",
+   "url": "https://github.com/DrummingBird1/gow-psp-recomp",
+   "class": "game-dev",
+   "repo": "DrummingBird1/gow-psp-recomp",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:11+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "other": [
+     {
+      "platform": "other",
+      "name": "GoW_PSP_Launcher-v1.6.0.zip",
+      "url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/download/v1.6.0/GoW_PSP_Launcher-v1.6.0.zip",
+      "kind": "release-asset",
+      "tag": "v1.6.0",
+      "published_at": "2026-11-13T16:48:52Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "other"
+   ],
+   "reason": "1 package/install signals across other"
+  },
+  {
+   "id": "bayonetta3-recomp-case",
+   "name": "Bayonetta 3 Recomp: the Switch game statically recompiled for Windows, Linux and Android",
+   "url": "https://github.com/aoxzh/bayo3-recomp",
+   "class": "game-dev",
+   "repo": "aoxzh/bayo3-recomp",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "Bayonetta3Recomp-v0.5.1-windows-x64.zip",
+      "url": "https://github.com/aoxzh/bayo3-recomp/releases/download/v0.5.1/Bayonetta3Recomp-v0.5.1-windows-x64.zip",
+      "kind": "release-asset",
+      "tag": "v0.5.1",
+      "published_at": "2026-11-30T16:43:34Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "Bayonetta3Recomp-v0.5.1-linux-x86_64.tar.gz",
+      "url": "https://github.com/aoxzh/bayo3-recomp/releases/download/v0.5.1/Bayonetta3Recomp-v0.5.1-linux-x86_64.tar.gz",
+      "kind": "release-asset",
+      "tag": "v0.5.1",
+      "published_at": "2026-11-30T16:43:34Z"
+     }
+    ],
+    "android": [
+     {
+      "platform": "android",
+      "name": "Bayonetta3Recomp-v0.5.1-android-arm64.apk",
+      "url": "https://github.com/aoxzh/bayo3-recomp/releases/download/v0.5.1/Bayonetta3Recomp-v0.5.1-android-arm64.apk",
+      "kind": "release-asset",
+      "tag": "v0.5.1",
+      "published_at": "2026-11-30T16:43:34Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "reason": "3 package/install signals across windows, linux, android"
+  },
+  {
+   "id": "deception4-ps4-recomp-case",
+   "name": "Deception IV: The Nightmare Princess recompiled from PS4 to PC",
+   "url": "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp",
+   "class": "game-dev",
+   "repo": "rcostanza/Deception-IV-NightmarePrincess-recomp",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:11+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "deception-pc-v0.1-2026-11-09-linux.tar.gz",
+      "url": "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp/releases/download/v0.1/deception-pc-v0.1-2026-11-09-linux.tar.gz",
+      "kind": "release-asset",
+      "tag": "v0.1",
+      "published_at": "2026-11-09T18:48:36Z"
+     }
+    ],
+    "other": [
+     {
+      "platform": "other",
+      "name": "deception-pc-v0.1-2026-11-09.zip",
+      "url": "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp/releases/download/v0.1/deception-pc-v0.1-2026-11-09.zip",
+      "kind": "release-asset",
+      "tag": "v0.1",
+      "published_at": "2026-11-09T18:48:36Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "linux",
+    "other"
+   ],
+   "reason": "2 package/install signals across linux, other"
+  },
+  {
+   "id": "psyq-sdk-decomp-case",
+   "name": "psy-q-decomp: a matching decompilation of the PlayStation PSY-Q SDK libraries",
+   "url": "https://github.com/sozud/psy-q-decomp",
+   "class": "game-dev",
+   "repo": "sozud/psy-q-decomp",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:11+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {},
+   "platform_keys": [],
+   "reason": "no release assets or target install commands were found"
+  },
+  {
+   "id": "mikusb-server-emulator-case",
+   "name": "MikuSB: an open server emulator for a dungeon anime game",
+   "url": "https://github.com/MikuLeaks/MikuSB",
+   "class": "game-dev",
+   "repo": "MikuLeaks/MikuSB",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "MikuSB-win-x64.zip",
+      "url": "https://github.com/MikuLeaks/MikuSB/releases/download/v5.3/MikuSB-win-x64.zip",
+      "kind": "release-asset",
+      "tag": "v5.3",
+      "published_at": "2026-08-23T10:37:34Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "MikuSB-linux-x64.zip",
+      "url": "https://github.com/MikuLeaks/MikuSB/releases/download/v5.3/MikuSB-linux-x64.zip",
+      "kind": "release-asset",
+      "tag": "v5.3",
+      "published_at": "2026-08-23T10:37:34Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "linux"
+   ],
+   "reason": "2 package/install signals across windows, linux"
+  },
+  {
+   "id": "openfusion-server-case",
+   "name": "OpenFusion: a reverse-engineered server for the FusionFall client",
+   "url": "https://github.com/OpenFusionProject/OpenFusion",
+   "class": "game-dev",
+   "repo": "OpenFusionProject/OpenFusion",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "OpenFusionServer-Windows-Academy.zip",
+      "url": "https://github.com/OpenFusionProject/OpenFusion/releases/download/2.0/OpenFusionServer-Windows-Academy.zip",
+      "kind": "release-asset",
+      "tag": "2.0",
+      "published_at": "2025-02-11T02:55:24Z"
+     },
+     {
+      "platform": "windows",
+      "name": "OpenFusionServer-Windows-Original.zip",
+      "url": "https://github.com/OpenFusionProject/OpenFusion/releases/download/2.0/OpenFusionServer-Windows-Original.zip",
+      "kind": "release-asset",
+      "tag": "2.0",
+      "published_at": "2025-02-11T02:55:24Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "OpenFusionServer-Linux-Academy.zip",
+      "url": "https://github.com/OpenFusionProject/OpenFusion/releases/download/2.0/OpenFusionServer-Linux-Academy.zip",
+      "kind": "release-asset",
+      "tag": "2.0",
+      "published_at": "2025-02-11T02:55:24Z"
+     },
+     {
+      "platform": "linux",
+      "name": "OpenFusionServer-Linux-Original.zip",
+      "url": "https://github.com/OpenFusionProject/OpenFusion/releases/download/2.0/OpenFusionServer-Linux-Original.zip",
+      "kind": "release-asset",
+      "tag": "2.0",
+      "published_at": "2025-02-11T02:55:24Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "linux"
+   ],
+   "reason": "4 package/install signals across windows, linux"
+  },
+  {
+   "id": "newserv-pso-server-case",
+   "name": "newserv: a Phantasy Star Online game server, proxy and reverse-engineering toolkit",
+   "url": "https://github.com/fuzziqersoftware/newserv",
+   "class": "game-dev",
+   "repo": "fuzziqersoftware/newserv",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "other": [
+     {
+      "platform": "other",
+      "name": "release.zip",
+      "url": "https://github.com/fuzziqersoftware/newserv/releases/download/v2026-09-02/release.zip",
+      "kind": "release-asset",
+      "tag": "v2026-09-02",
+      "published_at": "2026-09-03T04:28:23Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "other"
+   ],
+   "reason": "1 package/install signals across other"
+  },
+  {
+   "id": "openaptx-case",
+   "name": "openaptx: a reverse-engineered implementation of the apt-X and apt-X HD Bluetooth audio codecs",
+   "url": "https://github.com/arkq/openaptx",
+   "class": "software",
+   "repo": "arkq/openaptx",
+   "source": "github-releases+readme",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {},
+   "platform_keys": [],
+   "reason": "no release assets or target install commands were found"
+  },
+  {
+   "id": "zone-internet-games-server-case",
+   "name": "Zone Internet Games Server: rebuilding the Windows XP/ME and Windows 7 Internet Games online service",
+   "url": "https://github.com/provigz/ZoneInternetGamesServer",
+   "class": "game-dev",
+   "repo": "provigz/ZoneInternetGamesServer",
+   "source": "github-releases",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "ZoneInternetGamesServer-v2.0.1-Windows-x64-Release-binaries.zip",
+      "url": "https://github.com/provigz/ZoneInternetGamesServer/releases/download/v2.0.1/ZoneInternetGamesServer-v2.0.1-Windows-x64-Release-binaries.zip",
+      "kind": "release-asset",
+      "tag": "v2.0.1",
+      "published_at": "2026-10-09T16:20:14Z"
+     },
+     {
+      "platform": "windows",
+      "name": "ZoneInternetGamesServer-v2.0.1-Windows-x86-Release-binaries.zip",
+      "url": "https://github.com/provigz/ZoneInternetGamesServer/releases/download/v2.0.1/ZoneInternetGamesServer-v2.0.1-Windows-x86-Release-binaries.zip",
+      "kind": "release-asset",
+      "tag": "v2.0.1",
+      "published_at": "2026-10-09T16:20:14Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows"
+   ],
+   "reason": "2 package/install signals across windows"
+  },
+  {
+   "id": "brovan-nt-abi-case",
+   "name": "Brovan: a user-mode NT and Linux kernel emulator that runs real Windows and Linux binaries",
+   "url": "https://github.com/AdvDebug/Brovan",
+   "class": "software",
+   "repo": "AdvDebug/Brovan",
+   "source": "github-releases+readme",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "Brovan-win-x64.zip",
+      "url": "https://github.com/AdvDebug/Brovan/releases/download/latest-build/Brovan-win-x64.zip",
+      "kind": "release-asset",
+      "tag": "latest-build",
+      "published_at": "2026-11-21T17:43:24Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "Brovan-linux-x64.tar.gz",
+      "url": "https://github.com/AdvDebug/Brovan/releases/download/latest-build/Brovan-linux-x64.tar.gz",
+      "kind": "release-asset",
+      "tag": "latest-build",
+      "published_at": "2026-11-21T17:43:24Z"
+     }
+    ],
+    "android": [
+     {
+      "platform": "android",
+      "name": "Brovan-android-arm64.apk",
+      "url": "https://github.com/AdvDebug/Brovan/releases/download/latest-build/Brovan-android-arm64.apk",
+      "kind": "release-asset",
+      "tag": "latest-build",
+      "published_at": "2026-11-21T17:43:24Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "reason": "3 package/install signals across windows, linux, android"
+  },
+  {
+   "id": "m365-copilot-proxy-case",
+   "name": "m365-copilot-proxy: an OpenAI-compatible bridge to Microsoft 365 Copilot’s undocumented WebSocket API",
+   "url": "https://github.com/cramt/m365-copilot-proxy",
+   "class": "software",
+   "repo": "cramt/m365-copilot-proxy",
+   "source": "github-releases+readme",
+   "checked_at": "2026-12-10T18:24:12+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {},
+   "platform_keys": [],
+   "reason": "no release assets or target install commands were found"
   }
  ]
 }

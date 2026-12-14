@@ -6,10 +6,30 @@
 
 [English](game-5.md)
 
-**547 个案例**
+**571 个案例**
 
 ## 引擎重实现
 
+- [**OpenIGI：Project I.G.I. 与 I.G.I. 2 的 C# 引擎重实现**](https://github.com/OpenIGI/OpenIGI) - OpenIGI 使用 .NET 10 和 C# 重实现《Project I.G.I.》与《I.G.I. 2》的引擎，从使用者的零售版安装目录读取任务、脚本和素材。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openigi-engine-case/)</sub>
+- [**OpenInsaniquarium：重建 Insaniquarium Deluxe**](https://github.com/elgreams/OpenInsaniquarium) - OpenInsaniquarium 用 Rust 重建《Insaniquarium Deluxe 1.1》，将确定性模拟与 Bevy 展示层分开。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openinsaniquarium-case/)</sub>
+- [**OpenJazz：Jazz Jackrabbit 1 游戏引擎重新实现**](https://github.com/AlisterT/openjazz) - OpenJazz 用可移植的 C++ 重新实现 Jazz Jackrabbit 1 引擎，运行时读取原版游戏数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openjazz-case/)</sub>
+- [**OpenJKDF2：Jedi Knight: Dark Forces II 的 C 语言重实现**](https://github.com/shinyquagsire23/OpenJKDF2) - OpenJKDF2 用 C 语言逐函数重新实现 Jedi Knight: Dark Forces II。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openjkdf2/)</sub>
+- [**OpenJones3D：重建《Indiana Jones and the Infernal Machine》引擎**](https://github.com/smlu/OpenJones3D) - OpenJones3D 以 C 语言重建《Indiana Jones and the Infernal Machine》的 Jones3D 引擎。 <sub>案例 · 独立重建 · 也适用：二进制 · [完整条目](https://awesomerea.org/zh/resources/openjones3d-case/)</sub>
+- [**OpenJPB：重建《Jedi Power Battles》PC 版**](https://github.com/GTTeancum/OpenJPB) - OpenJPB 将 Windows 版《Star Wars: Episode I: Jedi Power Battles》重建为替代引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openjpb-case/)</sub>
+- [**OpenKeeper：《地下城守护者 II》游戏与引擎重制**](https://github.com/tonihele/OpenKeeper) - OpenKeeper 使用 Java 和 JMonkeyEngine 跨平台重做《地下城守护者 II》的游戏与引擎，目标涵盖 1.7 版和三个附加包。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openkeeper-dungeon-keeper-ii-case/)</sub>
+- [**OpenKingdoms：重建 Total Annihilation: Kingdoms 引擎**](https://github.com/OpenKingdoms/OpenKingdoms) - OpenKingdoms 根据原游戏行为以 C11 重写 Total Annihilation: Kingdoms 引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openkingdoms-case/)</sub>
+- [**OpenLara《古墓丽影》开源引擎**](https://github.com/XProger/OpenLara) - 经典《古墓丽影》的开源引擎，提供 WebGL 版本和独立版本。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openlara/)</sub>
+- [**OpenLF2：Little Fighter 2 引擎重实现**](https://github.com/OpenLF2/OpenLF2) - OpenLF2 用 C++ 和 Lua 重实现了可玩的《Little Fighter 2》v2.0a 引擎。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openlf2-case/)</sub>
+- [**OpenLoco：Chris Sawyer Locomotion 的开源重实现**](https://github.com/OpenLoco/OpenLoco) - 《Chris Sawyer Locomotion》的开源重实现，可运行原版游戏数据，并为这款运输管理模拟游戏加入改进。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openloco/)</sub>
+- [**OpenLRR：逐步重建《乐高石头掠夺者》**](https://github.com/trigger-segfault/OpenLRR) - OpenLRR 通过逐步实现并替换游戏及引擎函数，重建 PC 版《乐高石头掠夺者》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openlrr-rock-raiders-case/)</sub>
+- [**OpenMadoola：重实现《The Wing of Madoola》**](https://github.com/nfroggy/openmadoola) - OpenMadoola 重新实现《The Wing of Madoola》，并从 ROM 读取图形和关卡数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmadoola/)</sub>
+- [**OpenMCM2：《摩托越野狂飙 2》引擎重实现**](https://github.com/crspytopgn/openmcm2) - OpenMCM2 用 Rust 重实现《摩托越野狂飙 2》，在 macOS、Windows 和 Linux 上读取用户自己的游戏文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmcm2-case/)</sub>
+- [**OpenMCM2：Motocross Madness 2 的 Rust 引擎重建**](https://github.com/xshxdex98/openmcm2) - OpenMCM2 根据原版《Motocross Madness 2》重建 Rust 引擎，读取玩家自备的 RS2 归档、地形、场景、模型及界面数据，并实现比赛、摩托车物理、菜单和 OpenMCM2 实例之间的联机比赛。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/xshxdex98-openmcm2-case/)</sub>
+- [**OpenMM2：Midtown Madness 2 自底向上重建**](https://github.com/0x1F9F1/OpenMM2) - OpenMM2 以 C++ 自底向上重写 Midtown Madness 2；尚未重建的函数由用户安装的原版游戏二进制文件提供。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmm2-case/)</sub>
+- [**OpenMoHAA — 《荣誉勋章：联合袭击》的开源重实现**](https://github.com/openmoh/openmohaa) - 开源项目，保留并增强《荣誉勋章：联合袭击》及其 Spearhead、Breakthrough 资料片，跨平台提供错误修复与新功能。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmohaa/)</sub>
+- [**OpenMoM：重建 Master of Magic**](https://github.com/Jakz/openmom) - OpenMoM 使用 C++14 和 SDL2 重建 Master of Magic，并读取原版 LBX 数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmom-case/)</sub>
+- [**OpenMoonstone：利用原版游戏文件重实现 Moonstone**](https://github.com/joetsoi/OpenMoonstone) - OpenMoonstone 使用 Rust 和 SDL2 重实现 Amiga 与 DOS 游戏 Moonstone，读取用户自备 DOS 版本的资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmoonstone-case/)</sub>
+- [**OpenMU：MU Online 服务器重建与数据包参考**](https://github.com/MUnique/OpenMU) - OpenMU 从零重建 MU Online 服务器，重点支持 Season 6 Episode 3 客户端使用的英文协议。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/openmu-case/)</sub>
 - [**OpenMW：复用原内容并替代 Morrowind 引擎**](https://github.com/OpenMW/openmw) - 提供用于运行 Morrowind 的独立引擎和替代编辑器 OpenMW-CS，通过自己的运行时加载原游戏内容，并记录脚本及模组兼容性差异。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmw-engine-case/)</sub>
 - [**OpenNefia：Elona 引擎重实现**](https://github.com/OpenNefia/OpenNefia) - OpenNefia 是 Roguelike 游戏 Elona 的开源、可制作模组的引擎重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennefia-case/)</sub>
 - [**OpenNFS1：基于原版光盘数据重建初代 Need for Speed**](https://github.com/jeff-1amstudios/OpenNFS1) - OpenNFS1 用 C# 和 MonoGame 重建 1995 年的初代 Need for Speed，并读取原版光盘数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennfs1-case/)</sub>
@@ -396,6 +416,7 @@
 - [**Mega Man X：带地址标注的反汇编**](https://github.com/MarkAlarm/MMX1-Disassembly) - MMX1-Disassembly 将 Mega Man X 整理为大型汇编清单，标注 ROM 地址、指令字节和标签，可用于分析控制流与指令级行为。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/mmx1-disassembly-case/)</sub>
 - [**MegaVoltsPP：重建 MicroVolts 游戏后端**](https://github.com/sw1ndle777/MegaVoltsPP) - MegaVoltsPP 在分析 MicroVolts 游戏二进制后，以 C++23 重建 Plaza 1.0.0–1.0.3 的后端。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/megavoltspp-case/)</sub>
 - [**MHServerEmu：重建 Marvel Heroes 服务端**](https://github.com/Crypto137/MHServerEmu) - MHServerEmu 使用 C# 服务端代码及按版本划分的协议定义，重建 Marvel Heroes 客户端所需的后端。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/mhserveremu-marvel-heroes-case/)</sub>
+- [**MikuSB: an open server emulator for a dungeon anime game**](https://github.com/MikuLeaks/MikuSB) - 用同一个 .NET 应用重新实现该游戏的 SDK 服务端与游戏服务端，并可选带一个本地 HTTP 代理，让客户端连到自建的替代服务而非官方服务。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/mikusb-server-emulator-case/)</sub>
 - [**milondasm：Milon's Secret Castle 反汇编**](https://github.com/spannerisms/milondasm) - milondasm 提供北美版 NES 游戏 Milon's Secret Castle 的带注释汇编重建源码。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/milondasm-nes-case/)</sub>
 - [**MineStrike 1.6：为 Minecraft 玩法模组还原 Counter-Strike 接口**](https://github.com/zhadyz/minestrike-1.6) - MineStrike 1.6 还原 Counter-Strike 1.6 封闭客户端和引擎二进制文件的接口，在 GoldSrc 中加入 Minecraft 式玩法。 <sub>案例 · 独立重建 · 也适用：二进制 · [完整条目](https://awesomerea.org/zh/resources/minestrike-1-6-case/)</sub>
 - [**MobiGoEmu：重建 VTech MobiGo 游戏机**](https://github.com/vs-sr-dev/mobigoemu) - MobiGoEmu 以 C 重建 VTech MobiGo 掌机，使用户提供的系统 ROM 和卡带镜像可使用触摸屏、键盘、方向键和声音功能。 <sub>案例 · 独立重建 · 也适用：固件 · [完整条目](https://awesomerea.org/zh/resources/mobigoemu-case/)</sub>
@@ -410,6 +431,7 @@
 - [**NeoXResearch：研究 NeoX 归档格式与 Python 字节码**](https://github.com/ZhangFengze/NeoXResearch) - NeoXResearch 通过静态分析与动态调试研究网易 NeoX 游戏引擎的原生库。 <sub>案例 · 独立重建 · 也适用：二进制 · [完整条目](https://awesomerea.org/zh/resources/neoxresearch-neox-format-case/)</sub>
 - [**NetspherePirates：S4 League 第 34 版服务器模拟器**](https://github.com/wtfblub/NetspherePirates) - NetspherePirates 以 C# 重建 S4 League 第 34 版客户端的服务器，对应 EU v1139 Season 1。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/netspherepirates-s4-league-case/)</sub>
 - [**Neverness to Everness《异环》：解析一条 TCP 连接的记录格式**](https://github.com/AixLnyt/NTE-Network-Traffic-Analysis) - 该研究依据本地 PCAP 分析《异环》的一条 TCP 连接。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/nte-network-traffic-analysis-case/)</sub>
+- [**newserv: a Phantasy Star Online game server, proxy and reverse-engineering toolkit**](https://github.com/fuzziqersoftware/newserv) - 依据官方运营期间截获的网络会话与对公开客户端的反汇编，重建《梦幻之星在线》的服务端，让玩家可以连到自建服务。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/newserv-pso-server-case/)</sub>
 - [**NexusForever：WildStar 16042 版服务端重建**](https://github.com/NexusForever/NexusForever) - NexusForever 以 C# 重建适用于 WildStar 16042 版客户端的服务器。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/nexusforever-wildstar-case/)</sub>
 - [**NFS Online Server：重建 Need for Speed 在线服务**](https://github.com/moio9/NFS-Online-Server) - NFS Online Server 重建 Need for Speed: Underground 2、Most Wanted（2005）和 Carbon 的在线服务。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/nfs-online-server-case/)</sub>
 - [**ngp-link：重建 Neo Geo Pocket Color 联机线协议**](https://github.com/caioluders/ngp-link) - ngp-link 重建 Neo Geo Pocket Color 串行联机线，并用恢复的通信行为实现浏览器联机。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/ngp-link-case/)</sub>
@@ -423,6 +445,7 @@
 - [**Open1560：《Midtown Madness》1560 版本的部分重建**](https://github.com/0x1F9F1/Open1560) - Open1560 用 C++ 部分重建《Midtown Madness》试玩测试版 1560，尚未改写的函数继续使用汇编。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/open1560-case/)</sub>
 - [**OpenBoxer：逐步重建《Месть боксера》游戏函数**](https://github.com/Stizzzly/OpenBoxer) - OpenBoxer 以注入式 DLL 逐步重建 Windows 游戏《Месть боксера. Московский криминалитет》的部分函数。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openboxer-case/)</sub>
 - [**OpenDAoC：重建《Dark Age of Camelot》服务器**](https://github.com/OpenDAoC/OpenDAoC-Core) - OpenDAoC 重建《Dark Age of Camelot》服务器，重点还原 1.65 版本的游戏体验。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/opendaoc-core-case/)</sub>
+- [**OpenFusion: a reverse-engineered server for the FusionFall client**](https://github.com/OpenFusionProject/OpenFusion) - 重新实现 FusionFall 客户端所连接的游戏服务端，主要针对 beta-20100104 与 beta-20111013 两个客户端版本，并对其他版本提供有限支持。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/openfusion-server-case/)</sub>
 - [**Opengate：Jumpgate 客户端与服务端重制**](https://sourceforge.net/projects/opengate/) - Opengate 用 C++ 重制 NetDevil 的太空网游 Jumpgate，包含基于 OGRE、CEGUI、Bullet 和 Boost asio 的游戏客户端、游戏服务端和状态服务端，它们通过 metaserver 登录，项目文档记录了各项 metaserver 请求。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opengate-jumpgate-case/)</sub>
 - [**OpenLGR：以模拟和运行时补丁重托管《乐高赛车》**](https://github.com/james-knippes/openlgr) - OpenLGR 通过 x86 CPU 模拟及游戏所需的 Windows 函数实现，运行 Windows 版《乐高赛车》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openlgr-lego-racers-case/)</sub>
 - [**OpenMC2：逐步重写《午夜俱乐部 2》**](https://github.com/OpenMC2/OpenMC2) - OpenMC2 逐步重写《午夜俱乐部 2》，对尚未替换的函数继续调用玩家安装的原始二进制程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmc2-case/)</sub>
@@ -559,5 +582,6 @@
 - [**ZCure：重写的《Blacklight: Retribution》v3.02 主服务器**](https://gitlab.com/blrevive/zcure) - ZCure 以旧版 BLRCrashReporter.exe 中反编译出的 ZCAPI 库为基础，用 .NET 8 重写《Blacklight: Retribution》v3.02 的主服务器。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/zcure-case/)</sub>
 - [**zelda\_gb\_disassembly：织梦岛 Game Boy 版反汇编**](https://github.com/alexsteb/zelda_gb_disassembly) - zelda\_gb\_disassembly 收录《塞尔达传说：织梦岛》黑白 Game Boy 版的汇编反汇编成果，按存储体整理文件。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/zelda-gb-disassembly-case/)</sub>
 - [**zkTH06：重建《东方红魔乡》的游戏状态转换**](https://github.com/N0zoM1z0/zkTH06) - zkTH06 为 OpenVM 中的回放驱动执行重建《东方红魔乡》v1.02h 的部分游戏状态转换。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/zkth06-case/)</sub>
+- [**Zone Internet Games Server: rebuilding the Windows XP/ME and Windows 7 Internet Games online service**](https://github.com/provigz/ZoneInternetGamesServer) - 在微软于 2019–2020 年关闭官方服务器之后，重建 Windows XP/ME 与 Windows 7 自带网络游戏（Internet 双陆棋、西洋跳棋、黑桃、红心与黑白棋）的服务端，并提供客户端 DLL 与注入器，把原版游戏客户端重定向到自建服务器。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/zone-internet-games-server-case/)</sub>
 - [**ZZT Disassembly Project：解析 ZZT 生物行为**](https://github.com/cknave/zztasm) - ZZT Disassembly Project 通过反汇编 ZZT.EXE 记录 ZZT 中生物及其他图块类型的行为。 <sub>案例 · 独立重建 · 也适用：二进制 · [完整条目](https://awesomerea.org/zh/resources/zztasm-case/)</sub>
 <!-- END GENERATED CASES -->

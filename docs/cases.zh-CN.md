@@ -4,16 +4,16 @@
 
 [← 返回 README](../README.zh-CN.md#资源) · [English](cases.md) · **简体中文**
 
-**4248 个案例**，按分区列出。
+**4273 个案例**，按分区列出。
 
 ## 目录
 
 - [Website · 网站](#website) (82)
-- [Game · 游戏](#game) (3011)
-- [App · 应用](#app) (263)
+- [Game · 游戏](#game) (3031)
+- [App · 应用](#app) (264)
 - [Native Binary · 原生二进制](#native-binary) (64)
 - [Firmware and Hardware · 固件与硬件](#firmware) (182)
-- [Protocol · 协议](#protocol) (646)
+- [Protocol · 协议](#protocol) (650)
 
 <a id="website"></a>
 ## Website · 网站 (82)
@@ -21,7 +21,7 @@
 - [案例列表](cases/website.zh-CN.md)
 
 <a id="game"></a>
-## Game · 游戏 (3,011)
+## Game · 游戏 (3,031)
 
 - [案例列表（第 1 部分）](cases/game-1.zh-CN.md)
 - [案例列表（第 2 部分）](cases/game-2.zh-CN.md)
@@ -30,20 +30,20 @@
 - [案例列表（第 5 部分）](cases/game-5.zh-CN.md)
 
 <a id="game-matching-decompilation"></a>
-- [匹配反编译与反汇编](cases/game-1.zh-CN.md#game-matching-decompilation) (601)
+- [匹配反编译与反汇编](cases/game-1.zh-CN.md#game-matching-decompilation) (603)
 <a id="game-decompilation"></a>
-- [非匹配反编译](cases/game-1.zh-CN.md#game-decompilation) (355)
+- [非匹配反编译](cases/game-1.zh-CN.md#game-decompilation) (356)
 <a id="game-static-recompilation"></a>
-- [静态重编译](cases/game-2.zh-CN.md#game-static-recompilation) (830)
+- [静态重编译](cases/game-2.zh-CN.md#game-static-recompilation) (838)
 <a id="game-port"></a>
-- [基于重建源码的移植](cases/game-3.zh-CN.md#game-port) (404)
+- [基于重建源码的移植](cases/game-3.zh-CN.md#game-port) (408)
 <a id="game-engine-reimplementation"></a>
-- [引擎重实现](cases/game-4.zh-CN.md#game-engine-reimplementation) (494)
+- [引擎重实现](cases/game-4.zh-CN.md#game-engine-reimplementation) (495)
 <a id="game-other"></a>
-- [其他方法与分析](cases/game-5.zh-CN.md#game-other) (327)
+- [其他方法与分析](cases/game-5.zh-CN.md#game-other) (331)
 
 <a id="app"></a>
-## App · 应用 (263)
+## App · 应用 (264)
 
 - [案例列表](cases/app.zh-CN.md)
 
@@ -58,7 +58,7 @@
 - [案例列表](cases/firmware.zh-CN.md)
 
 <a id="protocol"></a>
-## Protocol · 协议 (646)
+## Protocol · 协议 (650)
 
 - [案例列表](cases/protocol.zh-CN.md)
 <!-- END GENERATED CASES -->

@@ -6,8 +6,9 @@
 
 [简体中文](app.zh-CN.md)
 
-**263 case studies**
+**264 case studies**
 
+- [**Brovan: a user-mode NT and Linux kernel emulator that runs real Windows and Linux binaries**](https://github.com/AdvDebug/Brovan) - Implements the user-mode side of the Windows NT and Linux kernel interfaces so genuine Windows DLLs and executables, taken from an existing installation or ISO, run sandboxed on Windows, Linux and Android. <sub>Case study · Independent reconstruction · Also: Binary · [Full entry](https://awesomerea.org/resources/brovan-nt-abi-case/)</sub>
 - [**3D Home Architect Deluxe 3.0: reverse-engineering the broken Print Image command**](https://github.com/jake-378/3dhad3-print-image-fix) - A reverse-engineering write-up, a two-byte binary patch and a Python patcher that restore the 3D View to Print Image command in Broderbund 3D Home Architect Deluxe 3.0 on Windows 10 and 11. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/3dhad3-print-image-case/)</sub>
 - [**MisterDiagram: a clean-room Visio .vsdx core with an MCP server**](https://github.com/MisterDiagram/MisterDiagram) - A clean-room headless Rust core for Visio .vsdx files and ShapeSheet, driven by an MCP server and CLI that let an assistant draw real Visio documents without Visio installed. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/misterdiagram-case/)</sub>
 - [**capcut-cli: terminal editing of real CapCut and JianYing draft projects**](https://github.com/renezander030/capcut-cli) - capcut-cli creates and edits real CapCut and JianYing draft projects from the terminal or an LLM agent: it reads and writes the local draft store as JSON with no upload, remote service, MCP server or HTTP daemon, so drafts opened in CapCut keep every track editable, and it adds silence-aware cutting, styled captions, FFmpeg rendering and optional cloud transcription. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/capcut-cli-projects-case/)</sub>
