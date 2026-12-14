@@ -88,6 +88,12 @@ class ContainerMetadataTests(unittest.TestCase):
 
 class ReviewedContainerRecordTests(unittest.TestCase):
     def test_reviewed_records_export_their_cited_containers(self):
+        fingerprinting = fields(bibtex_text(PAPERS['paper-a-survey-of-binary-code-fingerprinting']))
+        self.assertEqual((fingerprinting['journal'], fingerprinting['volume'], fingerprinting['number'],
+                          fingerprinting['pages'], fingerprinting['publisher']),
+                         ('{ACM Computing Surveys}', '{55}', '{1}', '{1--41}',
+                          '{Association for Computing Machinery (ACM)}'))
+        self.assertEqual((fingerprinting['year'], fingerprinting['month']), ('{2022}', 'jan'))
         redraw = fields(bibtex_text(PAPERS['paper-redraw']))
         self.assertEqual((redraw['journal'], redraw['volume'], redraw['number'], redraw['pages']),
                          ('{IEEE Transactions on Software Engineering}', '{46}', '{2}', '{196--221}'))
@@ -214,7 +220,8 @@ class ReviewedContainerRecordTests(unittest.TestCase):
                     'paper-conware',
                     'paper-decompiler-fidelity-taxonomy',
                 'paper-p2im',
-                'paper-sok-x86-x64-disassembly'}
+                'paper-sok-x86-x64-disassembly',
+                'paper-a-survey-of-binary-code-fingerprinting'}
         self.assertEqual({identifier for identifier, record in PAPERS.items() if 'citation' in record}, expected)
         for identifier in sorted(PAPERS.keys() - expected):
             # Records without verified container metadata keep the short venue label.
