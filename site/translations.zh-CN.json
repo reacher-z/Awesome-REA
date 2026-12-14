@@ -47002,5 +47002,11 @@
       "软件渲染由测试关卡与 C 参考实现逐像素比对，GLQuake 观感则通过 OpenGL 3.3 渲染器提供。",
       "采用 GPL-2.0 许可证，LibreQuake 数据为 BSD-3-Clause。"
     ]
+  },
+  "fission": {
+    "requirements": [
+      "提供 Linux x86-64 和 arm64、macOS、Windows x64 及 Android arm64 预构建发布包，也可通过 Homebrew、deb/rpm、Nix 和 Cargo 安装；Android 上需要 --resource-root。",
+      "README 列出经过测试的目标为 ELF x86-64、x86-32、ARM32 以及 PE x64 和 x86；其他 Sleigh 架构为尽力支持。按设计不提供图形界面。Apache-2.0 许可。"
+    ]
   }
 }
