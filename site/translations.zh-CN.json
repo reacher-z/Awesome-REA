@@ -8781,8 +8781,8 @@
   "os-xgs-npu-case": {
     "name": "os-xgs-npu：重建 Sophos XGS 协处理器接口",
     "requirements": [
-      "需要 Sophos XGS 硬件及匹配的 OPNsense 或 FreeBSD 环境；内核模块需在设备上构建。",
-      "作者称项目仍在完善，目前已有两个协处理器系列可响应。",
+      "需要 Sophos XGS 硬件及匹配的 OPNsense 或 FreeBSD 环境。OPNsense 26.7 更新时优先使用已签名的预编译内核模块，无法使用时在设备上构建。配套的 OPNsense 26.7 安装镜像会在首次启动时编译驱动。",
+      "Alpha 版本提供带签名清单的发布压缩包。作者报告六个协处理器系列中已有两个获得支持。",
       "BSD-2-Clause 许可证。"
     ]
   },

@@ -29158,13 +29158,13 @@
     ],
     "description_en": "os-xgs-npu reconstructs interfaces to Sophos XGS appliance coprocessors through FreeBSD kernel modules and an OPNsense plugin. The work documents undocumented registers, PCIe device families and measured coprocessor behavior to expose front ports and offload firewall flows and IPsec associations.",
     "description_zh": "os-xgs-npu 通过 FreeBSD 内核模块和 OPNsense 插件重建 Sophos XGS 设备的协处理器接口。项目记录未公开寄存器、PCIe 设备系列及实测行为，用于开放前面板端口并卸载防火墙连接和 IPsec 关联。",
-    "evidence_url": "https://github.com/AbdelmonemAwad/os-xgs-npu/blob/d4695512cb4491859a3044a34fc25b9a3ed1e8eb/README.md",
-    "verified_at": "2026-11-06",
+    "evidence_url": "https://github.com/AbdelmonemAwad/os-xgs-npu/blob/5d6568ba03e27e4161f316c91a4ba15a24127a22/README.md",
+    "verified_at": "2026-12-11",
     "added_at": "2026-11-06",
     "verification": "source-reviewed",
     "requirements": [
-      "Sophos XGS hardware and a matching OPNsense or FreeBSD environment; kernel modules are built on the appliance.",
-      "The author says the project is still being completed; two coprocessor families currently respond.",
+      "Requires Sophos XGS hardware and a matching OPNsense or FreeBSD environment. For OPNsense 26.7, updates prefer signed prebuilt kernel modules and fall back to building on the appliance. The companion OPNsense 26.7 installer images build the driver at first boot.",
+      "Alpha releases ship archives with signed manifests. The author reports support for two of the six coprocessor families.",
       "BSD-2-Clause license."
     ],
     "requirement_facets": [
@@ -29173,7 +29173,10 @@
       "license"
     ],
     "additional_evidence_urls": [
-      "https://github.com/AbdelmonemAwad/os-xgs-npu/blob/d4695512cb4491859a3044a34fc25b9a3ed1e8eb/docs/families/README.md"
+      "https://github.com/AbdelmonemAwad/os-xgs-npu/blob/5d6568ba03e27e4161f316c91a4ba15a24127a22/docs/families/README.md",
+      "https://github.com/AbdelmonemAwad/os-xgs-npu/releases/tag/v0.2.0-alpha.3.1",
+      "https://github.com/AbdelmonemAwad/os-xgs-npu/releases/tag/modules-20261207T161205Z",
+      "https://github.com/AbdelmonemAwad/xgs-image-builder/releases/tag/images-v0.2.0-alpha.3"
     ]
   },
   {
