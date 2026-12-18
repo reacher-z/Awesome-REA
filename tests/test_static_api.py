@@ -112,6 +112,21 @@ class StaticApiTests(unittest.TestCase):
             raw = (self.output / entry['path'].lstrip('/')).read_bytes()
             self.assertEqual((entry['bytes'], entry['sha256']), (len(raw), hashlib.sha256(raw).hexdigest()))
 
+    def test_paper_added_at_is_optional_but_must_be_a_date_when_present(self):
+        undated = {**PAPER, 'id': 'paper-undated'}
+        del undated['added_at']
+        build(self.output, resources=self.resources, papers=[undated, PAPER])
+        document = self.load('papers')
+        definition = self.schema['$defs']['papersFile']
+        undated_export, dated_export = document['papers']
+
+        self.assertNotIn('added_at', undated_export)
+        self.assertEqual(dated_export['added_at'], PAPER['added_at'])
+        self.assertEqual(errors(document, definition, self.schema), [])
+
+        undated_export['added_at'] = 'invalid-date'
+        self.assertTrue(any('$.papers[0].added_at' in problem for problem in errors(document, definition, self.schema)))
+
     def test_schema_rejects_values_outside_the_vocabulary(self):
         document = self.load('resources')
         document['resources'][0]['kind'] = 'rating'
