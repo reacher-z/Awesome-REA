@@ -703,15 +703,25 @@ async function staticPage(page, route, viewport) {
   assert((await page.$eval('h1', heading => heading.textContent.trim())).length > 0, `${label}: visible heading`);
   await noOverflow(page, label);
   if (route === '/papers/' || route === '/zh/papers/') await paperDirectory(page, route, viewport);
-  if (route === '/cases/' || route === '/zh/cases/') await sectionTargetCounts(page, label);
   if (route === '/cases/' || route === '/zh/cases/') {
+    await sectionTargetCounts(page, label);
     const review = await page.$eval('#review-method', section => ({
       title: section.querySelector('h2').textContent,
       dimensions: [...section.querySelectorAll('dt')].map(node => node.textContent),
-      visible: section.getClientRects().length > 0 && !section.closest('details'),
+      visible: section.querySelector('h2').getClientRects().length > 0,
+      collapsed: section.querySelector('details')?.open === false,
     }));
     assert(review.visible && /artifact reviews|产物评审/i.test(review.title) && !review.title.includes('Beta'), `${label}: review method is visible before opening disclosures`);
     assert.equal(review.dimensions.length, 3, `${label}: separate scope, artifacts and evidence`);
+    assert(review.collapsed, `${label}: review criteria start collapsed`);
+    const firstCase = await page.$eval('article.case-row', row => row.getBoundingClientRect().top + scrollY);
+    if (viewport.width === 1280) assert(firstCase < 800, `${label}: first case starts at ${firstCase}px`);
+    if (viewport.width === 390) assert(firstCase < 2 * viewport.height, `${label}: first case starts at ${firstCase}px`);
+    await press(page, '#review-method summary');
+    assert(await page.$$eval('#review-method dd', items => items.length === 3 && items.every(item => item.offsetHeight > 0)),
+      `${label}: all three review criteria expand`);
+    await noOverflow(page, label + ' with review criteria open');
+    await press(page, '#review-method summary');
   }
 }
 
