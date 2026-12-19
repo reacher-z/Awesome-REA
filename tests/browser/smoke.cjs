@@ -698,11 +698,33 @@ async function oldCaseLink(page, expected, key) {
   }
 }
 
+async function listingRows(page, label, hasFooter) {
+  const cards = await page.$$eval('.source-results > .source-card.browse-repository', nodes => nodes.map(node => {
+    const {top, bottom} = node.getBoundingClientRect();
+    const readme = node.querySelector('.source-card-footer a')?.getBoundingClientRect().top;
+    return {top, bottom, readme};
+  }));
+  assert(cards.length >= 2, `${label}: expected a pair of cards`);
+  for (let i = 1; i < cards.length; i += 2) {
+    const left = cards[i - 1], right = cards[i];
+    assert(Math.abs(left.top - right.top) < 1 && Math.abs(left.bottom - right.bottom) < 1,
+      `${label}: cards ${i} and ${i + 1} should share both edges`);
+    if (hasFooter) assert(Math.abs(left.readme - right.readme) < 1, `${label}: README links differ at card ${i}`);
+  }
+}
+
 async function staticPage(page, route, viewport) {
   const label = `${route} ${viewport.name}`;
   assert((await page.$eval('h1', heading => heading.textContent.trim())).length > 0, `${label}: visible heading`);
   await noOverflow(page, label);
   if (route === '/papers/' || route === '/zh/papers/') await paperDirectory(page, route, viewport);
+  if (viewport.name === 'desktop' && (route.endsWith('/about/') || route.endsWith('/browse/firmware/'))) {
+    for (const width of [1024, 1440]) {
+      await page.setViewport({width, height: viewport.height});
+      await listingRows(page, `${route} at ${width}px`, route.endsWith('/browse/firmware/'));
+    }
+    await page.setViewport({width: viewport.width, height: viewport.height});
+  }
   if (route === '/cases/' || route === '/zh/cases/') await sectionTargetCounts(page, label);
   if (route === '/cases/' || route === '/zh/cases/') {
     const review = await page.$eval('#review-method', section => ({
@@ -721,7 +743,7 @@ async function staticPage(page, route, viewport) {
   const data = {catalog: read('catalog.json'), browser: read('source-browser.json')};
   const category = fs.readdirSync(path.join(dist, 'zh/browse')).filter(name => fs.statSync(path.join(dist, 'zh/browse', name)).isDirectory()).sort()[0];
   const routes = ['/papers/', '/zh/papers/', '/resources/', '/zh/resources/', '/cases/', '/zh/cases/', '/about/', '/zh/about/', '/contribute/', '/zh/contribute/',
-    '/browse/', `/zh/browse/${category}/`, `/resources/${data.catalog.resources[0].id}/`];
+    '/browse/', '/browse/firmware/', '/zh/browse/firmware/', `/zh/browse/${category}/`, `/resources/${data.catalog.resources[0].id}/`];
   fs.rmSync(screenshots, {recursive: true, force: true}); fs.mkdirSync(screenshots, {recursive: true});
   const site = server(headerRules(fs.readFileSync(path.join(dist, '_headers'), 'utf8')));
   await new Promise(resolve => site.listen(0, '127.0.0.1', resolve));
