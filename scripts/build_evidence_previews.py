@@ -292,50 +292,92 @@ def main() -> int:
     parser.add_argument("--fresh", action="store_true", help="Ignore the local preview cache and refetch.")
     parser.add_argument("--drop-missing", action="store_true",
                         help="Drop an existing preview when this run finds no usable media for its entry.")
+    parser.add_argument("--ids", help="Comma-separated catalog IDs to collect previews for; default every Level 0/1 entry.")
+    parser.add_argument("--merge", action="store_true",
+                        help="Merge an --ids run into the existing output instead of writing a partial file.")
+    parser.add_argument("--output", type=Path, default=OUTPUT_PATH,
+                        help="Output path; useful for an incremental partial run.")
     args = parser.parse_args()
+    if args.merge and not args.ids:
+        raise SystemExit("--merge requires --ids")
+    if args.ids and not args.merge and args.output == OUTPUT_PATH:
+        raise SystemExit("Refusing to overwrite all evidence previews with a partial --ids run; pass --merge.")
 
     document = json.loads(CLASSES_PATH.read_text(encoding="utf-8"))
-    targets = [entry for entry in document["entries"] if entry["evidence_class"] in (0, 1)]
-    client = HttpClient(args.token or os_environ_token(), "awesome-rea-preview-classifier")
+    all_targets = [entry for entry in document["entries"] if entry["evidence_class"] in (0, 1)]
+    all_target_ids = {entry["id"] for entry in all_targets}
+    targets = all_targets
+    if args.ids:
+        wanted = {identifier.strip() for identifier in args.ids.split(",") if identifier.strip()}
+        known = {entry["id"] for entry in document["entries"]}
+        unknown = sorted(wanted - known)
+        if unknown:
+            raise SystemExit("Unknown evidence-class IDs: " + ", ".join(unknown))
+        targets = [entry for entry in all_targets if entry["id"] in wanted]
+
     previous: dict[str, dict] = {}
-    if OUTPUT_PATH.is_file():
+    previous_doc: dict | None = None
+    if args.output.is_file():
         try:
-            previous = {entry["id"]: entry for entry in
-                        json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))["entries"]}
+            previous_doc = json.loads(args.output.read_text(encoding="utf-8"))
+            previous = {entry["id"]: entry for entry in previous_doc["entries"]}
         except (json.JSONDecodeError, KeyError):
+            previous_doc = None
             previous = {}
+
+    if args.merge and not targets and previous_doc is not None:
+        existing_missing = set(previous_doc.get("meta", {}).get("missing") or [])
+        if (all_target_ids == (set(previous) & all_target_ids) | (existing_missing & all_target_ids)
+                and set(previous) <= all_target_ids and existing_missing <= all_target_ids):
+            print("no Level 0/1 evidence previews to update")
+            return 0
 
     entries: list[dict] = []
     missing: list[str] = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-        futures = {pool.submit(collect, entry, client, args.fresh): entry for entry in targets}
-        for done, future in enumerate(concurrent.futures.as_completed(futures), start=1):
-            entry = futures[future]
-            try:
-                preview = future.result()
-            except Exception as error:  # keep going; one bad source must not stop the run
-                print(f"warning: {entry['id']}: {error}", file=sys.stderr)
-                preview = None
-            if preview:
-                chosen = {
-                    "id": entry["id"],
-                    "image_url": preview["image_url"],
-                    "kind": preview["kind"],
-                    "basis": preview["basis"],
-                    "source_url": preview["source_url"],
-                    **({"revision": preview["revision"]} if preview.get("revision") else {}),
-                }
-                old = previous.get(entry["id"])
-                unchanged = old and all(old.get(key) == value for key, value in chosen.items())
-                chosen["checked_at"] = old["checked_at"] if unchanged else utc_now()
-                entries.append(chosen)
-            elif kept := carried_forward(previous.get(entry["id"]), args.drop_missing):
-                entries.append(kept)
-            else:
-                missing.append(entry["id"])
-            print(f"preview {done}/{len(targets)} {entry['id']}", file=sys.stderr)
+    if targets:
+        client = HttpClient(args.token or os_environ_token(), "awesome-rea-preview-classifier")
+        with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+            futures = {pool.submit(collect, entry, client, args.fresh): entry for entry in targets}
+            for done, future in enumerate(concurrent.futures.as_completed(futures), start=1):
+                entry = futures[future]
+                try:
+                    preview = future.result()
+                except Exception as error:  # keep going; one bad source must not stop the run
+                    print(f"warning: {entry['id']}: {error}", file=sys.stderr)
+                    preview = None
+                if preview:
+                    chosen = {
+                        "id": entry["id"],
+                        "image_url": preview["image_url"],
+                        "kind": preview["kind"],
+                        "basis": preview["basis"],
+                        "source_url": preview["source_url"],
+                        **({"revision": preview["revision"]} if preview.get("revision") else {}),
+                    }
+                    old = previous.get(entry["id"])
+                    unchanged = old and all(old.get(key) == value for key, value in chosen.items())
+                    chosen["checked_at"] = old["checked_at"] if unchanged else utc_now()
+                    entries.append(chosen)
+                elif kept := carried_forward(previous.get(entry["id"]), args.drop_missing):
+                    entries.append(kept)
+                else:
+                    missing.append(entry["id"])
+                print(f"preview {done}/{len(targets)} {entry['id']}", file=sys.stderr)
+
+    if args.merge:
+        merged = {identifier: entry for identifier, entry in previous.items() if identifier in all_target_ids}
+        for entry in entries:
+            merged[entry["id"]] = entry
+        for identifier in missing:
+            merged.pop(identifier, None)
+        entries = list(merged.values())
+        missing = sorted(all_target_ids - set(merged))
+        class_entry_count = len(all_targets)
+    else:
+        class_entry_count = len(targets)
 
     entries.sort(key=lambda item: item["id"])
+    missing = sorted(missing)
     counts = {"image": sum(item["kind"] == "image" for item in entries),
               "video": sum(item["kind"] == "video" for item in entries)}
     output = {
@@ -344,10 +386,10 @@ def main() -> int:
             "spec_version": SPEC_VERSION,
             "generated_at": utc_now(),
             "entry_count": len(entries),
-            "class_entry_count": len(targets),
+            "class_entry_count": class_entry_count,
             "class_counts": counts,
             "missing_count": len(missing),
-            "missing": sorted(missing),
+            "missing": missing,
             "method": ("First usable README/page demo image, or the YouTube poster image when the "
                        "demo is a video, for every Levels 0 and 1 entry. URLs are resolved against the "
                        "repository revision observed at generation time. Images are downloaded at "
@@ -355,11 +397,14 @@ def main() -> int:
         },
         "entries": entries,
     }
-    OUTPUT_PATH.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    args.output.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    try:
+        shown = args.output.relative_to(ROOT)
+    except ValueError:
+        shown = args.output
     print(f"wrote {len(entries)} previews ({counts['image']} images, {counts['video']} video posters; "
-          f"{len(missing)} entries without usable media) to {OUTPUT_PATH.relative_to(ROOT)}")
+          f"{len(missing)} entries without usable media) to {shown}")
     return 0
-
 
 if __name__ == "__main__":
     raise SystemExit(main())
