@@ -221,6 +221,7 @@ html[lang="zh-CN"] .collection-intro h1{letter-spacing:-.6px}
 .resource-kind,.source-stars{flex:none;color:var(--muted);font:500 13px/1.5 var(--sans);font-variant-numeric:tabular-nums;border:1px solid var(--line);border-radius:6px;padding:3px 7px;background:var(--soft);white-space:nowrap}
 .evidence-class{flex:none;display:inline-flex;align-items:center;gap:6px;color:var(--muted);font:500 13px/1.5 var(--sans);border:1px solid var(--line);border-radius:6px;padding:3px 7px;background:var(--soft);white-space:nowrap;cursor:help}
 .card-heading .evidence-class{margin-left:8px;vertical-align:2px}
+.card-badges{display:contents}
 .evidence-class::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--class-3)}
 .evidence-class-0::before{background:var(--class-0)}
 .evidence-class-1::before{background:var(--class-1)}
@@ -365,6 +366,11 @@ html[data-layout="cards"] .collection-home .card-preview img{max-height:150px}
   .resource-card,.source-card{padding:21px 20px 17px}
   .source-card-head,.card-heading{flex-wrap:wrap;gap:9px}
   .source-card-head h3,.card-heading h3,.card-heading h4{flex-basis:100%}
+  .card-heading:has(.card-badges){flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:4px 6px}
+  .card-badges{display:inline-flex;align-items:center;gap:6px}
+  .card-badges :is(.resource-kind,.evidence-class){padding-inline:4px}
+  .card-badges .evidence-class{margin-left:0}
+  .card-badges .save-toggle{min-width:24px;min-height:24px;white-space:nowrap}
 }
 @media(max-width:700px){
   html{scroll-padding-top:86px}
