@@ -441,6 +441,21 @@ async function oldHomepageLink(page, language) {
   assert.equal(url.searchParams.get('category'), 'game-analysis', 'the old query survives the redirect');
 }
 
+async function explorerFirstResult(page, label, viewport) {
+  await page.evaluate(() => document.fonts.ready);
+  const top = await page.$eval('#resource-grid .resource-card', card => card.getBoundingClientRect().top + scrollY);
+  // The desktop smoke viewport is 900px tall. The first row should also start on an 800px laptop screen.
+  if (viewport.width === 1280) assert(top < 800, `${label}: first resource starts at ${top}px`);
+  if (viewport.width === 390) assert(top <= 941, `${label}: first resource starts at ${top}px`);
+  for (const selector of ['.hero-actions .button-primary', '.hero-actions .get-data', '.hero-text-link', '#export-matches', '#curated-sort']) {
+    const control = await page.$eval(selector, el => ({
+      height: el.offsetHeight,
+      text: (el.labels?.[0] || el).innerText.trim(),
+    }));
+    assert(control.text && control.height >= 44, `${label}: ${selector} needs a label and a 44px touch target`);
+  }
+}
+
 async function homepage(page, language, viewport, data, requested) {
   const label = `${language} explorer ${viewport.name}`;
   const total = data.catalog.resources.length;
@@ -452,6 +467,7 @@ async function homepage(page, language, viewport, data, requested) {
   assert.equal(requests(requested, 'source-browser.json'), 0, `${label}: repository data waits for the Repositories view`);
   assert.equal(await hidden(page, '#error-state'), true, `${label}: the curated catalog loads`);
   assert.equal(await count(page, '#resource-grid .resource-card'), Math.min(15, total), `${label}: initial curated cards`);
+  await explorerFirstResult(page, label, viewport);
   assert(numbers(await text(page, '#results-status')).includes(total), `${label}: status names all ${total} curated resources`);
   assert(await page.$$eval('#resource-grid .card-title-link', links => links.every(link => link.textContent.trim() && link.href.startsWith('http'))));
   await noOverflow(page, label);
