@@ -1,4 +1,4 @@
-"""The README scan badge turns the warning colour once the last successful scan is more than nine hours old."""
+"""The README scan badge turns the warning colour once the last successful scan is more than 13 hours old."""
 from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
@@ -17,9 +17,9 @@ NOW = datetime(2026, 11, 9, 20, 0, tzinfo=timezone.utc)
 
 
 class BadgeTests(unittest.TestCase):
-    def test_colour_turns_after_nine_hours(self):
-        for age, color in ((timedelta(0), COLOR), (timedelta(hours=8, minutes=59), COLOR), (timedelta(hours=9), COLOR),
-                           (timedelta(hours=9, seconds=1), WARNING_COLOR), (timedelta(days=3), WARNING_COLOR)):
+    def test_colour_turns_after_thirteen_hours(self):
+        for age, color in ((timedelta(0), COLOR), (timedelta(hours=12, minutes=59), COLOR), (timedelta(hours=13), COLOR),
+                           (timedelta(hours=13, seconds=1), WARNING_COLOR), (timedelta(days=3), WARNING_COLOR)):
             with self.subTest(age=age):
                 document = badge(NOW - age, NOW)
                 self.assertEqual(document['color'], color)

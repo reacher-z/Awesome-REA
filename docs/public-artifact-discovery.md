@@ -2,7 +2,7 @@
 
 [Workflow](../.github/workflows/public-artifact-discovery.yml) · [Collector](../scripts/collect_public_artifact_leads.py) · [Source review rules](agent-contributing.md)
 
-This workflow follows public source links every eight hours, at minute 7 UTC (`7 */8 * * *`). It can also be dispatched from the default branch. This is a separate, small discovery snapshot; the existing README scanner and its checkpoint are unchanged. GitHub schedules can be delayed and are not an exact-time service.
+This workflow checks public links every 12 hours at 00:07 and 12:07 UTC (`7 */12 * * *`). It saves a separate snapshot. GitHub can delay scheduled starts. Maintainers can also start a run from the default branch.
 
 The snapshot follows these sources:
 
@@ -42,4 +42,4 @@ python3 -m unittest tests.test_public_artifact_leads
 
 The tests cover credential isolation and the actual no-redirect opener, cross-origin rejection, quotas/time/size bounds, robots denial, Git blob mismatches, partial GraphQL responses, alias deduplication, source binding, response-text omission and rejection of a fabricated `source-reviewed`/runtime-tested output. Full repository checks remain required for code changes.
 
-中文：此任务每小时（UTC 每小时的第 7 分钟）追踪公开目录、GitHub Discussions 与可访问的 X 原帖片段，属于有边界的线索巡检，并非全网或 X 全文检索。错误与覆盖缺口保留在报告中；不保存原文，不执行上游代码，不自动收录、评分或发布。线索数量与精选资源、独立软件及复现实测数量分开理解。
+此任务每 12 小时运行一次，计划在 UTC 00:07 和 12:07 检查公开目录、GitHub Discussions 和可访问的 X 原帖片段。报告记录候选链接、错误和覆盖缺口。线索单独统计，供后续审核。

@@ -21,6 +21,7 @@ from source_descriptions import description_fallback
 import discoveries
 import discovery_classes
 import discovery_reviews
+from discovery_schedule import STALE_AFTER_HOURS
 from data_classes import ACCEPTED_CLASSES, render_classes
 
 PAGE_PATHS = {'en': '/discoveries/', 'zh': '/zh/discoveries/'}
@@ -38,7 +39,6 @@ FEED_RECORDS = 100
 EXPORT_RECORDS = 1_000
 BATCH_EXPORT_DIRECTORY = '/discoveries/batches/'
 MAIN_FEED_BATCHES = 10
-STALE_AFTER_HOURS = 9
 FEED_TERM = 'unreviewed-discovery'
 FEED_LABELS = ('Unreviewed data point', '未审核的数据点')
 TITLES = ('Recently discovered data points', '最新发现的数据点')
