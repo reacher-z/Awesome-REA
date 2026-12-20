@@ -1,7 +1,7 @@
 name: Repository metadata refresh
 on:
   workflow_dispatch:
-  # Daily at 04:37 UTC, away from the eight-hourly discovery ingests at minute 7, which share the required-check
+  # Daily at 04:37 UTC, away from the twice-daily discovery runs at 00:07 and 12:07 UTC, which share the required-check
   # runners. If an ingest merges first, the refresh rebuilds its commit on the new default branch and retries.
   schedule:
     - cron: '37 4 * * *'

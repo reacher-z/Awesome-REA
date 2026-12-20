@@ -87,7 +87,7 @@ class QueueTest(unittest.TestCase):
         self.assertNotIn('"verification": "source-reviewed"', json.dumps(export))
         status = site.status_document(queue, 'https://awesomerea.org')
         self.assertEqual((status['last_successful_ingest_at'], status['last_scan_run_id'], status['stale_after_hours']),
-                         ('2026-11-05T17:00:00Z', 200, 9))
+                         ('2026-11-05T17:00:00Z', 200, 13))
         self.assertEqual(tuple(status[key] for key in ('listed', 'data_points', 'other_captures', 'captures_listed')),
                          (4, 0, 0, 4))
         self.assertEqual(site.badge_document(queue)['message'], '2026-11-05 17:00 UTC')

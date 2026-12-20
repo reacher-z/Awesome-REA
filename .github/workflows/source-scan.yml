@@ -1,9 +1,9 @@
 name: Scheduled README discovery
 on:
   workflow_dispatch:
-  # Every eight hours at minute 7 UTC; GitHub can delay scheduled starts.
+  # Every 12 hours at 00:07 and 12:07 UTC; GitHub can delay scheduled starts.
   schedule:
-    - cron: '7 */8 * * *'
+    - cron: '7 */12 * * *'
 permissions:
   contents: read
   actions: read

@@ -416,18 +416,16 @@ class OtherSourceTest(unittest.TestCase):
         self.assertEqual(found[0]['huggingface']['last_modified'], '2025-01-01T00:00:00Z')
         self.assertEqual(counts['excluded:unrelated'], 1)
 
-    def test_slow_sources_run_once_per_period(self):
-        source = {'id': 'survey-sok', 'every_hours': 24}
+    def test_sources_follow_the_two_daily_workflow_slots(self):
         start = dt.datetime(2026, 11, 5, 0, 7, tzinfo=dt.timezone.utc)
-        runs = [collect.due(source, start + dt.timedelta(hours=slot), False) for slot in (0, 8, 16)]
-        self.assertEqual(sum(runs), 1)
-        twelve = {'id': 'github-topic-x', 'every_hours': 12}
-        self.assertGreaterEqual(sum(collect.due(twelve, start + dt.timedelta(hours=slot), False)
-                                    for slot in (0, 8, 16, 24)), 1)
-        two = {'id': 'x', 'every_hours': 2}
-        self.assertEqual(sum(collect.due(two, start + dt.timedelta(hours=slot), False)
-                             for slot in (0, 8, 16)), 3)
-        self.assertTrue(collect.due(source, start, True))
+        slots = [start + dt.timedelta(hours=12 * i) for i in range(28)]
+        for hours, period in ((1, 1), (2, 1), (6, 1), (12, 1), (24, 2), (168, 14)):
+            with self.subTest(hours=hours):
+                source = {'id': 'survey-sok', 'every_hours': hours}
+                due = [collect.due(source, slot, False) for slot in slots]
+                self.assertEqual(sum(due[:period]), 1)
+                self.assertEqual(due, due[:period] * (len(slots) // period))
+                self.assertTrue(all(collect.due(source, slot, True) for slot in slots))
         self.assertTrue(collect.due({'id': 'x'}, start, False))
 
 
@@ -441,7 +439,7 @@ class WorkflowTest(unittest.TestCase):
     def test_read_only_collection_and_a_separate_writing_ingest(self):
         import re
         self.assertEqual(list(self.jobs), ['collect', 'ingest', 'report'])
-        self.assertIn("cron: '7 */8 * * *'", self.text)
+        self.assertIn("cron: '7 */12 * * *'", self.text)
         self.assertIn('permissions:\n  contents: read\nconcurrency:\n  group: followed-source-lead-discovery\n  cancel-in-progress: false', self.text)
         writes = {name: re.findall(r'^      ([a-z-]+): write$', job, re.MULTILINE) for name, job in self.jobs.items()}
         self.assertEqual(writes, {'collect': [], 'ingest': ['contents', 'pull-requests', 'actions'], 'report': ['issues']})

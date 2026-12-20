@@ -36,6 +36,7 @@ import xml.etree.ElementTree as ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import discovery_leads as leads  # noqa: E402
+from discovery_schedule import INTERVAL_HOURS  # noqa: E402
 
 CACHE = ROOT / '.cache/discovery-leads'
 USER_AGENT = 'AwesomeREA-Discovery/1.0 (+https://github.com/reacher-z/Awesome-REA)'
@@ -805,12 +806,12 @@ def huggingface_listings(client: Client, source: dict) -> tuple[list[dict], Coun
 # --- collection -------------------------------------------------------------------------------------
 
 def due(source: dict, moment: dt.datetime, everything: bool) -> bool:
-    """Assign slower sources to reachable eight-hour workflow slots."""
+    """Spread slower sources across scheduled UTC slots by source ID."""
     hours = source.get('every_hours', 1)
-    if everything or hours <= 8:
+    if everything or hours <= INTERVAL_HOURS:
         return True
-    period = (hours + 7) // 8
-    slot = moment.toordinal() * 3 + moment.hour // 8
+    period = (hours + INTERVAL_HOURS - 1) // INTERVAL_HOURS
+    slot = (moment.toordinal() * 24 + moment.hour) // INTERVAL_HOURS
     return slot % period == int(hashlib.sha256(source['id'].encode()).hexdigest(), 16) % period
 
 

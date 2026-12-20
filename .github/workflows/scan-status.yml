@@ -1,8 +1,8 @@
 name: Scan status badge
 # Rewrites the README's scan badge (scripts/scan_status_badge.py) on the `status` branch, hourly and after
-# every README discovery scan, so the badge turns amber once the last successful scan is more than nine
-# hours old (scans run every eight hours). The branch holds only scan-status.json; the first run creates it, and later runs commit only
-# when the badge changes.
+# every README discovery scan, so the badge turns amber once the last successful scan is more than 13
+# hours old (one 12-hour interval plus an hour). The branch holds only scan-status.json.
+# The first run creates it and later runs commit only when the badge changes.
 on:
   schedule:
     - cron: '23 * * * *'
