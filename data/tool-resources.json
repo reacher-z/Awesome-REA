@@ -947,6 +947,31 @@
     "kind": "tool"
   },
   {
+    "id": "bytetoflag",
+    "name": "ByteToFlag",
+    "url": "https://bytetoflag.com/",
+    "category": "learning",
+    "relationship": "learning",
+    "kind": "learning-resource",
+    "targets": [
+      "binary"
+    ],
+    "description_en": "A free reverse engineering course for beginners on comparing bytes and identifying file formats from signatures in the browser. Later labs cover Windows x64 PE files.",
+    "description_zh": "免费的逆向工程入门课程。学习者先在浏览器中比较字节，根据文件头特征判断可能的文件格式，再在实验环境中分析 Windows x64 PE 文件。",
+    "evidence_url": "https://bytetoflag.com/module-r0",
+    "additional_evidence_urls": [
+      "https://bytetoflag.com/lab-setup",
+      "https://bytetoflag.com/terms"
+    ],
+    "verified_at": "2026-12-22",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Guests can read modules 1–2. Access to lessons and exercises from module 3 onward requires a free account.",
+      "Tasks 1–2 run in a browser. Task 3 uses Detect It Easy and a hex viewer such as HxD on Windows. Tasks 4–5 add Ghidra.",
+      "Static analysis works on Windows, Linux or macOS. Running course samples requires an offline Windows virtual machine."
+    ]
+  },
+  {
     "id": "ost2",
     "name": "OpenSecurityTraining2",
     "url": "https://ost2.fyi/",

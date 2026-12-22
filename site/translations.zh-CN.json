@@ -238,6 +238,14 @@
       "从项目指向的 DIE-engine 发行版获取程序；签名与启发式结果仍需判断。"
     ]
   },
+  "bytetoflag": {
+    "name": "ByteToFlag 逆向工程入门课程",
+    "requirements": [
+      "访客可阅读第 1–2 模块。从第 3 模块起，访问课程和练习需要免费账户。",
+      "任务 1–2 在浏览器中完成。任务 3 使用 Detect It Easy 和十六进制查看器，Windows 上可选用 HxD。任务 4–5 还需 Ghidra。",
+      "可在 Windows、Linux 或 macOS 上进行静态分析。运行课程样本需要离线的 Windows 虚拟机。"
+    ]
+  },
   "ost2": {
     "requirements": [
       "需要浏览器访问；按各课程公布的前置知识与实验要求选择课程。"
