@@ -154,6 +154,38 @@ class DeliveryTests(unittest.TestCase):
         for key in ['last_attempt_at','next_attempt_at','attempts','defer_reason','checkpoint_sha256']:
             self.assertEqual(after['candidates']['42'][key],before[key])
 
+    def test_metadata_deadline_preserves_queued_reads(self):
+        api, transport = API(), Transport()
+        args = arguments(None, target=5, discovery_deadline=1, seed_curated=True)
+        curated = {'example/project-44': {'ids': ['fixture']}}
+        with patch.object(scanner, 'curated_references', return_value=curated), \
+                patch.object(scanner.time, 'monotonic', side_effect=lambda: len(api.calls)):
+            self.scan(api, args, resumed=pending_snapshot([42, 43]), transport=transport)
+        self.assertEqual(api.calls, [('/repositories/42', False)])
+        self.assertEqual(transport.ids, [42])
+
+    def test_seed_budget_rotates_past_held_names_and_leaves_time_for_search(self):
+        curated = {f'example/project-{i}': {'ids': ['fixture']} for i in (42, 43, 44)}
+        args = arguments(None, target=5, seed_curated=True, seed_group_budget=1,
+                         hold_repository_ids=['42'], queries=[QUERY])
+        api, transport = API([45]), Transport()
+        with patch.object(scanner, 'curated_references', return_value=curated):
+            _, doc, _ = self.scan(api, args, transport=transport)
+            self.assertEqual(doc['meta']['current_run']['seed_observation_count'], 1)
+            self.assertEqual(transport.ids, [45])
+            second = API()
+            self.scan(second, args, resumed=doc, transport=Transport())
+        self.assertEqual(second.calls[0], ('/repos/example/project-43', False))
+
+    def test_seed_deadline_stops_between_lookups(self):
+        api, transport = API(), Transport()
+        args = arguments(None, target=5, discovery_deadline=1, seed_curated=True)
+        curated = {f'example/project-{i}': {'ids': ['fixture']} for i in (42, 43)}
+        with patch.object(scanner, 'curated_references', return_value=curated), \
+                patch.object(scanner.time, 'monotonic', side_effect=lambda: len(api.calls)):
+            self.scan(api, args, transport=transport)
+        self.assertEqual(transport.ids, [42])
+
     def test_curated_and_paper_seed_metadata_reports_hold_without_readme_attempt(self):
         curated={'example/project-42':{'ids':['curated-fixture']}}
         papers={'example/project-42':{'ids':['paper-fixture'],'artifacts':[{'paper_id':'paper-fixture','field':'code_url','url':repo(42)['html_url']}]}}

@@ -1284,6 +1284,11 @@ def run_scan(api, args, resumed=None, resume_sha256=None, *, readme_transport=No
             if len(pending_page) < page_limit:
                 break
         checkpoint()
+    discovery_deadline = getattr(args, 'discovery_deadline', None)
+
+    def discovery_expired():
+        return discovery_deadline is not None and time.monotonic() >= discovery_deadline
+
     if resumed and not getattr(args, 'skip_retained_metadata', False):
         pending_legacy = known_ids - attempted_ids - set(candidates) - held_ids
         if frontier_api is not None:
@@ -1293,7 +1298,7 @@ def run_scan(api, args, resumed=None, resume_sha256=None, *, readme_transport=No
         ordered_pending = sorted(pending_legacy, key=lambda value: (last_lookup.get(value, ''), int(value[5:])))
         # Bound metadata work and rotate stale identities instead of starving README reads.
         for identifier in ordered_pending[:getattr(args, 'pending_metadata_budget', 200)]:
-            if len(candidates) >= candidate_goal:
+            if len(candidates) >= candidate_goal or discovery_expired():
                 break
             entry = {'repository_id': identifier, 'observed_at': now(), 'run_id': started,
                      'method': 'retained-repository-id'}
@@ -1321,12 +1326,21 @@ def run_scan(api, args, resumed=None, resume_sha256=None, *, readme_transport=No
         seed_files.append(TRACKER_SEED_FILE)
     meta['current_run']['scanner_provenance']['seed_inputs'] = [
         SEED_INPUT_DIGESTS[relative] for relative in seed_files if relative in SEED_INPUT_DIGESTS]
+    seed_budget = getattr(args, 'seed_group_budget', None)
     for method, references in seed_groups:
         # Curated observations and record discovery provenance use distinct labels.
         discovery_method = 'curated-reference' if method == 'curated-repository-reference' else method
-        for name, reference in sorted(references.items()):
-            if name in retained_names:
-                continue
+        names = sorted(references.keys() - retained_names)
+        if seed_budget is not None:
+            # Rotate even failed or held lookups so the same prefix cannot consume every run.
+            last_seen = {row['full_name']: row['observed_at'] for row in meta['seed_observations']
+                         if row.get('method') == method}
+            names.sort(key=lambda name: last_seen.get(name, ''))
+            names = names[:seed_budget]
+        for name in names:
+            if discovery_expired():
+                break
+            reference = references[name]
             entry = {'full_name': name, 'observed_at': now(), 'run_id': started,
                      'method': method, 'reference_ids': list(reference['ids'])}
             paper = reference if method == 'paper-artifact-reference' else None
@@ -1358,11 +1372,10 @@ def run_scan(api, args, resumed=None, resume_sha256=None, *, readme_transport=No
                     if query not in exhausted:
                         yield query, page, None
 
-    discovery_deadline = getattr(args, 'discovery_deadline', None)
     for query, page, request in discovery_requests():
         if len(candidates) >= candidate_goal:
             break
-        if discovery_deadline is not None and time.monotonic() >= discovery_deadline:
+        if discovery_expired():
             # The frontier keeps its cursors, so the next run resumes these searches.
             print(f'DISCOVERY_TIME_LIMIT new_readme_candidates={len(candidates)}', flush=True)
             break
