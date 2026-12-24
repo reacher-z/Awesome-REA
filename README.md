@@ -484,6 +484,8 @@ To cite the collection itself, use its [citation metadata](CITATION.cff). Cite l
 
 For AI-built software and agent training or evaluation resources, explore [AI Can What?](https://aicanwhat.com/) across games, websites and applications.
 
+For verified BibTeX (`CITEME.bib`), `llms.txt`, and structured citation metadata across the maintainer's research on AI agents, benchmarks, and post-training, see [Yuxuan Zhang's Citation Hub](https://yuxuan.world/citation/) ([`reacher-z/citation`](https://github.com/reacher-z/citation) · [Hugging Face Dataset](https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations)).
+
 ## Star History
 
 [Explore the interactive star history](https://www.star-history.com/#reacher-z/Awesome-REA&Date).
