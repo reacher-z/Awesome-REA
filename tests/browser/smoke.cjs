@@ -698,8 +698,27 @@ async function oldCaseLink(page, expected, key) {
   }
 }
 
+async function phoneCaseFooters(page, label, viewport) {
+  for (const width of [320, viewport.width]) {
+    await page.setViewport({width, height: viewport.height});
+    await noOverflow(page, `${label} at ${width}px`);
+    const footer = await page.$eval('.case-footer', node => {
+      const box = selector => node.querySelector(selector).getBoundingClientRect();
+      const overlaps = (a, b) => a.top < b.bottom && b.top < a.bottom;
+      return {
+        targetsBesideEntry: overlaps(box('.case-targets'), box('.entry-detail-link')),
+        dateBesideCounts: overlaps(box('.case-review-date'), box('.case-requirements-link')),
+        linkHeight: Math.min(...Array.from(node.querySelectorAll('a'), link => link.offsetHeight)),
+      };
+    });
+    assert(footer.targetsBesideEntry && footer.dateBesideCounts, `${label}: two footer rows at ${width}px`);
+    assert(footer.linkHeight >= 44, `${label}: footer links keep their touch height at ${width}px`);
+  }
+}
+
 async function staticPage(page, route, viewport) {
   const label = `${route} ${viewport.name}`;
+  if (viewport.width === 390 && (route === '/cases/' || route === '/zh/cases/')) await phoneCaseFooters(page, label, viewport);
   assert((await page.$eval('h1', heading => heading.textContent.trim())).length > 0, `${label}: visible heading`);
   await noOverflow(page, label);
   if (route === '/papers/' || route === '/zh/papers/') await paperDirectory(page, route, viewport);
