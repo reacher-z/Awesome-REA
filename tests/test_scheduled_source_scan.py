@@ -666,6 +666,7 @@ class ScheduledBudgetTests(unittest.TestCase):
             self.assertEqual(args.target, len(document['resources']) + planned)
             self.assertEqual(args.candidate_buffer, surplus)
             self.assertEqual((args.search_request_budget, args.pending_metadata_budget), (360, 200))
+            self.assertEqual(args.seed_group_budget, 100)
             self.assertEqual((args.workers, args.requests_per_second, args.max_pages), (4, 2, 3))
             self.assertEqual(scan.call_args.kwargs['readme_transport'].batch_size, 16)
             self.assertTrue(0 < args.discovery_deadline - scheduled.time.monotonic()
