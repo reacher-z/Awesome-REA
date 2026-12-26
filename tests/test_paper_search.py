@@ -70,7 +70,15 @@ class PaperSearchTests(unittest.TestCase):
                     self.assertIn('/papers/citations/' + original['id'] + '.bib', disclosure)
                     self.assertIn('href="' + escape(original['url'], quote=True) + '"', card)
                     if lang == 'zh':
-                        self.assertIn(escape(original['title']), disclosure)
+                        header = re.search(r'<header>(.*?)</header>', card, re.S)[1]
+                        original_title = f'<p class="paper-original-title" lang="en">{escape(original["title"])}</p>'
+                        self.assertIn(original_title, header, original['id'])
+                        self.assertLess(header.index('</h3>'), header.index(original_title))
+                        self.assertLess(header.index(original_title), header.index('<div class="paper-meta">'))
+                        self.assertEqual(card.count('class="paper-original-title"'), 1)
+                        self.assertNotIn('class="paper-original-title"', disclosure)
+                    else:
+                        self.assertNotIn('class="paper-original-title"', card)
                     # Sources, the fit rationale, dates, identifiers and review notes are on the entry page only.
                     for field in ('why_fits_' + lang, 'metadata_notes_zh' if lang == 'zh' else 'metadata_notes',
                                   'date_basis_zh' if lang == 'zh' else 'date_basis'):
