@@ -2,11 +2,11 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "evidence-level-v1",
-  "generated_at": "2026-12-09T05:37:42+00:00",
-  "entry_count": 5590,
+  "generated_at": "2026-12-22T08:37:04+00:00",
+  "entry_count": 5591,
   "class_counts": {
    "0": 15,
-   "1": 1271,
+   "1": 1272,
    "2": 4097
   },
   "unknown_count": 207,
@@ -102952,6 +102952,36 @@
    "scope": "unknown",
    "runtime_status": "not-run",
    "c0_candidate": false,
+   "unknown_reason": null
+  },
+  {
+   "id": "project-igi-reversed-case",
+   "url": "https://github.com/heaven-hm/project-igi-reversed",
+   "basis": "github-rest",
+   "signals": {
+    "code": true,
+    "code_basis": "repo",
+    "docs": true,
+    "docs_bytes": 18439,
+    "docs_full": true,
+    "download": "release-assets",
+    "release_count": 2,
+    "release_asset_count": 2,
+    "demo": [
+     "image"
+    ],
+    "media_count": 1,
+    "download_links": [],
+    "archived": false,
+    "unavailable": false
+   },
+   "reason": "case study: download and demo exist, scope stays partial",
+   "checked_at": "2026-12-22T08:36:31+00:00",
+   "evidence_status": "observed",
+   "runtime_status": "not-run",
+   "c0_candidate": false,
+   "evidence_class": 1,
+   "scope": "partial",
    "unknown_reason": null
   },
   {

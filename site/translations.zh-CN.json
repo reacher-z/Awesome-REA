@@ -30323,6 +30323,15 @@
       "项目自编代码和补丁采用 GPL-2.0-or-later。"
     ]
   },
+  "project-igi-reversed-case": {
+    "name": "Project I.G.I Reversed：从美版 PC 游戏恢复 C11 函数并静态重编译",
+    "requirements": [
+      "需自备《Project I.G.I.》美版零售版 v1.0 的 IGI.EXE 和游戏目录。",
+      "构建需要 CMake 3.20 或更高版本、Ninja、C11 编译器、安装了 Capstone 的 Python 3、SDL2 和 OpenGL。",
+      "项目报告仍有 275 个函数未命名，数据类型为近似推断结果。",
+      "项目源码和工具采用 GPL-2.0-or-later 许可，来自 igi-recomp 的组件采用 MIT 许可。"
+    ]
+  },
   "igi-re-case": {
     "name": "IGI-RE：Project I.G.I. 的功能性反编译",
     "requirements": [

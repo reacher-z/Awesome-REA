@@ -106131,6 +106131,37 @@
     ]
   },
   {
+    "id": "project-igi-reversed-case",
+    "name": "Project I.G.I Reversed: recovering C11 functions and statically recompiling the US PC release",
+    "url": "https://github.com/heaven-hm/project-igi-reversed",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "static-recompilation",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game",
+      "binary"
+    ],
+    "description_en": "The project uses Ghidra and Binary Ninja to recover C11 code from IGI.EXE. The authors report 5,724 recovered functions. In hybrid mode, the SDL2/OpenGL runtime calls 1,665 native C11 functions directly and uses statically recompiled x86 code for the remaining 4,059.",
+    "description_zh": "项目使用 Ghidra 和 Binary Ninja 从 IGI.EXE 恢复 C11 代码。作者报告共恢复 5,724 个函数。混合模式下，SDL2/OpenGL 运行时直接调用 1,665 个原生 C11 函数，其余 4,059 个函数使用由 x86 指令静态重编译得到的代码。",
+    "evidence_url": "https://github.com/heaven-hm/project-igi-reversed/blob/c8c8080ff9ecb9eb5d2a1751f67ea83d9529d9f5/README.md",
+    "verified_at": "2026-12-22",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Supply IGI.EXE and the game directory from your own US retail v1.0 copy of Project I.G.I.",
+      "Build with CMake 3.20 or later, Ninja, a C11 compiler, Python 3 with Capstone, SDL2 and OpenGL.",
+      "The project reports 275 unnamed functions and approximate data types.",
+      "GPL-2.0-or-later covers the project source and tools. The igi-recomp components use the MIT license."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
     "id": "igi-re-case",
     "name": "IGI-RE: functional decompilation of Project I.G.I.",
     "url": "https://github.com/neonixmoddingteam/IGI-RE",
