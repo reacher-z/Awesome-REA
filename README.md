@@ -482,6 +482,8 @@ Original descriptions and code are [MIT licensed](LICENSE); linked projects reta
 
 To cite the collection itself, use its [citation metadata](CITATION.cff). Cite listed papers, tools and other works from their own primary sources, and give the commit or snapshot date with any scan-derived counts.
 
+For the maintainer's own research papers and BibTeX entries, see [Yuxuan Zhang's citation repository](https://github.com/reacher-z/citation) and [web bibliography](https://yuxuan.world/citation/).
+
 For AI-built software and agent training or evaluation resources, explore [AI Can What?](https://aicanwhat.com/) across games, websites and applications.
 
 ## Star History

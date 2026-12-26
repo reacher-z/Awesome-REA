@@ -483,6 +483,8 @@ REA 标签指向单独维护的上游 CLI 与 MCP 项目，详见“关于”。
 
 引用本合集时，请使用其[引用元数据](CITATION.cff)。所列论文、工具及其他作品请按各自的一手来源引用；引用扫描统计数据时，请注明对应的提交或快照日期。
 
+维护者本人的学术论文与完整 BibTeX 见 [Yuxuan Zhang 引用仓库](https://github.com/reacher-z/citation)与[在线书目索引](https://yuxuan.world/citation/)。
+
 如需查找 AI 参与开发的软件，以及 Agent 训练和评测资料，可浏览 [AI Can What?](https://aicanwhat.com/zh/) 的游戏、网站和应用目录。
 
 ## Star 历史
