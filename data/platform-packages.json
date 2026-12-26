@@ -2,7 +2,7 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "platform-packages-v2",
-  "generated_at": "2026-12-01T09:43:48+00:00",
+  "generated_at": "2026-12-22T15:46:19+00:00",
   "scope_classes": [
    "software",
    "website",
@@ -15,16 +15,16 @@
   "release_only_classes": [
    "game-dev"
   ],
-  "entry_count": 3390,
-  "data_entry_count": 3390,
-  "github_entry_count": 3290,
-  "collected_entry_count": 1493,
+  "entry_count": 3391,
+  "data_entry_count": 3391,
+  "github_entry_count": 3291,
+  "collected_entry_count": 1494,
   "unavailable_entry_count": 16,
   "non_github_entry_count": 100,
   "platform_entry_counts": {
-   "windows": 991,
-   "macos": 478,
-   "linux": 710,
+   "windows": 992,
+   "macos": 479,
+   "linux": 711,
    "android": 243,
    "ios": 57,
    "web": 42,
@@ -33,9 +33,9 @@
    "other": 570
   },
   "platform_package_counts": {
-   "windows": 1519,
-   "macos": 800,
-   "linux": 1681,
+   "windows": 1521,
+   "macos": 801,
+   "linux": 1683,
    "android": 315,
    "ios": 65,
    "web": 51,
@@ -52888,6 +52888,70 @@
    "platforms": {},
    "platform_keys": [],
    "reason": "no release assets or target install commands were found"
+  },
+  {
+   "id": "tokyo-xtreme-racer-3-case",
+   "name": "Tokyo Xtreme Racer 3: testing a PS2 recompilation through a battle, save and restart",
+   "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-3",
+   "class": "game-dev",
+   "repo": "PipeKnight/tokyo-xtreme-racer-3",
+   "source": "github-releases",
+   "checked_at": "2026-12-22T15:46:19+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "TXR3Recomp-v0.1.18-Windows-x64.zip",
+      "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-3/releases/download/v0.1.18/TXR3Recomp-v0.1.18-Windows-x64.zip",
+      "kind": "release-asset",
+      "tag": "v0.1.18",
+      "published_at": "2026-12-22T13:12:33Z"
+     },
+     {
+      "platform": "windows",
+      "name": "TXR3Recomp-Windows-x64.exe",
+      "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-3/releases/download/v0.1.18/TXR3Recomp-Windows-x64.exe",
+      "kind": "release-asset",
+      "tag": "v0.1.18",
+      "published_at": "2026-12-22T13:12:33Z"
+     }
+    ],
+    "macos": [
+     {
+      "platform": "macos",
+      "name": "TXR3Recomp-v0.1.18-macOS-arm64.dmg",
+      "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-3/releases/download/v0.1.18/TXR3Recomp-v0.1.18-macOS-arm64.dmg",
+      "kind": "release-asset",
+      "tag": "v0.1.18",
+      "published_at": "2026-12-22T13:12:33Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "TXR3Recomp-v0.1.18-Linux-x64.AppImage",
+      "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-3/releases/download/v0.1.18/TXR3Recomp-v0.1.18-Linux-x64.AppImage",
+      "kind": "release-asset",
+      "tag": "v0.1.18",
+      "published_at": "2026-12-22T13:12:33Z"
+     },
+     {
+      "platform": "linux",
+      "name": "TXR3Recomp-v0.1.18-Linux-x64.tar.gz",
+      "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-3/releases/download/v0.1.18/TXR3Recomp-v0.1.18-Linux-x64.tar.gz",
+      "kind": "release-asset",
+      "tag": "v0.1.18",
+      "published_at": "2026-12-22T13:12:33Z"
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "reason": "5 package/install signals across windows, macos, linux"
   },
   {
    "id": "igi-re-case",

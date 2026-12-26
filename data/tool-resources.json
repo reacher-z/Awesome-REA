@@ -106131,6 +106131,38 @@
     ]
   },
   {
+    "id": "tokyo-xtreme-racer-3-case",
+    "name": "Tokyo Xtreme Racer 3: testing a PS2 recompilation through a battle, save and restart",
+    "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-3",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "reconstruction_method": "static-recompilation",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "description_en": "The launcher builds a native runner from a PS2 disc using ps2-native-recomp, which translates the main processor code to C++ and emulates the remaining hardware. The maintainer reports that a scripted first battle ended in a loss worth 120 CP. After saving, a new process loaded the Isuzu on day 2 with 20,320 CP and one loss.",
+    "description_zh": "启动器使用 ps2-native-recomp 从 PS2 光盘构建原生运行程序，将主处理器代码转换为 C++，其余硬件由运行时模拟。维护者报告，脚本控制的首场对战以落败告终，获得 120 CP。存档后，新进程读档恢复了五十铃赛车，游戏进度为第 2 天、20,320 CP、1 负。",
+    "evidence_url": "https://github.com/PipeKnight/tokyo-xtreme-racer-3/blob/76843eba47d07e864013e47aefd2afdeb853b5dd/README.md",
+    "additional_evidence_urls": [
+      "https://github.com/exoteric33/ps2-native-recomp/blob/157e1781de61c1b338986a8f6350024838c048f1/README.md",
+      "https://github.com/PipeKnight/tokyo-xtreme-racer-3/blob/76843eba47d07e864013e47aefd2afdeb853b5dd/LICENSE"
+    ],
+    "verified_at": "2026-12-22",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Supply a compatible PS2 disc image. The documented test used SLUS-20831 and an isolated memory card.",
+      "The gameplay evidence covers one route on Windows 11. Linux and macOS gameplay parity remains unverified.",
+      "The launcher uses the MIT license. The original game data remains proprietary."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
+  },
+  {
     "id": "igi-re-case",
     "name": "IGI-RE: functional decompilation of Project I.G.I.",
     "url": "https://github.com/neonixmoddingteam/IGI-RE",

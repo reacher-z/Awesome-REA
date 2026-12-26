@@ -30323,6 +30323,14 @@
       "项目自编代码和补丁采用 GPL-2.0-or-later。"
     ]
   },
+  "tokyo-xtreme-racer-3-case": {
+    "name": "Tokyo Xtreme Racer 3：通过对战、存档与重启验证 PS2 静态重编译结果",
+    "requirements": [
+      "需自备兼容的 PS2 光盘镜像。文档中的测试使用 SLUS-20831 版本和独立的测试记忆卡。",
+      "游戏测试仅覆盖 Windows 11 上的一条流程，Linux 和 macOS 的游戏表现是否一致尚未验证。",
+      "启动器采用 MIT 许可，原版游戏数据仍属专有内容。"
+    ]
+  },
   "igi-re-case": {
     "name": "IGI-RE：Project I.G.I. 的功能性反编译",
     "requirements": [
