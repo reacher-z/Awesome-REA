@@ -51,6 +51,12 @@
 /* Repository cards stay compact: tighter padding and type, related entries on one labelled line, and
    stars, README, last-push month and license on one plain meta line instead of a ruled footer. */
 .source-card.browse-repository{padding:14px 20px}
+@media screen and (min-width:901px){
+  .browse-main>.browse-results,.source-results:has(+.about-links){align-items:stretch}
+  /* Share the heading, description, optional related links and footer tracks even when a license wraps. */
+  .browse-main>.browse-results>article.browse-repository{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}
+  .browse-main>.browse-results .source-card-footer{grid-row:4;align-self:start}
+}
 .source-card.browse-repository h2{line-height:1.4}
 .source-card.browse-repository .source-card-description{max-width:none;margin:4px 0 0;font-size:15px;line-height:1.65}
 .source-card.browse-repository .source-related{gap:2px;margin:4px 0 0}
