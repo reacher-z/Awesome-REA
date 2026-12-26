@@ -461,6 +461,17 @@ async function homepage(page, language, viewport, data, requested) {
     return Boolean(labels?.textContent.trim() && labels.getClientRects().length && labels.getBoundingClientRect().right <= innerWidth);
   }));
   assert(targets.length && targets.every(Boolean), `${label}: every compact row shows its target labels`);
+  const saveButtons = await page.$$eval('#resource-grid .resource-card', cards => cards.map(card => {
+    const buttons = card.querySelectorAll('.save-toggle');
+    if (buttons.length !== 1) return false;
+    const button = buttons[0];
+    if (innerWidth > 900) return Boolean(button.closest('.card-meta'));
+    const save = button.getBoundingClientRect();
+    const badge = card.querySelector('.resource-kind').getBoundingClientRect();
+    return Boolean(button.closest('.card-heading')) && save.width >= 24 && save.height >= 24 &&
+      save.top < badge.bottom && save.bottom > badge.top;
+  }));
+  assert(saveButtons.every(Boolean), `${label}: one Save button per card, beside the badge on narrow screens`);
   await dataAccess(page, language, viewport);
 
   // Search, then clear: a record's own displayed name finds it among a narrower result set.
