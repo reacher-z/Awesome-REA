@@ -533,7 +533,11 @@ def _case_collection(resources: list[dict], language: str, site_url: str,
                          if zh else [('Reconstruction scope', 'Implemented features, known gaps and required original assets.'),
                                      ('Available artifacts', 'Original code, releases or demos.'),
                                      ('Evidence and attribution', 'Pinned sources, review dates and documented REA roles.')])
-    review = f'<section class="case-review-method" id="review-method" aria-labelledby="review-method-title"><h2 id="review-method-title">{review_title}</h2><p>{review_intro}</p><dl>' + ''.join(f'<div><dt>{escape(label)}</dt><dd>{escape(value)}</dd></div>' for label, value in review_dimensions) + '</dl></section>'
+    criteria = ''.join(f'<div><dt>{escape(label)}</dt><dd>{escape(value)}</dd></div>' for label, value in review_dimensions)
+    review = (f'<section class="case-review-method" id="review-method" aria-labelledby="review-method-title">'
+              f'<h2 id="review-method-title">{review_title}</h2>'
+              f'<details><summary>{"评审标准" if zh else "Review criteria"}</summary>'
+              f'<p>{review_intro}</p><dl>{criteria}</dl></details></section>')
     shown = f'<p class="case-range">{CASE_PAGE_TEXT[language][4].format(a=f"{start + 1:,}", b=f"{start + len(rows):,}", n=f"{len(ordered):,}")}</p>' if total_pages > 1 else ''
     pager = _case_pager(page, total_pages, language)
     content = f'''<div class="cases-collection" data-case-count="{len(ordered)}" data-curated-count="{len(resources)}" data-case-page="{page}">
