@@ -59,6 +59,21 @@ class StaticApiTests(unittest.TestCase):
         self.assertEqual(self.schema['$id'], ORIGIN + '/api/v1/schema.json')
         self.assertEqual(self.schema['$schema'], 'https://json-schema.org/draft/2020-12/schema')
 
+    def test_resources_api_accepts_an_unset_added_at_and_validates_dates_when_present(self):
+        undated = {**RESOURCE, 'id': 'undated-tool'}
+        del undated['added_at']
+        build(self.output, resources=[undated, RESOURCE], papers=self.papers)
+        document = self.load('resources')
+        definition = self.schema['$defs']['resourcesFile']
+        undated_export, dated_export = document['resources']
+
+        self.assertNotIn('added_at', undated_export)
+        self.assertEqual(dated_export['added_at'], RESOURCE['added_at'])
+        self.assertEqual(errors(document, definition, self.schema), [])
+
+        undated_export['added_at'] = 'invalid-date'
+        self.assertTrue(any('added_at' in problem for problem in errors(document, definition, self.schema)))
+
     def test_generated_at_is_the_newest_data_time_not_the_build_time(self):
         self.assertEqual(snapshot_time(self.resources, self.papers, REPOSITORIES, QUEUE, LEADS), '2026-11-05T22:37:27Z')
         self.assertEqual(snapshot_time([OLD], []), '2026-08-01T00:00:00Z')
