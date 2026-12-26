@@ -484,6 +484,8 @@ To cite the collection itself, use its [citation metadata](CITATION.cff). Cite l
 
 For AI-built software and agent training or evaluation resources, explore [AI Can What?](https://aicanwhat.com/) across games, websites and applications.
 
+Find BibTeX for WebsiteBench and related papers on website reconstruction and agent evaluation in the [citation repository](https://github.com/reacher-z/citation), or download the [structured records on Hugging Face](https://huggingface.co/datasets/AgPerry/agentic-ai-citations).
+
 ## Star History
 
 [Explore the interactive star history](https://www.star-history.com/#reacher-z/Awesome-REA&Date).
