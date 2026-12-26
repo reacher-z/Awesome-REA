@@ -16,6 +16,23 @@ Pull requests and source scans support collection upkeep. Automatic checks cover
 
 Track category coverage, useful additions, accepted corrections, contributors, and unresolved broken links. Stars are a visibility measure, and the target is 10,000 Stars.
 
+### Compare two releases
+
+At each release, compare its catalog with the previous release. Run this command at the repository root with both tags available locally. Two commit IDs also work.
+
+```sh
+python3 scripts/maintenance_report.py v0.11.0 v0.12.0
+```
+
+The JSON report identifies both commits. It compares the two snapshots by stable ID, combining the two curated resource files before counting additions, removals and edits. Moving an unchanged record between files preserves its ID. A change to any field in a shared record counts as one edit. The report covers the source records in those files and `data/papers.json`. Separate translation and repository metadata files fall outside this comparison.
+
+Read each collection separately. One record can match several targets and counts once in each. The curated category counts, paper counts and automated scan totals describe overlapping populations. Adding them would overcount projects.
+
+Two optional inputs document maintenance activity. Keep the input files and their public source links with the report for reproduction. Omitted evidence appears as `unavailable`.
+
+- For an accepted correction, review the merged PR and export its public metadata with `gh pr view NUMBER --repo reacher-z/Awesome-REA --json url,state,mergeCommit,author --jq '[.]' > corrections.json`. Combine selected corrections into one JSON array and pass `--corrections corrections.json`. The command checks the merge commits against local history after the first revision through the second. Fetch the intervening history in a shallow clone. The report lists those PR links and counts distinct author accounts for that selection. A missing author makes the account count unavailable.
+- Pass `--link-report link-check-report.json` from a public [Source links run](https://github.com/reacher-z/Awesome-REA/actions/workflows/links.yml) or `python3 scripts/check_links.py --json link-check-report.json`. The timestamp dates the check. Read confirmed dead URLs separately from inconclusive requests and the two case-ledger missing-link categories.
+
 ## Scope
 
 The primary deliverables are the collection, its README, its data, and its browsing website. Supporting documentation explains catalog maintenance, source records, and publication. The [documentation index](README.md) lists each guide with its language and status, including the dated launch-research notes (Chinese).
