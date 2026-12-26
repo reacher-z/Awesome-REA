@@ -485,6 +485,8 @@ REA 标签指向单独维护的上游 CLI 与 MCP 项目，详见“关于”。
 
 如需查找 AI 参与开发的软件，以及 Agent 训练和评测资料，可浏览 [AI Can What?](https://aicanwhat.com/zh/) 的游戏、网站和应用目录。
 
+可在[引文仓库](https://github.com/reacher-z/citation)查找 WebsiteBench 等网站重建与智能体评测论文的 BibTeX，也可从 [Hugging Face](https://huggingface.co/datasets/AgPerry/agentic-ai-citations) 下载结构化引文数据。
+
 ## Star 历史
 
 [查看交互式 Star 历史图表](https://www.star-history.com/#reacher-z/Awesome-REA&Date)。
