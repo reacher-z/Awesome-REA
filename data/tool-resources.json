@@ -166158,5 +166158,35 @@
       "limits",
       "license"
     ]
+  },
+  {
+    "id": "api-anything",
+    "name": "API Anything",
+    "url": "https://github.com/goodnight000/api-anything",
+    "category": "web-analysis",
+    "relationship": "independent-agent-integration",
+    "kind": "tool",
+    "targets": [
+      "website"
+    ],
+    "description_en": "Compares requests from two page loads to identify which parameters change, then replays the request to return JSON. A third input checks the learned operation. The CLI, JavaScript library and MCP server can call both bundled and learned operations.",
+    "description_zh": "比较两次加载网页时发出的请求，找出随输入变化的参数，再重放请求并返回 JSON。工具用第三组输入验证学到的操作。命令行、JavaScript 库和 MCP 服务器均可调用内置操作和新学到的操作。",
+    "evidence_url": "https://github.com/goodnight000/api-anything/blob/a8413fb8b91ac2e883be43b799c91226b8b5b352/README.md",
+    "additional_evidence_urls": [
+      "https://github.com/goodnight000/api-anything/blob/a8413fb8b91ac2e883be43b799c91226b8b5b352/package.json",
+      "https://github.com/goodnight000/api-anything/blob/a8413fb8b91ac2e883be43b799c91226b8b5b352/LICENSE"
+    ],
+    "verified_at": "2026-12-26",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Requires Node.js 22.13.0 or later. Learning a new operation uses a local Chromium browser.",
+      "Some bundled operations require a browser or a signed-in session.",
+      "MIT license."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "limits",
+      "license"
+    ]
   }
 ]
