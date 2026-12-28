@@ -1,0 +1,1987 @@
+{
+  "schema_version": 1,
+  "kind": "automated-lead-batch",
+  "batch_id": "leads-52261666603-1",
+  "review_status": "unreviewed",
+  "collected_at": "2026-12-28T09:00:26Z",
+  "provenance": {
+    "repository": "reacher-z/Awesome-REA",
+    "workflow_path": ".github/workflows/discovery-leads.yml",
+    "run_id": 52261666603,
+    "run_attempt": 1,
+    "event": "workflow_dispatch",
+    "head_sha": "6ca390ad9f41395098a479b53ba01472c2d9aebf",
+    "registry_sha256": "e4f68453d394bd2a22791d4f511744e1fee68a1b2c0152121cf0ff1fa0285736"
+  },
+  "selection": {
+    "policy": "followed-source-leads-v1",
+    "order": "source-round-robin",
+    "record_limit": 2000,
+    "eligible_count": 20,
+    "selected_count": 20,
+    "selected_ids": [
+      "lead-ce163c29647f4a44354d3c22",
+      "lead-5181cdd3f8bba935304ec3ee",
+      "lead-86668811b511df65eed10303",
+      "lead-693d7ca4438bf89d9a5ec7f6",
+      "lead-ea9b5541e73e4a833f6d1bda",
+      "lead-f95077e178f769e2100de627",
+      "lead-2b207cdb1d7d64757217657a",
+      "lead-0b6ad38597f1fb69eef1f310",
+      "lead-7d2abc365751cd64ea1ce279",
+      "lead-706b689779be680ab6a81063",
+      "lead-d63dcdd29d8bcbf6c121e5fb",
+      "lead-8ee4fb2c13aeae6504db48e3",
+      "lead-80e7a0f9192324f2faa23448",
+      "lead-649537fd40ec1b8e946176ef",
+      "lead-59869fc292037246979985fd",
+      "lead-de26ef4454fe066b9fd63111",
+      "lead-d885a57346aa95a0ce898464",
+      "lead-a09603098ba4f641498d60e5",
+      "lead-8a69fc4de6719b895f831a07",
+      "lead-83823b62af2fcb90185784b9"
+    ],
+    "record_sha256": {
+      "lead-ce163c29647f4a44354d3c22": "1324ff5f7258842b7a17ac454a8e9036f9da9336f71d2f471ee02adaacbff0fd",
+      "lead-5181cdd3f8bba935304ec3ee": "71ec6d0310b8719685bf3b694b5977b0fefbf411632cae3c12d0a47c86d3b839",
+      "lead-86668811b511df65eed10303": "2c6499917133863a5f9026814697f91a1eea098211c361ca71efe124097520c6",
+      "lead-693d7ca4438bf89d9a5ec7f6": "609554be43cc3a2397d5bd2a5ad8924aced18e9ee0b18320af2fc23f9d55852d",
+      "lead-ea9b5541e73e4a833f6d1bda": "a5ebe91afdc3e39af679d53c3d1266e47707c8a9b039dd905a79eff4bdee9523",
+      "lead-f95077e178f769e2100de627": "bcb26541d42c2e388f54bf6981e33870aeea8a8d9a8e899285827723a40d4716",
+      "lead-2b207cdb1d7d64757217657a": "7361affe879b7d759e2b8480194a9f8e001a2665ea3eef931d140987d8896480",
+      "lead-0b6ad38597f1fb69eef1f310": "43dd2b3558e4122fbfb7924bad96e4e56557885f20a4871e94233d06c8cc0194",
+      "lead-7d2abc365751cd64ea1ce279": "b9fbc81d15969c8bdd23eb18fc005e1baa9aac9cd2c765195bb61839567783f3",
+      "lead-706b689779be680ab6a81063": "1ff4ec7d6d5251d537527c6d0c15658ac6ce61e6ee00429a74ca1c59e4dd70d9",
+      "lead-d63dcdd29d8bcbf6c121e5fb": "577cea832289d4c50a479e9808ee6827dfaed6f7d571ac4154fe93302644c3f9",
+      "lead-8ee4fb2c13aeae6504db48e3": "208739c7669f00d108ded7a416dc15919c6956c5b9f9c1190b29762c54040e2d",
+      "lead-80e7a0f9192324f2faa23448": "0a93951b3171840b200cec86d8e48861bde0c297a0f3e6ac11bdd4594720173d",
+      "lead-649537fd40ec1b8e946176ef": "c68fb6117d9eef7bfc4b3f346404508f2255dd4b1266e063e563953aca359563",
+      "lead-59869fc292037246979985fd": "790cf6fa7b734b393286a90ae8561dd8c0e5c1964d76e846be8787079181f94c",
+      "lead-de26ef4454fe066b9fd63111": "7775e76b43df0ef1dbbec5c07522cf5eae71fc72454d376960b11821f74b47b5",
+      "lead-d885a57346aa95a0ce898464": "f3b92891c8f5f1600eb928f20fb2e715ac7f6948a88c8cc9e2b8e8f567535f85",
+      "lead-a09603098ba4f641498d60e5": "349db74a9f3f724fb0d8a4eb7571944f99676c8f29fddf71718203fc59dc757c",
+      "lead-8a69fc4de6719b895f831a07": "fba1d1ed7e44d49452983b7640ba11b36c9d0b162712267076f41679f1d0e457",
+      "lead-83823b62af2fcb90185784b9": "afd37a448e9443acb851ec93647e505f42f0801fafaaf1b7f8145772255ddaef"
+    },
+    "skipped_counts": {
+      "already-curated": 989,
+      "already-indexed": 462,
+      "already-discovered": 490,
+      "already-lead": 4089,
+      "case-lead": 0,
+      "scope-excluded": 0,
+      "unavailable": 59,
+      "privacy": 1,
+      "invalid": 0,
+      "over-limit": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "gmh5225-awesome-game-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/gmh5225/awesome-game-security/blob/01bd7efb429eb69837cc745acad54f143a3b904b/README.md",
+      "revision": "01bd7efb429eb69837cc745acad54f143a3b904b",
+      "content_sha256": "d01d3bbf19dc11fd4761818b957f0d1c690005c796335e4eae6a918535942603",
+      "status": "captured",
+      "error": null,
+      "links": 5576,
+      "in_scope": 1144
+    },
+    {
+      "id": "charlottecross1998-awesome-game-decompilations",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/CharlotteCross1998/awesome-game-decompilations/blob/6f88058e54aea098b9d699e8085c2915d127cd9e/README.md",
+      "revision": "6f88058e54aea098b9d699e8085c2915d127cd9e",
+      "content_sha256": "6ce8faac6f1940f66e9a079cda77e347499ff28ade1377bcefaf6d7077f8cf49",
+      "status": "captured",
+      "error": null,
+      "links": 504,
+      "in_scope": 502
+    },
+    {
+      "id": "vector35-community-plugins",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/Vector35/community-plugins/blob/8c2f93d93b40f9132e394c6f3d809a1902c91947/README.md",
+      "revision": "8c2f93d93b40f9132e394c6f3d809a1902c91947",
+      "content_sha256": "5134d34b913206469c2032bf87684daca037590efba95b08627e1af830fb81b1",
+      "status": "captured",
+      "error": null,
+      "links": 263,
+      "in_scope": 263
+    },
+    {
+      "id": "rshipp-awesome-malware-analysis",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/rshipp/awesome-malware-analysis/blob/179887b9bfb04bb736348b2dc9d331bc860c6ef7/README.md",
+      "revision": "179887b9bfb04bb736348b2dc9d331bc860c6ef7",
+      "content_sha256": "703cad9b8040555f116fe1d3105e65f147377ca0c36b6e870552416dd3028871",
+      "status": "captured",
+      "error": null,
+      "links": 422,
+      "in_scope": 236
+    },
+    {
+      "id": "onethawt-idaplugins-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/onethawt/idaplugins-list/blob/decddd9fc3125eee900ec7d1cd3e557acffd26c1/README.md",
+      "revision": "decddd9fc3125eee900ec7d1cd3e557acffd26c1",
+      "content_sha256": "de96571885ce852413cbb6370f57bccb1f40353d407dd681001a9c7c6f10d705",
+      "status": "captured",
+      "error": null,
+      "links": 216,
+      "in_scope": 208
+    },
+    {
+      "id": "dsasmblr-game-hacking",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/dsasmblr/game-hacking/blob/036026438ffd533338768bc29f0424c117e7c653/README.md",
+      "revision": "036026438ffd533338768bc29f0424c117e7c653",
+      "content_sha256": "7ff334781cdb9d149e64e45d43c7ebf7ede0762683b15d31bd4c8c4746266682",
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 123
+    },
+    {
+      "id": "tylerha97-awesome-reversing",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/tylerha97/awesome-reversing/blob/0b7bb2b40797e996578d5175408efc7d6aac5dca/README.md",
+      "revision": "0b7bb2b40797e996578d5175408efc7d6aac5dca",
+      "content_sha256": "831c13bd1ef4c0c86244a32e0aeab4fe101206aef3904437cb35fc81b85da698",
+      "status": "captured",
+      "error": null,
+      "links": 158,
+      "in_scope": 128
+    },
+    {
+      "id": "wtsxdev-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/wtsxDev/reverse-engineering/blob/b25498551c6d7110685896078afeb27097aa1e24/README.md",
+      "revision": "b25498551c6d7110685896078afeb27097aa1e24",
+      "content_sha256": "a1b8595a50c85a541661adbfe7c96220774f7882632f8b46fcb019557ffaf7ff",
+      "status": "captured",
+      "error": null,
+      "links": 149,
+      "in_scope": 121
+    },
+    {
+      "id": "morluto-awesome-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/morluto/awesome-reverse-engineering/blob/b52b8114486cf03cd3331c865a6fc0ae79f86c8d/README.md",
+      "revision": "b52b8114486cf03cd3331c865a6fc0ae79f86c8d",
+      "content_sha256": "68a080ec66e275aab204a86c9a4b3982abdfa05718be4770bd6b72a565eb9f11",
+      "status": "captured",
+      "error": null,
+      "links": 247,
+      "in_scope": 239
+    },
+    {
+      "id": "ashishb-android-security-awesome",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/ashishb/android-security-awesome/blob/0003e7838cc0cd20d004f9e35e78958131471afb/README.md",
+      "revision": "0003e7838cc0cd20d004f9e35e78958131471afb",
+      "content_sha256": "497b87e1be476266cfbc15579b3ec089414576024a65c6e858303b9f3e61b57b",
+      "status": "captured",
+      "error": null,
+      "links": 262,
+      "in_scope": 131
+    },
+    {
+      "id": "v33ru-awesome-connected-things-sec",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/V33RU/awesome-connected-things-sec/blob/5a0a6ac2cf3c78f1fed23f137f883b81ea40f780/README.md",
+      "revision": "5a0a6ac2cf3c78f1fed23f137f883b81ea40f780",
+      "content_sha256": "2b35be7c687e301b17581c794220a1cebdfd04aa9030e80bd6c45fc96d9806d6",
+      "status": "captured",
+      "error": null,
+      "links": 1152,
+      "in_scope": 108
+    },
+    {
+      "id": "fkie-cad-awesome-embedded-and-iot-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/fkie-cad/awesome-embedded-and-iot-security/blob/fbd0301e6690a21d98ca8d565c0657aae0fba339/readme.md",
+      "revision": "fbd0301e6690a21d98ca8d565c0657aae0fba339",
+      "content_sha256": "d15bc2d469b35f9a517b053f5a8e6c7ee68491ca240afe62722e0e16bc9f845d",
+      "status": "captured",
+      "error": null,
+      "links": 134,
+      "in_scope": 91
+    },
+    {
+      "id": "techge-pre-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/techge/PRE-list/blob/9c18f7c8f00978ec70ba285a5f13b461ede12e93/README.md",
+      "revision": "9c18f7c8f00978ec70ba285a5f13b461ede12e93",
+      "content_sha256": "abad4bcd4a1ac7933d28188495ddbccf034a4746ba6436194493c297425cb9d1",
+      "status": "captured",
+      "error": null,
+      "links": 83,
+      "in_scope": 83
+    },
+    {
+      "id": "fr0gger-awesome-ida-x64-olly-plugin",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/fr0gger/awesome-ida-x64-olly-plugin/blob/7e76773e55563d53f41f71cf7397e6c4a6971b86/README.md",
+      "revision": "7e76773e55563d53f41f71cf7397e6c4a6971b86",
+      "content_sha256": "239e1b6d733b84c6ec597f7378865971c13347391b58602109782eed11b64ade",
+      "status": "captured",
+      "error": null,
+      "links": 125,
+      "in_scope": 118
+    },
+    {
+      "id": "idoka-awesome-canbus",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/iDoka/awesome-canbus/blob/4e53b316681f4bc4efd46b915d93f442198ca55a/README.md",
+      "revision": "4e53b316681f4bc4efd46b915d93f442198ca55a",
+      "content_sha256": "2edfcee29ac1733012b48b382eb1b43349f8fe77f0466125f203b69c3444bcc7",
+      "status": "captured",
+      "error": null,
+      "links": 274,
+      "in_scope": 66
+    },
+    {
+      "id": "dweinstein-awesome-frida",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/dweinstein/awesome-frida/blob/3494b96421b57d0c8c4daccac68d5251b24590a5/README.md",
+      "revision": "3494b96421b57d0c8c4daccac68d5251b24590a5",
+      "content_sha256": "007836b4a636dc4d1d280b490115494e27d57b2b55ebad6b19e04e684c82502c",
+      "status": "captured",
+      "error": null,
+      "links": 116,
+      "in_scope": 82
+    },
+    {
+      "id": "user1342-awesome-android-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/user1342/Awesome-Android-Reverse-Engineering/blob/0ade43d6b46ff19675ca4d8b8f1cc098e1af73b8/README.md",
+      "revision": "0ade43d6b46ff19675ca4d8b8f1cc098e1af73b8",
+      "content_sha256": "496697e295adfa484684510c3fd3f8a4d3fffd44a7fdca040da15335d18af92a",
+      "status": "captured",
+      "error": null,
+      "links": 91,
+      "in_scope": 74
+    },
+    {
+      "id": "allsafecybersecurity-awesome-ghidra",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/AllsafeCyberSecurity/awesome-ghidra/blob/9265b2f730a10f6261945ac22cb295c8f6038f87/README.md",
+      "revision": "9265b2f730a10f6261945ac22cb295c8f6038f87",
+      "content_sha256": "e908c2bd74d6f1a0bfd451e72d2a557ffd3aa23a596a775cd481dc47726805d2",
+      "status": "captured",
+      "error": null,
+      "links": 54,
+      "in_scope": 51
+    },
+    {
+      "id": "crowdere-awesome-re-mcp",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/crowdere/Awesome-RE-MCP/blob/e400b882965ef61302718c7fe7c4f1e2861bd664/README.md",
+      "revision": "e400b882965ef61302718c7fe7c4f1e2861bd664",
+      "content_sha256": "3581c57202acd3831d1ee254563456e7add2460ff80854773dbde7b0a7c41a5b",
+      "status": "captured",
+      "error": null,
+      "links": 42,
+      "in_scope": 30
+    },
+    {
+      "id": "darbra-awesome-ai-reverse",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/darbra/awesome-ai-reverse/blob/6459523eb2570a9f0da7b9589d9f7dfed54cead7/README.md",
+      "revision": "6459523eb2570a9f0da7b9589d9f7dfed54cead7",
+      "content_sha256": "230ad67f6b8bff2d9be853570f37a9fc798cbbb3a53657f5ea7a07426bcdffec",
+      "status": "captured",
+      "error": null,
+      "links": 36,
+      "in_scope": 29
+    },
+    {
+      "id": "punkpeye-awesome-mcp-servers",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/punkpeye/awesome-mcp-servers/blob/27d0c81b97dd7de56024be6db7a698ba8188715a/README.md",
+      "revision": "27d0c81b97dd7de56024be6db7a698ba8188715a",
+      "content_sha256": "a690fdea84db58596d531af2116df01a985ddbd137ae12f29e4919829cfaa879",
+      "status": "captured",
+      "error": null,
+      "links": 8965,
+      "in_scope": 22
+    },
+    {
+      "id": "ashishb-osx-and-ios-security-awesome",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/ashishb/osx-and-ios-security-awesome/blob/45fbfe3d4d05fd0530ef3421bbcbc6dd9a49c376/README.md",
+      "revision": "45fbfe3d4d05fd0530ef3421bbcbc6dd9a49c376",
+      "content_sha256": "2121daa3dda0b1e03369d41992f3545ea052b23c65dc6a81005b71dd9040a2e9",
+      "status": "captured",
+      "error": null,
+      "links": 83,
+      "in_scope": 11
+    },
+    {
+      "id": "vector35-plugins-json",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/Vector35/community-plugins/blob/8c2f93d93b40f9132e394c6f3d809a1902c91947/plugins.json",
+      "revision": "8c2f93d93b40f9132e394c6f3d809a1902c91947",
+      "content_sha256": "3e3766bed4f7a6e0ae957fd179ec9f2207713e48657790b82b60aa294e6463af",
+      "status": "captured",
+      "error": null,
+      "links": 262,
+      "in_scope": 262
+    },
+    {
+      "id": "radare2-pm",
+      "type": "github-directory",
+      "evidence_url": "https://github.com/radareorg/radare2-pm/tree/41da0d20ec2b6cdfec1245205b2da2793ccc40db/db",
+      "revision": "41da0d20ec2b6cdfec1245205b2da2793ccc40db",
+      "content_sha256": "02cf16bd040f201a874024fba139e9868f61d82e2cc0df56daee16f025d1d7d3",
+      "status": "captured",
+      "error": null,
+      "links": 306,
+      "in_scope": 242
+    },
+    {
+      "id": "submitgame-games-json",
+      "type": "github-json-registry",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "github-topic-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/reverse-engineering",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 165
+    },
+    {
+      "id": "github-topic-decompiler",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/decompiler",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 97
+    },
+    {
+      "id": "github-topic-binary-analysis",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binary-analysis",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 95
+    },
+    {
+      "id": "github-topic-protocol-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/protocol-reverse-engineering",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 32,
+      "in_scope": 32
+    },
+    {
+      "id": "github-topic-ida-pro",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ida-pro",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 300
+    },
+    {
+      "id": "github-topic-idapython",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/idapython",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 222,
+      "in_scope": 222
+    },
+    {
+      "id": "github-topic-ida",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ida",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 279
+    },
+    {
+      "id": "github-topic-binary-ninja",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binary-ninja",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 249,
+      "in_scope": 249
+    },
+    {
+      "id": "github-topic-binary-ninja-plugin",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binary-ninja-plugin",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 153,
+      "in_scope": 153
+    },
+    {
+      "id": "github-topic-binaryninja",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binaryninja",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 182,
+      "in_scope": 182
+    },
+    {
+      "id": "github-topic-x64dbg",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/x64dbg",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 188,
+      "in_scope": 188
+    },
+    {
+      "id": "github-topic-x64dbg-plugin",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/x64dbg-plugin",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 95,
+      "in_scope": 95
+    },
+    {
+      "id": "github-topic-debugger",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/debugger",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 79
+    },
+    {
+      "id": "github-topic-malware",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/malware",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 101
+    },
+    {
+      "id": "github-topic-can-bus",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/can-bus",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 130
+    },
+    {
+      "id": "github-topic-game-hacking",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/game-hacking",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 187
+    },
+    {
+      "id": "github-topic-recompilation",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/recompilation",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 300
+    },
+    {
+      "id": "github-topic-vmprotect",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/vmprotect",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 57,
+      "in_scope": 54
+    },
+    {
+      "id": "github-topic-yara",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/yara",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 148
+    },
+    {
+      "id": "github-topic-cheat-engine",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/cheat-engine",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 101
+    },
+    {
+      "id": "survey-sok-ai-binary-reversing",
+      "type": "survey-references",
+      "evidence_url": "https://arxiv.org/html/2606.17398v2",
+      "revision": "2606.17398v2",
+      "content_sha256": "db63afe2935e183d9bc8dfec27e9594726d627891f83921fa5962906bd903f4c",
+      "status": "captured",
+      "error": null,
+      "links": 205,
+      "in_scope": 151
+    },
+    {
+      "id": "survey-evolution-binary-decompilation",
+      "type": "survey-references",
+      "evidence_url": "https://arxiv.org/html/2608.24955v2",
+      "revision": "2608.24955v2",
+      "content_sha256": "beb89ebfdbcf3983189815f408049c5ff3485cff893879dcf83efd294e1c3e31",
+      "status": "captured",
+      "error": null,
+      "links": 191,
+      "in_scope": 145
+    },
+    {
+      "id": "survey-sok-source-recovery-reliability",
+      "type": "survey-references",
+      "evidence_url": "https://arxiv.org/html/2610.11556v1",
+      "revision": "2610.11556v1",
+      "content_sha256": "fd6d5ddd0b1d32adb1ab1d244c89b2d6ecb6c98a4a946f9accea82323205056f",
+      "status": "captured",
+      "error": null,
+      "links": 81,
+      "in_scope": 71
+    },
+    {
+      "id": "survey-cortexm-emulation-sok",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "arxiv-reverse-engineering",
+      "type": "arxiv-query",
+      "evidence_url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.SE+OR+cat%3Acs.PL+OR+cat%3Acs.AR%29+AND+%28ti%3Adecompil%2A+OR+abs%3Adecompil%2A+OR+ti%3Adisassembl%2A+OR+abs%3A%22binary+analysis%22+OR+abs%3A%22reverse+engineering%22+OR+abs%3A%22binary+code+similarity%22+OR+abs%3A%22firmware+rehosting%22+OR+abs%3A%22protocol+reverse+engineering%22+OR+ti%3Adeobfuscat%2A+OR+abs%3A%22binary+lifting%22+OR+abs%3A%22stripped+binaries%22%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "revision": null,
+      "content_sha256": "33685f22bfb5f90147005eb464faac88d8e6b251c134c52b72ea93cdf8e6d4c6",
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 70
+    },
+    {
+      "id": "huggingface-models-decompil",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/models?search=decompil&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "eff655226fe737a26ec811a5ee7cce734358cf01fcb01816c77eb537c3d1c9e3",
+      "status": "captured",
+      "error": null,
+      "links": 50,
+      "in_scope": 41
+    },
+    {
+      "id": "huggingface-datasets-decompil",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-models-ghidra",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-datasets-ghidra",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/datasets?search=ghidra&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "833bfe00af0d1c4cd74dab6d985d2cd274cc734b3e96148dff12c17613df534a",
+      "status": "captured",
+      "error": null,
+      "links": 9,
+      "in_scope": 9
+    },
+    {
+      "id": "huggingface-models-reverse-engineering",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-datasets-reverse-engineering",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-datasets-binary-similarity",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/datasets?search=binary-similarity&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "status": "captured",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "alexgaoth-re-tooling",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/0352c2fda16cd476e98d7a7e500b53a2dfdb9ae7/categories/re-tooling.md",
+      "revision": "0352c2fda16cd476e98d7a7e500b53a2dfdb9ae7",
+      "content_sha256": "0855dced86e8c8394a203f3d06b7f899ef5000301797ad6374ebf4abaa5965cc",
+      "status": "captured",
+      "error": null,
+      "links": 1173,
+      "in_scope": 1173
+    },
+    {
+      "id": "alexgaoth-firmware-embedded",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/0352c2fda16cd476e98d7a7e500b53a2dfdb9ae7/categories/firmware-embedded.md",
+      "revision": "0352c2fda16cd476e98d7a7e500b53a2dfdb9ae7",
+      "content_sha256": "1641a1fc7efcaaf7d72ffd84e980df03bf129e21d62cda7e423fc76e90250579",
+      "status": "captured",
+      "error": null,
+      "links": 537,
+      "in_scope": 537
+    },
+    {
+      "id": "alexgaoth-network-wire-protocols",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/0352c2fda16cd476e98d7a7e500b53a2dfdb9ae7/categories/network-wire-protocols.md",
+      "revision": "0352c2fda16cd476e98d7a7e500b53a2dfdb9ae7",
+      "content_sha256": "17d3da308f4d943236861289bf4f86a295d40d242cbb7bb83fc81dc056bf6e10",
+      "status": "captured",
+      "error": null,
+      "links": 434,
+      "in_scope": 431
+    },
+    {
+      "id": "alexgaoth-file-formats",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/0352c2fda16cd476e98d7a7e500b53a2dfdb9ae7/categories/file-formats.md",
+      "revision": "0352c2fda16cd476e98d7a7e500b53a2dfdb9ae7",
+      "content_sha256": "04f179b379b0455fc6ffa8999a7e8dedf434294736acac1b3f94d1bf755bf420",
+      "status": "captured",
+      "error": null,
+      "links": 446,
+      "in_scope": 446
+    },
+    {
+      "id": "alexgaoth-game-decompilations",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/0352c2fda16cd476e98d7a7e500b53a2dfdb9ae7/categories/game-decompilations-reimplementations.md",
+      "revision": "0352c2fda16cd476e98d7a7e500b53a2dfdb9ae7",
+      "content_sha256": "bf07d22d0dd9e95463e92dc84e4bba55c5965fb2fd5017631b2555ded1a55e5d",
+      "status": "captured",
+      "error": null,
+      "links": 6034,
+      "in_scope": 6028
+    },
+    {
+      "id": "alphaseclab-awesome-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alphaSeclab/awesome-reverse-engineering/blob/1a7445d2c7e3e42350a2556c70b469fb3429d49a/Readme.md",
+      "revision": "1a7445d2c7e3e42350a2556c70b469fb3429d49a",
+      "content_sha256": "04b1937bbfe42d35554a09ceb7a6062635de454fa5ad885e083e4e60acf9e1a1",
+      "status": "captured",
+      "error": null,
+      "links": 1459,
+      "in_scope": 512
+    },
+    {
+      "id": "wangxiaoxiang5599-recompiled-games-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md",
+      "revision": "2393b97d6a6e0916daacb1dc44ce7d58cef85835",
+      "content_sha256": "a3011248d3e6116f54233df267b55fdb84472864a7820c2a1a72850bf7eb7ad4",
+      "status": "captured",
+      "error": null,
+      "links": 674,
+      "in_scope": 522
+    },
+    {
+      "id": "hexsecs-awesome-embedded-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/hexsecs/awesome-embedded-security/blob/aeca267d6288b3b448a9f2d7aef8fb5eb5913891/README.md",
+      "revision": "aeca267d6288b3b448a9f2d7aef8fb5eb5913891",
+      "content_sha256": "2825c2e975a10af8e63a0032eef1fa5ab01544fe9e6f4e39521702c3e107b236",
+      "status": "captured",
+      "error": null,
+      "links": 415,
+      "in_scope": 412
+    },
+    {
+      "id": "nforest-awesome-decompilation",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/nforest/awesome-decompilation/blob/8731870b99d1816ed6979ab5745ae42b4bf73018/README.md",
+      "revision": "8731870b99d1816ed6979ab5745ae42b4bf73018",
+      "content_sha256": "7366a7d443023e226a05745815205f6b797f73a1ab1d82e8f2de05d59963f804",
+      "status": "captured",
+      "error": null,
+      "links": 45,
+      "in_scope": 45
+    },
+    {
+      "id": "systemsecuritystorm-awesome-binary-similarity",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/SystemSecurityStorm/Awesome-Binary-Similarity/blob/a800872318f202a0d726143acb378935d1dee311/README.md",
+      "revision": "a800872318f202a0d726143acb378935d1dee311",
+      "content_sha256": "24f76cadd50aba7e749d675df7f4303d171cc0ab05a2aae5ffcaa3b13035139e",
+      "status": "captured",
+      "error": null,
+      "links": 275,
+      "in_scope": 180
+    },
+    {
+      "id": "bin2own-awesome-info-inferring-binary",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/Bin2Own/Awesome-Info-Inferring-Binary/blob/f0ce2c078b9681b69f4d0ed7128cf8fe125fb406/README.md",
+      "revision": "f0ce2c078b9681b69f4d0ed7128cf8fe125fb406",
+      "content_sha256": "a4f8c87c3d585329c5695f99f1c4a79a62305b7c3a9102d80bcccf74ae0687bd",
+      "status": "captured",
+      "error": null,
+      "links": 116,
+      "in_scope": 56
+    },
+    {
+      "id": "github-topic-cad",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/cad",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 27
+    },
+    {
+      "id": "github-topic-3d-modeling",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/3d-modeling",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 28
+    },
+    {
+      "id": "github-topic-blender-addon",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/blender-addon",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 17
+    },
+    {
+      "id": "github-topic-gltf",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/gltf",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 17
+    },
+    {
+      "id": "github-topic-animation-tools",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/animation-tools",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 85,
+      "in_scope": 27
+    },
+    {
+      "id": "github-topic-flash",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/flash",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 21
+    },
+    {
+      "id": "github-topic-lottie",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/lottie",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 28
+    },
+    {
+      "id": "github-topic-live2d",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/live2d",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 3
+    },
+    {
+      "id": "github-topic-video-editing",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/video-editing",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 8
+    },
+    {
+      "id": "github-topic-video-processing",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/video-processing",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 13
+    },
+    {
+      "id": "github-topic-ffmpeg",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ffmpeg",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 1
+    },
+    {
+      "id": "github-topic-website-clone",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/website-clone",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 200
+    },
+    {
+      "id": "github-topic-screenshot-to-code",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/screenshot-to-code",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 70,
+      "in_scope": 70
+    },
+    {
+      "id": "github-topic-ios-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ios-reverse-engineering",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 16,
+      "in_scope": 16
+    },
+    {
+      "id": "github-topic-flutter",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/flutter",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 3
+    },
+    {
+      "id": "github-topic-source-port",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/source-port",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 200
+    },
+    {
+      "id": "github-topic-game-recompilation",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/game-recompilation",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 13,
+      "in_scope": 13
+    },
+    {
+      "id": "github-topic-electron",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/electron",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 1
+    },
+    {
+      "id": "github-topic-win32",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/win32",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 7
+    },
+    {
+      "id": "github-topic-firmware-analysis",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/firmware-analysis",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 200
+    },
+    {
+      "id": "github-topic-capcut",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/capcut",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 43
+    },
+    {
+      "id": "github-topic-malware-analysis",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/malware-analysis",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 75
+    },
+    {
+      "id": "fengyiqicoder-awesome-fable-works",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/c2e9a245b002454aec45f6a9d781fc81af692f59/data/works.json",
+      "revision": "c2e9a245b002454aec45f6a9d781fc81af692f59",
+      "content_sha256": "249d31f926cff112c810bddbbba9d94d84d80eaf7f5601f18a7c9a5dd5221190",
+      "status": "captured",
+      "error": null,
+      "links": 309,
+      "in_scope": 309
+    },
+    {
+      "id": "fengyiqicoder-awesome-fable-video-posts",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/c2e9a245b002454aec45f6a9d781fc81af692f59/data/works.json",
+      "revision": "c2e9a245b002454aec45f6a9d781fc81af692f59",
+      "content_sha256": "249d31f926cff112c810bddbbba9d94d84d80eaf7f5601f18a7c9a5dd5221190",
+      "status": "captured",
+      "error": null,
+      "links": 488,
+      "in_scope": 179
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-ce163c29647f4a44354d3c22",
+      "identity": "github:1251222506",
+      "aliases": [
+        "gh:themalwareguardian/behemoth"
+      ],
+      "url": "https://github.com/TheMalwareGuardian/Behemoth",
+      "name": "Behemoth",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "hexsecs-awesome-embedded-security",
+          "section": "Software Tools > Binary Parsing and Analysis Tools",
+          "label": "Behemoth",
+          "evidence_url": "https://github.com/hexsecs/awesome-embedded-security/blob/aeca267d6288b3b448a9f2d7aef8fb5eb5913891/README.md#L62"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1251222506,
+        "full_name": "TheMalwareGuardian/Behemoth",
+        "description": "Ghidra-based UEFI vulnerability research framework for firmware reverse engineering, automated vulnerability hunting, and exploit development.",
+        "topics": [
+          "exploit-development",
+          "firmware-security",
+          "ghidra",
+          "reverse-enginnering",
+          "uefi",
+          "vulnerability-hunting"
+        ],
+        "stars": 4,
+        "pushed_at": "2026-12-05T22:08:49Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-3.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-5181cdd3f8bba935304ec3ee",
+      "identity": "url:portedgames.com/midnight-club-los-angeles-pc",
+      "aliases": [],
+      "url": "https://portedgames.com/midnight-club-los-angeles-pc/",
+      "name": "Midnight Club: Los Angeles",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "Midnight Club: Los Angeles",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L33"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "lead-86668811b511df65eed10303",
+      "identity": "github:1453790769",
+      "aliases": [
+        "gh:gaetanvigner/codborewrite"
+      ],
+      "url": "https://github.com/GaetanVigner/CoDBoRewrite",
+      "name": "CoDBoRewrite",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "CoDBoRewrite",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L49"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1453790769,
+        "full_name": "GaetanVigner/CoDBoRewrite",
+        "description": "Call of Duty: Black Ops (Xbox 360, 2010), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+        "topics": [
+          "any360",
+          "black-ops",
+          "call-of-duty",
+          "cod-black-ops",
+          "codbo",
+          "native-port",
+          "pc-port",
+          "recomp",
+          "recompilation",
+          "reverse-engineering",
+          "static-recompilation",
+          "steam-deck",
+          "vulkan",
+          "xbox-360",
+          "xbox360"
+        ],
+        "stars": 5,
+        "pushed_at": "2026-12-26T17:00:35Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "AGPL-3.0",
+        "homepage": "https://github.com/GaetanVigner/Any360"
+      }
+    },
+    {
+      "id": "lead-693d7ca4438bf89d9a5ec7f6",
+      "identity": "github:1424919705",
+      "aliases": [
+        "gh:gaetanvigner/crackdownrewrite"
+      ],
+      "url": "https://github.com/GaetanVigner/CrackdownRewrite",
+      "name": "CrackdownRewrite",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "CrackdownRewrite",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L53"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1424919705,
+        "full_name": "GaetanVigner/CrackdownRewrite",
+        "description": "Crackdown (Xbox 360, 2007), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+        "topics": [
+          "any360",
+          "crackdown",
+          "crackdown-pc",
+          "native-port",
+          "pc-port",
+          "realtime-worlds",
+          "recomp",
+          "recompilation",
+          "reverse-engineering",
+          "static-recompilation",
+          "steam-deck",
+          "vulkan",
+          "xbox-360",
+          "xbox360"
+        ],
+        "stars": 6,
+        "pushed_at": "2026-12-25T21:24:41Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-2.0",
+        "homepage": "https://github.com/GaetanVigner/Any360"
+      }
+    },
+    {
+      "id": "lead-ea9b5541e73e4a833f6d1bda",
+      "identity": "github:1469178737",
+      "aliases": [
+        "gh:gaetanvigner/mirrorsedgerewrite"
+      ],
+      "url": "https://github.com/GaetanVigner/MirrorsEdgeRewrite",
+      "name": "MirrorsEdgeRewrite",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "MirrorsEdgeRewrite",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L80"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1469178737,
+        "full_name": "GaetanVigner/MirrorsEdgeRewrite",
+        "description": "Mirror's Edge (Xbox 360, 2008), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+        "topics": [],
+        "stars": 3,
+        "pushed_at": "2026-12-26T17:40:00Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "AGPL-3.0",
+        "homepage": "https://github.com/GaetanVigner/Any360"
+      }
+    },
+    {
+      "id": "lead-f95077e178f769e2100de627",
+      "identity": "github:1426904849",
+      "aliases": [
+        "gh:tsapz/giantsrecomp"
+      ],
+      "url": "https://github.com/tsapZ/GiantsRecomp",
+      "name": "GiantsRecomp",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "GiantsRecomp",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L94"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1426904849,
+        "full_name": "tsapZ/GiantsRecomp",
+        "description": "Unofficial native Windows port of Skylanders: Giants (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+        "topics": [
+          "pc-port",
+          "portal-of-power",
+          "recompilation",
+          "rexglue",
+          "skylanders",
+          "static-recompilation",
+          "windows",
+          "xbox-360"
+        ],
+        "stars": 7,
+        "pushed_at": "2026-12-28T06:26:45Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-2b207cdb1d7d64757217657a",
+      "identity": "github:1427712241",
+      "aliases": [
+        "gh:tsapz/imaginatorsrecomp"
+      ],
+      "url": "https://github.com/tsapZ/ImaginatorsRecomp",
+      "name": "ImaginatorsRecomp",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "ImaginatorsRecomp",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L95"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1427712241,
+        "full_name": "tsapZ/ImaginatorsRecomp",
+        "description": "Unofficial native Windows port of Skylanders: Imaginators (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+        "topics": [
+          "pc-port",
+          "portal-of-power",
+          "recompilation",
+          "rexglue",
+          "skylanders",
+          "static-recompilation",
+          "windows",
+          "xbox-360"
+        ],
+        "stars": 7,
+        "pushed_at": "2026-12-28T00:37:22Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-0b6ad38597f1fb69eef1f310",
+      "identity": "github:1427712191",
+      "aliases": [
+        "gh:tsapz/superchargersrecomp"
+      ],
+      "url": "https://github.com/tsapZ/SuperChargersRecomp",
+      "name": "SuperChargersRecomp",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "SuperChargersRecomp",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L97"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1427712191,
+        "full_name": "tsapZ/SuperChargersRecomp",
+        "description": "Unofficial native Windows port of Skylanders: SuperChargers (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+        "topics": [
+          "pc-port",
+          "portal-of-power",
+          "recompilation",
+          "rexglue",
+          "skylanders",
+          "static-recompilation",
+          "windows",
+          "xbox-360"
+        ],
+        "stars": 5,
+        "pushed_at": "2026-12-28T00:37:22Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-7d2abc365751cd64ea1ce279",
+      "identity": "github:1422398343",
+      "aliases": [
+        "gh:tsapz/swapforcerecomp"
+      ],
+      "url": "https://github.com/tsapZ/SwapForceRecomp",
+      "name": "SwapForceRecomp",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "SwapForceRecomp",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L98"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1422398343,
+        "full_name": "tsapZ/SwapForceRecomp",
+        "description": "Unofficial native Windows port of Skylanders: Swap Force (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+        "topics": [
+          "pc-port",
+          "portal-of-power",
+          "recompilation",
+          "rexglue",
+          "skylanders",
+          "static-recompilation",
+          "windows",
+          "xbox-360"
+        ],
+        "stars": 9,
+        "pushed_at": "2026-12-28T04:07:02Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-706b689779be680ab6a81063",
+      "identity": "github:1427712152",
+      "aliases": [
+        "gh:tsapz/trapteamrecomp"
+      ],
+      "url": "https://github.com/tsapZ/TrapTeamRecomp",
+      "name": "TrapTeamRecomp",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "TrapTeamRecomp",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L99"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1427712152,
+        "full_name": "tsapZ/TrapTeamRecomp",
+        "description": "Unofficial native Windows port of Skylanders: Trap Team (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+        "topics": [
+          "pc-port",
+          "portal-of-power",
+          "recompilation",
+          "rexglue",
+          "skylanders",
+          "static-recompilation",
+          "windows",
+          "xbox-360"
+        ],
+        "stars": 6,
+        "pushed_at": "2026-12-28T00:37:22Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-d63dcdd29d8bcbf6c121e5fb",
+      "identity": "github:1440215719",
+      "aliases": [
+        "gh:gaetanvigner/thesimpsonsgamerewrite"
+      ],
+      "url": "https://github.com/GaetanVigner/TheSimpsonsGameRewrite",
+      "name": "TheSimpsonsGameRewrite",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "TheSimpsonsGameRewrite",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L106"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1440215719,
+        "full_name": "GaetanVigner/TheSimpsonsGameRewrite",
+        "description": "The Simpsons Game (Xbox 360, 2007), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+        "topics": [
+          "any360",
+          "native-port",
+          "pc-port",
+          "recomp",
+          "recompilation",
+          "reverse-engineering",
+          "simpsons",
+          "simpsons-game-pc",
+          "static-recompilation",
+          "steam-deck",
+          "the-simpsons-game",
+          "vulkan",
+          "xbox-360",
+          "xbox360"
+        ],
+        "stars": 4,
+        "pushed_at": "2026-12-26T14:29:38Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-3.0",
+        "homepage": "https://github.com/GaetanVigner/Any360"
+      }
+    },
+    {
+      "id": "lead-8ee4fb2c13aeae6504db48e3",
+      "identity": "github:1487601329",
+      "aliases": [
+        "gh:gaetanvigner/svr2009rewrite"
+      ],
+      "url": "https://github.com/GaetanVigner/SvR2009Rewrite",
+      "name": "SvR2009Rewrite",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "SvR2009Rewrite",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L111"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1487601329,
+        "full_name": "GaetanVigner/SvR2009Rewrite",
+        "description": "WWE SmackDown vs. Raw 2009 (Xbox 360, 2008), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+        "topics": [
+          "any360",
+          "native-port",
+          "pc-port",
+          "recomp",
+          "recompilation",
+          "reverse-engineering",
+          "smackdown-vs-raw-2009",
+          "static-recompilation",
+          "steam-deck",
+          "svr2009",
+          "vulkan",
+          "wwe",
+          "xbox-360",
+          "xbox360"
+        ],
+        "stars": 1,
+        "pushed_at": "2026-12-26T01:39:30Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "AGPL-3.0",
+        "homepage": "https://github.com/GaetanVigner/Any360"
+      }
+    },
+    {
+      "id": "lead-80e7a0f9192324f2faa23448",
+      "identity": "github:1506363410",
+      "aliases": [
+        "gh:gaetanvigner/burnoutparadiserewrite"
+      ],
+      "url": "https://github.com/GaetanVigner/BurnoutParadiseRewrite",
+      "name": "BurnoutParadiseRewrite",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "BurnoutParadiseRewrite",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L113"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1506363410,
+        "full_name": "GaetanVigner/BurnoutParadiseRewrite",
+        "description": "Burnout Paradise (Xbox 360, 2008), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+        "topics": [
+          "any360",
+          "burnout",
+          "burnout-paradise",
+          "native-port",
+          "pc-port",
+          "recomp",
+          "recompilation",
+          "reverse-engineering",
+          "static-recompilation",
+          "steam-deck",
+          "vulkan",
+          "xbox-360",
+          "xbox360"
+        ],
+        "stars": 3,
+        "pushed_at": "2026-12-25T21:14:39Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "AGPL-3.0",
+        "homepage": "https://github.com/GaetanVigner/Any360"
+      }
+    },
+    {
+      "id": "lead-649537fd40ec1b8e946176ef",
+      "identity": "github:1483673023",
+      "aliases": [
+        "gh:gaetanvigner/splitsecondrewrite"
+      ],
+      "url": "https://github.com/GaetanVigner/SplitSecondRewrite",
+      "name": "SplitSecondRewrite",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "SplitSecondRewrite",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L125"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1483673023,
+        "full_name": "GaetanVigner/SplitSecondRewrite",
+        "description": "Split/Second (Xbox 360, 2010), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+        "topics": [
+          "any360",
+          "native-port",
+          "pc-port",
+          "racing-game",
+          "recomp",
+          "recompilation",
+          "reverse-engineering",
+          "split-second",
+          "splitsecond",
+          "static-recompilation",
+          "steam-deck",
+          "vulkan",
+          "xbox-360",
+          "xbox360"
+        ],
+        "stars": 4,
+        "pushed_at": "2026-12-26T14:54:03Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "AGPL-3.0",
+        "homepage": "https://github.com/GaetanVigner/Any360"
+      }
+    },
+    {
+      "id": "lead-59869fc292037246979985fd",
+      "identity": "github:1447335454",
+      "aliases": [
+        "gh:gaetanvigner/tdurewrite"
+      ],
+      "url": "https://github.com/GaetanVigner/TDURewrite",
+      "name": "TDURewrite",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Xbox 360",
+          "label": "TDURewrite",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L126"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1447335454,
+        "full_name": "GaetanVigner/TDURewrite",
+        "description": "Test Drive Unlimited (Xbox 360, 2006), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+        "topics": [
+          "any360",
+          "native-port",
+          "pc-port",
+          "racing-game",
+          "recomp",
+          "recompilation",
+          "reverse-engineering",
+          "static-recompilation",
+          "steam-deck",
+          "tdu",
+          "test-drive-unlimited",
+          "vulkan",
+          "xbox-360",
+          "xbox360"
+        ],
+        "stars": 3,
+        "pushed_at": "2026-12-26T04:05:51Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "AGPL-3.0",
+        "homepage": "https://github.com/GaetanVigner/Any360"
+      }
+    },
+    {
+      "id": "lead-de26ef4454fe066b9fd63111",
+      "identity": "github:1507875287",
+      "aliases": [
+        "gh:open-ape/ae3-port"
+      ],
+      "url": "https://github.com/Open-Ape/ae3-port",
+      "name": "ae3-port (Open-Ape)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > PS2",
+          "label": "ae3-port (Open-Ape)",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L275"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1507875287,
+        "full_name": "Open-Ape/ae3-port",
+        "description": "Native PC port of Ape Escape 3 (PS2), built from the matching decompilation ae3-decomp. Early test version: get it with the Open-Ape launcher. No game files included. Bring your own copy.",
+        "topics": [
+          "ape-escape",
+          "ape-escape-3",
+          "cpp",
+          "decompilation",
+          "game-preservation",
+          "native-port",
+          "open-ape",
+          "pc-port",
+          "playstation-2",
+          "ps2",
+          "windows"
+        ],
+        "stars": 14,
+        "pushed_at": "2026-12-28T06:06:59Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-3.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-d885a57346aa95a0ce898464",
+      "identity": "github:1514720282",
+      "aliases": [
+        "gh:y637f9qq2x/pdb-export"
+      ],
+      "url": "https://github.com/y637F9QQ2x/pdb-export",
+      "name": "y637F9QQ2x/pdb-export",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "y637F9QQ2x/pdb-export",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        },
+        {
+          "source_id": "github-topic-binary-ninja-plugin",
+          "section": "topic:binary-ninja-plugin (most stars)",
+          "label": "y637F9QQ2x/pdb-export",
+          "evidence_url": "https://github.com/topics/binary-ninja-plugin"
+        },
+        {
+          "source_id": "github-topic-binaryninja",
+          "section": "topic:binaryninja (most stars)",
+          "label": "y637F9QQ2x/pdb-export",
+          "evidence_url": "https://github.com/topics/binaryninja"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1514720282,
+        "full_name": "y637F9QQ2x/pdb-export",
+        "description": "Binary Ninja extension: export function names, prototypes and types as a PDB matched to the PE image",
+        "topics": [
+          "binary-analysis",
+          "binary-ninja",
+          "binary-ninja-plugin",
+          "binaryninja",
+          "codeview",
+          "debugging",
+          "pdb",
+          "reverse-engineering",
+          "windbg"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-12-28T06:33:43Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-a09603098ba4f641498d60e5",
+      "identity": "github:1494105374",
+      "aliases": [
+        "gh:azrapha3l/zebes"
+      ],
+      "url": "https://github.com/Azrapha3l/zebes",
+      "name": "Zebes",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "wangxiaoxiang5599-recompiled-games-list",
+          "section": "The list > Wii",
+          "label": "Zebes",
+          "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/2393b97d6a6e0916daacb1dc44ce7d58cef85835/README.md#L461"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1494105374,
+        "full_name": "Azrapha3l/zebes",
+        "description": "Metroid Prime Trilogy PC Port",
+        "topics": [],
+        "stars": 73,
+        "pushed_at": "2026-12-27T19:02:59Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-3.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-8a69fc4de6719b895f831a07",
+      "identity": "github:1122970198",
+      "aliases": [
+        "gh:trasbd/smarthealthring"
+      ],
+      "url": "https://github.com/trasbd/SmartHealthRing",
+      "name": "trasbd/SmartHealthRing",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-firmware-analysis",
+          "section": "topic:firmware-analysis (most stars)",
+          "label": "trasbd/SmartHealthRing",
+          "evidence_url": "https://github.com/topics/firmware-analysis"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1122970198,
+        "full_name": "trasbd/SmartHealthRing",
+        "description": "Android app and Python tools for the R99 smart ring (R11M, SmartHealth app) that work without the vendor app and save to Health Connect. Includes reverse-engineered BLE protocol and firmware notes.",
+        "topics": [
+          "android",
+          "ble",
+          "bleak",
+          "bluetooth-low-energy",
+          "firmware-analysis",
+          "health-connect",
+          "health-data",
+          "heart-rate",
+          "jetpack-compose",
+          "jieli",
+          "kotlin",
+          "python",
+          "r99",
+          "reverse-engineering",
+          "sleep-tracking",
+          "smart-ring",
+          "smarthealth",
+          "spo2",
+          "wearable"
+        ],
+        "stars": 2,
+        "pushed_at": "2026-12-28T01:45:22Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-83823b62af2fcb90185784b9",
+      "identity": "github:1514532833",
+      "aliases": [
+        "gh:whydbg/whydbg"
+      ],
+      "url": "https://github.com/whydbg/whydbg",
+      "name": "whydbg/whydbg",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-binary-ninja",
+          "section": "topic:binary-ninja (most stars)",
+          "label": "whydbg/whydbg",
+          "evidence_url": "https://github.com/topics/binary-ninja"
+        }
+      ],
+      "observed_at": "2026-12-28T09:00:26Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1514532833,
+        "full_name": "whydbg/whydbg",
+        "description": "why your C/C++ crashed, not just where. A light GDB plugin — instant verdict, opt-in trace, works next to pwndbg/GEF.",
+        "topics": [
+          "binary-ninja",
+          "c",
+          "cpp",
+          "crash-analysis",
+          "ctf",
+          "debugger",
+          "debugging",
+          "exploit",
+          "gdb",
+          "gdb-plugin",
+          "ida",
+          "malware-analysis",
+          "pwn",
+          "python",
+          "reverse-engineering"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-12-28T03:52:54Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    }
+  ]
+}
