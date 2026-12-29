@@ -1,0 +1,2741 @@
+{
+  "schema_version": 1,
+  "kind": "automated-lead-batch",
+  "batch_id": "leads-52518946550-1",
+  "review_status": "unreviewed",
+  "collected_at": "2026-12-29T12:18:37Z",
+  "provenance": {
+    "repository": "reacher-z/Awesome-REA",
+    "workflow_path": ".github/workflows/discovery-leads.yml",
+    "run_id": 52518946550,
+    "run_attempt": 1,
+    "event": "schedule",
+    "head_sha": "2ab01ce7efe0b8d6ca9a927489e8e50cb308ca24",
+    "registry_sha256": "e4f68453d394bd2a22791d4f511744e1fee68a1b2c0152121cf0ff1fa0285736"
+  },
+  "selection": {
+    "policy": "followed-source-leads-v1",
+    "order": "source-round-robin",
+    "record_limit": 2000,
+    "eligible_count": 44,
+    "selected_count": 44,
+    "selected_ids": [
+      "lead-4e53844c6e77c534dce9a381",
+      "lead-a0cfc333c4e5d53d74cfc29b",
+      "lead-f2ba7013ddad9302609b252d",
+      "lead-89ef81ef09c3afbc02265923",
+      "lead-474c4b7b5c0494b4dc9bff3c",
+      "lead-620dad6b7bfb35ef7823d22e",
+      "lead-d174031336cd91caf6e41274",
+      "lead-42e99d3bdd1bdd6eb2ad4dc4",
+      "lead-2c78a39c3c4953bb7d816336",
+      "lead-ec8e94831d5074edac84daca",
+      "lead-444040680d09ee25b22b6831",
+      "lead-a78cb8d01a86750fdef8355e",
+      "lead-a6334570cf9466ec7f746fb3",
+      "lead-2368bfa47e1a83047ba600be",
+      "lead-b6b9c6e1858a35262bd41971",
+      "lead-82bd6df0a218e2110128edc3",
+      "lead-7a774fa6d3ec38a3c171633a",
+      "lead-c1183bafb152f2d14b8197bb",
+      "lead-6540cc65bba21ac784c907ca",
+      "lead-11764d1796399905f899a8ab",
+      "lead-618e96b06a18e38763ce1970",
+      "lead-bb20d8f29ed474f66e854e0c",
+      "lead-e6f12a547ccfb5b5745ce43f",
+      "lead-173226ccd287aebe8e92c9f3",
+      "lead-833eae1b653f8f8d3ff98968",
+      "lead-a1952526c3dc9ad9fbed4b58",
+      "lead-bb9b432c295aa24e5822b38a",
+      "lead-f4f821368272c93097d838bd",
+      "lead-d28950f8f385c0efbf3578bf",
+      "lead-a2cb60e56a4ea0458a01d514",
+      "lead-86071efd3b6e0b23aece6445",
+      "lead-66599c4bf773367da52025ee",
+      "lead-bd6979d0631b6db99e66c8a0",
+      "lead-1d27561c0f7cf3c53a2355bd",
+      "lead-4ba95eba4a7c10fea6f59683",
+      "lead-be3be84e1c6f912963ec96b0",
+      "lead-ddbccf7741710fbddbe1336e",
+      "lead-4cc2d4acb4de8a92e7232ccd",
+      "lead-9e29a3fb35cb501307f9f1d2",
+      "lead-f160639023a8583a4b6e3374",
+      "lead-1ea8a17e42d83d3d3ed63b0e",
+      "lead-887cee8c86a26db3f1845f6c",
+      "lead-59db6b4c5e3a70ab37ae594c",
+      "lead-58d33cf5361b46bcdddec003"
+    ],
+    "record_sha256": {
+      "lead-4e53844c6e77c534dce9a381": "5419cc09b7ce9f8d2e77d876476abf508463ddd5b8bcd64f3d4c10e946c4e03c",
+      "lead-a0cfc333c4e5d53d74cfc29b": "5fdf0e214d4864949450a93dabf5fd19ff07c2a170df9c4d893cedd414d84e97",
+      "lead-f2ba7013ddad9302609b252d": "2f059623789b2fd58a490a0089785dd03284434ab32576688577fd7d91ee5ff5",
+      "lead-89ef81ef09c3afbc02265923": "c13809ae375963402d966c70c51a7cf13e29fe258642e3c319a350551c764b64",
+      "lead-474c4b7b5c0494b4dc9bff3c": "cda4fe12d1b3960716f9ebb179682654ff22b198b17dbc743cb423faf1024dcb",
+      "lead-620dad6b7bfb35ef7823d22e": "7fc36c9a22cbd5f1d59a92e5b50781f6a98349c46a10d16bb3954b1d4ee09adf",
+      "lead-d174031336cd91caf6e41274": "492898dee6491db630b116fc7bc6498b1b3657fdccaedc5edaf1e792c12175c9",
+      "lead-42e99d3bdd1bdd6eb2ad4dc4": "0541a70743bdad0acd771cd3636aa6fc05e67a0c76cfd243b93db7de04f68f69",
+      "lead-2c78a39c3c4953bb7d816336": "8083fc86b2cbba2c032a24f124d446aea972c638ccce3086ee7153bef5917618",
+      "lead-ec8e94831d5074edac84daca": "cb2d79b96dabb88de73360bcc0db083e2a92c6d7d862735ca08c253f07671305",
+      "lead-444040680d09ee25b22b6831": "90792887901dea52abc98e7aab7ba6a48daee38d4e0074979401bd73f988b60e",
+      "lead-a78cb8d01a86750fdef8355e": "4f932f38d7bc21f6607ac7c336841792832337cad88b6b1ec32950f32ad62201",
+      "lead-a6334570cf9466ec7f746fb3": "1d5edc012976dab1cc244b38f3cd808043e5a8cecc2a5b1e77ce82c5ab22e5e0",
+      "lead-2368bfa47e1a83047ba600be": "b2737707828ddbe7b2fee4eb9a95c969c83f7833a66dbbd2aa68c8e88d8b119d",
+      "lead-b6b9c6e1858a35262bd41971": "8a3198bc78de908a99da316452af099865f43924ff0906a3769223b6674c6b46",
+      "lead-82bd6df0a218e2110128edc3": "0ea190dbeb3851fdccb5411afa680e4e2aba24143ec2660657a401164b8a4310",
+      "lead-7a774fa6d3ec38a3c171633a": "3b8c8e321f34db11afa479abf856113bf784f04689c76f1a3c8be167d26c2a35",
+      "lead-c1183bafb152f2d14b8197bb": "5232bff33191ad0527e96aed6007d7c9d22831f87e74276a214609238ee94aad",
+      "lead-6540cc65bba21ac784c907ca": "c8dcc7e5ccb458bd1ab8fbadc2caca82b5f68f98992f4ab23a3e83ed947d087d",
+      "lead-11764d1796399905f899a8ab": "450de4ec13f2f90a12210ec9cb887a09c3ede6727078014a3aeb3f04b1a565ed",
+      "lead-618e96b06a18e38763ce1970": "44522656be67dfbb7641e8734ceb950780711c31b0e1773b60a03c9c4ab85a0d",
+      "lead-bb20d8f29ed474f66e854e0c": "7d983a45febca23d94709c3f0d525e486d05f3734486963b1042bfae366121e3",
+      "lead-e6f12a547ccfb5b5745ce43f": "bb9365fc74e421d120df53004b824c1b231e2d3611cc342826e8509e340d6922",
+      "lead-173226ccd287aebe8e92c9f3": "bf57ea20c4d21a52474447409e2de71df4d1315d84f6686c0dc6bf10e7d56892",
+      "lead-833eae1b653f8f8d3ff98968": "98f102ba73c373bd598b69f9836fa1d702cf1a078d05a5e32480f8c94f1eb001",
+      "lead-a1952526c3dc9ad9fbed4b58": "8e0a63225545fecd08559a0b3b700a4733fa5023e3e7fd4030beedd8c3bfc82d",
+      "lead-bb9b432c295aa24e5822b38a": "d249633de935b0319092f928ecc488da2304248d9a7f62a4a798a892be43d0b1",
+      "lead-f4f821368272c93097d838bd": "bca8eb85516657e36d6646b84e637a6b2420e65334b805f2cce91af7d868aee6",
+      "lead-d28950f8f385c0efbf3578bf": "0f761c5545401cf206eaf282fd32fcb31acec84af14317825462c9a0f6d0a562",
+      "lead-a2cb60e56a4ea0458a01d514": "9f047c2200a580272a17b6e4cb187326ed025596da494a5b632d6cc99f50d7a2",
+      "lead-86071efd3b6e0b23aece6445": "2f1d85a0f273b6d01c8132e3e65d3c89a03704ee83c5787dda06f165ecd4806c",
+      "lead-66599c4bf773367da52025ee": "4899c4dd8b10b975ae5227f6145c09653de462888a4e95490795291f12f84de8",
+      "lead-bd6979d0631b6db99e66c8a0": "d6e0953c3b0a71fa561b3e49380cdb56bf473afa910bac72fdfac3fd1b338f26",
+      "lead-1d27561c0f7cf3c53a2355bd": "fe101ad0e51a4c3da79e26c8b5d41dc1fadadd7271f26710654a5aa5ff986cb5",
+      "lead-4ba95eba4a7c10fea6f59683": "2ed542df883344b7c7c5e6f7b8bf17baa3b49f8d58eaa67c60166174ffacc81a",
+      "lead-be3be84e1c6f912963ec96b0": "03a988f4195233e267c7b03a7e646b03480f13874ccfe150eb30d6f6429a3136",
+      "lead-ddbccf7741710fbddbe1336e": "9bea5e635b772052c7c929694f16602d44b53c6129dd669097cf32c7a41bdc86",
+      "lead-4cc2d4acb4de8a92e7232ccd": "daa7690f1576d3dc248a86df008a00c125d84e2ef27a7e7d7f96d7afa47bdb96",
+      "lead-9e29a3fb35cb501307f9f1d2": "ff5fa39ff78c7aa7a2fda04d414579a915dea5a466c4af5a70bbec61d7a499b3",
+      "lead-f160639023a8583a4b6e3374": "ff016b00cbba04c9134e6806887d17c30bd589eebf3c746ab524f91fd654c09e",
+      "lead-1ea8a17e42d83d3d3ed63b0e": "309e2b981cea042999acd13acab83228de5beb1c3fcb94531480cf303775df10",
+      "lead-887cee8c86a26db3f1845f6c": "7d1a349539647d54367b8abf5f596720b9e678c1e536c74cd633886c8ae52de2",
+      "lead-59db6b4c5e3a70ab37ae594c": "b406e58c748a76263bb52a1c6a97a4298d5eacd9c0476f043ce6a6bf98e4a25c",
+      "lead-58d33cf5361b46bcdddec003": "bfa4cc69ff3bfe8aaca1761a50f54bb957d83ff40e56859fa0e71243d1d7d0a7"
+    },
+    "skipped_counts": {
+      "already-curated": 907,
+      "already-indexed": 461,
+      "already-discovered": 493,
+      "already-lead": 4051,
+      "case-lead": 0,
+      "scope-excluded": 0,
+      "unavailable": 59,
+      "privacy": 1,
+      "invalid": 0,
+      "over-limit": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "gmh5225-awesome-game-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/gmh5225/awesome-game-security/blob/fcdb2c17aadd8280c28ca35b20506feb14e6f2fa/README.md",
+      "revision": "fcdb2c17aadd8280c28ca35b20506feb14e6f2fa",
+      "content_sha256": "26d801f03b53a9abfced2f1c4eff8c86042ec6623c6056836be8f3d7b970fb7d",
+      "status": "captured",
+      "error": null,
+      "links": 5583,
+      "in_scope": 1149
+    },
+    {
+      "id": "charlottecross1998-awesome-game-decompilations",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/CharlotteCross1998/awesome-game-decompilations/blob/6f88058e54aea098b9d699e8085c2915d127cd9e/README.md",
+      "revision": "6f88058e54aea098b9d699e8085c2915d127cd9e",
+      "content_sha256": "6ce8faac6f1940f66e9a079cda77e347499ff28ade1377bcefaf6d7077f8cf49",
+      "status": "captured",
+      "error": null,
+      "links": 504,
+      "in_scope": 502
+    },
+    {
+      "id": "vector35-community-plugins",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/Vector35/community-plugins/blob/8c2f93d93b40f9132e394c6f3d809a1902c91947/README.md",
+      "revision": "8c2f93d93b40f9132e394c6f3d809a1902c91947",
+      "content_sha256": "5134d34b913206469c2032bf87684daca037590efba95b08627e1af830fb81b1",
+      "status": "captured",
+      "error": null,
+      "links": 263,
+      "in_scope": 263
+    },
+    {
+      "id": "rshipp-awesome-malware-analysis",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/rshipp/awesome-malware-analysis/blob/179887b9bfb04bb736348b2dc9d331bc860c6ef7/README.md",
+      "revision": "179887b9bfb04bb736348b2dc9d331bc860c6ef7",
+      "content_sha256": "703cad9b8040555f116fe1d3105e65f147377ca0c36b6e870552416dd3028871",
+      "status": "captured",
+      "error": null,
+      "links": 422,
+      "in_scope": 236
+    },
+    {
+      "id": "onethawt-idaplugins-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/onethawt/idaplugins-list/blob/decddd9fc3125eee900ec7d1cd3e557acffd26c1/README.md",
+      "revision": "decddd9fc3125eee900ec7d1cd3e557acffd26c1",
+      "content_sha256": "de96571885ce852413cbb6370f57bccb1f40353d407dd681001a9c7c6f10d705",
+      "status": "captured",
+      "error": null,
+      "links": 216,
+      "in_scope": 208
+    },
+    {
+      "id": "dsasmblr-game-hacking",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/dsasmblr/game-hacking/blob/036026438ffd533338768bc29f0424c117e7c653/README.md",
+      "revision": "036026438ffd533338768bc29f0424c117e7c653",
+      "content_sha256": "7ff334781cdb9d149e64e45d43c7ebf7ede0762683b15d31bd4c8c4746266682",
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 123
+    },
+    {
+      "id": "tylerha97-awesome-reversing",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/tylerha97/awesome-reversing/blob/0b7bb2b40797e996578d5175408efc7d6aac5dca/README.md",
+      "revision": "0b7bb2b40797e996578d5175408efc7d6aac5dca",
+      "content_sha256": "831c13bd1ef4c0c86244a32e0aeab4fe101206aef3904437cb35fc81b85da698",
+      "status": "captured",
+      "error": null,
+      "links": 158,
+      "in_scope": 128
+    },
+    {
+      "id": "wtsxdev-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/wtsxDev/reverse-engineering/blob/b25498551c6d7110685896078afeb27097aa1e24/README.md",
+      "revision": "b25498551c6d7110685896078afeb27097aa1e24",
+      "content_sha256": "a1b8595a50c85a541661adbfe7c96220774f7882632f8b46fcb019557ffaf7ff",
+      "status": "captured",
+      "error": null,
+      "links": 149,
+      "in_scope": 121
+    },
+    {
+      "id": "morluto-awesome-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/morluto/awesome-reverse-engineering/blob/b52b8114486cf03cd3331c865a6fc0ae79f86c8d/README.md",
+      "revision": "b52b8114486cf03cd3331c865a6fc0ae79f86c8d",
+      "content_sha256": "68a080ec66e275aab204a86c9a4b3982abdfa05718be4770bd6b72a565eb9f11",
+      "status": "captured",
+      "error": null,
+      "links": 247,
+      "in_scope": 239
+    },
+    {
+      "id": "ashishb-android-security-awesome",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/ashishb/android-security-awesome/blob/0003e7838cc0cd20d004f9e35e78958131471afb/README.md",
+      "revision": "0003e7838cc0cd20d004f9e35e78958131471afb",
+      "content_sha256": "497b87e1be476266cfbc15579b3ec089414576024a65c6e858303b9f3e61b57b",
+      "status": "captured",
+      "error": null,
+      "links": 262,
+      "in_scope": 131
+    },
+    {
+      "id": "v33ru-awesome-connected-things-sec",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/V33RU/awesome-connected-things-sec/blob/5a0a6ac2cf3c78f1fed23f137f883b81ea40f780/README.md",
+      "revision": "5a0a6ac2cf3c78f1fed23f137f883b81ea40f780",
+      "content_sha256": "2b35be7c687e301b17581c794220a1cebdfd04aa9030e80bd6c45fc96d9806d6",
+      "status": "captured",
+      "error": null,
+      "links": 1152,
+      "in_scope": 108
+    },
+    {
+      "id": "fkie-cad-awesome-embedded-and-iot-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/fkie-cad/awesome-embedded-and-iot-security/blob/fbd0301e6690a21d98ca8d565c0657aae0fba339/readme.md",
+      "revision": "fbd0301e6690a21d98ca8d565c0657aae0fba339",
+      "content_sha256": "d15bc2d469b35f9a517b053f5a8e6c7ee68491ca240afe62722e0e16bc9f845d",
+      "status": "captured",
+      "error": null,
+      "links": 134,
+      "in_scope": 91
+    },
+    {
+      "id": "techge-pre-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/techge/PRE-list/blob/9c18f7c8f00978ec70ba285a5f13b461ede12e93/README.md",
+      "revision": "9c18f7c8f00978ec70ba285a5f13b461ede12e93",
+      "content_sha256": "abad4bcd4a1ac7933d28188495ddbccf034a4746ba6436194493c297425cb9d1",
+      "status": "captured",
+      "error": null,
+      "links": 83,
+      "in_scope": 83
+    },
+    {
+      "id": "fr0gger-awesome-ida-x64-olly-plugin",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/fr0gger/awesome-ida-x64-olly-plugin/blob/7e76773e55563d53f41f71cf7397e6c4a6971b86/README.md",
+      "revision": "7e76773e55563d53f41f71cf7397e6c4a6971b86",
+      "content_sha256": "239e1b6d733b84c6ec597f7378865971c13347391b58602109782eed11b64ade",
+      "status": "captured",
+      "error": null,
+      "links": 125,
+      "in_scope": 118
+    },
+    {
+      "id": "idoka-awesome-canbus",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/iDoka/awesome-canbus/blob/4e53b316681f4bc4efd46b915d93f442198ca55a/README.md",
+      "revision": "4e53b316681f4bc4efd46b915d93f442198ca55a",
+      "content_sha256": "2edfcee29ac1733012b48b382eb1b43349f8fe77f0466125f203b69c3444bcc7",
+      "status": "captured",
+      "error": null,
+      "links": 274,
+      "in_scope": 66
+    },
+    {
+      "id": "dweinstein-awesome-frida",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/dweinstein/awesome-frida/blob/3494b96421b57d0c8c4daccac68d5251b24590a5/README.md",
+      "revision": "3494b96421b57d0c8c4daccac68d5251b24590a5",
+      "content_sha256": "007836b4a636dc4d1d280b490115494e27d57b2b55ebad6b19e04e684c82502c",
+      "status": "captured",
+      "error": null,
+      "links": 116,
+      "in_scope": 82
+    },
+    {
+      "id": "user1342-awesome-android-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/user1342/Awesome-Android-Reverse-Engineering/blob/0ade43d6b46ff19675ca4d8b8f1cc098e1af73b8/README.md",
+      "revision": "0ade43d6b46ff19675ca4d8b8f1cc098e1af73b8",
+      "content_sha256": "496697e295adfa484684510c3fd3f8a4d3fffd44a7fdca040da15335d18af92a",
+      "status": "captured",
+      "error": null,
+      "links": 91,
+      "in_scope": 74
+    },
+    {
+      "id": "allsafecybersecurity-awesome-ghidra",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/AllsafeCyberSecurity/awesome-ghidra/blob/9265b2f730a10f6261945ac22cb295c8f6038f87/README.md",
+      "revision": "9265b2f730a10f6261945ac22cb295c8f6038f87",
+      "content_sha256": "e908c2bd74d6f1a0bfd451e72d2a557ffd3aa23a596a775cd481dc47726805d2",
+      "status": "captured",
+      "error": null,
+      "links": 54,
+      "in_scope": 51
+    },
+    {
+      "id": "crowdere-awesome-re-mcp",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/crowdere/Awesome-RE-MCP/blob/e400b882965ef61302718c7fe7c4f1e2861bd664/README.md",
+      "revision": "e400b882965ef61302718c7fe7c4f1e2861bd664",
+      "content_sha256": "3581c57202acd3831d1ee254563456e7add2460ff80854773dbde7b0a7c41a5b",
+      "status": "captured",
+      "error": null,
+      "links": 42,
+      "in_scope": 30
+    },
+    {
+      "id": "darbra-awesome-ai-reverse",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/darbra/awesome-ai-reverse/blob/6459523eb2570a9f0da7b9589d9f7dfed54cead7/README.md",
+      "revision": "6459523eb2570a9f0da7b9589d9f7dfed54cead7",
+      "content_sha256": "230ad67f6b8bff2d9be853570f37a9fc798cbbb3a53657f5ea7a07426bcdffec",
+      "status": "captured",
+      "error": null,
+      "links": 36,
+      "in_scope": 29
+    },
+    {
+      "id": "punkpeye-awesome-mcp-servers",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/punkpeye/awesome-mcp-servers/blob/27d0c81b97dd7de56024be6db7a698ba8188715a/README.md",
+      "revision": "27d0c81b97dd7de56024be6db7a698ba8188715a",
+      "content_sha256": "a690fdea84db58596d531af2116df01a985ddbd137ae12f29e4919829cfaa879",
+      "status": "captured",
+      "error": null,
+      "links": 8965,
+      "in_scope": 22
+    },
+    {
+      "id": "ashishb-osx-and-ios-security-awesome",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/ashishb/osx-and-ios-security-awesome/blob/45fbfe3d4d05fd0530ef3421bbcbc6dd9a49c376/README.md",
+      "revision": "45fbfe3d4d05fd0530ef3421bbcbc6dd9a49c376",
+      "content_sha256": "2121daa3dda0b1e03369d41992f3545ea052b23c65dc6a81005b71dd9040a2e9",
+      "status": "captured",
+      "error": null,
+      "links": 83,
+      "in_scope": 11
+    },
+    {
+      "id": "vector35-plugins-json",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/Vector35/community-plugins/blob/8c2f93d93b40f9132e394c6f3d809a1902c91947/plugins.json",
+      "revision": "8c2f93d93b40f9132e394c6f3d809a1902c91947",
+      "content_sha256": "3e3766bed4f7a6e0ae957fd179ec9f2207713e48657790b82b60aa294e6463af",
+      "status": "captured",
+      "error": null,
+      "links": 262,
+      "in_scope": 262
+    },
+    {
+      "id": "radare2-pm",
+      "type": "github-directory",
+      "evidence_url": "https://github.com/radareorg/radare2-pm/tree/ccd39b05c78685ef64dd43e303acea40f224f97a/db",
+      "revision": "ccd39b05c78685ef64dd43e303acea40f224f97a",
+      "content_sha256": "2ef497a8018991593ee1fbcad871d78dc505d26c7c10c4e4ccbd1427d10a5d42",
+      "status": "captured",
+      "error": null,
+      "links": 306,
+      "in_scope": 242
+    },
+    {
+      "id": "submitgame-games-json",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json",
+      "revision": "69965e5e89bc4363784851f9f40fcf1b42a79db1",
+      "content_sha256": "2a6ed8da8044e53ca0f84ccced9ad7492e47c148e919794d4db727f045a11325",
+      "status": "captured",
+      "error": null,
+      "links": 3772,
+      "in_scope": 2101
+    },
+    {
+      "id": "github-topic-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/reverse-engineering",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 165
+    },
+    {
+      "id": "github-topic-decompiler",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/decompiler",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 97
+    },
+    {
+      "id": "github-topic-binary-analysis",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binary-analysis",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 95
+    },
+    {
+      "id": "github-topic-protocol-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/protocol-reverse-engineering",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 32,
+      "in_scope": 32
+    },
+    {
+      "id": "github-topic-ida-pro",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ida-pro",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 300
+    },
+    {
+      "id": "github-topic-idapython",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/idapython",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 224,
+      "in_scope": 224
+    },
+    {
+      "id": "github-topic-ida",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ida",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 279
+    },
+    {
+      "id": "github-topic-binary-ninja",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binary-ninja",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 247,
+      "in_scope": 247
+    },
+    {
+      "id": "github-topic-binary-ninja-plugin",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binary-ninja-plugin",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 151,
+      "in_scope": 151
+    },
+    {
+      "id": "github-topic-binaryninja",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/binaryninja",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 180,
+      "in_scope": 180
+    },
+    {
+      "id": "github-topic-x64dbg",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/x64dbg",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 189,
+      "in_scope": 189
+    },
+    {
+      "id": "github-topic-x64dbg-plugin",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/x64dbg-plugin",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 95,
+      "in_scope": 95
+    },
+    {
+      "id": "github-topic-debugger",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/debugger",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 79
+    },
+    {
+      "id": "github-topic-malware",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/malware",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 101
+    },
+    {
+      "id": "github-topic-can-bus",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/can-bus",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 130
+    },
+    {
+      "id": "github-topic-game-hacking",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/game-hacking",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 187
+    },
+    {
+      "id": "github-topic-recompilation",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/recompilation",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 300
+    },
+    {
+      "id": "github-topic-vmprotect",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/vmprotect",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 58,
+      "in_scope": 55
+    },
+    {
+      "id": "github-topic-yara",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/yara",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 147
+    },
+    {
+      "id": "github-topic-cheat-engine",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/cheat-engine",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 300,
+      "in_scope": 100
+    },
+    {
+      "id": "survey-sok-ai-binary-reversing",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "survey-evolution-binary-decompilation",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "survey-sok-source-recovery-reliability",
+      "type": "survey-references",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "survey-cortexm-emulation-sok",
+      "type": "survey-references",
+      "evidence_url": "https://arxiv.org/html/2609.38872v1",
+      "revision": "2609.38872v1",
+      "content_sha256": "ef145fb801912a4cb673177c46b278218b6190b6079b03fe18d462172b104b2b",
+      "status": "captured",
+      "error": null,
+      "links": 78,
+      "in_scope": 59
+    },
+    {
+      "id": "arxiv-reverse-engineering",
+      "type": "arxiv-query",
+      "evidence_url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.SE+OR+cat%3Acs.PL+OR+cat%3Acs.AR%29+AND+%28ti%3Adecompil%2A+OR+abs%3Adecompil%2A+OR+ti%3Adisassembl%2A+OR+abs%3A%22binary+analysis%22+OR+abs%3A%22reverse+engineering%22+OR+abs%3A%22binary+code+similarity%22+OR+abs%3A%22firmware+rehosting%22+OR+abs%3A%22protocol+reverse+engineering%22+OR+ti%3Adeobfuscat%2A+OR+abs%3A%22binary+lifting%22+OR+abs%3A%22stripped+binaries%22%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "revision": null,
+      "content_sha256": "3dfa5889beb0210d7d6c0b4d49643675ce3f9e4a2973a36c6f715907f9c0ffb2",
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 70
+    },
+    {
+      "id": "huggingface-models-decompil",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-datasets-decompil",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/datasets?search=decompil&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "7117ed843248fd5b61719b743eccfe6ebf8477706ded2f9877341812d5686f3b",
+      "status": "captured",
+      "error": null,
+      "links": 36,
+      "in_scope": 36
+    },
+    {
+      "id": "huggingface-models-ghidra",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/models?search=ghidra&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "b4179c2f9700577cf040fcbb09504cca489731c68e6bbb8e3716688eb4fde8f3",
+      "status": "captured",
+      "error": null,
+      "links": 17,
+      "in_scope": 12
+    },
+    {
+      "id": "huggingface-datasets-ghidra",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "huggingface-models-reverse-engineering",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/models?search=reverse-engineering&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "97dec20c7baee7cf7f43e8a994e087c2de4598555675554d21aab68e9ff680c1",
+      "status": "captured",
+      "error": null,
+      "links": 6,
+      "in_scope": 3
+    },
+    {
+      "id": "huggingface-datasets-reverse-engineering",
+      "type": "huggingface-search",
+      "evidence_url": "https://huggingface.co/api/datasets?search=reverse-engineering&limit=50&sort=downloads&direction=-1",
+      "revision": null,
+      "content_sha256": "7cdba175408f61ce72449d72b0722692d0d08bdbd180ef56d2511042b82c3007",
+      "status": "captured",
+      "error": null,
+      "links": 47,
+      "in_scope": 47
+    },
+    {
+      "id": "huggingface-datasets-binary-similarity",
+      "type": "huggingface-search",
+      "evidence_url": null,
+      "revision": null,
+      "content_sha256": null,
+      "status": "not-due",
+      "error": null,
+      "links": 0,
+      "in_scope": 0
+    },
+    {
+      "id": "alexgaoth-re-tooling",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/d22116c71be428402c9ca07cec5383e306ec91af/categories/re-tooling.md",
+      "revision": "d22116c71be428402c9ca07cec5383e306ec91af",
+      "content_sha256": "fd2bb888986c56c1216318fd205cd6628c1330af9c4e8b83dc7f8a041bd4d23d",
+      "status": "captured",
+      "error": null,
+      "links": 1173,
+      "in_scope": 1173
+    },
+    {
+      "id": "alexgaoth-firmware-embedded",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/d22116c71be428402c9ca07cec5383e306ec91af/categories/firmware-embedded.md",
+      "revision": "d22116c71be428402c9ca07cec5383e306ec91af",
+      "content_sha256": "388155f4071bdbe5124edd4ba57277584e31cb81f1ff63cc72a20290e36696a3",
+      "status": "captured",
+      "error": null,
+      "links": 537,
+      "in_scope": 537
+    },
+    {
+      "id": "alexgaoth-network-wire-protocols",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/d22116c71be428402c9ca07cec5383e306ec91af/categories/network-wire-protocols.md",
+      "revision": "d22116c71be428402c9ca07cec5383e306ec91af",
+      "content_sha256": "6bbaab275ba4b40c7048f8f00aa50fb98d38ff5ff2143dd43cef5ab8f6269dfb",
+      "status": "captured",
+      "error": null,
+      "links": 434,
+      "in_scope": 431
+    },
+    {
+      "id": "alexgaoth-file-formats",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/d22116c71be428402c9ca07cec5383e306ec91af/categories/file-formats.md",
+      "revision": "d22116c71be428402c9ca07cec5383e306ec91af",
+      "content_sha256": "3dd4eb1ff6295b3f306564665b442d9be6f37323475922626709f09798d34b69",
+      "status": "captured",
+      "error": null,
+      "links": 446,
+      "in_scope": 446
+    },
+    {
+      "id": "alexgaoth-game-decompilations",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/d22116c71be428402c9ca07cec5383e306ec91af/categories/game-decompilations-reimplementations.md",
+      "revision": "d22116c71be428402c9ca07cec5383e306ec91af",
+      "content_sha256": "21f1a5683116cd666e9397a3da331411b188a7bef8cdfabb88f00fefc6a44749",
+      "status": "captured",
+      "error": null,
+      "links": 6034,
+      "in_scope": 6028
+    },
+    {
+      "id": "alphaseclab-awesome-reverse-engineering",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/alphaSeclab/awesome-reverse-engineering/blob/1a7445d2c7e3e42350a2556c70b469fb3429d49a/Readme.md",
+      "revision": "1a7445d2c7e3e42350a2556c70b469fb3429d49a",
+      "content_sha256": "04b1937bbfe42d35554a09ceb7a6062635de454fa5ad885e083e4e60acf9e1a1",
+      "status": "captured",
+      "error": null,
+      "links": 1459,
+      "in_scope": 512
+    },
+    {
+      "id": "wangxiaoxiang5599-recompiled-games-list",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/wangxiaoxiang5599/recompiled-games-list/blob/f4966052f08ba1389480d313fb642a6c291732c3/README.md",
+      "revision": "f4966052f08ba1389480d313fb642a6c291732c3",
+      "content_sha256": "79284cf63c6c376ec162c5e40147cf990e2e23fb338e8fbbe0ee945c6623ce53",
+      "status": "captured",
+      "error": null,
+      "links": 674,
+      "in_scope": 522
+    },
+    {
+      "id": "hexsecs-awesome-embedded-security",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/hexsecs/awesome-embedded-security/blob/4ac622d7aa353871868016e7f67094b325f38768/README.md",
+      "revision": "4ac622d7aa353871868016e7f67094b325f38768",
+      "content_sha256": "795627a1cc159052bb39696ebbe3be7af9b1d72066ca00b098dcff118573bc52",
+      "status": "captured",
+      "error": null,
+      "links": 419,
+      "in_scope": 416
+    },
+    {
+      "id": "nforest-awesome-decompilation",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/nforest/awesome-decompilation/blob/8731870b99d1816ed6979ab5745ae42b4bf73018/README.md",
+      "revision": "8731870b99d1816ed6979ab5745ae42b4bf73018",
+      "content_sha256": "7366a7d443023e226a05745815205f6b797f73a1ab1d82e8f2de05d59963f804",
+      "status": "captured",
+      "error": null,
+      "links": 45,
+      "in_scope": 45
+    },
+    {
+      "id": "systemsecuritystorm-awesome-binary-similarity",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/SystemSecurityStorm/Awesome-Binary-Similarity/blob/a800872318f202a0d726143acb378935d1dee311/README.md",
+      "revision": "a800872318f202a0d726143acb378935d1dee311",
+      "content_sha256": "24f76cadd50aba7e749d675df7f4303d171cc0ab05a2aae5ffcaa3b13035139e",
+      "status": "captured",
+      "error": null,
+      "links": 275,
+      "in_scope": 180
+    },
+    {
+      "id": "bin2own-awesome-info-inferring-binary",
+      "type": "github-readme-list",
+      "evidence_url": "https://github.com/Bin2Own/Awesome-Info-Inferring-Binary/blob/f0ce2c078b9681b69f4d0ed7128cf8fe125fb406/README.md",
+      "revision": "f0ce2c078b9681b69f4d0ed7128cf8fe125fb406",
+      "content_sha256": "a4f8c87c3d585329c5695f99f1c4a79a62305b7c3a9102d80bcccf74ae0687bd",
+      "status": "captured",
+      "error": null,
+      "links": 116,
+      "in_scope": 56
+    },
+    {
+      "id": "github-topic-cad",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/cad",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 26
+    },
+    {
+      "id": "github-topic-3d-modeling",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/3d-modeling",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 29
+    },
+    {
+      "id": "github-topic-blender-addon",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/blender-addon",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 17
+    },
+    {
+      "id": "github-topic-gltf",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/gltf",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 17
+    },
+    {
+      "id": "github-topic-animation-tools",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/animation-tools",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 86,
+      "in_scope": 28
+    },
+    {
+      "id": "github-topic-flash",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/flash",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 21
+    },
+    {
+      "id": "github-topic-lottie",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/lottie",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 28
+    },
+    {
+      "id": "github-topic-live2d",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/live2d",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 3
+    },
+    {
+      "id": "github-topic-video-editing",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/video-editing",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 8
+    },
+    {
+      "id": "github-topic-video-processing",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/video-processing",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 13
+    },
+    {
+      "id": "github-topic-ffmpeg",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ffmpeg",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 1
+    },
+    {
+      "id": "github-topic-website-clone",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/website-clone",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 200
+    },
+    {
+      "id": "github-topic-screenshot-to-code",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/screenshot-to-code",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 71,
+      "in_scope": 71
+    },
+    {
+      "id": "github-topic-ios-reverse-engineering",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/ios-reverse-engineering",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 16,
+      "in_scope": 16
+    },
+    {
+      "id": "github-topic-flutter",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/flutter",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 3
+    },
+    {
+      "id": "github-topic-source-port",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/source-port",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 200
+    },
+    {
+      "id": "github-topic-game-recompilation",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/game-recompilation",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 13,
+      "in_scope": 13
+    },
+    {
+      "id": "github-topic-electron",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/electron",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 1
+    },
+    {
+      "id": "github-topic-win32",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/win32",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 7
+    },
+    {
+      "id": "github-topic-firmware-analysis",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/firmware-analysis",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 200,
+      "in_scope": 200
+    },
+    {
+      "id": "github-topic-capcut",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/capcut",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 44
+    },
+    {
+      "id": "github-topic-malware-analysis",
+      "type": "github-topic",
+      "evidence_url": "https://github.com/topics/malware-analysis",
+      "revision": null,
+      "content_sha256": null,
+      "status": "captured",
+      "error": null,
+      "links": 100,
+      "in_scope": 75
+    },
+    {
+      "id": "fengyiqicoder-awesome-fable-works",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/c2e9a245b002454aec45f6a9d781fc81af692f59/data/works.json",
+      "revision": "c2e9a245b002454aec45f6a9d781fc81af692f59",
+      "content_sha256": "249d31f926cff112c810bddbbba9d94d84d80eaf7f5601f18a7c9a5dd5221190",
+      "status": "captured",
+      "error": null,
+      "links": 309,
+      "in_scope": 309
+    },
+    {
+      "id": "fengyiqicoder-awesome-fable-video-posts",
+      "type": "github-json-registry",
+      "evidence_url": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/c2e9a245b002454aec45f6a9d781fc81af692f59/data/works.json",
+      "revision": "c2e9a245b002454aec45f6a9d781fc81af692f59",
+      "content_sha256": "249d31f926cff112c810bddbbba9d94d84d80eaf7f5601f18a7c9a5dd5221190",
+      "status": "captured",
+      "error": null,
+      "links": 488,
+      "in_scope": 179
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-4e53844c6e77c534dce9a381",
+      "identity": "github:1491233373",
+      "aliases": [
+        "gh:cheviman/sunset-port"
+      ],
+      "url": "https://github.com/cheviman/sunset-port",
+      "name": "Sunset Riders (Sunset Riders port)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · Arcade",
+          "label": "Sunset Riders (Sunset Riders port)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1491233373,
+        "full_name": "cheviman/sunset-port",
+        "description": "A native port of Konami's Sunset Riders (1991 arcade), built on the verified decompilation sunset-decomp: Sunset Riders Arcade, the arcade game 1:1, and Most Wanted Edition, made for home. Windows, Linux, macOS, Raspberry Pi, Android, iOS, Nintendo Switch and Anbernic. Bring your own ROM set.",
+        "topics": [],
+        "stars": 46,
+        "pushed_at": "2026-12-14T21:11:03Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "BSD-3-Clause",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-a0cfc333c4e5d53d74cfc29b",
+      "identity": "github:1498512121",
+      "aliases": [
+        "gh:sirtobygirl/chronicle2-dual-screen"
+      ],
+      "url": "https://github.com/SirTobyGirl/Chronicle2-Dual-Screen",
+      "name": "Dark Cloud 2 (ChronicleTwo Dual Screen)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PS2",
+          "label": "Dark Cloud 2 (ChronicleTwo Dual Screen)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1498512121,
+        "full_name": "SirTobyGirl/Chronicle2-Dual-Screen",
+        "description": "AYN Thor dual-screen Android port of ChronicleTwo (fork of TheMoonPeople/ChronicleTwo)",
+        "topics": [
+          "android",
+          "ayn-thor",
+          "dark-cloud-2",
+          "dual-screen"
+        ],
+        "stars": 17,
+        "pushed_at": "2026-12-29T02:17:36Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-f2ba7013ddad9302609b252d",
+      "identity": "github:1507923101",
+      "aliases": [
+        "gh:nugwa628/d2pocket"
+      ],
+      "url": "https://github.com/Nugwa628/d2pocket",
+      "name": "Diablo II: Lord of Destruction (D2Pocket)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PC",
+          "label": "Diablo II: Lord of Destruction (D2Pocket)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1507923101,
+        "full_name": "Nugwa628/d2pocket",
+        "description": "Android port of Redivivus (Diablo II 1.14d recovered as C++ source). Bring your own game data.",
+        "topics": [],
+        "stars": 19,
+        "pushed_at": "2026-12-26T06:16:07Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-89ef81ef09c3afbc02265923",
+      "identity": "github:1488177109",
+      "aliases": [
+        "gh:haha2345/fallout2-handheld"
+      ],
+      "url": "https://github.com/haha2345/fallout2-handheld",
+      "name": "Fallout 2 (Fallout 2 Handheld)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PC",
+          "label": "Fallout 2 (Fallout 2 Handheld)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1488177109,
+        "full_name": "haha2345/fallout2-handheld",
+        "description": "Fallout 2 Handheld (HF 1.6.2D) Android port with MiSans CJK, controller support, modern combat/UI, and offline crash diagnostics",
+        "topics": [],
+        "stars": 25,
+        "pushed_at": "2026-12-26T06:42:33Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-474c4b7b5c0494b4dc9bff3c",
+      "identity": "github:1493007908",
+      "aliases": [
+        "gh:vinterus/flatout2-re"
+      ],
+      "url": "https://github.com/VinTeRuS/flatout2-re",
+      "name": "FlatOut 2 (FlatOut 2 Android port)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · Mobile",
+          "label": "FlatOut 2 (FlatOut 2 Android port)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1493007908,
+        "full_name": "VinTeRuS/flatout2-re",
+        "description": "FlatOut 2 for Android: static recompilation of the PC game (bring your own copy)",
+        "topics": [],
+        "stars": 11,
+        "pushed_at": "2026-12-21T10:48:58Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-620dad6b7bfb35ef7823d22e",
+      "identity": "github:1483841009",
+      "aliases": [
+        "gh:just-luis/gtasa-battlexp-g350"
+      ],
+      "url": "https://github.com/Just-Luis/gtasa-battlexp-g350",
+      "name": "Grand Theft Auto: San Andreas ( dArkOSen)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PS2",
+          "label": "Grand Theft Auto: San Andreas ( dArkOSen)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1483841009,
+        "full_name": "Just-Luis/gtasa-battlexp-g350",
+        "description": "Grand Theft Auto: San Andreas (PC Port) for BattleXP G350 / dArkOSen (ARM64)",
+        "topics": [],
+        "stars": 12,
+        "pushed_at": "2026-12-27T06:13:42Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-3.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-d174031336cd91caf6e41274",
+      "identity": "github:1498410837",
+      "aliases": [
+        "gh:mokomis/open-grimdawn-android"
+      ],
+      "url": "https://github.com/Mokomis/open-grimdawn-android",
+      "name": "Grim Dawn (Open Grim Dawn (Android))",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PC",
+          "label": "Grim Dawn (Open Grim Dawn (Android))",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1498410837,
+        "full_name": "Mokomis/open-grimdawn-android",
+        "description": "Android port of Grim Dawn with native Vulkan renderer, ARM64 translation, Dear ImGui menu, and LAN multiplayer",
+        "topics": [],
+        "stars": 27,
+        "pushed_at": "2026-12-28T20:18:27Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-42e99d3bdd1bdd6eb2ad4dc4",
+      "identity": "github:1453849559",
+      "aliases": [
+        "gh:millennium-h4x0r/motorstorm-apocalypse-pc"
+      ],
+      "url": "https://github.com/millennium-h4x0r/motorstorm-apocalypse-pc",
+      "name": "MotorStorm Apocalypse (MotorStorm Apocalypse PC port)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PS3",
+          "label": "MotorStorm Apocalypse (MotorStorm Apocalypse PC port)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1453849559,
+        "full_name": "millennium-h4x0r/motorstorm-apocalypse-pc",
+        "description": "Native Linux port of PS3 Motorstorm Apocalypse. No game files included.",
+        "topics": [],
+        "stars": 19,
+        "pushed_at": "2026-12-17T12:42:22Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-2c78a39c3c4953bb7d816336",
+      "identity": "github:1487274673",
+      "aliases": [
+        "gh:wivi2013/prostreet-nx"
+      ],
+      "url": "https://github.com/Wivi2013/prostreet-nx",
+      "name": "Need for Speed: ProStreet (ProStreet-NX)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PC",
+          "label": "Need for Speed: ProStreet (ProStreet-NX)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1487274673,
+        "full_name": "Wivi2013/prostreet-nx",
+        "description": "Native port of Need For Street: Pro Street (X360) for the Nintendo Switch",
+        "topics": [],
+        "stars": 18,
+        "pushed_at": "2026-12-28T19:41:15Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-3.0",
+        "homepage": "https://wivi2013.github.io/prostreet-nx/"
+      }
+    },
+    {
+      "id": "lead-ec8e94831d5074edac84daca",
+      "identity": "github:1464867358",
+      "aliases": [
+        "gh:neogotya/rac-its-how-you-use-it"
+      ],
+      "url": "https://github.com/NeoGotYa/RaC-Its-How-You-Use-It",
+      "name": "Ratchet & Clank: Size Matters (RaC: It's How You Use It)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PSP",
+          "label": "Ratchet & Clank: Size Matters (RaC: It's How You Use It)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1464867358,
+        "full_name": "NeoGotYa/RaC-Its-How-You-Use-It",
+        "description": "A Native PC port of Size Matters",
+        "topics": [],
+        "stars": 12,
+        "pushed_at": "2026-12-23T20:14:28Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-444040680d09ee25b22b6831",
+      "identity": "github:1474423985",
+      "aliases": [
+        "gh:r44x/sbpc"
+      ],
+      "url": "https://github.com/r44x/sbpc",
+      "name": "Saturn Bomberman (SBPC)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · Saturn",
+          "label": "Saturn Bomberman (SBPC)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1474423985,
+        "full_name": "r44x/sbpc",
+        "description": "A native PC port of Saturn Bomberman (Sega Saturn), built from your own game dump.",
+        "topics": [],
+        "stars": 10,
+        "pushed_at": "2026-12-09T23:42:26Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-a78cb8d01a86750fdef8355e",
+      "identity": "github:1466092532",
+      "aliases": [
+        "gh:letramchi/kofxi-port"
+      ],
+      "url": "https://github.com/LetramChi/kofxi-port",
+      "name": "The King of Fighters XI (KOF XI Atomiswave PC port)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · Arcade",
+          "label": "The King of Fighters XI (KOF XI Atomiswave PC port)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1466092532,
+        "full_name": "LetramChi/kofxi-port",
+        "description": "Native PC port of The King of Fighters XI (Atomiswave) for Windows, Mac and Steam Deck/Linux: rollback netplay with match codes, FT sets and spectators, training tools, replays, low latency and in-game updates.",
+        "topics": [
+          "arcade-port",
+          "atomiswave",
+          "fighting-game",
+          "king-of-fighters",
+          "kofxi",
+          "recompilation",
+          "rollback-netcode"
+        ],
+        "stars": 12,
+        "pushed_at": "2026-12-21T20:02:07Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-a6334570cf9466ec7f746fb3",
+      "identity": "github:1469079925",
+      "aliases": [
+        "gh:azrapha3l/trirod"
+      ],
+      "url": "https://github.com/Azrapha3l/trirod",
+      "name": "The Legend of Zelda: Echoes of Wisdom (Trirod)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · Switch",
+          "label": "The Legend of Zelda: Echoes of Wisdom (Trirod)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1469079925,
+        "full_name": "Azrapha3l/trirod",
+        "description": "Echoes of Wisdom PC Port",
+        "topics": [],
+        "stars": 11,
+        "pushed_at": "2026-12-27T18:02:10Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-2368bfa47e1a83047ba600be",
+      "identity": "github:1488303982",
+      "aliases": [
+        "gh:suzuya-akari/ultimate-spider-man"
+      ],
+      "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man",
+      "name": "Ultimate Spider-Man (USMDroid (Ultimate Spider-Man Android port))",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PC",
+          "label": "Ultimate Spider-Man (USMDroid (Ultimate Spider-Man Android port))",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1488303982,
+        "full_name": "suzuya-akari/Ultimate-Spider-Man",
+        "description": "A native port of the Ultimate Spider-Man game on PC on android.",
+        "topics": [],
+        "stars": 26,
+        "pushed_at": "2026-12-19T14:29:34Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-3.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-b6b9c6e1858a35262bd41971",
+      "identity": "github:1465186706",
+      "aliases": [
+        "gh:retro-gaming-tools/xa-rust"
+      ],
+      "url": "https://github.com/retro-gaming-tools/xa-rust",
+      "name": "Extreme Assault (Extreme Assault - Rust Port)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PC",
+          "label": "Extreme Assault (Extreme Assault - Rust Port)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1465186706,
+        "full_name": "retro-gaming-tools/xa-rust",
+        "description": "Extreme Assault (1997) recompilation to Rust to work on modern systems",
+        "topics": [],
+        "stars": 10,
+        "pushed_at": "2026-12-15T16:12:11Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-82bd6df0a218e2110128edc3",
+      "identity": "github:1316367651",
+      "aliases": [
+        "gh:someoneisworking/lf2-port"
+      ],
+      "url": "https://github.com/SomeoneIsWorking/lf2-port",
+      "name": "Little Fighter 2",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PC",
+          "label": "Little Fighter 2",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1316367651,
+        "full_name": "SomeoneIsWorking/lf2-port",
+        "description": "Little Fighter 2 v2.0a running natively on Linux, macOS and Android: widescreen, controllers, touch controls, lighting and online play. Bring your own game files.",
+        "topics": [],
+        "stars": 11,
+        "pushed_at": "2026-12-24T21:52:57Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-7a774fa6d3ec38a3c171633a",
+      "identity": "github:1485557749",
+      "aliases": [
+        "gh:jawsotw/silent-hill-origins-native-port"
+      ],
+      "url": "https://github.com/JawsoTW/Silent-Hill-Origins-Native-Port",
+      "name": "Silent Hill: Origins (Silent Hill: Origins Native PC Port)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PSP",
+          "label": "Silent Hill: Origins (Silent Hill: Origins Native PC Port)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1485557749,
+        "full_name": "JawsoTW/Silent-Hill-Origins-Native-Port",
+        "description": "A native port of Silent Hill Origins from PS2 to PC and possibly more",
+        "topics": [],
+        "stars": 12,
+        "pushed_at": "2026-12-28T08:49:30Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-3.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-c1183bafb152f2d14b8197bb",
+      "identity": "github:1496346242",
+      "aliases": [
+        "gh:hctrrb/egg-of-time-vita"
+      ],
+      "url": "https://github.com/HctrRB/egg-of-time-vita",
+      "name": "Chrono Trigger (Egg of Time (PlayStation Vita port))",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · SNES",
+          "label": "Chrono Trigger (Egg of Time (PlayStation Vita port))",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1496346242,
+        "full_name": "HctrRB/egg-of-time-vita",
+        "description": "PlayStation Vita port of Egg of Time — native static recompilation of Chrono Trigger (Nintendo DS)",
+        "topics": [],
+        "stars": 13,
+        "pushed_at": "2026-12-15T09:44:02Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": "https://hctrrb.github.io/egg-of-time-vita/"
+      }
+    },
+    {
+      "id": "lead-6540cc65bba21ac784c907ca",
+      "identity": "github:1498290740",
+      "aliases": [
+        "gh:atecep/crimson-sea-pc-port"
+      ],
+      "url": "https://github.com/Atecep/Crimson-Sea-PC-Port",
+      "name": "Crimson Sea (Crimson Sea PC Port)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · og xbox",
+          "label": "Crimson Sea (Crimson Sea PC Port)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1498290740,
+        "full_name": "Atecep/Crimson-Sea-PC-Port",
+        "description": "Native PC port of Crimson Sea (2002) for Windows and Linux, featuring enhanced Vulkan rendering, modern camera and controls and HD typography.",
+        "topics": [],
+        "stars": 22,
+        "pushed_at": "2026-12-28T08:06:42Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-11764d1796399905f899a8ab",
+      "identity": "github:1497825069",
+      "aliases": [
+        "gh:cellux1002/tdu-nx"
+      ],
+      "url": "https://github.com/cellux1002/TDU-nx",
+      "name": "Test Drive Unlimited (TDU-nx)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · Xbox 360",
+          "label": "Test Drive Unlimited (TDU-nx)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1497825069,
+        "full_name": "cellux1002/TDU-nx",
+        "description": "An unofficial native Test Drive Unlimited (PC) port for the Nintendo Switch 1",
+        "topics": [],
+        "stars": 10,
+        "pushed_at": "2026-12-26T01:30:07Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-618e96b06a18e38763ce1970",
+      "identity": "github:1458704667",
+      "aliases": [
+        "gh:loteran/triforce"
+      ],
+      "url": "https://github.com/loteran/Triforce",
+      "name": "The Legend of Zelda: Ocarina of Time (Switch 2) (Triforce (unofficial Linux builds))",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · Switch 2",
+          "label": "The Legend of Zelda: Ocarina of Time (Switch 2) (Triforce (unofficial Linux builds))",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1458704667,
+        "full_name": "loteran/Triforce",
+        "description": "Unofficial Linux builds of Triforce (Ocarina of Time Switch 2 native port), with Linux additions. Fork of git.triforceproject.com/triforce/source (GPL-3.0).",
+        "topics": [],
+        "stars": 10,
+        "pushed_at": "2026-12-13T14:12:25Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-3.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-bb20d8f29ed474f66e854e0c",
+      "identity": "github:1496666589",
+      "aliases": [
+        "gh:danisandoval/hornet"
+      ],
+      "url": "https://github.com/danisandoval/Hornet",
+      "name": "Daytona USA (Hornet)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · Saturn",
+          "label": "Daytona USA (Hornet)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1496666589,
+        "full_name": "danisandoval/Hornet",
+        "description": "Daytona USA - Saturn PC Port",
+        "topics": [],
+        "stars": 28,
+        "pushed_at": "2026-12-25T16:16:32Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-e6f12a547ccfb5b5745ce43f",
+      "identity": "github:1454764287",
+      "aliases": [
+        "gh:aytp-lab/ueberkill---army-of-two-the-devil-s-cartel-pc-port"
+      ],
+      "url": "https://github.com/Aytp-lab/Ueberkill---Army-of-Two-The-Devil-s-Cartel-PC-Port",
+      "name": "Army of Two: The Devil's Cartel (Army of Two: The Devil's Cartel – Native PC Port)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · Xbox 360",
+          "label": "Army of Two: The Devil's Cartel (Army of Two: The Devil's Cartel – Native PC Port)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1454764287,
+        "full_name": "Aytp-lab/Ueberkill---Army-of-Two-The-Devil-s-Cartel-PC-Port",
+        "description": "Another Vibecoded PC Port of Army of Two: The Devil's Cartel, with some ideas that hopefully make the game a bit better as a solo player, giving you the option to play as Bravo and Customizing your Partner. Still not perfect, but I am trying. Demo and DLC Goodies are already included on the disk, n…",
+        "topics": [],
+        "stars": 11,
+        "pushed_at": "2026-11-14T01:54:19Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-173226ccd287aebe8e92c9f3",
+      "identity": "github:1508588676",
+      "aliases": [
+        "gh:chunchunq/fifa08-pc"
+      ],
+      "url": "https://github.com/ChunchunQ/fifa08-pc",
+      "name": "FIFA 08 (FIFA 08 for PC)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · Xbox 360",
+          "label": "FIFA 08 (FIFA 08 for PC)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1508588676,
+        "full_name": "ChunchunQ/fifa08-pc",
+        "description": "FIFA 08 for PC: a native Windows port of the Xbox 360 game",
+        "topics": [],
+        "stars": 12,
+        "pushed_at": "2026-12-26T14:00:27Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-833eae1b653f8f8d3ff98968",
+      "identity": "github:1496641075",
+      "aliases": [
+        "gh:octaviocuatrochio/tenchu-port"
+      ],
+      "url": "https://github.com/octavioCuatrochio/tenchu-port",
+      "name": "Tenchu: Stealth Assassins ( Android port)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "source-port · PS1",
+          "label": "Tenchu: Stealth Assassins ( Android port)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1496641075,
+        "full_name": "octavioCuatrochio/tenchu-port",
+        "description": "Native PC/Android port of Tenchu: Stealth Assassins (PS1): decompiled game code, no assets",
+        "topics": [],
+        "stars": 20,
+        "pushed_at": "2026-12-14T16:57:49Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-a1952526c3dc9ad9fbed4b58",
+      "identity": "github:1498902391",
+      "aliases": [
+        "gh:0xbiel/armgt"
+      ],
+      "url": "https://github.com/0xbiel/armGT",
+      "name": "Gran Turismo 7 (armGT)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "engine-remake · PS4",
+          "label": "Gran Turismo 7 (armGT)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1498902391,
+        "full_name": "0xbiel/armGT",
+        "description": "Experimental project to run Gran Turismo 7 (PS4) natively on Apple Silicon Macs through ahead-of-time recompilation and Metal graphics translation",
+        "topics": [
+          "apple-silicon",
+          "arm64",
+          "gran-turismo-7",
+          "gt7",
+          "macos",
+          "metal",
+          "ps4"
+        ],
+        "stars": 53,
+        "pushed_at": "2026-12-29T10:17:52Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-2.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-bb9b432c295aa24e5822b38a",
+      "identity": "github:1501335546",
+      "aliases": [
+        "gh:k1ngst0m/bianca"
+      ],
+      "url": "https://github.com/K1ngst0m/Bianca",
+      "name": "Dragon Quest V (Bianca)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "engine-remake · PS2",
+          "label": "Dragon Quest V (Bianca)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1501335546,
+        "full_name": "K1ngst0m/Bianca",
+        "description": "Bianca is a native PC port of the PS2 remake of Dragon Quest V.",
+        "topics": [
+          "dq5",
+          "dqv",
+          "dragon-quest",
+          "dragon-quest-5",
+          "dragon-quest-v",
+          "dragonquest",
+          "jrpg",
+          "linux",
+          "modding",
+          "pc-port",
+          "playstation-2",
+          "ps2",
+          "recomp",
+          "recompilation",
+          "recomplauncher",
+          "static-recompilation",
+          "steam-deck",
+          "windows"
+        ],
+        "stars": 15,
+        "pushed_at": "2026-12-29T10:50:17Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-f4f821368272c93097d838bd",
+      "identity": "github:1503004839",
+      "aliases": [
+        "gh:k1ngst0m/masakado"
+      ],
+      "url": "https://github.com/K1ngst0m/Masakado",
+      "name": "Shin Megami Tensei IV (Masakado)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "engine-remake · 3DS",
+          "label": "Shin Megami Tensei IV (Masakado)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1503004839,
+        "full_name": "K1ngst0m/Masakado",
+        "description": "Native PC port of Shin Megami Tensei IV (真・女神転生IV) for Linux, Steam Deck and Windows.",
+        "topics": [
+          "3ds",
+          "jrpg",
+          "linux",
+          "masakado",
+          "megaten",
+          "nintendo-3ds",
+          "pc-port",
+          "recomplauncher",
+          "rust",
+          "sdl3",
+          "shin-megami-tensei",
+          "shin-megami-tensei-iv",
+          "smt-iv",
+          "smt4",
+          "static-recompilation",
+          "steam-deck",
+          "vulkan",
+          "windows"
+        ],
+        "stars": 55,
+        "pushed_at": "2026-12-29T04:26:15Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-d28950f8f385c0efbf3578bf",
+      "identity": "github:1496682165",
+      "aliases": [
+        "gh:reshaped/jet-set-radio"
+      ],
+      "url": "https://github.com/reshaped/jet-set-radio",
+      "name": "Jet Set Radio",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · Dreamcast",
+          "label": "Jet Set Radio",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1496682165,
+        "full_name": "reshaped/jet-set-radio",
+        "description": "A complete matching decompilation of Jet Set Radio",
+        "topics": [
+          "decompilation",
+          "dreamcast",
+          "jetsetradio",
+          "sega",
+          "sega-dreamcast"
+        ],
+        "stars": 31,
+        "pushed_at": "2026-12-20T04:12:18Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-a2cb60e56a4ea0458a01d514",
+      "identity": "github:1493894943",
+      "aliases": [
+        "gh:killerbunny12/sonic-advance-2-redux"
+      ],
+      "url": "https://github.com/KillerBunny12/Sonic-Advance-2-Redux",
+      "name": "Sonic Advance 2 (Sonic Advance 2 Redux)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · GBA",
+          "label": "Sonic Advance 2 (Sonic Advance 2 Redux)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1493894943,
+        "full_name": "KillerBunny12/Sonic-Advance-2-Redux",
+        "description": "A native Windows PC port of Sonic Advance 2",
+        "topics": [
+          "decompilation",
+          "gba",
+          "pcport",
+          "sonic",
+          "sonicadvace"
+        ],
+        "stars": 46,
+        "pushed_at": "2026-12-24T07:12:31Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": "https://killerbunny12.github.io/Sonic-Advance-2-Redux/"
+      }
+    },
+    {
+      "id": "lead-86071efd3b6e0b23aece6445",
+      "identity": "github:1497031512",
+      "aliases": [
+        "gh:toxicunicorn/roadrash-jailbreak-decomp"
+      ],
+      "url": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp",
+      "name": "Road Rash: Jailbreak (Road Rash: Jailbreak decompilation and ports)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · PS1",
+          "label": "Road Rash: Jailbreak (Road Rash: Jailbreak decompilation and ports)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1497031512,
+        "full_name": "toxicUnicorn/roadrash-jailbreak-decomp",
+        "description": "Matching decompilation of Road Rash: Jailbreak (PS1) and native Windows and Nintendo Switch ports. No game assets included.",
+        "topics": [],
+        "stars": 14,
+        "pushed_at": "2026-12-20T14:45:48Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-66599c4bf773367da52025ee",
+      "identity": "github:1508564862",
+      "aliases": [
+        "gh:momusdigital/f4_decomp"
+      ],
+      "url": "https://github.com/momusdigital/f4_decomp",
+      "name": "Fallout 4 (Fallout 4 decompilation (f4_decomp))",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · PC",
+          "label": "Fallout 4 (Fallout 4 decompilation (f4_decomp))",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1508564862,
+        "full_name": "momusdigital/f4_decomp",
+        "description": "Fallout 4 decompilation: source only, bring your own copy of the game",
+        "topics": [],
+        "stars": 244,
+        "pushed_at": "2026-12-28T11:49:13Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "CC0-1.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-bd6979d0631b6db99e66c8a0",
+      "identity": "github:1314889479",
+      "aliases": [
+        "gh:someoneisworking/psx-spider-man"
+      ],
+      "url": "https://github.com/SomeoneIsWorking/psx-spider-man",
+      "name": "Spider-Man (spider1)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · PS1",
+          "label": "Spider-Man (spider1)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1314889479,
+        "full_name": "SomeoneIsWorking/psx-spider-man",
+        "description": "Play Spider-Man and Spider-Man 2: Enter Electro on PC with widescreen and higher resolution. Bring your own discs.",
+        "topics": [],
+        "stars": 13,
+        "pushed_at": "2026-12-29T12:23:20Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-1d27561c0f7cf3c53a2355bd",
+      "identity": "github:1506581879",
+      "aliases": [
+        "gh:jeff-strutb/diddykongracing"
+      ],
+      "url": "https://github.com/jeff-strutb/diddykongracing",
+      "name": "Diddy Kong Racing",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · N64",
+          "label": "Diddy Kong Racing",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1506581879,
+        "full_name": "jeff-strutb/diddykongracing",
+        "description": "Diddy Kong Racing: bit-exact decompilation",
+        "topics": [],
+        "stars": 79,
+        "pushed_at": "2026-12-29T01:23:23Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "CC0-1.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-4ba95eba4a7c10fea6f59683",
+      "identity": "github:1506316460",
+      "aliases": [
+        "gh:jeff-strutb/secretofmana"
+      ],
+      "url": "https://github.com/jeff-strutb/secretofmana",
+      "name": "Secret of Mana ( Secret of Mana Remastered)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · SNES",
+          "label": "Secret of Mana ( Secret of Mana Remastered)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1506316460,
+        "full_name": "jeff-strutb/secretofmana",
+        "description": "Secret of Mana: bit-exact decompilation",
+        "topics": [],
+        "stars": 115,
+        "pushed_at": "2026-12-29T08:59:42Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "CC0-1.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-be3be84e1c6f912963ec96b0",
+      "identity": "github:1495498969",
+      "aliases": [
+        "gh:lomp795/guitar-hero-1-psp"
+      ],
+      "url": "https://github.com/Lomp795/guitar-hero-1-psp",
+      "name": "Guitar Hero (Guitar Hero 1 for PSP)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · PS2",
+          "label": "Guitar Hero (Guitar Hero 1 for PSP)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1495498969,
+        "full_name": "Lomp795/guitar-hero-1-psp",
+        "description": "Unofficial PSP port of Guitar Hero (PS2), built from a decompilation. Beta 2.0: fixed menus, better frame rate, animated band, faster star power, fixed stage lighting.",
+        "topics": [],
+        "stars": 10,
+        "pushed_at": "2026-12-16T17:35:48Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-ddbccf7741710fbddbe1336e",
+      "identity": "github:1476465566",
+      "aliases": [
+        "gh:5c8/sk8pcport"
+      ],
+      "url": "https://github.com/5C8/sk8pcport",
+      "name": "Skate (sk8pcport)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · Xbox 360",
+          "label": "Skate (sk8pcport)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1476465566,
+        "full_name": "5C8/sk8pcport",
+        "description": "Native PC port of Skate (2007) for Windows and Linux with online multiplayer, a lobby browser and in-game chat. Built from a decompilation. Requires your own Xbox 360 or PS3 copy of Skate.",
+        "topics": [],
+        "stars": 13,
+        "pushed_at": "2026-12-25T22:01:59Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-4cc2d4acb4de8a92e7232ccd",
+      "identity": "github:1506578815",
+      "aliases": [
+        "gh:jeff-strutb/snowboardkids"
+      ],
+      "url": "https://github.com/jeff-strutb/snowboardkids",
+      "name": "Snowboard Kids 2 (Snowboard Kids bit-exact decompilation)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · N64",
+          "label": "Snowboard Kids 2 (Snowboard Kids bit-exact decompilation)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1506578815,
+        "full_name": "jeff-strutb/snowboardkids",
+        "description": "Snowboard Kids: bit-exact decompilation",
+        "topics": [],
+        "stars": 16,
+        "pushed_at": "2026-12-29T01:21:58Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "CC0-1.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-9e29a3fb35cb501307f9f1d2",
+      "identity": "github:1505944572",
+      "aliases": [
+        "gh:danisandoval/supra"
+      ],
+      "url": "https://github.com/danisandoval/Supra",
+      "name": "Sega Touring Car Championship (Supra)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · Saturn",
+          "label": "Sega Touring Car Championship (Supra)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1505944572,
+        "full_name": "danisandoval/Supra",
+        "description": "Supra: A native PC port of Sega Touring Car for the Saturn",
+        "topics": [],
+        "stars": 16,
+        "pushed_at": "2026-12-26T10:42:36Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-f160639023a8583a4b6e3374",
+      "identity": "github:1486242409",
+      "aliases": [
+        "gh:opencol/opencol"
+      ],
+      "url": "https://github.com/OpenCol/OpenCol",
+      "name": "Sid Meier's Colonization (OpenCol)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · DOS",
+          "label": "Sid Meier's Colonization (OpenCol)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1486242409,
+        "full_name": "OpenCol/OpenCol",
+        "description": "Sid Meier's Colonization (DOS, 1994) rebuilt for today's computers. Needs your own copy of the game.",
+        "topics": [
+          "colonization",
+          "decompilation",
+          "dos",
+          "sidmeiers"
+        ],
+        "stars": 11,
+        "pushed_at": "2026-12-20T07:02:29Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-1ea8a17e42d83d3d3ed63b0e",
+      "identity": "github:1508564963",
+      "aliases": [
+        "gh:momusdigital/f4_decomp_exe"
+      ],
+      "url": "https://github.com/momusdigital/f4_decomp_exe",
+      "name": "Fallout 4 (f4_decomp_exe)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · PC",
+          "label": "Fallout 4 (f4_decomp_exe)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1508564963,
+        "full_name": "momusdigital/f4_decomp_exe",
+        "description": "Build a Fallout 4 exe from f4_decomp and your own copy of the game",
+        "topics": [],
+        "stars": 22,
+        "pushed_at": "2026-12-26T10:07:21Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": null,
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-887cee8c86a26db3f1845f6c",
+      "identity": "github:1457423712",
+      "aliases": [
+        "gh:girlyoulookthebest/smb2-decomp"
+      ],
+      "url": "https://github.com/girlyoulookthebest/smb2-decomp",
+      "name": "Super Monkey Ball 2 (smb2-decomp)",
+      "kind_hint": "case-study",
+      "listings": [
+        {
+          "source_id": "submitgame-games-json",
+          "section": "decompilation · GameCube",
+          "label": "Super Monkey Ball 2 (smb2-decomp)",
+          "evidence_url": "https://github.com/SubmitGame/awesome-decomp-games/blob/69965e5e89bc4363784851f9f40fcf1b42a79db1/data/games.json"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1457423712,
+        "full_name": "girlyoulookthebest/smb2-decomp",
+        "description": "",
+        "topics": [],
+        "stars": 10,
+        "pushed_at": "2026-12-08T22:51:04Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "CC0-1.0",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-59db6b4c5e3a70ab37ae594c",
+      "identity": "github:1509020849",
+      "aliases": [
+        "gh:m0ka907/3d2-convertor"
+      ],
+      "url": "https://github.com/M0KA907/3D2-Convertor",
+      "name": "M0KA907/3D2-Convertor",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-source-port",
+          "section": "topic:source-port (most stars)",
+          "label": "M0KA907/3D2-Convertor",
+          "evidence_url": "https://github.com/topics/source-port"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1509020849,
+        "full_name": "M0KA907/3D2-Convertor",
+        "description": "Open source convertor for building Doom II: Hell on Earth for the 3DO using the original 3DO Doom engine and user supplied assets",
+        "topics": [
+          "3do",
+          "3do-interactive-multiplayer",
+          "doom",
+          "doom-2",
+          "doom-ii",
+          "doom2",
+          "game-preservation",
+          "homebrew",
+          "linux",
+          "python",
+          "retro-gaming",
+          "source-port"
+        ],
+        "stars": 1,
+        "pushed_at": "2026-12-28T21:33:56Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "MIT",
+        "homepage": null
+      }
+    },
+    {
+      "id": "lead-58d33cf5361b46bcdddec003",
+      "identity": "github:1468473610",
+      "aliases": [
+        "gh:ch1ppyone/shuffle-recomp"
+      ],
+      "url": "https://github.com/ch1ppyone/shuffle-recomp",
+      "name": "ch1ppyone/shuffle-recomp",
+      "kind_hint": "tool",
+      "listings": [
+        {
+          "source_id": "github-topic-recompilation",
+          "section": "topic:recompilation (most stars)",
+          "label": "ch1ppyone/shuffle-recomp",
+          "evidence_url": "https://github.com/topics/recompilation"
+        }
+      ],
+      "observed_at": "2026-12-29T12:18:37Z",
+      "verification": "automated-source-lead",
+      "review_status": "unreviewed",
+      "github": {
+        "id": 1468473610,
+        "full_name": "ch1ppyone/shuffle-recomp",
+        "description": "Sonic Shuffle recompiled for macOS Apple Silicon, Windows x64 and Android arm64. Linux support planned.",
+        "topics": [
+          "android",
+          "arm64",
+          "dreamcast",
+          "game-port",
+          "linux-planned",
+          "macos",
+          "native-port",
+          "recompilation",
+          "sdl3",
+          "sonic-shuffle",
+          "vulkan",
+          "windows"
+        ],
+        "stars": 31,
+        "pushed_at": "2026-12-29T00:10:33Z",
+        "archived": false,
+        "fork": false,
+        "parent": null,
+        "license": "GPL-2.0",
+        "homepage": null
+      }
+    }
+  ]
+}
