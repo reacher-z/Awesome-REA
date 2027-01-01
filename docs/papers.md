@@ -4,14 +4,14 @@
 
 [← Back to the README](../README.md#papers) · **English** · [简体中文](papers.zh-CN.md)
 
-**443 papers**, grouped by topic and ordered newest first. Each line shows the study’s opening sentence, venue, publication status and first author.
+**444 papers**, grouped by topic and ordered newest first. Each line shows the study’s opening sentence, venue, publication status and first author.
 
 [Browse the paper directory](https://awesomerea.org/papers/) · [Complete bibliography JSON](../data/papers.json) · [Suggest a paper](https://github.com/reacher-z/Awesome-REA/issues/new?template=paper.yml)
 
 ## Contents
 
 - [Reverse-engineering agent evaluation](#reverse-engineering-agent-evaluation) (14)
-- [Decompilation and symbol recovery](#decompilation-and-symbol-recovery) (272)
+- [Decompilation and symbol recovery](#decompilation-and-symbol-recovery) (273)
 - [Website reconstruction](#website-reconstruction) (32)
 - [Game reconstruction and reverse engineering](#game-reconstruction-and-reverse-engineering) (15)
 - [App reconstruction and analysis](#app-reconstruction-and-analysis) (22)
@@ -124,6 +124,7 @@ Each paper’s “Full entry” holds its complete summary, scope and limitation
 - [**Augmenting Smart Contract Decompiler Output through Fine-grained Dependency Analysis and LLM-facilitated Semantic Recovery**](https://doi.org/10.1109/tse.2025.3623325) - SmartHalo uses dependency analysis and LLM prompts to improve smart contract decompilation, then checks the output with symbolic execution and formal verification. <sub>IEEE Transactions on Software Engineering 2025 · Journal article · Zeqin Liao et al. · [PDF](https://arxiv.org/pdf/2501.08670) · [Full entry](https://awesomerea.org/papers/paper-augmenting-smart-contract-decompiler-output-through/)</sub>
 - [**Recover Function Signature from Combined Constraints**](https://doi.org/10.1145/3719027.3765089) - CDA combines probabilistic constraints and inference rules to select function signatures recovered by multiple decompilers. <sub>CCS '25 2025 · Conference paper · Haohui Huang et al. · [PDF](https://dl.acm.org/doi/pdf/10.1145/3719027.3765089) · [Full entry](https://awesomerea.org/papers/paper-recover-function-signature-from-combined-constraints/)</sub>
 - [**Poster: Code HarvETHter: Corpus-Driven Decompilation of Ethereum Smart Contracts**](https://doi.org/10.1145/3719027.3760714) - HarvETHter uses knowledge sourced from the Ethereum blockchain to decompile EVM smart contracts into Solidity source code. <sub>CCS '25 2025 · Conference paper · Jens-Rene Giesen et al. · [PDF](https://dl.acm.org/doi/pdf/10.1145/3719027.3760714) · [Full entry](https://awesomerea.org/papers/paper-code-harvethter/)</sub>
+- [**Benchmarking Binary Type Inference Techniques in Decompilers**](https://doi.org/10.1145/3733822.3764675) - Compares how accurately Hex-Rays, Binary Ninja, Ghidra, angr and the Retypd plugin for Ghidra recover stack variable types from stripped binaries. <sub>SURE 2025 · Conference paper · Vedant Soni et al. · [PDF](https://sure-workshop.org/accepted-papers/2025/sure25-8.pdf) · [Code](https://github.com/sefcom/decompiler-types-benchmark) · [Full entry](https://awesomerea.org/papers/paper-decompiler-types-benchmark/)</sub>
 - [**VexIR2Vec: An Architecture-Neutral Embedding Framework for Binary Similarity**](https://doi.org/10.1145/3721481) - VexIR2Vec extracts control-flow paths from binaries, normalizes their VEX-IR, and learns function embeddings for binary diffing and search. <sub>ACM Transactions on Software Engineering and Methodology 2025 · Journal article · S. VenkataKeerthy et al. · [PDF](https://arxiv.org/pdf/2312.00507) · [Full entry](https://awesomerea.org/papers/paper-vexir2vec/)</sub>
 - [**GView: A Survey of Binary Forensics via Visual, Semantic, and AI-Enhanced Analysis**](https://doi.org/10.4204/eptcs.427.9) - This paper presents GView, an open-source framework for binary forensic analysis that combines visual inspection with semantic and AI-assisted reasoning. <sub>Electronic Proceedings in Theoretical Computer Science 2025 · Journal article · Raul Zaharia et al. · [PDF](https://cgi.cse.unsw.edu.au/~eptcs/paper.cgi?FROM2025.9.pdf) · [Full entry](https://awesomerea.org/papers/paper-gview-binary-forensics/)</sub>
 - [**Is This the Same Code? A Comprehensive Study of Decompilation Techniques for WebAssembly Binaries**](https://link.springer.com/chapter/10.1007/978-3-031-94448-2_6) - Measures how well existing WebAssembly decompilers recover C, with native-binary decompilers as the baseline. <sub>SecureComm 2024 2025 · Conference paper · Wei-Cheng Wu et al. · [PDF](https://arxiv.org/pdf/2411.02278v1) · [Full entry](https://awesomerea.org/papers/paper-wasm-decompiler-study/)</sub>

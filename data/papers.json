@@ -22646,5 +22646,59 @@
     "added_at": "2026-12-09",
     "verification": "source-reviewed",
     "runtime_tested": false
+  },
+  {
+    "id": "paper-decompiler-types-benchmark",
+    "title": "Benchmarking Binary Type Inference Techniques in Decompilers",
+    "title_zh": "反编译器中二进制类型推断技术的基准评测",
+    "authors": [
+      "Vedant Soni",
+      "Audrey Dutcher",
+      "Tiffany Bao",
+      "Ruoyu Wang"
+    ],
+    "year": 2025,
+    "publication_date": "2025-10-13",
+    "date_precision": "day",
+    "date_basis": "Crossref issued date for the proceedings article.",
+    "date_basis_zh": "采用 Crossref 为该论文集文章记录的出版日期。",
+    "venue": "SURE 2025",
+    "publication_status": "conference-paper",
+    "arxiv_id": null,
+    "arxiv_version_reviewed": null,
+    "first_arxiv_date": null,
+    "doi": "10.1145/3733822.3764675",
+    "citation": {
+      "container_title": "Proceedings of the 2025 Workshop on Software Understanding and Reverse Engineering",
+      "pages": "48-60",
+      "publisher": "ACM",
+      "sources": [
+        "https://api.crossref.org/works/10.1145/3733822.3764675"
+      ]
+    },
+    "url": "https://doi.org/10.1145/3733822.3764675",
+    "pdf_url": "https://sure-workshop.org/accepted-papers/2025/sure25-8.pdf",
+    "code_url": "https://github.com/sefcom/decompiler-types-benchmark",
+    "project_url": null,
+    "targets": [
+      "binary"
+    ],
+    "description_en": "Compares how accurately Hex-Rays, Binary Ninja, Ghidra, angr and the Retypd plugin for Ghidra recover stack variable types from stripped binaries. The benchmark checks inferred types against DWARF debug information.",
+    "description_zh": "比较 Hex-Rays、Binary Ninja、Ghidra、angr 和 Ghidra 的 Retypd 插件从已剥离符号的二进制文件中恢复栈变量类型的准确性。评测以 DWARF 调试信息为参照。",
+    "scope_limitations_en": "The authors compiled C programs from Nixpkgs for x86-64 ELF at -O0 and -O2, preserving frame pointers at -O2. They selected executables under 800 KB and counted variables sharing a stack offset within a function as one.",
+    "scope_limitations_zh": "作者以 -O0 和 -O2 编译 Nixpkgs 中的 C 程序，在 -O2 下保留帧指针。评测只选取小于 800 KB 的 x86-64 ELF 可执行文件，同一函数中共用栈偏移的变量按一个计算。",
+    "why_fits_en": "The benchmark measures both how many stack variables decompilers find and how often they recover the original types.",
+    "why_fits_zh": "该基准分别衡量反编译器能找回多少栈变量，以及能否正确还原这些变量的原始类型。",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1145/3733822.3764675",
+      "https://sure-workshop.org/accepted-papers/2025/sure25-8.pdf",
+      "https://github.com/sefcom/decompiler-types-benchmark/blob/49259a0e86b43e48602b158580264155a18ef8aa/README.md"
+    ],
+    "metadata_notes": "The paper links to the authors’ public repository for the benchmark binaries and the extraction and evaluation scripts.",
+    "metadata_notes_zh": "论文给出了作者的公开仓库链接，仓库提供基准测试用的二进制文件以及提取和评测脚本。",
+    "kind": "research",
+    "verified_at": "2027-01-01",
+    "verification": "source-reviewed",
+    "runtime_tested": false
   }
 ]
