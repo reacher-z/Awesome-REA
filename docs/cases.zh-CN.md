@@ -4,12 +4,12 @@
 
 [← 返回 README](../README.zh-CN.md#资源) · [English](cases.md) · **简体中文**
 
-**4248 个案例**，按分区列出。
+**4249 个案例**，按分区列出。
 
 ## 目录
 
 - [Website · 网站](#website) (82)
-- [Game · 游戏](#game) (3011)
+- [Game · 游戏](#game) (3012)
 - [App · 应用](#app) (263)
 - [Native Binary · 原生二进制](#native-binary) (64)
 - [Firmware and Hardware · 固件与硬件](#firmware) (182)
@@ -21,7 +21,7 @@
 - [案例列表](cases/website.zh-CN.md)
 
 <a id="game"></a>
-## Game · 游戏 (3,011)
+## Game · 游戏 (3,012)
 
 - [案例列表（第 1 部分）](cases/game-1.zh-CN.md)
 - [案例列表（第 2 部分）](cases/game-2.zh-CN.md)
@@ -38,7 +38,7 @@
 <a id="game-port"></a>
 - [基于重建源码的移植](cases/game-3.zh-CN.md#game-port) (404)
 <a id="game-engine-reimplementation"></a>
-- [引擎重实现](cases/game-4.zh-CN.md#game-engine-reimplementation) (494)
+- [引擎重实现](cases/game-4.zh-CN.md#game-engine-reimplementation) (495)
 <a id="game-other"></a>
 - [其他方法与分析](cases/game-5.zh-CN.md#game-other) (327)
 

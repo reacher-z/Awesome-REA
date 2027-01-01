@@ -15,30 +15,30 @@
   "release_only_classes": [
    "game-dev"
   ],
-  "entry_count": 3390,
-  "data_entry_count": 3390,
-  "github_entry_count": 3290,
-  "collected_entry_count": 1493,
+  "entry_count": 3391,
+  "data_entry_count": 3391,
+  "github_entry_count": 3291,
+  "collected_entry_count": 1494,
   "unavailable_entry_count": 16,
   "non_github_entry_count": 100,
   "platform_entry_counts": {
-   "windows": 991,
-   "macos": 478,
-   "linux": 710,
-   "android": 243,
+   "windows": 992,
+   "macos": 479,
+   "linux": 711,
+   "android": 244,
    "ios": 57,
-   "web": 42,
+   "web": 43,
    "freebsd": 20,
    "source": 122,
    "other": 570
   },
   "platform_package_counts": {
-   "windows": 1519,
-   "macos": 800,
-   "linux": 1681,
-   "android": 315,
+   "windows": 1520,
+   "macos": 801,
+   "linux": 1683,
+   "android": 316,
    "ios": 65,
-   "web": 51,
+   "web": 53,
    "freebsd": 36,
    "source": 172,
    "other": 1298
@@ -105013,6 +105013,93 @@
    "platforms": {},
    "platform_keys": [],
    "reason": "no release assets or target install commands were found"
+  },
+  {
+   "id": "keypad-era",
+   "name": "Keypad Era: rebuilding Chronicles of the Early Tang and Netherworld Chronicle in Godot",
+   "url": "https://github.com/xianliflc/java_port_games",
+   "class": "game-dev",
+   "repo": "xianliflc/java_port_games",
+   "source": "github-releases",
+   "checked_at": "2027-01-01T10:33:44+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "windows": [
+     {
+      "platform": "windows",
+      "name": "mojie-0.1.23-windows.zip",
+      "url": "https://github.com/xianliflc/java_port_games/releases/download/mojie-v0.1.23/mojie-0.1.23-windows.zip",
+      "kind": "release-asset",
+      "tag": "mojie-v0.1.23",
+      "published_at": "2026-12-29T18:22:00Z"
+     }
+    ],
+    "macos": [
+     {
+      "platform": "macos",
+      "name": "mojie-0.1.23-macos.zip",
+      "url": "https://github.com/xianliflc/java_port_games/releases/download/mojie-v0.1.23/mojie-0.1.23-macos.zip",
+      "kind": "release-asset",
+      "tag": "mojie-v0.1.23",
+      "published_at": "2026-12-29T18:22:00Z"
+     }
+    ],
+    "linux": [
+     {
+      "platform": "linux",
+      "name": "mojie-0.1.23-linux.zip",
+      "url": "https://github.com/xianliflc/java_port_games/releases/download/mojie-v0.1.23/mojie-0.1.23-linux.zip",
+      "kind": "release-asset",
+      "tag": "mojie-v0.1.23",
+      "published_at": "2026-12-29T18:22:00Z"
+     },
+     {
+      "platform": "linux",
+      "name": "mojie-0.1.23-linux_arm64.zip",
+      "url": "https://github.com/xianliflc/java_port_games/releases/download/mojie-v0.1.23/mojie-0.1.23-linux_arm64.zip",
+      "kind": "release-asset",
+      "tag": "mojie-v0.1.23",
+      "published_at": "2026-12-29T18:22:00Z"
+     }
+    ],
+    "android": [
+     {
+      "platform": "android",
+      "name": "mojie-0.1.23-android.apk",
+      "url": "https://github.com/xianliflc/java_port_games/releases/download/mojie-v0.1.23/mojie-0.1.23-android.apk",
+      "kind": "release-asset",
+      "tag": "mojie-v0.1.23",
+      "published_at": "2026-12-29T18:22:00Z"
+     }
+    ],
+    "web": [
+     {
+      "platform": "web",
+      "name": "mojie-0.1.23-web.zip",
+      "url": "https://github.com/xianliflc/java_port_games/releases/download/mojie-v0.1.23/mojie-0.1.23-web.zip",
+      "kind": "release-asset",
+      "tag": "mojie-v0.1.23",
+      "published_at": "2026-12-29T18:22:00Z"
+     },
+     {
+      "platform": "web",
+      "name": "zhanshen-0.4.0-web.zip",
+      "url": "https://github.com/xianliflc/java_port_games/releases/download/zhanshen-v0.4.0/zhanshen-0.4.0-web.zip",
+      "kind": "release-asset",
+      "tag": "zhanshen-v0.4.0",
+      "published_at": "2027-01-01T06:05:33Z",
+      "prerelease": true
+     }
+    ]
+   },
+   "platform_keys": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "web"
+   ],
+   "reason": "7 package/install signals across windows, macos, linux, android, web"
   }
  ]
 }

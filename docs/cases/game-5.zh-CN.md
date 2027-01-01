@@ -6,10 +6,11 @@
 
 [English](game-5.md)
 
-**547 个案例**
+**548 个案例**
 
 ## 引擎重实现
 
+- [**OpenMU：MU Online 服务器重建与数据包参考**](https://github.com/MUnique/OpenMU) - OpenMU 从零重建 MU Online 服务器，重点支持 Season 6 Episode 3 客户端使用的英文协议。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/openmu-case/)</sub>
 - [**OpenMW：复用原内容并替代 Morrowind 引擎**](https://github.com/OpenMW/openmw) - 提供用于运行 Morrowind 的独立引擎和替代编辑器 OpenMW-CS，通过自己的运行时加载原游戏内容，并记录脚本及模组兼容性差异。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmw-engine-case/)</sub>
 - [**OpenNefia：Elona 引擎重实现**](https://github.com/OpenNefia/OpenNefia) - OpenNefia 是 Roguelike 游戏 Elona 的开源、可制作模组的引擎重实现。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennefia-case/)</sub>
 - [**OpenNFS1：基于原版光盘数据重建初代 Need for Speed**](https://github.com/jeff-1amstudios/OpenNFS1) - OpenNFS1 用 C# 和 MonoGame 重建 1995 年的初代 Need for Speed，并读取原版光盘数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/opennfs1-case/)</sub>
