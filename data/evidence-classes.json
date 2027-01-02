@@ -2,12 +2,12 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "evidence-level-v1",
-  "generated_at": "2026-12-09T05:37:42+00:00",
-  "entry_count": 5590,
+  "generated_at": "2026-12-26T13:53:24+00:00",
+  "entry_count": 5591,
   "class_counts": {
    "0": 15,
    "1": 1271,
-   "2": 4097
+   "2": 4098
   },
   "unknown_count": 207,
   "c0_review_count": 15,
@@ -162620,6 +162620,36 @@
    "c0_candidate": false,
    "evidence_class": 1,
    "scope": "analysis",
+   "unknown_reason": null
+  },
+  {
+   "id": "api-anything",
+   "url": "https://github.com/goodnight000/api-anything",
+   "basis": "github-rest",
+   "signals": {
+    "code": true,
+    "code_basis": "repo",
+    "docs": true,
+    "docs_bytes": 14588,
+    "docs_full": false,
+    "download": "package",
+    "release_count": 11,
+    "release_asset_count": 0,
+    "demo": [],
+    "media_count": 0,
+    "download_links": [
+     "npx -y api-anything"
+    ],
+    "archived": false,
+    "unavailable": false
+   },
+   "reason": "code and docs only: no demo",
+   "checked_at": "2026-12-26T13:53:21+00:00",
+   "evidence_status": "observed",
+   "runtime_status": "not-run",
+   "c0_candidate": false,
+   "evidence_class": 2,
+   "scope": "unknown",
    "unknown_reason": null
   }
  ]
