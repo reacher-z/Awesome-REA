@@ -21,13 +21,13 @@ Repository counts use normalized GitHub repository, tree and file links within e
 
 | State | Occurrences | Inventory units | Meaning |
 | --- | ---: | ---: | --- |
-| Already curated (`already-curated`) | 97 | 95 | Full-scope identity mapping to a catalog resource or paper. |
-| Pending (`pending`) | 21 | 21 | Primary review or complete catalog coverage remains pending; partial matches stay here. |
+| Already curated (`already-curated`) | 98 | 96 | Full-scope identity mapping to a catalog resource or paper. |
+| Pending (`pending`) | 20 | 20 | Primary review or complete catalog coverage remains pending; partial matches stay here. |
 | Insufficient evidence (`insufficient-evidence`) | 333 | 333 | An idea, request or unsupported reconstruction claim is retained as a lead. |
 
-115 occurrences have catalog links. They reference 118 distinct resource IDs and 2 paper ID. Match scope is recorded separately.
+116 occurrences have catalog links. They reference 119 distinct resource IDs and 2 paper ID. Match scope is recorded separately.
 
-This ledger records a new primary-source review for 378 inventory units. Other catalog-linked entries inherit the catalog’s source-review record.
+This ledger records a new primary-source review for 379 inventory units. Other catalog-linked entries inherit the catalog’s source-review record.
 
 ## Primary-reviewed cases
 
@@ -261,6 +261,7 @@ This ledger records a new primary-source review for 378 inventory units. Other c
 | Obfuscated old games: a report of Claude guessing structure sizes incorrectly | Insufficient evidence | [Source](https://x.com/i/status/2110942707074183405) |
 | Saturn Sonic 3D Blast: byte-matching decompilation and a native PC port | Insufficient evidence | [Source](https://x.com/i/status/2110939629516186067) |
 | UU Remote on Linux: an unofficial protocol implementation | Already curated | [Source](https://github.com/VallierDev/uu-remote-linux/blob/696cf10e334b2e7fe1afcb698b354c09ee328447/README.en.md) |
+| DexSQL | Already curated | [Source](https://github.com/LSPosed/dexsql-release/blob/77ee5cc449500d25afa160a35e122a4cbcc11d4e/README.md) |
 | Notes CSV export: an author-reported REA check of reconstruction oracles | Already curated | [Source](https://x.com/i/status/2110963427791487391) |
 | Obfuscated JavaScript request signatures: an author reports restoring data retrieval with REA | Insufficient evidence | [Source](https://x.com/i/status/2110968095850561701) |
 | Immersive-translation-style extensions: investigating a bring-your-own-token alternative with Codex | Insufficient evidence | [Source](https://x.com/i/status/2110976193671709123) |

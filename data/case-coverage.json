@@ -7507,13 +7507,25 @@
         "https://x.com/i/status/2110962000675434613",
         "https://github.com/LSPosed/dexsql-release"
       ],
-      "state": "pending",
-      "review_level": "inventory-only",
-      "reviewed_at": "2026-10-17",
-      "reason_en": "A collection lead awaiting primary-source review of its implementation and results.",
-      "reason_zh": "合集线索，其实现与结果等待一手来源核查。",
-      "primary_evidence_urls": [],
-      "catalog_matches": []
+      "state": "already-curated",
+      "review_level": "primary-source-reviewed",
+      "reviewed_at": "2027-01-02",
+      "reason_en": "The existing DexSQL tool entry covers the query workflow in the roundup. LSPosed documents SQL queries over classes, methods, strings and call relationships in Android APK and DEX files through the CLI or an MCP connection to an agent. The project reports query benchmarks on QQ 9.3.55. The executable uses the DexSQL Binary License 1.0, while the installation skill, documentation and benchmark materials use the MIT license.",
+      "reason_zh": "已有的 DexSQL 工具条目涵盖了推荐帖介绍的查询流程。根据 LSPosed 文档，DexSQL 支持用 SQL 查询 Android APK 和 DEX 文件中的类、方法、字符串及调用关系。用户可在命令行中查询，智能体可通过 MCP 接入。项目方公布了针对 QQ 9.3.55 的查询基准测试结果。可执行文件采用 DexSQL Binary License 1.0，安装技能、文档和基准测试材料采用 MIT 许可证。",
+      "primary_evidence_urls": [
+        "https://github.com/LSPosed/dexsql-release/blob/77ee5cc449500d25afa160a35e122a4cbcc11d4e/README.md",
+        "https://github.com/LSPosed/dexsql-release/blob/77ee5cc449500d25afa160a35e122a4cbcc11d4e/benchmarks/README.md",
+        "https://github.com/LSPosed/dexsql-release/blob/77ee5cc449500d25afa160a35e122a4cbcc11d4e/LICENSE",
+        "https://github.com/LSPosed/dexsql-release/blob/77ee5cc449500d25afa160a35e122a4cbcc11d4e/LICENSE-AUXILIARY"
+      ],
+      "catalog_matches": [
+        {
+          "catalog": "resource",
+          "id": "dexsql",
+          "kind": "tool",
+          "scope": "full"
+        }
+      ]
     },
     {
       "id": "song:rea-csv-evaluator-mutation-test",
@@ -11914,18 +11926,18 @@
     "inventory_units": 449,
     "alias_merges": 2,
     "occurrences_by_state": {
-      "already-curated": 97,
+      "already-curated": 98,
       "insufficient-evidence": 333,
-      "pending": 21
+      "pending": 20
     },
     "units_by_state": {
-      "already-curated": 95,
+      "already-curated": 96,
       "insufficient-evidence": 333,
-      "pending": 21
+      "pending": 20
     },
-    "primary_reviewed_units": 378,
-    "catalog_linked_occurrences": 115,
-    "distinct_resource_ids": 118,
+    "primary_reviewed_units": 379,
+    "catalog_linked_occurrences": 116,
+    "distinct_resource_ids": 119,
     "distinct_paper_ids": 2,
     "unique_projects": null
   }
