@@ -213,6 +213,7 @@ class ReviewedContainerRecordTests(unittest.TestCase):
                     'paper-semu',
                     'paper-conware',
                     'paper-decompiler-fidelity-taxonomy',
+                    'paper-decompiler-types-benchmark',
                 'paper-p2im',
                 'paper-sok-x86-x64-disassembly'}
         self.assertEqual({identifier for identifier, record in PAPERS.items() if 'citation' in record}, expected)

@@ -4,14 +4,14 @@
 
 [← 返回 README](../README.zh-CN.md#papers) · [English](papers.md) · **简体中文**
 
-**443 篇论文**，按主题分组，组内按年份从新到旧排列。每行列出摘要首句、英文原题、发表场所、状态与第一作者，中文标题为译名。
+**444 篇论文**，按主题分组，组内按年份从新到旧排列。每行列出摘要首句、英文原题、发表场所、状态与第一作者，中文标题为译名。
 
 [浏览论文目录](https://awesomerea.org/zh/papers/) · [完整书目 JSON](../data/papers.json) · [推荐论文](https://github.com/reacher-z/Awesome-REA/issues/new?template=paper.yml)
 
 ## 目录
 
 - [逆向工程智能体评测](#papers-agent-evaluation) (14)
-- [反编译与符号恢复](#papers-decompilation) (272)
+- [反编译与符号恢复](#papers-decompilation) (273)
 - [网站重建](#papers-website-reconstruction) (32)
 - [游戏重建与逆向工程](#papers-game-reconstruction) (15)
 - [应用重建与分析](#papers-app-reconstruction) (22)
@@ -124,6 +124,7 @@
 - [**通过细粒度依赖分析和大语言模型辅助语义恢复增强智能合约反编译输出**](https://doi.org/10.1109/tse.2025.3623325) - SmartHalo 利用依赖分析和大语言模型提示改进智能合约反编译结果，并通过符号执行和形式化验证检查输出。 <sub>原题：*Augmenting Smart Contract Decompiler Output through Fine-grained Dependency Analysis and LLM-facilitated Semantic Recovery* · IEEE Transactions on Software Engineering 2025 · 期刊论文 · Zeqin Liao 等 · [PDF](https://arxiv.org/pdf/2501.08670) · [完整条目](https://awesomerea.org/zh/papers/paper-augmenting-smart-contract-decompiler-output-through/)</sub>
 - [**从组合约束中恢复函数签名**](https://doi.org/10.1145/3719027.3765089) - CDA 结合概率约束和推断规则，从多个反编译器恢复的结果中选择函数签名，并与 IDA、Ghidra、Binary Ninja 和 TYGR 进行了比较。 <sub>原题：*Recover Function Signature from Combined Constraints* · CCS '25 2025 · 会议论文 · Haohui Huang 等 · [PDF](https://dl.acm.org/doi/pdf/10.1145/3719027.3765089) · [完整条目](https://awesomerea.org/zh/papers/paper-recover-function-signature-from-combined-constraints/)</sub>
 - [**海报：Code HarvETHter：基于语料库的以太坊智能合约反编译**](https://doi.org/10.1145/3719027.3760714) - HarvETHter 利用从以太坊区块链获取的知识，将 EVM 智能合约反编译为 Solidity 源代码。 <sub>原题：*Poster: Code HarvETHter: Corpus-Driven Decompilation of Ethereum Smart Contracts* · CCS '25 2025 · 会议论文 · Jens-Rene Giesen 等 · [PDF](https://dl.acm.org/doi/pdf/10.1145/3719027.3760714) · [完整条目](https://awesomerea.org/zh/papers/paper-code-harvethter/)</sub>
+- [**反编译器中二进制类型推断技术的基准评测**](https://doi.org/10.1145/3733822.3764675) - 比较 Hex-Rays、Binary Ninja、Ghidra、angr 和 Ghidra 的 Retypd 插件从已剥离符号的二进制文件中恢复栈变量类型的准确性。 <sub>原题：*Benchmarking Binary Type Inference Techniques in Decompilers* · SURE 2025 · 会议论文 · Vedant Soni 等 · [PDF](https://sure-workshop.org/accepted-papers/2025/sure25-8.pdf) · [代码](https://github.com/sefcom/decompiler-types-benchmark) · [完整条目](https://awesomerea.org/zh/papers/paper-decompiler-types-benchmark/)</sub>
 - [**VexIR2Vec：一种架构无关的二进制相似性嵌入框架**](https://doi.org/10.1145/3721481) - VexIR2Vec 从二进制程序的控制流图中提取路径，规范化其 VEX 中间表示，并学习函数嵌入，用于二进制差异比对与搜索。 <sub>原题：*VexIR2Vec: An Architecture-Neutral Embedding Framework for Binary Similarity* · ACM Transactions on Software Engineering and Methodology 2025 · 期刊论文 · S. VenkataKeerthy 等 · [PDF](https://arxiv.org/pdf/2312.00507) · [完整条目](https://awesomerea.org/zh/papers/paper-vexir2vec/)</sub>
 - [**GView：通过可视化、语义与人工智能增强分析开展的二进制取证综述**](https://doi.org/10.4204/eptcs.427.9) - 本文介绍开源框架 GView，把可视化检查与语义及人工智能辅助推理结合起来做二进制取证。 <sub>原题：*GView: A Survey of Binary Forensics via Visual, Semantic, and AI-Enhanced Analysis* · Electronic Proceedings in Theoretical Computer Science 2025 · 期刊论文 · Raul Zaharia 等 · [PDF](https://cgi.cse.unsw.edu.au/~eptcs/paper.cgi?FROM2025.9.pdf) · [完整条目](https://awesomerea.org/zh/papers/paper-gview-binary-forensics/)</sub>
 - [**这还是同一份代码吗？WebAssembly 二进制反编译技术的全面研究**](https://link.springer.com/chapter/10.1007/978-3-031-94448-2_6) - 以原生二进制反编译器为基线，衡量现有 WebAssembly 反编译器恢复 C 代码的能力。 <sub>原题：*Is This the Same Code? A Comprehensive Study of Decompilation Techniques for WebAssembly Binaries* · SecureComm 2024 2025 · 会议论文 · Wei-Cheng Wu 等 · [PDF](https://arxiv.org/pdf/2411.02278v1) · [完整条目](https://awesomerea.org/zh/papers/paper-wasm-decompiler-study/)</sub>
