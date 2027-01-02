@@ -46,10 +46,11 @@ html[lang="zh-CN"] .cases-note>p,html[lang="zh-CN"] .case-method-note,html[lang=
 @media(max-width:700px){
   .case-heading :is(h3,h4){flex-basis:100%}
   .case-row{padding-top:16px}
-  .case-meta{gap:2px 15px}
-  .case-targets{flex-basis:100%}
-  .case-evidence{margin-left:0}
-  .case-footer{gap:0 16px}
+  /* Let the target labels wrap beside the entry links and reserve room for the review date. */
+  .case-meta{width:100%;column-gap:12px}
+  .case-targets{flex:1 1 5em}
+  .case-evidence{width:100%;column-gap:10px}
+  .case-review-date{flex:1 0 6em;text-align:right;text-wrap:balance;line-height:1.5}
 }
 /* Static pages: the range above the first section and plain links between pages. */
 .case-range{margin:14px 0 0;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
