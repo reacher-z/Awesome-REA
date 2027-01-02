@@ -668,10 +668,33 @@ function curatedMatchHint(record, terms) {
     ["matchRelationship", record.relationship], ["targetFilterLabel", record.targets.flatMap(targetSearchLabels).join(" · ")],
     ...repositoryPaths(record).map(path => ["matchRepository", path])]);
 }
+// Move the same button at the card breakpoint so resizing preserves its state and keyboard focus.
+const narrowCards = window.matchMedia?.("(max-width: 900px)");
+narrowCards?.addEventListener?.("change", () => {
+  for (const button of $$("#resource-grid .save-toggle")) {
+    const focused = button === document.activeElement;
+    const card = button.closest(".resource-card");
+    card.querySelector(narrowCards.matches ? ".card-badges" : ".card-meta").append(button);
+    if (focused) button.focus({preventScroll: true});
+  }
+});
 function card(record, terms = []) {
-  const article=node("article","resource-card");article.dataset.recordId=record.id;const head=node("div","card-heading");const h3=node("h3");const title=external(record.url,"card-title-link",state.lang==="zh"?(record.name_zh||record.name):record.name);title.append(icon("external",true));h3.append(title);head.append(h3);if(record.kind)head.append(node("span","resource-kind",label(KIND,record.kind)));
-  if(isUnknownEvidence(record)){const classBadge=node("span","evidence-class evidence-class-unknown","?");classBadge.title=t("evidenceUnknownTitle");classBadge.setAttribute("aria-label",t("evidenceUnknownTitle"));head.append(classBadge);}
-  else if([0,1,2].includes(record.evidence_class)){const classBadge=node("span","evidence-class evidence-class-"+record.evidence_class,"L"+record.evidence_class);const detail=t("evidenceClassDetail"+record.evidence_class);classBadge.title=t("evidenceClass"+record.evidence_class)+" · "+detail+". "+t("evidenceClassTitle");classBadge.setAttribute("aria-label",t("classLabel")+" "+t("evidenceClass"+record.evidence_class)+": "+detail);head.append(classBadge);}article.append(head);
+  const article = node("article", "resource-card");
+  article.dataset.recordId = record.id;
+  const head = node("div", "card-heading");
+  const h3 = node("h3");
+  const name = state.lang === "zh" ? (record.name_zh || record.name) : record.name;
+  const title = external(record.url, "card-title-link", name);
+  title.append(icon("external", true));
+  h3.append(title);
+  head.append(h3);
+  const save = saveToggle("curated", record.id, name);
+  const badges = save ? node("div", "card-badges") : head;
+  if (save) head.append(badges);
+  if (record.kind) badges.append(node("span", "resource-kind", label(KIND, record.kind)));
+  if(isUnknownEvidence(record)){const classBadge=node("span","evidence-class evidence-class-unknown","?");classBadge.title=t("evidenceUnknownTitle");classBadge.setAttribute("aria-label",t("evidenceUnknownTitle"));badges.append(classBadge);}
+  else if([0,1,2].includes(record.evidence_class)){const classBadge=node("span","evidence-class evidence-class-"+record.evidence_class,"L"+record.evidence_class);const detail=t("evidenceClassDetail"+record.evidence_class);classBadge.title=t("evidenceClass"+record.evidence_class)+" · "+detail+". "+t("evidenceClassTitle");classBadge.setAttribute("aria-label",t("classLabel")+" "+t("evidenceClass"+record.evidence_class)+": "+detail);badges.append(classBadge);}
+  article.append(head);
   // Levels 0 and 1 entries with a documented demo carry a local preview image; a demo
   // without an extractable screenshot shows a small placeholder instead.
   if(record.preview){const figure=node("figure","card-preview");const image=node("img");image.src=record.preview;image.alt=t(record.preview_kind==="video"?"previewVideoAlt":"previewImageAlt");image.setAttribute("loading","lazy");image.setAttribute("decoding","async");figure.append(image);if(record.preview_kind==="video"){const play=node("span","card-preview-play","▶");play.setAttribute("aria-hidden","true");figure.append(play);}article.append(figure);}
@@ -686,8 +709,9 @@ function card(record, terms = []) {
   const href=entryHref("curated",record.id);
   if(record.targets.length)meta.prepend(node("span","card-targets",targetLabels(record)));
   if(href){const entry=node("a","resource-entry-link",t("openEntry"));entry.href=href;entry.setAttribute("aria-label",t("openEntry")+": "+(state.lang==="zh"?(record.name_zh||record.name):record.name));entry.append(icon("arrow",true));meta.append(entry);}
-  const copy=copyLinkButton("curated",record,state.lang==="zh"?(record.name_zh||record.name):record.name);if(copy)meta.append(copy);
-  const save=saveToggle("curated",record.id,state.lang==="zh"?(record.name_zh||record.name):record.name);if(save)meta.append(save);
+  const copy = copyLinkButton("curated", record, name);
+  if (copy) meta.append(copy);
+  if (save) (narrowCards?.matches ? badges : meta).append(save);
   context.append(external(record.evidence_url,"resource-evidence-link",t("readSource")+" ↗"));
   details.append(context);article.append(details);return article;
 }
