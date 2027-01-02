@@ -206,6 +206,25 @@ async function dataAccess(page, language, viewport) {
 }
 
 // The homepage shows real rows without scripts; search in place loads its index only on first use.
+async function sharedHomepageSearch(page, viewport) {
+  await page.waitForSelector('[data-cards] > .card');
+  const position = await page.$eval('[data-cards] > .card .card-name a', title => ({
+    top: title.getBoundingClientRect().top, bottom: title.getBoundingClientRect().bottom, scroll: scrollY,
+  }));
+  assert(position.top >= 0 && position.bottom <= Math.min(viewport.height, 800),
+    `the first shared-search result title must fit in the first viewport: ${JSON.stringify(position)}`);
+  assert.equal(position.scroll, 0, 'shared searches reveal results without scrolling');
+  await noOverflow(page, 'shared homepage search');
+  if (new URL(await page.url()).searchParams.has('q')) await press(page, '[data-search-clear]');
+  else {
+    await press(page, '.masthead .folder[data-target="all"]');
+    await page.select('[data-kind-select]', '');
+  }
+  await page.waitForFunction(() => !document.body.classList.contains('has-curated-filters'));
+  assert.notEqual(await page.$eval('.hero-top .lede', node => getComputedStyle(node).display), 'none',
+    'clearing all filters restores the full introduction without reloading');
+}
+
 async function newHomepage(page, language, viewport, data, requested, javascript = true) {
   const label = `${language} new homepage ${viewport.name}`;
   const total = data.catalog.resources.length;
@@ -738,6 +757,11 @@ async function staticPage(page, route, viewport) {
       const context = await browser.createBrowserContext();
       try {
       for (const language of ['en', 'zh']) {
+        for (const search of ['?q=ghidra', '?target=firmware&kind=tool']) {
+          const route = (language === 'zh' ? '/zh/' : '/') + search;
+          await check(`${route} shared search at ${viewport.width}px`, () => visit(context, origin, route, viewport,
+            `${language} shared search ${viewport.name} ${search}`, page => sharedHomepageSearch(page, viewport)));
+        }
         await check(`${language} new homepage at ${viewport.width}px`, () => visit(context, origin, language === 'zh' ? '/zh/' : '/', viewport,
           `${language} new homepage ${viewport.name}`, (page, requested) => newHomepage(page, language, viewport, data, requested)));
         if (viewport.name === 'desktop') await check(`${language} search quality`, () => visit(context, origin, language === 'zh' ? '/zh/' : '/', viewport,

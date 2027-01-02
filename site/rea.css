@@ -813,6 +813,15 @@ html:lang(zh-CN) .hero-title em { font-style: normal; }
   .xv .art text.cap { font-size: 9.5px; }
 }
 
+/* Shared searches and filters put the catalogue in the first viewport. Clearing them restores the masthead. */
+.page-home.has-curated-filters .masthead { padding-top: 16px; }
+.page-home.has-curated-filters .hero-title { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -.02em; }
+.page-home.has-curated-filters .hero-top .lede,
+.page-home.has-curated-filters .hero-meta,
+.page-home.has-curated-filters .masthead .xv { display: none; }
+.page-home.has-curated-filters .masthead .hero-search { width: 100%; margin-top: 16px; }
+.page-home.has-curated-filters .masthead .folders { margin-top: 16px; }
+
 /* rows: one line of description on wide rows, so every row has the same height */
 @container (min-width: 901px) { .card-desc { -webkit-line-clamp: 1; line-clamp: 1; } }
 

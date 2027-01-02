@@ -725,6 +725,7 @@
     const flushURL = () => { clearTimeout(urlT); if (urlNext) urlNext(); };
     const render = async () => {
       form.classList.toggle('has-query', !!st.q);
+      document.body.classList.toggle('has-curated-filters', Boolean(st.q.trim()) || st.target !== 'all' || st.kinds.size > 0 || Boolean(st.cls));
       // The opening All view is the overview; every other state shows entries under the filter bar.
       const opening = pristine();
       drawer.classList.toggle('is-overview', opening && Boolean(overview));
