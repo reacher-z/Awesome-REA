@@ -21,13 +21,13 @@
 
 | 状态 | 出现项 | 清单单元 | 含义 |
 | --- | ---: | ---: | --- |
-| 已收录 (`already-curated`) | 97 | 95 | 完整范围已对应目录资源或论文。 |
-| 待核查 (`pending`) | 21 | 21 | 一手核查或完整目录覆盖尚待完成；部分映射也保留在此状态。 |
+| 已收录 (`already-curated`) | 98 | 96 | 完整范围已对应目录资源或论文。 |
+| 待核查 (`pending`) | 20 | 20 | 一手核查或完整目录覆盖尚待完成；部分映射也保留在此状态。 |
 | 证据不足 (`insufficient-evidence`) | 333 | 333 | 将想法、请求或尚缺支持的重建说法保留为线索。 |
 
-115 个出现项含目录链接；共关联 118 个不同资源 ID 和 2 个论文 ID。映射范围单独记录。
+116 个出现项含目录链接；共关联 119 个不同资源 ID 和 2 个论文 ID。映射范围单独记录。
 
-此记录为 378 个清单单元记载了新的一手来源核查。其他已有目录链接的条目沿用目录中的来源核查记录。
+此记录为 379 个清单单元记载了新的一手来源核查。其他已有目录链接的条目沿用目录中的来源核查记录。
 
 ## 本轮一手核查案例
 
@@ -261,6 +261,7 @@
 | Obfuscated old games: a report of Claude guessing structure sizes incorrectly | 证据不足 | [来源](https://x.com/i/status/2110942707074183405) |
 | Saturn Sonic 3D Blast: byte-matching decompilation and a native PC port | 证据不足 | [来源](https://x.com/i/status/2110939629516186067) |
 | Linux 上的 UU 远程：非官方协议实现 | 已收录 | [来源](https://github.com/VallierDev/uu-remote-linux/blob/696cf10e334b2e7fe1afcb698b354c09ee328447/README.en.md) |
+| DexSQL | 已收录 | [来源](https://github.com/LSPosed/dexsql-release/blob/77ee5cc449500d25afa160a35e122a4cbcc11d4e/README.md) |
 | Notes CSV 导出：作者报告的 REA 重建验收器检查 | 已收录 | [来源](https://x.com/i/status/2110963427791487391) |
 | Obfuscated JavaScript request signatures: an author reports restoring data retrieval with REA | 证据不足 | [来源](https://x.com/i/status/2110968095850561701) |
 | Immersive-translation-style extensions: investigating a bring-your-own-token alternative with Codex | 证据不足 | [来源](https://x.com/i/status/2110976193671709123) |
