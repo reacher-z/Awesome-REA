@@ -47018,5 +47018,11 @@
       "云端框架（stagehand 与 coze-studio）为可选启用，缺少凭证时自动跳过；仓库 README 中的完整矩阵排行榜数据仍标注为进行中。",
       "本仓库采用 Apache-2.0 许可；各内置框架适配器分别指向遵循各自许可证的上游项目。"
     ]
+  },
+  "fission": {
+    "requirements": [
+      "提供 Linux x86-64 和 arm64、macOS、Windows x64 及 Android arm64 预构建发布包，也可通过 Homebrew、deb/rpm、Nix 和 Cargo 安装；Android 上需要 --resource-root。",
+      "README 列出经过测试的目标为 ELF x86-64、x86-32、ARM32 以及 PE x64 和 x86；其他 Sleigh 架构为尽力支持。按设计不提供图形界面。Apache-2.0 许可。"
+    ]
   }
 }
