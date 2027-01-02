@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "issue": "https://github.com/reacher-z/Awesome-REA/issues/4516",
+  "reviewed_at": "2026-12-22",
+  "repository": "reacher-z/Awesome-REA",
+  "revision": "26f6d5bb7435e35aa987bff2f758b06fa6598908",
+  "taxonomy": "data/frontier-taxonomy.json",
+  "taxonomy_version": "1.1",
+  "scope": {
+    "catalog": "data/rea-resources.json",
+    "class": "software",
+    "evidence_file": "data/evidence-classes.json",
+    "evidence_class": 1,
+    "join": "id",
+    "selection": "all matching records in catalog order"
+  },
+  "method_zh": "本地探索性规则。在 name 和 description_en 中做不区分大小写的子串匹配。单一命中产生候选，无命中或多重命中保留 null。按固定版本文档复核主要用户任务，每条最多一个领域字段。未评估运行表现、工作量或复现程度。",
+  "keywords": {
+    "R03.05": "investigations",
+    "R06.08": "Axure RP",
+    "R08.11": "Wolfram Language",
+    "R14.01": "QuickBooks",
+    "R07.08": "relay-characteristic",
+    "R14.02": "TradingView",
+    "R04.02": "Notepad",
+    "R01.10": "bookmark",
+    "R05.11": "kanban"
+  },
+  "review_overrides": [
+    {
+      "id": "rea-upstream",
+      "field": null
+    },
+    {
+      "id": "fastview-rea-relay-analysis-rebuild-case",
+      "field": null
+    },
+    {
+      "id": "sketch-paper-rea-canvas-case",
+      "field": "R06.08"
+    },
+    {
+      "id": "renotepad-case",
+      "field": null
+    },
+    {
+      "id": "keymarks-case",
+      "field": null
+    }
+  ],
+  "entries": [
+    {
+      "id": "rea-upstream",
+      "label": "REA",
+      "kind": "project",
+      "candidate": "R03.05",
+      "keyword": "investigations",
+      "decision": "abstain",
+      "field": null,
+      "field_name": null,
+      "field_zh": null,
+      "reason_zh": "这是调查工具本身，记录未指定被重建应用的主要任务。保留在样本中，用于检查范围边界。",
+      "source": "https://github.com/morluto/rea/blob/808339f0b1cf3837445f392b5d5f1f362d64a27d/README.md#L158-L174"
+    },
+    {
+      "id": "zee-rp-case",
+      "label": "zee-rp",
+      "kind": "case-study",
+      "candidate": "R06.08",
+      "keyword": "Axure RP",
+      "decision": "accept",
+      "field": "R06.08",
+      "field_name": "UI/UX & product design",
+      "field_zh": "界面与产品设计",
+      "reason_zh": "能检查、克隆和修改 Axure RP 11 原型，主要产物是可继续编辑的交互原型。",
+      "source": "https://github.com/LilZeeCN/zee-rp/blob/473761e6a08f051e1666944db690332ef27a6038/README.md#L5-L9"
+    },
+    {
+      "id": "rea-calculator-percent-case",
+      "label": "Windows Calculator",
+      "kind": "case-study",
+      "candidate": null,
+      "keyword": null,
+      "decision": "unmapped",
+      "field": null,
+      "field_name": null,
+      "field_zh": null,
+      "reason_zh": "材料解释百分比运算分支，单个行为示例不足以归入科研计算或财务分析。",
+      "source": "https://github.com/morluto/rea/blob/c360cfcd6d7901514b16dd6113eba2e0b0fdf422/website/evidence/calculator-and-dino.md#L38-L60"
+    },
+    {
+      "id": "ledger-reborn-accounting-case",
+      "label": "Ledger Reborn",
+      "kind": "case-study",
+      "candidate": "R14.01",
+      "keyword": "QuickBooks",
+      "decision": "accept",
+      "field": "R14.01",
+      "field_name": "Accounting & bookkeeping",
+      "field_zh": "会计与簿记",
+      "reason_zh": "分录、发票、收款和银行对账形成可识别的记账流程。",
+      "source": "https://github.com/lxistired/ledger-reborn/blob/d7f6b8a1f4ad6c4ae8b10100d1c93cf15940c21d/docs/CASE_STUDY.md#L21-L23"
+    },
+    {
+      "id": "fastview-rea-relay-analysis-rebuild-case",
+      "label": "FastView-REA",
+      "kind": "case-study",
+      "candidate": "R07.08",
+      "keyword": "relay-characteristic",
+      "decision": "abstain",
+      "field": null,
+      "field_name": null,
+      "field_zh": null,
+      "reason_zh": "证据覆盖继电保护录波和特性分析。R07.08 强调电网、电厂或可再生能源系统建模，当前资料无法确认这类建模。",
+      "source": "https://github.com/dmytrobsp/fastview-rea/blob/deb89ea4134414a894ba887508ad5d320449be41/README.md#L5-L8"
+    },
+    {
+      "id": "sketch-paper-rea-canvas-case",
+      "label": "Sketch",
+      "kind": "case-study",
+      "candidate": null,
+      "keyword": null,
+      "decision": "assign",
+      "field": "R06.08",
+      "field_name": "UI/UX & product design",
+      "field_zh": "界面与产品设计",
+      "reason_zh": "项目演示创建移动端画板并设计界面。原型画板比通用白板更贴近该示例，白板功能也可能支持 R11.03。",
+      "source": "https://github.com/michaelshimeles/sketch/blob/af814b7ab2bd77328a906a1986a048c233e25f9c/README.md#L148-L151"
+    },
+    {
+      "id": "terminal-tradingview-rea-chart-case",
+      "label": "Terminal",
+      "kind": "case-study",
+      "candidate": "R14.02",
+      "keyword": "TradingView",
+      "decision": "accept",
+      "field": "R14.02",
+      "field_name": "Financial analysis & investment research",
+      "field_zh": "财务分析与投资研究",
+      "reason_zh": "可筛选资产、比较行情并查看指标，支持投资研究中的市场筛选环节。",
+      "source": "https://github.com/michaelshimeles/terminal/blob/94bb329d683471518dcd210f9ca9fca073c15d0b/README.md#L47-L54"
+    },
+    {
+      "id": "woxi-case",
+      "label": "Woxi",
+      "kind": "case-study",
+      "candidate": "R08.11",
+      "keyword": "Wolfram Language",
+      "decision": "accept",
+      "field": "R08.11",
+      "field_name": "Mathematics, statistics & scientific writing",
+      "field_zh": "数学、统计与科研写作",
+      "reason_zh": "Wolfram Language 数值计算示例和 Jupyter 图形输出支持数学计算任务。",
+      "source": "https://github.com/ad-si/Woxi/blob/09b106c5509b373b95b72fc6709a5a60c1b595f6/readme.md#L15-L28"
+    },
+    {
+      "id": "renotepad-case",
+      "label": "RE:Notepad",
+      "kind": "case-study",
+      "candidate": "R04.02",
+      "keyword": "Notepad",
+      "decision": "abstain",
+      "field": null,
+      "field_name": null,
+      "field_zh": null,
+      "reason_zh": "证据集中于纯文本编辑、编码和查找替换。难以据此判定主要用途是长文档排版、笔记管理还是代码编辑。",
+      "source": "https://github.com/nikkoxgonzales/RENotepad/blob/bcd157ef011d465567c62353e954a2f84ba8cc0d/README.md#L33-L41"
+    },
+    {
+      "id": "keymarks-case",
+      "label": "Keymarks",
+      "kind": "case-study",
+      "candidate": "R01.10",
+      "keyword": "bookmark",
+      "decision": "abstain",
+      "field": null,
+      "field_name": null,
+      "field_zh": null,
+      "reason_zh": "主要操作是关键词书签检索。浏览器扩展只说明接入方式，无法在浏览器操作和个人知识管理之间明确归类。",
+      "source": "https://github.com/novakda/keymarks/blob/e6bfd912ca67879da5c47754808112fe7fccc305/README.md#L3-L8"
+    },
+    {
+      "id": "taskly-trello-shell-case",
+      "label": "Taskly",
+      "kind": "case-study",
+      "candidate": "R05.11",
+      "keyword": "kanban",
+      "decision": "accept",
+      "field": "R05.11",
+      "field_name": "Project, product & portfolio management",
+      "field_zh": "项目与产品管理",
+      "reason_zh": "离线看板支持卡片、拖放和标签管理，可用于跟踪工作。重建的是桌面外壳，看板功能由项目独立实现。",
+      "source": "https://github.com/mateusrezendeps19/taskly/blob/a8a676260ee5495c9cea6d2dd85228d4fca8a03f/README.md#L7-L20"
+    }
+  ]
+}
