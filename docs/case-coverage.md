@@ -21,13 +21,13 @@ Repository counts use normalized GitHub repository, tree and file links within e
 
 | State | Occurrences | Inventory units | Meaning |
 | --- | ---: | ---: | --- |
-| Already curated (`already-curated`) | 97 | 95 | Full-scope identity mapping to a catalog resource or paper. |
-| Pending (`pending`) | 21 | 21 | Primary review or complete catalog coverage remains pending; partial matches stay here. |
+| Already curated (`already-curated`) | 98 | 96 | Full-scope identity mapping to a catalog resource or paper. |
+| Pending (`pending`) | 20 | 20 | Primary review or complete catalog coverage remains pending; partial matches stay here. |
 | Insufficient evidence (`insufficient-evidence`) | 333 | 333 | An idea, request or unsupported reconstruction claim is retained as a lead. |
 
-115 occurrences have catalog links. They reference 118 distinct resource IDs and 2 paper ID. Match scope is recorded separately.
+116 occurrences have catalog links. They reference 118 distinct resource IDs and 2 paper ID. Match scope is recorded separately.
 
-This ledger records a new primary-source review for 378 inventory units. Other catalog-linked entries inherit the catalog’s source-review record.
+This ledger records a new primary-source review for 379 inventory units. Other catalog-linked entries inherit the catalog’s source-review record.
 
 ## Primary-reviewed cases
 
@@ -236,6 +236,7 @@ This ledger records a new primary-source review for 378 inventory units. Other c
 | Slipstream 5000: an author reports a two-day Codex decompilation | Insufficient evidence | [Source](https://x.com/i/status/2110786958649684035) |
 | A Chrome dark-mode extension: REA research for improvements | Insufficient evidence | [Source](https://x.com/i/status/2110797282308153562) |
 | A construction-bid decryptor: reported Claude Code research into a password error | Insufficient evidence | [Source](https://x.com/i/status/2110802464786264210) |
+| REA plugin for Hermes Agent | Already curated | [Source](https://github.com/NousResearch/hermes-agent/blob/22063fc099ec9ad8357d7f8f6e6248a0400680d3/plugin-catalog/rea.yaml) |
 | Pokémon HeartGold/SoulSilver: a secondhand multi-agent decompilation and cost report | Insufficient evidence | [Source](https://x.com/i/status/2110816115718824296) |
 | A Resend alternative: reported email APIs and inboxes for agents | Insufficient evidence | [Source](https://x.com/i/status/2110817677778489400) |
 | Two games' RNG: a Codex/ILSpy prediction-tracking report | Insufficient evidence | [Source](https://x.com/i/status/2110817897706582486) |
