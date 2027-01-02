@@ -514,6 +514,7 @@
 - [**JSettlers：The Settlers III 的 Java 重制版**](https://github.com/paulwedeck/settlers-remake) - JSettlers 使用 Java 重建 The Settlers III，可在 Windows、Linux 和 Android 上运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/jsettlers-case/)</sub>
 - [**Julius：重建 Caesar III 的游戏逻辑**](https://github.com/bvschaik/julius) - Julius 重建 Caesar III 的游戏逻辑，读取原版游戏文件，在桌面、移动设备和浏览器上运行。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/julius-caesar-iii-case/)</sub>
 - [**Kabus22 Linux：《Kabus 22》引擎的原生重建**](https://github.com/sergen213/kabus22-linux) - Kabus22 Linux 以 C++20 重建《Kabus 22》所用 3D GameStudio A6 和 A7 的引擎行为。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/kabus22-linux-case/)</sub>
+- [**Keypad Era：用 Godot 重建《初唐风云录》和《魔界战纪-魔女奇缘》**](https://github.com/xianliflc/java_port_games) - 项目参考反编译得到的 Java 代码，沿用原版素材，在 Godot 中重建两款 Java ME 角色扮演游戏。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/keypad-era/)</sub>
 - [**Kinoko：为精确回放幽灵记录而重新实现 Mario Kart Wii 物理引擎**](https://github.com/vabold/Kinoko) - 以 C++ 将 Mario Kart Wii 的物理引擎重新实现为命令行模拟器，延续 stblr/Hanachan 的目标：完全准确地回放计时赛幽灵记录。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/kinoko-mkwii-physics-reimplementation-case/)</sub>
 - [**Kirpich：重建 Game Boy《俄罗斯方块》的游戏行为**](https://github.com/etroimcasso/Kirpich) - Kirpich 依据原版推导的行为规范，在 Polyrhythm 上用原生 C++ 重建 Game Boy《俄罗斯方块》。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/kirpich-case/)</sub>
 - [**KlingonWin10WPF：重建 Star Trek: Klingon 影像播放器**](https://github.com/Teravus/KlingonWin10WPF) - KlingonWin10WPF 将 Star Trek: Klingon Immersion Studies 的全动态影像播放器重建为 Windows 应用，使用玩家原版光盘中的视频。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/klingonwin10wpf-case/)</sub>
@@ -633,5 +634,4 @@
 - [**OpenMoHAA — 《荣誉勋章：联合袭击》的开源重实现**](https://github.com/openmoh/openmohaa) - 开源项目，保留并增强《荣誉勋章：联合袭击》及其 Spearhead、Breakthrough 资料片，跨平台提供错误修复与新功能。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmohaa/)</sub>
 - [**OpenMoM：重建 Master of Magic**](https://github.com/Jakz/openmom) - OpenMoM 使用 C++14 和 SDL2 重建 Master of Magic，并读取原版 LBX 数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmom-case/)</sub>
 - [**OpenMoonstone：利用原版游戏文件重实现 Moonstone**](https://github.com/joetsoi/OpenMoonstone) - OpenMoonstone 使用 Rust 和 SDL2 重实现 Amiga 与 DOS 游戏 Moonstone，读取用户自备 DOS 版本的资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmoonstone-case/)</sub>
-- [**OpenMU：MU Online 服务器重建与数据包参考**](https://github.com/MUnique/OpenMU) - OpenMU 从零重建 MU Online 服务器，重点支持 Season 6 Episode 3 客户端使用的英文协议。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/openmu-case/)</sub>
 <!-- END GENERATED CASES -->

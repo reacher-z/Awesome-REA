@@ -6,10 +6,11 @@
 
 [简体中文](game-5.zh-CN.md)
 
-**547 case studies**
+**548 case studies**
 
 ## Engine reimplementations
 
+- [**OpenMU: a reconstructed MU Online server and packet reference**](https://github.com/MUnique/OpenMU) - OpenMU reconstructs a MU Online server from scratch, focusing on the Season 6 Episode 3 English client protocol. <sub>Case study · Independent reconstruction · Also: Protocol · [Full entry](https://awesomerea.org/resources/openmu-case/)</sub>
 - [**OpenMW: replacing Morrowind’s engine while reusing original content**](https://github.com/OpenMW/openmw) - Provides an independent engine for playing Morrowind and an alternative editor, OpenMW-CS. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/openmw-engine-case/)</sub>
 - [**OpenNefia: reimplementation of Elona**](https://github.com/OpenNefia/OpenNefia) - OpenNefia is an open-source, moddable engine reimplementation of the roguelike Elona. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opennefia-case/)</sub>
 - [**OpenNFS1: rebuilding the original Need for Speed from CD data**](https://github.com/jeff-1amstudios/OpenNFS1) - OpenNFS1 rebuilds the original Need for Speed in C# and MonoGame using data from the 1995 game CD. <sub>Case study · Independent reconstruction · [Full entry](https://awesomerea.org/resources/opennfs1-case/)</sub>

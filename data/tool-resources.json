@@ -166158,5 +166158,42 @@
       "limits",
       "license"
     ]
+  },
+  {
+    "id": "keypad-era",
+    "name": "Keypad Era: rebuilding Chronicles of the Early Tang and Netherworld Chronicle in Godot",
+    "url": "https://github.com/xianliflc/java_port_games",
+    "category": "reconstruction-cases",
+    "relationship": "independent-reconstruction",
+    "kind": "case-study",
+    "class": "game-dev",
+    "targets": [
+      "game"
+    ],
+    "reconstruction_method": "engine-reimplementation",
+    "description_en": "Recreates two Java ME RPGs in Godot using the original assets and decompiled Java code as a reference. Side-by-side comparisons show how the ports adapt keypad controls, extend the save system and add optional HD graphics.",
+    "description_zh": "项目参考反编译得到的 Java 代码，沿用原版素材，在 Godot 中重建两款 Java ME 角色扮演游戏。两份对照表展示了移植版如何适配原有的手机按键操作、扩展存档功能并提供可选的高清画面。",
+    "evidence_url": "https://github.com/xianliflc/java_port_games/blob/acdfba64278aeda25a1f60b651bdca43b25da2a4/README.md",
+    "additional_evidence_urls": [
+      "https://github.com/xianliflc/java_port_games/blob/acdfba64278aeda25a1f60b651bdca43b25da2a4/games/chutang/published/COMPARE.en.md",
+      "https://github.com/xianliflc/java_port_games/blob/acdfba64278aeda25a1f60b651bdca43b25da2a4/games/mojie/published/COMPARE.en.md",
+      "https://github.com/xianliflc/java_port_games/blob/acdfba64278aeda25a1f60b651bdca43b25da2a4/games/chutang/published/INTRO.en.md",
+      "https://github.com/xianliflc/java_port_games/blob/acdfba64278aeda25a1f60b651bdca43b25da2a4/games/mojie/published/INTRO.en.md",
+      "https://github.com/reacher-z/Awesome-REA/issues/4788"
+    ],
+    "verified_at": "2027-01-01",
+    "verification": "source-reviewed",
+    "requirements": [
+      "Both games offer browser builds and downloads for Windows, macOS, Linux (x64 and ARM64) and Android. The builds include the original assets. Desktop builds are unsigned.",
+      "The maintainer reports automated runs to both endings. The Chronicles run used an earlier build with boosted party stats. The Netherworld release check reached only the first field map.",
+      "Browser checks covered desktop Chrome only. Neither release has a documented full human playthrough.",
+      "The port source remains unpublished. The original rights holders retain the rights to the bundled game assets."
+    ],
+    "requirement_facets": [
+      "prerequisites",
+      "testing",
+      "testing",
+      "license"
+    ]
   }
 ]
