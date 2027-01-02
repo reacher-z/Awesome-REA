@@ -10,6 +10,7 @@
 
 ## 基于重建源码的移植
 
+- [**Chrono Trigger：逐帧对照的原生 C 重实现**](https://github.com/zdiemer/chrono-trigger-reimplemented) - Chrono Trigger Reimplemented 将美版 SNES 游戏逐步移植为手写 C，并逐帧与原版 ROM 比较。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/chrono-trigger-reimplemented-case/)</sub>
 - [**Cinnamon：将 GameMaker: Studio 运行器重建成果移植到任天堂主机**](https://github.com/Project-Sunshine-Native/cinnamon) - Cinnamon 将 Butterscotch 重建的 GameMaker: Studio 字节码运行器移植到 Nintendo 3DS、Wii 和 Wii U。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/cinnamon-gamemaker-runner-case/)</sub>
 - [**Cosmo：Cosmo's Cosmic Adventure 原生移植版**](https://github.com/digows/cosmo) - Cosmo 将 Cosmo's Cosmic Adventure: Forbidden Planet 的重建源码移植到 macOS、Linux 和 Windows。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/cosmo-native-port-case/)</sub>
 - [**Crash Bandicoot PC：基于匹配反编译源码的原生移植**](https://github.com/khasinski/crash-bandicoot-pc) - Crash Bandicoot PC 以匹配反编译源码为基础，将北美版 PlayStation 游戏移植为可在 macOS 和 Linux 运行的 C11 程序。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/crash-bandicoot-pc-port-case/)</sub>
@@ -633,5 +634,4 @@
 - [**OpenMoHAA — 《荣誉勋章：联合袭击》的开源重实现**](https://github.com/openmoh/openmohaa) - 开源项目，保留并增强《荣誉勋章：联合袭击》及其 Spearhead、Breakthrough 资料片，跨平台提供错误修复与新功能。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmohaa/)</sub>
 - [**OpenMoM：重建 Master of Magic**](https://github.com/Jakz/openmom) - OpenMoM 使用 C++14 和 SDL2 重建 Master of Magic，并读取原版 LBX 数据。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmom-case/)</sub>
 - [**OpenMoonstone：利用原版游戏文件重实现 Moonstone**](https://github.com/joetsoi/OpenMoonstone) - OpenMoonstone 使用 Rust 和 SDL2 重实现 Amiga 与 DOS 游戏 Moonstone，读取用户自备 DOS 版本的资源。 <sub>案例 · 独立重建 · [完整条目](https://awesomerea.org/zh/resources/openmoonstone-case/)</sub>
-- [**OpenMU：MU Online 服务器重建与数据包参考**](https://github.com/MUnique/OpenMU) - OpenMU 从零重建 MU Online 服务器，重点支持 Season 6 Episode 3 客户端使用的英文协议。 <sub>案例 · 独立重建 · 也适用：协议 · [完整条目](https://awesomerea.org/zh/resources/openmu-case/)</sub>
 <!-- END GENERATED CASES -->
