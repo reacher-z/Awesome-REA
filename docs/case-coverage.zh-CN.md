@@ -21,13 +21,13 @@
 
 | 状态 | 出现项 | 清单单元 | 含义 |
 | --- | ---: | ---: | --- |
-| 已收录 (`already-curated`) | 97 | 95 | 完整范围已对应目录资源或论文。 |
-| 待核查 (`pending`) | 21 | 21 | 一手核查或完整目录覆盖尚待完成；部分映射也保留在此状态。 |
+| 已收录 (`already-curated`) | 98 | 96 | 完整范围已对应目录资源或论文。 |
+| 待核查 (`pending`) | 20 | 20 | 一手核查或完整目录覆盖尚待完成；部分映射也保留在此状态。 |
 | 证据不足 (`insufficient-evidence`) | 333 | 333 | 将想法、请求或尚缺支持的重建说法保留为线索。 |
 
-115 个出现项含目录链接；共关联 118 个不同资源 ID 和 2 个论文 ID。映射范围单独记录。
+116 个出现项含目录链接；共关联 118 个不同资源 ID 和 2 个论文 ID。映射范围单独记录。
 
-此记录为 378 个清单单元记载了新的一手来源核查。其他已有目录链接的条目沿用目录中的来源核查记录。
+此记录为 379 个清单单元记载了新的一手来源核查。其他已有目录链接的条目沿用目录中的来源核查记录。
 
 ## 本轮一手核查案例
 
@@ -236,6 +236,7 @@
 | Slipstream 5000: an author reports a two-day Codex decompilation | 证据不足 | [来源](https://x.com/i/status/2110786958649684035) |
 | A Chrome dark-mode extension: REA research for improvements | 证据不足 | [来源](https://x.com/i/status/2110797282308153562) |
 | A construction-bid decryptor: reported Claude Code research into a password error | 证据不足 | [来源](https://x.com/i/status/2110802464786264210) |
+| Hermes Agent 的 REA 插件 | 已收录 | [来源](https://github.com/NousResearch/hermes-agent/blob/22063fc099ec9ad8357d7f8f6e6248a0400680d3/plugin-catalog/rea.yaml) |
 | Pokémon HeartGold/SoulSilver: a secondhand multi-agent decompilation and cost report | 证据不足 | [来源](https://x.com/i/status/2110816115718824296) |
 | A Resend alternative: reported email APIs and inboxes for agents | 证据不足 | [来源](https://x.com/i/status/2110817677778489400) |
 | Two games' RNG: a Codex/ILSpy prediction-tracking report | 证据不足 | [来源](https://x.com/i/status/2110817897706582486) |

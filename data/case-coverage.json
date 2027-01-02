@@ -6627,13 +6627,27 @@
         "https://x.com/i/status/2110970183372116411",
         "https://x.com/i/status/2111167832037954013"
       ],
-      "state": "pending",
-      "review_level": "inventory-only",
-      "reviewed_at": "2026-10-17",
-      "reason_en": "A collection lead awaiting primary-source review of its implementation and results.",
-      "reason_zh": "合集线索，其实现与结果等待一手来源核查。",
-      "primary_evidence_urls": [],
-      "catalog_matches": []
+      "state": "already-curated",
+      "review_level": "primary-source-reviewed",
+      "reviewed_at": "2027-01-02",
+      "reason_en": "The release report matches the REA integration that Hermes lists as an official Nous Research plugin. Version 0.1.0 pairs the rea-agents 6.4.0 MCP server with an REA workflow skill adapted for Hermes. The skill instructs the agent to ask before running programs or changing devices. Hermes leaves that confirmation to the agent. The maintainers removed the per-server timeout key for Hermes v0.22.2 compatibility. The user report describes additional tools installed locally.",
+      "reason_zh": "这条发布消息对应已收录的 REA 集成，Hermes 插件目录将其列为 Nous Research 官方插件。插件 0.1.0 将 rea-agents 6.4.0 的 MCP 服务与适配 Hermes 的 REA 工作流技能打包发布。该技能要求智能体在运行程序或更改设备前征得同意，确认步骤由智能体负责。为兼容 Hermes v0.22.2，维护者移除了单个服务器的超时配置项。用户反馈中提到的其他工具由用户在本地另行安装。",
+      "primary_evidence_urls": [
+        "https://github.com/NousResearch/hermes-agent/blob/22063fc099ec9ad8357d7f8f6e6248a0400680d3/plugin-catalog/rea.yaml",
+        "https://github.com/NousResearch/hermes-official-plugins/blob/6dacaaddbfd8e98dfc524096c44f712f743246b8/rea/README.md",
+        "https://github.com/NousResearch/hermes-official-plugins/blob/6dacaaddbfd8e98dfc524096c44f712f743246b8/rea/plugin.json",
+        "https://github.com/NousResearch/hermes-official-plugins/blob/6dacaaddbfd8e98dfc524096c44f712f743246b8/rea/mcp.json",
+        "https://github.com/NousResearch/hermes-official-plugins/blob/6dacaaddbfd8e98dfc524096c44f712f743246b8/rea/skills/reverse-engineer-anything/SKILL.md",
+        "https://github.com/NousResearch/hermes-official-plugins/commit/69ea758bf3a9793f98933c757ec457b79338a994"
+      ],
+      "catalog_matches": [
+        {
+          "catalog": "resource",
+          "id": "hermes-rea-plugin",
+          "kind": "integration",
+          "scope": "full"
+        }
+      ]
     },
     {
       "id": "song:whirlpool-f13-rea-investigation-idea",
@@ -11914,17 +11928,17 @@
     "inventory_units": 449,
     "alias_merges": 2,
     "occurrences_by_state": {
-      "already-curated": 97,
+      "already-curated": 98,
       "insufficient-evidence": 333,
-      "pending": 21
+      "pending": 20
     },
     "units_by_state": {
-      "already-curated": 95,
+      "already-curated": 96,
       "insufficient-evidence": 333,
-      "pending": 21
+      "pending": 20
     },
-    "primary_reviewed_units": 378,
-    "catalog_linked_occurrences": 115,
+    "primary_reviewed_units": 379,
+    "catalog_linked_occurrences": 116,
     "distinct_resource_ids": 118,
     "distinct_paper_ids": 2,
     "unique_projects": null
