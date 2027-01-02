@@ -2,14 +2,14 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "evidence-level-v1",
-  "generated_at": "2026-12-09T05:37:42+00:00",
-  "entry_count": 5590,
+  "generated_at": "2026-12-22T17:34:17+00:00",
+  "entry_count": 5591,
   "class_counts": {
    "0": 15,
    "1": 1271,
    "2": 4097
   },
-  "unknown_count": 207,
+  "unknown_count": 208,
   "c0_review_count": 15,
   "c0_review_file": "data/evidence-class-zero-reviews.json",
   "method": "GitHub REST API observations (repo meta, releases, README) for GitHub URLs; page observations for other hosts. The automatic rubric caps at Level 1. Level 0 requires a manual review of scope, version and primary evidence in data/evidence-class-zero-reviews.json. Notes-only and unreadable sources are marked Unknown. Each entry keeps its own checked_at; Level 0 reviews may pin a later README commit than the signal observation.",
@@ -7199,6 +7199,36 @@
    "runtime_status": "not-run",
    "c0_candidate": false,
    "unknown_reason": null
+  },
+  {
+   "id": "bytetoflag",
+   "url": "https://bytetoflag.com/",
+   "basis": "page-fetch",
+   "signals": {
+    "code": false,
+    "code_basis": null,
+    "docs": true,
+    "docs_bytes": 1994,
+    "docs_full": false,
+    "download": null,
+    "release_count": 0,
+    "release_asset_count": 0,
+    "demo": [
+     "image"
+    ],
+    "media_count": 3,
+    "download_links": [],
+    "archived": false,
+    "unavailable": false
+   },
+   "reason": "no code behind the entry URL",
+   "checked_at": "2026-12-22T17:34:17+00:00",
+   "evidence_status": "observed",
+   "runtime_status": "not-run",
+   "c0_candidate": false,
+   "evidence_class": null,
+   "scope": "notes",
+   "unknown_reason": "notes"
   },
   {
    "id": "ost2",

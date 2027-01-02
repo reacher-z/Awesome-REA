@@ -4,10 +4,11 @@
 
 [← 返回 README](../README.zh-CN.md#references-and-learning) · [English](README-references-and-learning.md) · **简体中文**
 
-**90 个工具**（本分区前 20 个见 README）。
+**91 个工具**（本分区前 20 个见 README）。
 
 - [**借助 Ghidra 恢复 NativeAOT 元数据**](https://github.com/morluto/rea/blob/main/docs/providers/ghidra-nativeaot.md) - 在 REA 的 Ghidra 分析中，从 x64 PE 可执行文件恢复 .NET 8 NativeAOT 元数据：通过内置只读解析器或可选的无界面适配器（会为 Ghidra 数据库添加注释），从 RTR 9.1 数据中取得 MethodTable 关系、虚表槽位与冻结字符串。 <sub>文档 · REA 官方 · 目标：二进制 · [完整条目](https://awesomerea.org/zh/resources/rea-ghidra-nativeaot-guide/)</sub>
 - [**REA &amp; AI RE Tools Guide（非官方）：REA 安装、接入与故障排查社区指南**](https://reaguide.com/) - 由个人独立运营的非官方 REA 指南，共 32 个页面，介绍如何安装 REA 并接入编码智能体：涵盖 npx、npm 与 Bun 安装路径（含 Windows），Claude Code 与 Claude Desktop、Codex、Cursor、Windsurf 和 Gemini CLI 的 MCP 配置，支持 24 种客户端的配置生成器，Ghidra、IDA 与 JADX 分析引擎设置，以及把确切报错文本对应到 REA 上游 issue 的故障排查页面。 <sub>学习资源 · REA 社区 · 目标：网站、应用、二进制 · [完整条目](https://awesomerea.org/zh/resources/reaguide-unofficial-rea-guide/)</sub>
+- [**ByteToFlag 逆向工程入门课程**](https://bytetoflag.com/) - 免费的逆向工程入门课程。学习者先在浏览器中比较字节，根据文件头特征判断可能的文件格式，再在实验环境中分析 Windows x64 PE 文件。 <sub>学习资源 · 目标：二进制 · [完整条目](https://awesomerea.org/zh/resources/bytetoflag/)</sub>
 - [**OpenSecurityTraining2**](https://ost2.fyi/) - 免费的自主学习课程，提供逆向工程、固件和系统基础等学习路线。 <sub>学习资源 · 目标：二进制 · [完整条目](https://awesomerea.org/zh/resources/ost2/)</sub>
 - [**pwn.college：逆向工程**](https://pwn.college/program-security/reverse-engineering/) - 包含托管练习的逆向工程课程，覆盖函数、数据访问、静态工具和动态工具。 <sub>学习资源 · 目标：二进制 · [完整条目](https://awesomerea.org/zh/resources/pwn-college-re/)</sub>
 - [**逆向工程入门**](https://beginners.re/) - Dennis Yurichev 编写的免费逆向入门书，以汇编与编译后程序理解为核心，提供多语言版本。 <sub>学习资源 · 目标：二进制 · [完整条目](https://awesomerea.org/zh/resources/re-for-beginners/)</sub>
