@@ -2,7 +2,7 @@
  "schema_version": 1,
  "meta": {
   "spec_version": "platform-packages-v2",
-  "generated_at": "2026-12-01T09:43:48+00:00",
+  "generated_at": "2026-12-22T08:38:33+00:00",
   "scope_classes": [
    "software",
    "website",
@@ -15,15 +15,15 @@
   "release_only_classes": [
    "game-dev"
   ],
-  "entry_count": 3390,
-  "data_entry_count": 3390,
-  "github_entry_count": 3290,
-  "collected_entry_count": 1493,
+  "entry_count": 3391,
+  "data_entry_count": 3391,
+  "github_entry_count": 3291,
+  "collected_entry_count": 1494,
   "unavailable_entry_count": 16,
   "non_github_entry_count": 100,
   "platform_entry_counts": {
    "windows": 991,
-   "macos": 478,
+   "macos": 479,
    "linux": 710,
    "android": 243,
    "ios": 57,
@@ -34,7 +34,7 @@
   },
   "platform_package_counts": {
    "windows": 1519,
-   "macos": 800,
+   "macos": 801,
    "linux": 1681,
    "android": 315,
    "ios": 65,
@@ -52888,6 +52888,33 @@
    "platforms": {},
    "platform_keys": [],
    "reason": "no release assets or target install commands were found"
+  },
+  {
+   "id": "project-igi-reversed-case",
+   "name": "Project I.G.I Reversed: recovering C11 functions and statically recompiling the US PC release",
+   "url": "https://github.com/heaven-hm/project-igi-reversed",
+   "class": "game-dev",
+   "repo": "heaven-hm/project-igi-reversed",
+   "source": "github-releases",
+   "checked_at": "2026-12-22T08:38:33+00:00",
+   "release_scope": "latest-stable+latest-prerelease",
+   "platforms": {
+    "macos": [
+     {
+      "platform": "macos",
+      "name": "igi1-0.0.2-alpha-macos-arm64.zip",
+      "url": "https://github.com/heaven-hm/project-igi-reversed/releases/download/0.0.2-alpha/igi1-0.0.2-alpha-macos-arm64.zip",
+      "kind": "release-asset",
+      "tag": "0.0.2-alpha",
+      "published_at": "2026-12-20T01:39:07Z",
+      "prerelease": true
+     }
+    ]
+   },
+   "platform_keys": [
+    "macos"
+   ],
+   "reason": "1 package/install signals across macos"
   },
   {
    "id": "igi-re-case",

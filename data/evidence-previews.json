@@ -2,11 +2,11 @@
   "schema_version": 1,
   "meta": {
     "spec_version": "evidence-preview-v1",
-    "generated_at": "2026-12-09T06:53:53+00:00",
-    "entry_count": 1255,
-    "class_entry_count": 1286,
+    "generated_at": "2026-12-22T15:41:17+00:00",
+    "entry_count": 1256,
+    "class_entry_count": 1287,
     "class_counts": {
-      "image": 1215,
+      "image": 1216,
       "video": 40
     },
     "missing_count": 31,
@@ -7335,6 +7335,15 @@
       "source_url": "https://github.com/undecuple/project-helghast",
       "revision": "04961b36a10bf1fc0ac0d9cf2842bff1647788ea",
       "checked_at": "2026-12-01T08:44:22+00:00"
+    },
+    {
+      "id": "project-igi-reversed-case",
+      "image_url": "https://raw.githubusercontent.com/heaven-hm/project-igi-reversed/c8c8080ff9ecb9eb5d2a1751f67ea83d9529d9f5/docs/media/igi-running.jpg",
+      "kind": "image",
+      "basis": "readme-image",
+      "source_url": "https://github.com/heaven-hm/project-igi-reversed",
+      "revision": "c8c8080ff9ecb9eb5d2a1751f67ea83d9529d9f5",
+      "checked_at": "2026-12-22T15:41:17+00:00"
     },
     {
       "id": "project-pyrrhus-killzone-2-case",
