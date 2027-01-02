@@ -656,7 +656,29 @@ html[lang="zh-CN"][data-layout="compact"] .collection-home .card-description,htm
 .hero-actions .get-data{background:var(--surface);color:var(--ink);box-shadow:none}
 .hero-actions .get-data:hover{background:var(--soft);border-color:var(--steel)}
 
-/* Repository mode opens directly on browsing; the curated landing keeps its full introduction. */
+/* The full explorer keeps the introduction and actions side by side when space allows. */
+html[data-index-mode="curated"] .home-intro{padding-block:16px 8px}
+html[data-index-mode="curated"] .hero-copy{display:grid;gap:6px}
+html[data-index-mode="curated"] .home-intro h1{font-size:28px;line-height:1.12;letter-spacing:normal}
+html[data-index-mode="curated"] .home-intro h1 em{letter-spacing:inherit}
+html[data-index-mode="curated"] .home-intro .eyebrow{margin:0}
+html[data-index-mode="curated"] .home-intro .collection-description{max-width:74ch;line-height:1.5;margin:0}
+html[data-index-mode="curated"] .hero-actions{display:flex;margin:0;gap:4px 12px}
+html[data-index-mode="curated"] .index-mode-switch{margin-bottom:12px}
+#curated-view .results-topline{padding-block:8px;gap:4px 12px}
+#curated-view .results-topline .clear-button{min-height:44px}
+@media(min-width:1001px){
+  html[data-index-mode="curated"] .hero-copy{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px 28px}
+  html[data-index-mode="curated"] .home-intro h1{font-size:32px}
+  html[data-index-mode="curated"] .hero-actions{grid-column:2;grid-row:1 / 4}
+}
+@media(max-width:520px){
+  html[data-index-mode="curated"] .hero-actions{column-gap:8px}
+  html[data-index-mode="curated"] .hero-actions .button{padding-inline:6px;gap:4px}
+  html[data-index-mode="curated"] .hero-actions .hero-text-link{gap:4px;min-height:44px}
+}
+
+/* Repository mode opens directly on browsing. */
 html[data-index-mode="source-index"] .home-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;align-items:center;padding:18px 0 12px}
 html[data-index-mode="source-index"] .hero-layout{display:block;grid-column:1/-1}
 html[data-index-mode="source-index"] .hero-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:center}
